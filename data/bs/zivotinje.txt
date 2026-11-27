@@ -1,0 +1,158 @@
+# Životinje. ANSWER;clue[;band]
+PAS;Čovjekov najbolji prijatelj
+MAČKA;Kućni ljubimac koji prede
+MAČAK;Muška mačka
+KONJ;Grivasti kopitar
+KRAVA;Daje mlijeko
+BIK;Mužjak krave
+VOL;Kastrirani bik
+TELE;Mlado od krave
+OVCA;Daje vunu
+OVAN;Mužjak ovce
+JANJE;Mlado od ovce
+KOZA;Daje mlijeko, voli brda
+JARAC;Mužjak koze
+SVINJA;Krmača
+PRASE;Mlado svinje
+MAGARAC;Tovarna životinja s ušima
+MULA;Križanac konja i magarca
+KOKOŠ;Nese jaja
+PIJETAO;Kukuriče u zoru
+PILE;Mlado kokoši
+PATKA;Kvače u bari
+GUSKA;Domaća ptica, gaga
+ĆURKA;Tuka
+ZEC;Dugouhi skakač
+LISICA;Lukava zvijer, i okov
+VUK;Sivi lovac u čoporu
+MEDVJED;Mrki zimski spavač
+SRNA;Ženka srndaća
+JELEN;Rogati šumski kopitar
+DABAR;Gradi brane na rijeci
+VIDRA;Vodena kuna
+KUNA;Mala zvijer, i valuta
+JAZAVAC;Noćni kopač
+JEŽ;Bodljikavi sisar
+KRTICA;Slijepi podzemni kopač
+VJEVERICA;Šumska glodarica s repom
+MIŠ;Mali glodar, i za računar
+ŠTAKOR;Pacov
+PACOV;Štakor
+ŠIŠMIŠ;Leteći sisar noću
+LAV;Kralj životinja
+TIGAR;Prugasta velika mačka
+LEOPARD;Pjegava velika mačka
+GEPARD;Najbrža kopnena životinja
+RIS;Šumska mačka s čupercima
+PUMA;Američka velika mačka
+JAGUAR;Južnoamerička velika mačka
+SLON;Najveća kopnena životinja
+ŽIRAFA;Najviša životinja
+ZEBRA;Prugasti afrički konj
+NOSOROG;Debelokožac s rogom
+HIJENA;Afrička strvinarka
+MAJMUN;Primat
+GORILA;Najveći majmun
+ŠIMPANZA;Majmun najsličniji čovjeku
+KAMILA;Grbava pustinjska životinja
+DEVA;Kamila
+LAMA;Andska životinja, i redovnik
+BIZON;Američko divlje govedo
+LOS;Sjeverni jelen s lopatama
+IRVAS;Sobov, polarni jelen
+KOALA;Australijski medvjedić
+KENGUR;Australijski skakač
+PANDA;Kineski bambusov medvjed
+TAPIR;Životinja s kratkom surlom
+OKAPI;Kongoanski srodnik žirafe
+GNU;Afrička antilopa
+ANTILOPA;Brza afrička papkarica
+GAZELA;Vitka antilopa
+KIT;Najveći sisar u moru
+DELFIN;Inteligentni morski sisar
+TULJAN;Foka
+FOKA;Tuljan
+MORŽ;Tuljan s kljovama
+ORAO;Kralj ptica
+SOKOL;Brza grabljivica
+JASTREB;Grabljivica
+SOVA;Noćna ptica
+VRANA;Crna ptica
+GAVRAN;Velika crna ptica
+GOLUB;Ptica mira
+VRABAC;Mala smeđa ptica
+LASTA;Selica, vjesnik proljeća
+RODA;Ptica koja donosi bebe
+ČAPLJA;Dugonoga ptica močvarica
+LABUD;Bijela ptica dugog vrata
+PAUN;Ptica s raskošnim repom
+PAPAGAJ;Ptica koja ponavlja riječi
+ARA;Veliki papagaj
+NOJ;Ptica koja ne leti, trkač
+EMU;Australijska ptica trkačica
+PINGVIN;Antarktička ptica
+GALEB;Morska ptica
+DJETLIĆ;Kljuca drvo
+SLAVUJ;Ptica pjevica
+KOS;Crna pjevica
+ČVORAK;Ptica selica u jatima
+KUKAVICA;Ptica, i plašljivac
+FAZAN;Lovna ptica
+ZMIJA;Gmizavac bez nogu
+POSKOK;Otrovnica s rogom
+GUŠTER;Mali gmizavac
+KORNJAČA;Gmizavac s oklopom
+KROKODIL;Riječni gmizavac
+ŽABA;Kreketuša
+AŽDAJA;Zmaj iz bajke
+RIBA;Pliva i diše škrgama
+ŠARAN;Riječna riba
+PASTRMKA;Riba iz brzih rijeka
+ŠTUKA;Riječna grabljivica
+SOM;Riba s brkovima
+JEGULJA;Zmijolika riba
+AJKULA;Morska grabljivica
+TUNA;Velika morska riba
+SARDELA;Mala morska riba
+SKUŠA;Plava riba
+OSLIĆ;Bijela morska riba
+LOSOS;Riba koja ide uzvodno
+HOBOTNICA;Glavonožac s osam krakova
+LIGNJA;Glavonožac
+RAK;Ide unazad, i znak
+ŠKAMP;Morski rak
+PČELA;Daje med
+OSA;Žuto-crni ubodni insekt
+STRŠLJEN;Velika osa
+MRAV;Vrijedan insekt
+MUHA;Dosadni insekt
+KOMARAC;Ubada noću
+LEPTIR;Šareni insekt
+BUBA;Kukac
+PAUK;Plete mrežu
+CRV;Glista
+PUŽ;Nosi kućicu
+SKAKAVAC;Zrikavac dugih nogu
+CVRČAK;Ljetni pjevač u travi
+KRPELJ;Siše krv
+BUHA;Skače po psu
+BUBAMARA;Crvena s tačkicama
+VILINKONJIĆ;Insekt nad vodom
+STADO;Krdo ovaca
+ČOPOR;Grupa vukova
+JATO;Grupa ptica ili riba
+KRDO;Grupa konja
+GNIJEZDO;Ptičji dom
+ŠTALA;Staja za konje
+KAVEZ;Krletka
+ZOO;Vrt sa životinjama
+REP;Na kraju tijela životinje
+GRIVA;Konjska kosa
+KRZNO;Dlaka životinje
+PERJE;Ptičje pokrivalo
+KLJUN;Ptičja usta
+KANDŽA;Oštar nokat zvijeri
+SURLA;Slonov nos
+KLJOVA;Slonov zub
+OKLOP;Kornjačin štit
+ROGOVI;Na jelenovoj glavi

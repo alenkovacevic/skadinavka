@@ -1,0 +1,13 @@
+{
+  "language": "bs",
+  "topics": [
+    {"slug": "geografija", "name": "Geografija", "description": "Države, glavni gradovi, rijeke, planine, mora i otoci."},
+    {"slug": "bih", "name": "Bosna i Hercegovina", "description": "Gradovi, rijeke, planine, jela i ljudi naše zemlje."},
+    {"slug": "sport", "name": "Sport", "description": "Igre, sportaši, klubovi, oprema i takmičenja."},
+    {"slug": "muzika", "name": "Muzika", "description": "Instrumenti, žanrovi, kompozitori, pjevači i note."},
+    {"slug": "zivotinje", "name": "Životinje", "description": "Sisari, ptice, ribe, gmizavci i insekti."},
+    {"slug": "hrana", "name": "Hrana i piće", "description": "Jela, voće, povrće, začini i pića."},
+    {"slug": "priroda", "name": "Priroda", "description": "Drveće, cvijeće, vrijeme, godišnja doba i krajolik."},
+    {"slug": "nauka", "name": "Nauka", "description": "Fizika, hemija, astronomija, matematika i naučnici."}
+  ]
+}

@@ -1,0 +1,216 @@
+# Fillers: short answers that make the grid fillable. Capped per puzzle.
+# ANSWER;clue[;band]
+# --- hemijski simboli
+AG;Simbol za srebro
+AL;Simbol za aluminij
+AR;Simbol za argon
+AU;Simbol za zlato
+BA;Simbol za barij
+BE;Simbol za berilij
+BI;Simbol za bizmut
+BR;Simbol za brom
+CA;Simbol za kalcij
+CD;Simbol za kadmij
+CE;Simbol za cerij
+CL;Simbol za hlor
+CO;Simbol za kobalt
+CR;Simbol za hrom
+CU;Simbol za bakar
+ER;Simbol za erbij
+EU;Simbol za europij
+FE;Simbol za željezo
+GA;Simbol za galij
+GE;Simbol za germanij
+HE;Simbol za helij
+HG;Simbol za živu
+IR;Simbol za iridij
+KR;Simbol za kripton
+LI;Simbol za litij
+MG;Simbol za magnezij
+MN;Simbol za mangan
+MO;Simbol za molibden
+NA;Simbol za natrij
+NE;Simbol za neon
+NI;Simbol za nikal
+OS;Simbol za osmij
+PB;Simbol za olovo
+PD;Simbol za paladij
+PT;Simbol za platinu
+RA;Simbol za radij
+RN;Simbol za radon
+SB;Simbol za antimon
+SE;Simbol za selen
+SI;Simbol za silicij
+SN;Simbol za kalaj
+SR;Simbol za stroncij
+TA;Simbol za tantal
+TE;Simbol za telur
+TI;Simbol za titan
+ZN;Simbol za cink
+ZR;Simbol za cirkonij
+# --- registarske oznake i domene
+ZG;Registarska oznaka Zagreba
+ST;Registarska oznaka Splita
+RI;Registarska oznaka Rijeke
+ZD;Registarska oznaka Zadra
+PU;Registarska oznaka Pule
+DU;Registarska oznaka Dubrovnika
+KA;Registarska oznaka Karlovca
+ŠI;Registarska oznaka Šibenika
+VU;Registarska oznaka Vukovara
+VK;Registarska oznaka Vinkovaca
+SK;Registarska oznaka Siska
+KR;Registarska oznaka Krapine
+BG;Registarska oznaka Beograda
+NS;Registarska oznaka Novog Sada
+KG;Registarska oznaka Kragujevca
+SU;Registarska oznaka Subotice
+ČA;Registarska oznaka Čačka
+VA;Registarska oznaka Valjeva
+UE;Registarska oznaka Užica
+PG;Registarska oznaka Podgorice
+AT;Internetska domena Austrije
+DE;Internetska domena Njemačke
+IT;Internetska domena Italije
+FR;Internetska domena Francuske
+ES;Internetska domena Španije
+NL;Internetska domena Holandije
+PL;Internetska domena Poljske
+RO;Internetska domena Rumunije
+RS;Internetska domena Srbije
+ME;Internetska domena Crne Gore
+HR;Internetska domena Hrvatske
+TR;Internetska domena Turske
+UA;Internetska domena Ukrajine
+EE;Internetska domena Estonije
+LT;Internetska domena Litve
+LV;Internetska domena Letonije
+DK;Internetska domena Danske
+NO;Internetska domena Norveške
+SE;Internetska domena Švedske
+FI;Internetska domena Finske
+IE;Internetska domena Irske
+PT;Internetska domena Portugala
+GR;Internetska domena Grčke
+CZ;Internetska domena Češke
+SK;Internetska domena Slovačke
+HU;Internetska domena Mađarske
+JP;Internetska domena Japana
+CN;Internetska domena Kine
+IN;Internetska domena Indije
+EG;Internetska domena Egipta
+# --- mjere
+KM;Kilometar, skraćeno
+CM;Centimetar, skraćeno
+MM;Milimetar, skraćeno
+KG;Kilogram, skraćeno
+DL;Decilitar, skraćeno
+ML;Mililitar, skraćeno
+HA;Hektar, skraćeno
+DAG;Dekagram, skraćeno
+KS;Konjska snaga, skraćeno
+# --- solmizacija
+DO;Prvi ton solmizacije
+RE;Drugi ton solmizacije
+MI;Treći ton solmizacije
+FA;Četvrti ton solmizacije
+SOL;Peti ton solmizacije
+LA;Šesti ton solmizacije
+SI;Sedmi ton solmizacije
+# --- zamjenice
+JA;Prvo lice jednine
+TI;Drugo lice jednine
+ON;Treće lice jednine, muški rod
+ONA;Treće lice jednine, ženski rod
+ONO;Treće lice jednine, srednji rod
+MI;Prvo lice množine
+VI;Drugo lice množine
+ONI;Treće lice množine
+ONE;Treće lice množine, ženski rod
+SE;Povratna zamjenica
+ME;Enklitika od "mene"
+TE;Enklitika od "tebe"
+GA;Enklitika od "njega"
+JU;Enklitika od "nju"
+MU;Enklitika od "njemu"
+NAS;"Mi" u akuzativu
+VAS;"Vi" u akuzativu
+IH;Enklitika od "njih"
+NAM;"Mi" u dativu
+VAM;"Vi" u dativu
+NJU;"Ona" u akuzativu
+TAJ;Pokazna zamjenica
+TA;Pokazna zamjenica, ženski rod
+TO;Pokazna zamjenica, srednji rod
+OVAJ;Pokazna zamjenica (blizu)
+ONAJ;Pokazna zamjenica (daleko)
+KO;Upitna zamjenica za osobe
+ŠTA;Upitna zamjenica za stvari
+SVE;Cjelina, ništa izostavljeno
+NIKO;Nijedna osoba
+SAV;Cijeli, potpun
+# --- prijedlozi, veznici, rječce
+NA;Prijedlog (... stolu)
+OD;Prijedlog (... jutra)
+DO;Prijedlog (... večeri)
+ZA;Prijedlog (... sreću)
+PO;Prijedlog (... kiši)
+IZ;Prijedlog (... grada)
+SA;Prijedlog (... prijateljem)
+KA;Prijedlog (... moru)
+UZ;Prijedlog (... rijeku)
+KOD;Prijedlog (... kuće)
+NAD;Prijedlog (... gradom)
+POD;Prijedlog (... stolom)
+PRED;Prijedlog (... vratima)
+BEZ;Prijedlog (... šećera)
+KROZ;Prijedlog (... šumu)
+OKO;Prijedlog (... kuće)
+PRI;Prijedlog (... dnu)
+MEĐU;Prijedlog (... nama)
+ALI;Suprotni veznik
+DA;Potvrdan odgovor
+NE;Odričan odgovor
+NI;Niječni veznik
+PA;Veznik (... onda)
+TE;Sastavni veznik
+JER;Uzročni veznik
+ILI;Rastavni veznik
+AKO;Pogodbeni veznik
+KAD;Vremenski veznik
+DOK;Veznik (... ne dođe)
+NEGO;Veznik pri poređenju
+VEĆ;Suprotni veznik
+IAKO;Dopusni veznik
+LI;Upitna rječca
+ZAR;Upitna rječca (čuđenje)
+EVO;Pokazna rječca (blizu)
+ETO;Pokazna rječca
+EVE;Pokazna rječca (narodski)
+JOŠ;Prilog: i dalje, više
+SAD;Prilog: u ovom trenutku
+TU;Prilog: na ovom mjestu
+TAMO;Prilog: na onom mjestu
+OVDJE;Prilog: na ovom mjestu
+GDJE;Upitni prilog za mjesto
+KAKO;Upitni prilog za način
+ZAŠTO;Upitni prilog za razlog
+UVIJEK;Prilog: svaki put
+NIKAD;Prilog: ni jednom
+DANAS;Ovaj dan
+SUTRA;Dan poslije današnjeg
+JUČER;Dan prije današnjeg
+ODMAH;Bez odgađanja
+TEK;Prilog: jedva, samo
+VRLO;Jako, veoma
+# --- uzvici
+AH;Uzvik čuđenja
+OH;Uzvik iznenađenja
+EH;Uzvik žaljenja
+UH;Uzvik umora
+OJ;Uzvik dozivanja
+EJ;Uzvik dozivanja
+HAJ;Uzvik poticaja
+AJME;Uzvik jada
+JAO;Uzvik boli
+BRE;Uzvik u govoru (narodski)

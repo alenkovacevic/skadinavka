@@ -1,0 +1,70 @@
+import time
+
+import pytest
+from fastapi.testclient import TestClient
+
+
+@pytest.fixture(scope="module")
+def client(tmp_path_factory):
+    import os
+    os.environ["SKANDI_DB"] = str(tmp_path_factory.mktemp("db") / "test.db")
+    os.environ["SKANDI_WARM"] = "0"
+    os.environ["SKANDI_POOL_TARGET"] = "1"
+    from api import main
+    main.DB_PATH = main.Path(os.environ["SKANDI_DB"])
+    with TestClient(main.app) as c:
+        yield c
+
+
+def wait_for(client, job_id, timeout=60):
+    end = time.time() + timeout
+    while time.time() < end:
+        st = client.get(f"/api/jobs/{job_id}").json()
+        if st["status"] != "pending":
+            return st
+        time.sleep(0.3)
+    raise AssertionError("job did not finish")
+
+
+def test_topics(client):
+    r = client.get("/api/topics?lang=bs").json()
+    assert {t["slug"] for t in r["topics"]} >= {"geografija", "sport"}
+    assert client.get("/api/topics?lang=de").status_code == 404
+
+
+def test_generate_fetch_and_report(client):
+    r = client.post("/api/puzzles", json={"topic": "sport", "size": "small"}).json()
+    if r["status"] == "pending":
+        st = wait_for(client, r["jobId"])
+        assert st["status"] == "ready", st
+        code = st["code"]
+    else:
+        code = r["code"]
+    p = client.get(f"/api/puzzles/{code}").json()
+    assert p["code"] == code and p["width"] == 10 and p["clues"]
+    clue = p["clues"][0]
+    for _ in range(3):
+        rr = client.post("/api/reports", json={"code": code, "clueId": clue["id"],
+                                                "clueKey": clue["clueKey"], "reason": "netačno"})
+        assert rr.status_code == 201
+    hidden = client.get(f"/api/puzzles/{code}").json()["clues"][0]
+    assert hidden.get("hidden") is True
+
+
+def test_pool_serves_ready_puzzle(client):
+    body = {"topic": "muzika", "size": "small", "difficulty": "easy"}
+    client.post("/api/puzzles", json=body)  # starts a refill for this key
+    end = time.time() + 60
+    while time.time() < end:
+        if client.get("/api/health").json()["pool"]["ready"].get("muzika|small|easy|True"):
+            break
+        time.sleep(0.5)
+    r = client.post("/api/puzzles", json=body).json()
+    assert r["status"] == "ready"
+    assert client.get(f"/api/puzzles/{r['code']}").status_code == 200
+
+
+def test_bad_requests(client):
+    assert client.post("/api/puzzles", json={"topic": "nope"}).status_code == 400
+    assert client.post("/api/puzzles", json={"size": "huge"}).status_code == 400
+    assert client.get("/api/puzzles/doesnotexist").status_code == 404

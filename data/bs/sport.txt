@@ -1,0 +1,133 @@
+# Sport. ANSWER;clue[;band]
+FUDBAL;Nogomet
+NOGOMET;Fudbal
+KOŠARKA;Igra s obručem i tablom
+ODBOJKA;Igra preko mreže rukama
+RUKOMET;Igra s golom i sedam igrača
+TENIS;Igra reketom preko mreže
+ŠAH;Igra kraljeva na 64 polja
+BOKS;Borba u ringu rukavicama
+DŽUDO;Japanska borilačka vještina
+KARATE;Borilačka vještina s Okinave
+RVANJE;Hrvanje
+PLIVANJE;Sport u bazenu
+SKIJANJE;Spuštanje niz snijeg
+VESLANJE;Sport s čamcem
+JEDRENJE;Plovidba na vjetar
+ATLETIKA;Kraljica sportova
+MARATON;Trka na 42 kilometra
+SPRINT;Kratka brza trka
+SKOK;Odraz u vis ili u dalj
+KOPLJE;Atletska sprava za bacanje
+KUGLA;Sprava za bacanje, i lopta
+DISK;Bacački tanjur
+MOTKA;Skok s ... (atletika)
+PREPONE;Trka sa zaprekama
+GOL;Pogodak u mrežu
+LOPTA;Okrugli rekvizit za igru
+MREŽA;Iza gola, i preko terena
+KOŠ;Obruč s mrežicom
+REKET;Teniski rekvizit
+PAK;Gumena pločica u hokeju
+HOKEJ;Igra na ledu sa štapovima
+RAGBI;Igra s jajolikom loptom
+GOLF;Igra s palicom i rupama
+POLO;Igra na konjima
+KRIKET;Engleska igra s palicom
+BEJZBOL;Američka igra s palicom
+SURF;Daskanje po valovima
+KAJAK;Uski čamac s dvostrukim veslom
+KANU;Čamac s jednostranim veslom
+SANKE;Saonice
+BOB;Saonice za ledeni kanal
+KLIZANJE;Sport na ledu
+BILIJAR;Igra kuglama i štapom
+PIKADO;Bacanje strelica u metu
+KUGLANJE;Rušenje čunjeva
+MAČEVANJE;Borba floretom i sabljom
+GIMNASTIKA;Sport na spravama
+TRKA;Takmičenje u brzini
+START;Početak trke
+CILJ;Kraj trke
+REKORD;Najbolji rezultat ikad
+MEDALJA;Nagrada za pobjednika
+ZLATO;Prva medalja
+SREBRO;Druga medalja
+BRONZA;Treća medalja
+POKAL;Pehar, trofej
+PEHAR;Pokal za pobjednika
+KUP;Pehar, i takmičenje
+LIGA;Takmičenje klubova
+TIM;Ekipa
+EKIPA;Tim, momčad
+KLUB;Sportsko udruženje
+IGRAČ;Član tima na terenu
+TRENER;Vodi tim s klupe
+SUDIJA;Arbitar na utakmici
+NAVIJAČ;Bodri svoj tim
+STADION;Sportski objekat s tribinama
+DVORANA;Zatvoreni sportski prostor
+TEREN;Igralište
+KORNER;Udarac iz ugla
+PENAL;Jedanaesterac
+AUT;Lopta izvan linije
+OFSAJD;Zaleđe u fudbalu
+FAUL;Prekršaj
+KARTON;Žuti ili crveni ...
+ŠUT;Udarac na gol
+PAS;Dodavanje, i četveronožac
+DERBI;Utakmica najvećih rivala
+MEČ;Utakmica
+SET;Dio teniskog meča
+GEM;Dio seta u tenisu
+AS;Neuhvatljiv servis
+SERVIS;Početni udarac u tenisu
+NOKAUT;Kraj borbe u ringu
+RUNDA;Dio boksačkog meča
+RING;Boksački teren
+TATAMI;Strunjača za džudo
+POJAS;Crni ... u karateu
+KIMONO;Odijelo za džudo
+OLIMPIJADA;Igre svake četiri godine
+TROFEJ;Pokal
+FINALE;Završna utakmica
+PRVAK;Šampion
+ŠAMPION;Prvak
+POBJEDNIK;Prvi na cilju
+REMI;Neriješeno u šahu
+MAT;Kraj šahovske partije
+ŠAH;Napad na kralja
+LOVAC;Šahovska figura (dijagonale)
+TOP;Šahovska figura (kula)
+SKAKAČ;Šahovska figura (konj)
+DAMA;Šahovska figura, kraljica
+PIJUN;Najslabija šahovska figura
+VESLO;Pokreće čamac
+BAZEN;Mjesto za plivanje
+SKIJE;Daske za snijeg
+PALICA;Štap za hokej ili golf
+UTAKMICA;Meč
+GOLMAN;Brani mrežu
+NAPADAČ;Daje golove
+BEK;Bočni branič
+HAJDUK;Splitski fudbalski klub
+DINAMO;Zagrebački fudbalski klub
+PARTIZAN;Beogradski crno-bijeli klub
+MODRIĆ;Kapiten Hrvatske Luka
+ĐOKOVIĆ;Srpski teniser Novak
+ČILIĆ;Hrvatski teniser Marin
+KUKOČ;Košarkaš Toni
+PELE;Brazilski kralj fudbala
+MARADONA;Argentinac s Božjom rukom
+MESI;Argentinska zvijezda Lionel
+BOLT;Najbrži čovjek Usain
+ALI;Bokser Muhamed
+FEDERER;Švicarski teniser Rodžer
+NADAL;Španski teniser Rafael
+SPORT;Tjelesna aktivnost, nadmetanje
+ARBITAR;Sudija
+TRIBINA;Mjesto za gledaoce
+FITNES;Vježbanje u teretani
+JOGA;Vježbe disanja i istezanja
+TRENING;Vježbanje sportaša
+TRČANJE;Atletska disciplina
