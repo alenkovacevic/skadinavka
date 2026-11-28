@@ -1,0 +1,101 @@
+# n;ANSWER;status;easy;medium;hard
+201;KONTINUIRAN;ok;Neprekidan;Stalan, bez pauze;Postojan u vremenu
+202;BERZA;ok;Mjesto trgovine dionicama;Burza;Wall Street, npr.
+203;NJEGOVATI;ok;Brinuti o nekome;Paziti bolesnika;Gajiti (tradiciju)
+204;PRAVILNO;ok;Ispravno;Tačno po propisu;Bez greške
+205;POMOĆAN;ok;Koji pomaže;Sporedan, dodatni;... glagol (biti, htjeti)
+206;ISPOSTAVITI;ok;(se) Pokazati se kao;Izdati (račun);(se) Otkriti na kraju
+207;FOTELJA;ok;Udobna stolica s rukohvatima;Naslonjač;Ministarski položaj (fig.)
+208;OTETI;ok;Silom uzeti;Kidnapovati;Ugrabiti
+209;MANEKENKA;ok;Model na pisti;Žena koja pozira;Revijska ljepotica
+210;DOSTAVLJATI;ok;Donositi na adresu;Isporučivati;Raznositi poštu
+211;PRETRES;ok;Pretraga stana;Premetačina;Policijska kontrola
+212;DRŽANJE;ok;Ponašanje;Stav tijela;Poza
+213;OPTIMALAN;ok;Najbolji mogući;Idealan;Najpovoljniji
+214;KRASITI;ok;Dekorisati;Uljepšavati;Resiti
+215;OFICIR;ok;Vojni starješina;Časnik;Poručnik ili kapetan
+216;ZAOSTATAK;ok;Ostatak od ranije;Nezavršen posao;Dug koji kasni
+217;DOBAVLJAČ;ok;Isporučilac robe;Snabdjevač;Liferant
+218;ULAZAN;ok;... vrata;Koji vodi unutra;... karta za kino
+219;GLASAČ;ok;Birač;Onaj koji izlazi na izbore;Elektor
+220;OČEV;ok;Tatin;Kao tatin sat;Roditeljski (muški)
+221;POBITI;ok;Opovrgnuti;Ubiti mnoge;Zabiti kolce
+222;PARKET;ok;Drveni pod;Daščice na podu;Plesni podij
+223;DOČEK;ok;Proslava Nove godine;Svečani prijem gosta;Odbrambeni stav
+224;TROJKA;ok;Ocjena dobar;Broj tri kao cifra;Tri konja u zaprezi
+225;ZASTOJ;ok;Gužva u saobraćaju;Prekid rada;Stagnacija
+226;STANOVANJE;ok;Življenje u kući;Smještaj;Boravak, prebivanje
+227;SKIDANJE;ok;Svlačenje;Preuzimanje s interneta;Uklanjanje
+228;BENZIN;ok;Gorivo za auto;Kupuje se na pumpi;Bezolovni ili super
+229;ISPRAVNOST;ok;Tačnost;Valjanost;Korektnost
+230;SUVIŠE;ok;Previše;Pretjerano;Odviše
+231;PRIVILEGIJA;ok;Povlastica;Posebno pravo;Prednost
+232;PARTIJSKI;ok;Stranački;Politički, ideološki;Kao knjižica u SKJ
+233;OBILAN;ok;Bogat, izdašan;Velik (obrok);Raskošan
+234;UMIJEĆE;ok;Vještina;Majstorstvo;Znanje u rukama
+235;PRETEŽNO;ok;Većinom;Uglavnom;Najvećim dijelom
+236;POLJUBITI;ok;Dati pusu;Cmoknuti;Usnama dotaknuti
+237;SEZONSKI;ok;... radnik, ljeti;Koji zavisi od doba godine;Povremen
+238;IZREKA;ok;Poslovica;Mudra rečenica;Aforizam
+239;ŠTETITI;ok;Biti loš po zdravlje;Škoditi;Ugrožavati (prirodu)
+240;INVESTIRANJE;ok;Ulaganje novca;Finansiranje projekta;Plasiranje kapitala
+241;OTKAD;ok;Od kojeg vremena;Odakad;Od kada?
+242;PREOSTAJATI;ok;Ne biti potrošen;Biti viška;Biti jedina opcija
+243;MUČNINA;ok;Osjećaj pred povraćanje;Gađenje;Morska bolest (simptom)
+244;OPTEREĆIVATI;ok;Pretrpavati poslom;Tovariti;Biti teret
+245;SVETAC;ok;Pravednik iz crkvenog kalendara;Ugodnik Božiji;Zaštitnik grada (katol.)
+246;POSREDNIK;ok;Medijator;Agent, broker;Onaj između dvije strane
+247;REGULARAN;ok;Propisan;Uobičajen;Normalan
+248;VIC;ok;Šala;Smiješna priča;Fora sa poentom
+249;POBJEĐIVATI;ok;Dobijati utakmice;Trijumfovati;Biti bolji od protivnika
+250;PRETPLATNIK;ok;Korisnik mjesečne usluge;Abonent;Primalac časopisa
+251;PRIORITETNI;ok;Najvažniji;Hitan;Koji ima prednost
+252;ZAHVALNICA;ok;Diploma za doprinos;Priznanje, plaketa;Pismeno odavanje počasti
+253;NEJASAN;ok;Mutan;Nerazumljiv;Dvosmislen
+254;PAO;bad_lemma;-;-;-
+255;NAHRANITI;ok;Dati jesti;Najesti nekoga;Ishraniti
+256;POVRATAN;ok;... karta, tamo i nazad;Recipročan;Koji se ponavlja (bolest)
+257;DISKOTEKA;ok;Noćni klub za ples;Plesnjak;Mjesto s DJ-em
+258;IZLIJEČITI;ok;Ozdraviti nekoga;Izvidati;Vratiti zdravlje
+259;POZIVANJE;ok;Zvanje;Telefoniranje;Prozivka
+260;ANTIČKI;ok;Starogrčki ili rimski;Iz doba Rima i Grčke;Klasičan, drevan
+261;MADRIDSKI;ok;Kao Real ili Atletico;Iz glavnog grada Španije;Kao muzej Prado
+262;TUŽITELJICA;ok;Žena koja podiže optužnicu;Javna ... (žena);Glavna ... u Hagu (Del Ponte)
+263;UBLAŽAVANJE;ok;Smanjivanje bola;Olakšavanje;Amortizacija udarca
+264;GOVORNIK;ok;Onaj za mikrofonom na skupu;Orator;Retoričar
+265;RAZMJENJIVATI;ok;Mijenjati jedno za drugo;Trampiti;Dijeliti (iskustva)
+266;NEDOPUSTIV;ok;Nedozvoljen;Neprihvatljiv;Neoprostiv
+267;SOCIJALIZAM;ok;Ideologija društvene svojine;Sistem iz doba SFRJ;Ljevičarski poredak
+268;NAVUĆI;ok;Obući (čarape);Privući na sebe (bijes);Navesti na drogu
+269;POIMANJE;ok;Shvatanje;Razumijevanje;Koncepcija
+270;NABROJATI;ok;Izreći redom;Izlistati;Pobrojati
+271;NESUMNJIVO;ok;Sigurno;Izvjesno;Neosporno
+272;SKLAPATI;ok;Zatvarati (kišobran);Sastavljati dijelove;... prijateljstva
+273;KOČENJE;ok;Usporavanje auta;Pritiskanje pedale;Ometanje napretka
+274;TARIFA;ok;Cjenovnik;Taksa;Stopa (poreza)
+275;SRAMOTAN;ok;Bruka;Ponižavajući;Nečastan
+276;JEKA;ok;Eho;Odjek u planini;Odzvanjanje
+277;ISTICANJE;ok;Naglašavanje;Promovisanje;Ukazivanje
+278;KRIJUMČARENJE;ok;Šverc;Ilegalna trgovina;Prenos robe preko granice
+279;SVAKODNEVICA;ok;Rutina;Obični dani;Kolotečina
+280;SPEKULACIJA;ok;Nagađanje;Pretpostavka;Rizično ulaganje
+281;POVJESNIČAR;not_bosnian;-;-;-
+282;TROPSKI;ok;Iz žarkog pojasa;... voće, kiša;Ekvatorijalni
+283;RAŠIRITI;ok;Razvući;Proširiti (vijest);Otvoriti (ruke)
+284;GRADIVO;ok;Lekcije za ispit;Materijal za učenje;Nastavni sadržaj
+285;ŽLICA;not_bosnian;-;-;-
+286;ANALOGAN;ok;Sličan;Odgovarajući;Suprotno od digitalan
+287;VRHBOSANSKI;ok;Sarajevski (crkv.);... nadbiskup;Kao nadbiskupija u Sarajevu
+288;PASTORALAN;ok;Seoski, idiličan;Svećenički;Seoski (pejzaž)
+289;KALIBAR;ok;Promjer cijevi;Veličina metka;Format, kvalitet
+290;FASCINANTAN;ok;Zadivljujući;Očaravajući;Fenomenalan
+291;ŽUDJETI;ok;Silno željeti;Čeznuti;Vapiti
+292;KRUT;ok;Tvrd, ukočen;Nepopustljiv;Rigidan
+293;NEPODNOŠLJIV;ok;Koji se ne može trpjeti;Užasan;Nesnosan
+294;ZADOVOLJAVANJE;ok;Ispunjavanje potreba;Udovoljavanje;Namirivanje
+295;OPAK;ok;Zao;Pakostan;Zlonamjeran
+296;NAPADAČKI;ok;Ofanzivan;Usmjeren ka golu;Agresivan (stil igre)
+297;OBMANA;ok;Prevara;Iluzija;Laž
+298;SABLJA;ok;Hladno oružje;Mač konjanika;Disciplina mačevanja
+299;ZDJELA;ok;Činija;Duboki tanjir;Posuda za salatu
+300;AKUMULACIJA;ok;Gomilanje;Vještačko jezero;Nakupljanje kapitala

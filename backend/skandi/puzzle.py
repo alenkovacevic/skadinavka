@@ -36,9 +36,12 @@ def decode_answers(blob: str, code: str) -> List[str]:
     return bytes(b ^ key[i % len(key)] for i, b in enumerate(raw)).decode("utf-8").split(",")
 
 
-def _pick_clue(clues: Tuple[str, ...], rng: random.Random) -> Tuple[int, str]:
-    idx = rng.randrange(len(clues))
-    return idx, clues[idx]
+def _pick_clue(word, difficulty: str, rng: random.Random) -> Tuple[int, str]:
+    """A clue written for this difficulty if the word has one, else any of its clues.
+    The index always refers to `word.clues`, so report keys stay stable."""
+    pool = word.clues_by_level.get(difficulty) or word.clues
+    text = pool[rng.randrange(len(pool))]
+    return word.clues.index(text), text
 
 
 def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Optional[Dict]:
@@ -86,7 +89,7 @@ def build_puzzle(pack: Pack, opts: Options, seed: int) -> Dict:
     clues = []
     for p in f.placements:
         w = words[p.word_id]
-        idx, text = _pick_clue(w.clues, rng)
+        idx, text = _pick_clue(w, opts.difficulty, rng)
         clues.append({
             "id": f"{p.dir[0]}{p.clue_row}-{p.clue_col}",
             "dir": p.dir,

@@ -1,0 +1,101 @@
+# n;ANSWER;status;easy;medium;hard
+401;ČITLJIV;ok;Jasan (rukopis);Razgovijetan;Legibilan
+402;SADRŽAJNO;ok;Bogato, puno smisla;Sažeto ali bogato;Smisleno
+403;PRISVAJANJE;ok;Uzimanje tuđeg;Otimanje;Aproprijacija
+404;ZASLADITI;ok;Dodati šećer;Ublažiti (vijest);Zašećeriti
+405;PRAVOPISNI;ok;... greška (zarez, slovo);Ortografski;Kao Halilovićev priručnik
+406;KARNEVALSKI;ok;Kao maske u Riju;Maskenbalski;Kao povorka u Veneciji
+407;PROLETERSKI;ok;Radnički;Kao klasa bez kapitala;Kao brigade u NOB-u
+408;RATNIČKI;ok;Borbeni;Kao duh vojnika;Militantan
+409;DOGODOVŠTINA;ok;Zgoda;Avantura;Anegdota iz života
+410;FRIZ;ok;Ukrasna traka na zidu;Reljefni pojas na hramu;Ornament na Partenonu
+411;KOTACIJA;ok;Cijena dionice na berzi;Kurs;Notiranje
+412;BARBAR;ok;Divljak;Necivilizovan čovjek;Vandal
+413;PRIJAM;ok;Svečani doček gostiju;Koktel-zabava;Recepcija
+414;OMALOVAŽITI;ok;Potcijeniti;Ne poštovati;Bagatelisati
+415;RATAR;ok;Zemljoradnik;Onaj koji ore njivu;Seljak s plugom
+416;GNOJNICA;ok;Tečno đubrivo;Osoka iz štale;Đubrivo iz jame
+417;NEDOREČENOST;ok;Nejasnoća;Nedovršenost misli;Dvosmislenost
+418;PALENTA;ok;Kačamak;Jelo od kukuruznog brašna;Pura
+419;PRELO;ok;Večernje sijelo uz predenje;Sijelo;Narodna zabava na selu
+420;SKRBNIK;ok;Staratelj;Zakonski zastupnik djeteta;Tutor
+421;ČAĐA;ok;Crni prah iz dimnjaka;Gar;Talog dima
+422;SMJELOST;ok;Hrabrost;Odvažnost;Drskost
+423;PASTIRSKI;ok;Kao frula na planini;Čobanski;Bukoličan
+424;RODOLJUBIV;ok;Patriotski;Koji voli domovinu;Domoljuban
+425;ZAPANJITI;ok;Iznenaditi;Zaprepastiti;Ostaviti bez riječi
+426;ETANOL;ok;Alkohol u rakiji;Biogorivo iz kukuruza;C2H5OH
+427;OMIŠKI;ok;Iz grada na ušću Cetine;Kao gusari s Cetine;Kao festival klapa u Dalmaciji
+428;OSJETILAN;ok;Čulni;Senzorni;Koji se tiče čula
+429;KOLEBANJE;ok;Neodlučnost;Oklijevanje;Fluktuacija (cijena)
+430;JANJIČAR;ok;Osmanski vojnik;Pripadnik sultanove pješadije;Vojnik iz devširme
+431;OTKOPAVANJE;ok;Iskopavanje;Raskopavanje;Ekshumacija
+432;BOGUMIL;ok;Pripadnik srednjovjekovne sekte;Krstjanin (pov.);Patarenski vjernik
+433;IZRABLJIVANJE;ok;Eksploatacija radnika;Iskorištavanje;Tlačenje
+434;BAROK;ok;Stil nakon renesanse;Raskošni umjetnički stil;Doba Bacha i Rubensa
+435;FENIKS;ok;Ptica iz pepela;Mitska ptica;Simbol ponovnog rođenja
+436;BEZRAZLOŽAN;ok;Neopravdan;Bez povoda;Neutemeljen
+437;CIKLIČAN;ok;Koji se ponavlja u krug;Periodičan;Ponovljiv
+438;MOČITI;ok;Kvasiti;Namakati u vodi;Natapati
+439;MUŽIĆ;ok;Seljačić;Mali seljak (pogrdno);Ruski seljak (pej.)
+440;ŠARAF;ok;Vijak;Zavrtanj;Okreće se odvijačem
+441;VLASTELA;ok;Plemstvo;Feudalni gospodari;Srednjovjekovni velikaši
+442;BRUSITI;ok;Oštriti nož;Glačati kamen;Usavršavati (stil)
+443;SAVREMENOST;ok;Današnjica;Moderno doba;Aktuelnost
+444;URLIK;ok;Glasan krik;Zavijanje vuka;Vrisak
+445;KRIŽAR;ok;Učesnik pohoda na Jerusalim;Vitez s krstom;Templar, npr.
+446;MESARA;ok;Radnja s mesom;Kasapnica;Klaonica (fig.)
+447;POPLOČAVANJE;ok;Postavljanje kocke na ulicu;Asfaltiranje trga;Kaldrmisanje
+448;PREŠUTAN;ok;Nijem, nekazan;Tih, implicitan;Podrazumijevan
+449;KOŠTUNJAV;ok;Plod s tvrdim jezgrom (pridjev);Kao breskva i trešnja;Mesnat s jezgrom
+450;OSOBITOST;ok;Posebnost;Karakteristika;Specifičnost
+451;RESPIRATOR;ok;Aparat za disanje;Uređaj na intenzivnoj;Ventilator za pluća
+452;VLAKNAST;ok;Pun niti;Kao lan i konoplja;Fibrozan
+453;PARALELIZAM;ok;Usporednost;Uporedni tok;Stilska figura ponavljanja
+454;CAKA;ok;Trik;Fora;Kvaka
+455;PACIFIST;ok;Protivnik rata;Mirotvorac;Gandhijev sljedbenik
+456;PRECIJENITI;ok;Dati preveliku vrijednost;Pridati preveliku važnost;Prenaglasiti
+457;NEUMJESNO;ok;Nepristojno;Neprikladno;Netaktično
+458;KAPAR;bad_lemma;-;-;-
+459;DERIŠTE;ok;Nevaljalo dijete;Balavac;Mangupče
+460;POKAPATI;ok;Sahranjivati;Ukopavati;Zakopavati mrtve
+461;PROTUUSLUGA;ok;Vraćanje dobrog djela;Reciprocitet;Quid pro quo
+462;KAPETANSKI;ok;Kao čin na brodu;Komandantski;Kao traka predvodnika tima
+463;OBGRLITI;ok;Uzeti u naručje;Obuhvatiti rukama;Privinuti uz sebe
+464;KUMIR;too_obscure;-;-;-
+465;STATIV;ok;Tronožac za kameru;Postolje;Stalak za fotoaparat
+466;ISPUPČEN;ok;Konveksan;Izbočen;Nabubren
+467;GARDIST;ok;Vojnik počasne straže;Stražar pred palatom;Pretorijanac
+468;PREUREĐEN;ok;Renoviran;Adaptiran;Prepravljen
+469;KABINETSKI;ok;Ministarski;... sjednica vlade;Teorijski, nepraktičan
+470;ENDOSKOPIJA;ok;Pregled kamerom iznutra;Gastroskopija, npr.;Medicinski uvid u organe
+471;NEOTVOREN;ok;Zatvoren (paket);Netaknut;Neraspakovan
+472;SMJERAN;too_obscure;-;-;-
+473;PREPAMETAN;ok;Previše mudar;Mudrijaš;Sveznalica (pridjev)
+474;GEOGRAF;ok;Stručnjak za zemlje i karte;Opisivač Zemlje;Naučnik poput Humboldta
+475;BLIZNAKINJA;ok;Rođena isti dan kao sestra;Ženski dvojnik;Gemini (žensko)
+476;BEZGLAV;ok;Paničan, neorganizovan;Bez vođe;Haotičan (bijeg)
+477;VARIRANJE;ok;Mijenjanje;Odstupanje;Kolebanje vrijednosti
+478;KIKLOP;ok;Div s jednim okom;Mitski jednooki div;Polifem, npr.
+479;RARITETAN;ok;Rijedak;Neobičan, vrijedan;Kolekcionarski
+480;KUCKANJE;ok;Lagano lupkanje;Tapkanje;Zvuk djetlića
+481;SUBVERZIJA;ok;Rušenje iznutra;Diverzija;Podrivanje vlasti
+482;NAČAS;ok;Na trenutak;Nakratko;Za tren
+483;SOTONISTIČKI;sensitive;-;-;-
+484;NOVINSTVO;ok;Žurnalizam;Medijska profesija;Sedma sila
+485;ŠVAPSKI;sensitive;-;-;-
+486;MRZOVOLJA;ok;Loše raspoloženje;Zlovolja;Namrgođenost
+487;KIVAN;ok;Ljut na nekoga;Ozlojeđen;Koji zamjera
+488;UVRIJEŽITI;ok;Ustaliti (se);Ukorijeniti (se);Postati običaj (se)
+489;SEDEF;ok;Biserni sjaj školjke;Bjelkasti ukras iz mora;Intarzija na kutijama
+490;POTKUPLJIV;ok;Koji prima mito;Korumpiran;Podmitljiv
+491;ZAVJERENIČKI;ok;Urotnički;Tajni, konspirativan;Kao teorija o masonima
+492;TALENTOVANA;bad_lemma;-;-;-
+493;ŠOPATI;too_obscure;-;-;-
+494;ŠUŠTANJE;ok;Zvuk lišća;Šum papira;Šapat svilene haljine
+495;KREATORA;bad_lemma;-;-;-
+496;PJESMARICA;ok;Knjižica s tekstovima uz gitaru;Antologija stihova;Kantual
+497;ZVONAR;ok;Čovjek na crkvenom tornju;Kvazimodo, npr.;Kampanist
+498;SKEPTIČNOST;ok;Sumnjičavost;Nepovjerenje;Rezerviranost
+499;NEOLITIK;ok;Mlađe kameno doba;Doba Butmirske kulture;Period glačanog kamena
+500;ZADAVANJE;ok;Postavljanje problema učenicima;Nametanje obaveze;Nanošenje (bola)

@@ -63,3 +63,17 @@ def test_solution_word_uses_letter_cells(pack):
 
 def test_clues_respect_length_limit(pack):
     assert all(len(c) <= 40 for w in pack.words for c in w.clues)
+
+
+def test_clue_matches_puzzle_difficulty(pack):
+    by_id = {w.id: w for w in pack.words}
+    checked = 0
+    for difficulty in ("easy", "hard"):
+        p = build_puzzle(pack, Options(size="large", difficulty=difficulty), 11)
+        for c in p["clues"]:
+            w = by_id[int(c["clueKey"].split(":")[0])]
+            level = w.clues_by_level.get(difficulty)
+            if level:
+                assert c["text"] in level
+                checked += 1
+    assert checked > 0, "no lexicon word with per-difficulty clues landed in the test puzzles"

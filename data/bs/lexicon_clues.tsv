@@ -1,0 +1,482 @@
+# Leveled clues for lexicon words. Source: 500-word AI sample (2026-11-27);
+# 96 clues reviewed (92 good), 4 rated bad removed. Columns: answer, easy, medium, hard, band
+answer	easy	medium	hard	band
+HTJETI	Željeti, imati volju	Imati namjeru	Glagol za građenje futura	1
+PITANJE		Ono na što se odgovara	Sporna stvar, problem	1
+NEKOLIKO	Par, malo njih	Više od dva, ne mnogo		1
+REZULTAT	Ishod utakmice	Ishod, učinak	Plod truda	1
+ODLUKA	Ono što donosimo kad biramo		Presuda, rezolucija	1
+JAVAN	Suprotno od privatan	Dostupan svima	Koji nije tajan	1
+AKTIVNOST	Djelatnost, rad	Bavljenje nečim	Suprotno od pasivnosti	1
+ZAŠTITA	Odbrana od napada	Čuvanje od opasnosti	Sigurnosna mjera	1
+DJELO	Rad, učinak	Umjetničko ostvarenje	Krivično ... (prekršaj)	1
+TRŽIŠTE	Mjesto kupovine i prodaje	Ponuda i potražnja na okupu	Ekonomski prostor razmjene	1
+OKVIR	Ram za sliku	Granice, oblast	Konstrukcija prozora	1
+ISTO	Jednako	Bez razlike	Identično	1
+PRATITI	Ići za nekim	Gledati redovno (seriju)	Biti uz nekoga, eskortirati	1
+POGLED	Ono što bacimo očima	Vidik s planine	Stav, mišljenje	1
+IZJAVA	Ono što neko kaže novinarima	Saopćenje	Iskaz svjedoka	1
+POTVRDITI	Reći da je tačno	Odobriti, ovjeriti	Dokazati ispravnost	1
+OPŠTINA	Lokalna uprava	Općina	Jedinica lokalne samouprave	1
+UPOZNATI	Sresti nekoga prvi put	Ispitati, istražiti	Predstaviti jedno drugom	1
+NJEMAČKI	Jezik u Berlinu	Jezik Goethea	Jezik iz Beča i Berna	1
+PRIPADNIK	Član grupe	Član, sljedbenik	Vojnik neke jedinice	1
+SEKTOR	Dio područja	Oblast djelatnosti	Isječak kruga	1
+POSLATI	Otpremiti pismo	Uputiti nekome	Proslijediti (mail)	1
+OSTAJATI	Ne odlaziti	Zadržavati se	Biti i dalje na mjestu	1
+DESITI	Dogoditi (se)	Zbiti (se)	Odigrati (se)	1
+PRIVATAN	Koji nije javni	Lični, osobni	Nedržavni (škola, klinika)	1
+KORIŠTENJE	Upotreba	Primjena	Eksploatacija	1
+STANDARD	Norma, mjerilo	Uobičajena razina	Životni ... (nivo)	1
+ŠEF	Nadređeni na poslu	Rukovodilac	Glavni u kuhinji	1
+ISKORISTITI	Upotrijebiti	Ne propustiti priliku	Eksploatisati	1
+PROČITATI	Pregledati tekst	Odgonetnuti napisano	Saznati iz knjige	1
+SUKOB	Svađa, konflikt	Okršaj	Neslaganje strana	1
+VRŠITI	Obavljati	Provoditi (dužnost)		1
+KREDIT	Pozajmica od banke	Zajam	Povjerenje, ugled	1
+RAZUMJETI	Shvatiti	Pojmiti	Uvidjeti smisao	1
+IZRADA	Pravljenje	Proizvodnja	Izvođenje (projekta)	1
+ODRŽAVATI	Čuvati u redu	Servisirati	Organizovati (sastanak)	1
+POSTOJEĆI	Sadašnji, aktuelni	Koji već jeste	Raspoloživ, prisutan	1
+LOKACIJA	Mjesto	Položaj	Adresa, koordinate	1
+TELEVIZIJA	Mali ekran	Medij sa slikom i tonom	Program, kanali, daljinski	1
+TUŽILAŠTVO	Ured koji goni počinioce	Zastupa državu na sudu	Krivično gonjenje (ustanova)	1
+OPASNOST	Prijetnja	Rizik	Ugroženost	1
+DIJELITI	Računska operacija (:)	Davati drugima	Razlikovati	1
+GOSPODIN	Uljudno obraćanje muškarcu	Mister	Džentlmen	1
+BRIGA	Strah za nekoga	Nespokoj	Staranje	1
+NOGOMETNI	Fudbalski	Vezan za loptu i gol	... savez	1
+ČEST	Koji se ponavlja	Mnogobrojan	Nerijedak	1
+ODBITI	Reći ne	Odbaciti ponudu	Oduzeti od iznosa	1
+POGODAK	Gol	Tačan hitac	Dobitak na lotu	1
+SPECIJALAN	Poseban	Naročit	Namjenski	1
+PROCJENA	Približna vrijednost	Ekspertiza	Mišljenje stručnjaka	1
+SVAKODNEVAN	Uobičajen, redovan	Rutinski	Običan, prozaičan	1
+OBJAŠNJAVATI	Tumačiti	Predavati, podučavati	Davati razloge	1
+PROTIVNIK	Neprijatelj	Suparnik	Oponent	1
+TRENUTAN	Momentalan	Sadašnji	Kratkotrajan	1
+DIZAJN	Oblikovanje	Izgled proizvoda	Industrijsko oblikovanje	1
+KOMPLETAN	Potpun	Cijeli	Sav, bez ostatka	1
+VJEŽBA	Trening	Zadatak za ponavljanje	Sklek ili čučanj	1
+GODIŠNJE	Jednom u 12 mjeseci	Svakog ljeta i svake zime	Per annum	1
+STAMBENI	... blok, zgrada	Za stanovanje	Rezidencijalni	1
+KLUPA	Sjedalo u parku	Đačko sjedalo	Rezervni igrači sjede na njoj	1
+REDOVNO	Uvijek na vrijeme	Stalno	Bez izostanka	1
+SPASITI	Izbaviti iz opasnosti	Sačuvati	Osloboditi nevolje	1
+UBRZO	Za kratko vrijeme	Uskoro	Nakon malo vremena	1
+NAFTA	Crno zlato	Sirovina za benzin	Fosilno gorivo	1
+VALJATI	Biti dobar	Kotrljati	Vrijediti	1
+BESPLATAN	Koji ništa ne košta	Gratis	Džaba	1
+ŽALITI	Kajati se	Tugovati	Oplakivati	1
+PREŽIVJETI	Ne stradati u nesreći	Spasiti se	Proći kroz nevolju	1
+TRETMAN	Liječenje	Postupak	Odnos prema nekome	1
+PRISUSTVO	Nazočnost	Bivanje na licu mjesta	Prozivka u školi	1
+OBILJEŽAVANJE	Proslava godišnjice	Komemoracija	Markiranje	1
+SIMPTOM	Znak bolesti	Pokazatelj	Kašalj kod gripe, npr.	1
+POGREŠAN	Netačan	Neispravan	Kriv (odgovor)	1
+PRORAČUN	Budžet	Kalkulacija	Plan prihoda i rashoda	1
+OPISATI	Prikazati riječima	Dočarati	Okarakterisati	1
+INCIDENT	Neugodan događaj	Ispad	Nemio slučaj	1
+USPOSTAVITI	Uvesti, zasnovati	Osnovati	Obnoviti (vezu)	1
+PAPA	Poglavar Katoličke crkve	Rimski biskup	Stanuje u Vatikanu	1
+NAJAVA	Obavijest unaprijed	Trejler filma	Reklama za događaj	1
+PRIMIJETITI	Opaziti	Zapaziti	Uočiti	1
+TUĐ	Koji nije moj	Strani	Nepoznat, stran	1
+PERSPEKTIVA	Pogled u budućnost	Izgledi	Gledište	1
+POTROŠITI	Spiskati pare	Iskoristiti do kraja	Proćerdati	1
+ISPLATA	Davanje novca radniku	Novac na šalteru	Penzija na računu	1
+CIVILAN	Nevojni	Građanski	Koji nije u uniformi	1
+OBAVLJANJE	Vršenje	Izvođenje posla	Rad na zadatku	1
+VLADAJUĆI	Koji je na vlasti	Dominantan	... koalicija	1
+PORAST	Povećanje	Uzlet	Skok cijena	1
+USPOSTAVLJANJE	Uvođenje	Osnivanje	Obnavljanje veze	1
+BANJALUČKI	Iz grada na Vrbasu	Krajiški, s Vrbasa	Od grada s Kastelom	1
+OPOZICIJA	Stranke koje nisu na vlasti	Protivnici vlasti	Suprotnost	1
+ROĐENJE	Dolazak na svijet	Početak života	Porod	1
+MOLITVA	Obraćanje Bogu	Dova	Namaz ili misa (dio)	1
+ROĐENDAN	Dan kad se gase svjećice	Lični praznik	Godišnjica dolaska na svijet	1
+RASPORED	Plan časova	Redoslijed	Satnica	1
+PODIZANJE	Povećanje (cijena)	Gradnja	Odgajanje djece	1
+SASTATI	Naći (se)	Okupiti (se)	Susresti (se)	1
+NORMALNO	Obično	Naravno	Uobičajeno	1
+RAJ	Dženet	Mjesto za pravednike	Edenski vrt	1
+LAGATI	Ne govoriti istinu	Izmišljati	Obmanjivati	1
+POVRATNIK	Onaj koji se vratio kući	Izbjeglica koja se vraća	Recidivist (u zatvor)	1
+DVORIŠTE	Avlija	Prostor oko kuće	Školsko ... za odmor	1
+RASPOLAGATI	Imati u posjedu	Upravljati imovinom	Posjedovati, imati	1
+AUSTRIJSKI	Iz zemlje s Bečom	Bečki, salzburški	Kao Mozart po rođenju	1
+NEPOSREDAN	Direktan	Bez posrednika	Spontan, iskren	1
+DIJASPORA	Naši ljudi u svijetu	Iseljeništvo	Zajednica izvan domovine	1
+RELEVANTAN	Bitan, važan	Mjerodavan	Koji je na mjestu (dokaz)	1
+KRŠENJE	Nepoštivanje pravila	Prekršaj	Povreda zakona	1
+ZABRANITI	Ne dozvoliti	Spriječiti propisom	Staviti veto	1
+ČUDITI	(se) Iznenađivati	(se) Diviti nečem neobičnom	(se) Ne vjerovati očima	1
+AKTIVNO	Djelatno	Angažovano	Suprotno od pasivno	1
+JUGOISTOČNI	Između juga i istoka	Smjer kompasa (JI)	Smjer Albanije od Sarajeva	1
+ZAŠTITNI	Koji štiti	... kombinezon, kaciga	Preventivni	1
+ZATVOREN	Koji nije otvoren	Povučen, šutljiv	Zaključan	1
+OPSTANAK	Preživljavanje	Borba za ... (Darvin)	Trajanje, egzistencija	1
+NASTAVNI	Školski	... plan i program	Didaktički	1
+LOKALITET	Nalazište	Mjesto iskopavanja	Arheološki ...	1
+KOŠARKAŠ	Igrač basketa	Visok sportista s loptom	Član tima pod obručem	1
+PREZIME	Porodično ime	Ono iza imena	Hadžić ili Kovačević	1
+DUGOROČAN	Koji traje godinama	Strateški (plan)	Suprotno od kratkoročan	1
+ANALIZIRATI	Pažljivo proučiti	Raščlaniti	Ispitivati u detalje	1
+UKIDANJE	Poništavanje	Prestanak važenja	Abolicija	1
+PREBACITI	Premjestiti	Prenijeti (novac)	Prigovoriti nekome	1
+NAREDITI	Zapovjediti	Izdati komandu	Komandovati	1
+MODA	Trend u odijevanju	Pariz, Milano, piste	Hit sezone	1
+USTATI	Dići se iz kreveta	Stati na noge	Pobuniti se	1
+REGISTRACIJA	Tablice na autu	Upis, prijava	Evidentiranje	1
+KAMION	Teretno vozilo	Šleper	Vozilo s prikolicom	1
+PRIPASTI	Postati nečiji	Zapasti (dio)	Biti dodijeljen	1
+SKROMAN	Nehvalisav	Jednostavan, umjeren	Nepretenciozan	1
+DOSTIĆI	Postići	Sustići	Doseći (cilj)	1
+VEĆINOM	Uglavnom	Pretežno	Najčešće	1
+AKTIVIST	Borac za neki cilj	Član inicijative	Društveno angažovan čovjek	1
+OBRAČUN	Konačni račun	Sukob, razračunavanje	Mjesečni ... plata	1
+OSUDITI	Izreći presudu	Kritikovati	Kazniti	1
+IZVANREDAN	Odličan	Vanredan	Iznimno dobar	1
+BROJKA	Cifra	Podatak u tabeli	Statistički podatak	1
+TRETIRATI	Postupati s nekim	Liječiti	Smatrati (nečim)	1
+FAVORIT	Glavni kandidat za pobjedu	Miljenik	Prvi izbor kladionica	1
+VJENČANJE	Svadba	Ceremonija uz prstenje	Sklapanje braka	1
+OMOGUĆIVATI	Dozvoljavati	Činiti izvodljivim	Pružati priliku	1
+MAKSIMALNO	Najviše moguće	Do kraja	Punom snagom	1
+GLAD	Želja za jelom	Nestašica hrane	Suprotno od sitosti	1
+TEZA	Tvrdnja	Postavka	Doktorska ... (disertacija)	1
+TEHNOLOŠKI	Inženjerski	... napredak	Kao napredak u industriji	1
+EVIDENCIJA	Spisak, popis	Registar	Vođenje podataka	1
+SIROMAŠTVO	Neimaština	Bijeda	Oskudica	1
+PATNJA	Bol, muka	Stradanje	Agonija	1
+VJEČAN	Koji traje zauvijek	Besmrtan	Neprolazan	1
+VRHOVNI	Najviši	... sud	Glavni (komandant)	2
+NAMETATI	Prisiljavati	Natovariti obavezu	Silom uvoditi	2
+ZLOUPOTREBA	Pogrešna upotreba	Malverzacija	... položaja	2
+MASKA	Krinka na licu	Karnevalski rekvizit	Zaštita za lice	2
+PREGLEDATI	Provjeriti	Pogledati detaljno	Ljekarski ispitati	2
+BATERIJA	Izvor struje u satu	Akumulator	Puni se punjačem	2
+ŠIRINA	Dimenzija s lijeva na desno	Geografska koordinata	Prostranstvo	2
+SABOR	Hrvatski parlament	Skupština	Narodno vijeće	2
+NIJANSA	Ton boje	Sitna razlika	Prelaz, tonalitet	2
+ZAPITATI	Postaviti pitanje	Upitati	(se) Zamisliti	2
+NAPROTIV	Upravo suprotno	Obratno	Baš drugačije	2
+FOKUS	Žarište	Usmjerena pažnja	Oštrina slike	2
+MAST	Salo	Masnoća	Krema za kožu	2
+ARANŽMAN	Turistički paket	Raspored cvijeća	Ugovor o putovanju	2
+TRUDNICA	Buduća majka	Žena u blagoslovenom stanju	Čeka bebu	2
+KRVAV	Pun krvi	Okrutan (rat)	Natopljen crvenim	2
+MATERIJA	Tvar	Gradivo	Tema, oblast	2
+PALESTINSKI	Iz Gaze	... narod, Gaza	Iz Ramallaha	2
+POVEZATI	Spojiti	Uvezati	Ujediniti	2
+INSTALACIJA	Ugradnja	Električna mreža u kući	Postavljanje programa	2
+NACIONALIZAM	Pretjerana ljubav prema svom narodu	Šovinizam	Ideologija etničke isključivosti	2
+IZVIJESTITI	Obavijestiti	Javiti	Podnijeti izvještaj	2
+ROMSKI	Ciganski	... jezik, muzika	Etnički (jezik romani)	2
+NOVINSKI	... članak	Iz dnevnih listova	Žurnalistički	2
+PROVINCIJA	Pokrajina	Unutrašnjost zemlje	Daleko od prijestolnice	2
+MORAL	Etika	Čestitost	Pouka basne	2
+OBILAZAK	Tura	Posjeta mjestima	Zaobilazak	2
+SMRTAN	Koji nije vječan	Fatalan	... grijeh	2
+HVALITI	Govoriti lijepo o nekome	Uzdizati do neba	Veličati	2
+PORTPAROL	Glasnogovornik	Predstavnik za medije	Zastupnik za javnost	2
+DOKUMENTARAN	... film	Zasnovan na činjenicama	Nefikcijski	2
+SMJESTITI	Postaviti na mjesto	Ugostiti, udomiti	Uvrstiti	2
+TRGOVINSKI	... centar	Komercijalan	Koji se tiče razmjene robe	2
+CRIJEVO	Dio probavnog sistema	Gumena cijev za vodu	Šlauf	2
+ŠUMSKI	Iz šume	... put, plodovi	Lugarski	2
+RASPAD	Propadanje	Rastakanje (države)	Dezintegracija	2
+HRVATI	Rvati (se)	Mjeriti snagu na strunjači	Boriti se hvatima	2
+PROCIJENITI	Odrediti vrijednost	Prosuditi	Odvagnuti	2
+PREDRASUDA	Unaprijed stvoreno mišljenje	Stereotip	Pristrasnost	2
+ARENA	Stadion za borbe	Gladijatorsko borilište	Poprište	2
+SKROZ	Sasvim	Potpuno	Od početka do kraja	2
+POGRIJEŠITI	Napraviti propust	Promašiti	Zabrljati	2
+ODAZVATI	(se) Doći na poziv	(se) Javiti	(se) Reagovati	2
+ISKAZ	Izjava svjedoka	Svjedočenje	Tvrdnja na sudu	2
+BIRAČKI	... spisak, mjesto	Izborni	Vezan za glasanje	2
+KARDINAL	Crkveni velikodostojnik	Bira papu	Crveni šešir u Vatikanu	2
+SJAJNO	Odlično	Briljantno	Fantastično	2
+RUKOMETNI	... klub, golman	Kao sport sa sedam igrača	Kao Borac iz Banje Luke 1976.	2
+KONTINUIRAN	Neprekidan	Stalan, bez pauze	Postojan u vremenu	2
+BERZA	Mjesto trgovine dionicama	Burza	Wall Street, npr.	2
+NJEGOVATI	Brinuti o nekome	Paziti bolesnika	Gajiti (tradiciju)	2
+PRAVILNO	Ispravno	Tačno po propisu	Bez greške	2
+POMOĆAN	Koji pomaže	Sporedan, dodatni	... glagol (biti, htjeti)	2
+ISPOSTAVITI	(se) Pokazati se kao	Izdati (račun)	(se) Otkriti na kraju	2
+FOTELJA	Udobna stolica s rukohvatima	Naslonjač	Ministarski položaj (fig.)	2
+OTETI	Silom uzeti	Kidnapovati	Ugrabiti	2
+MANEKENKA	Model na pisti	Žena koja pozira	Revijska ljepotica	2
+DOSTAVLJATI	Donositi na adresu	Isporučivati	Raznositi poštu	2
+PRETRES	Pretraga stana	Premetačina	Policijska kontrola	2
+DRŽANJE	Ponašanje	Stav tijela	Poza	2
+OPTIMALAN	Najbolji mogući	Idealan	Najpovoljniji	2
+KRASITI	Dekorisati	Uljepšavati	Resiti	2
+OFICIR	Vojni starješina	Časnik	Poručnik ili kapetan	2
+ZAOSTATAK	Ostatak od ranije	Nezavršen posao	Dug koji kasni	2
+DOBAVLJAČ	Isporučilac robe	Snabdjevač	Liferant	2
+ULAZAN	... vrata	Koji vodi unutra	... karta za kino	2
+GLASAČ	Birač	Onaj koji izlazi na izbore	Elektor	2
+OČEV	Tatin	Kao tatin sat	Roditeljski (muški)	2
+POBITI	Opovrgnuti	Ubiti mnoge	Zabiti kolce	2
+PARKET	Drveni pod	Daščice na podu	Plesni podij	2
+DOČEK	Proslava Nove godine	Svečani prijem gosta	Odbrambeni stav	2
+TROJKA	Ocjena dobar	Broj tri kao cifra	Tri konja u zaprezi	2
+ZASTOJ	Gužva u saobraćaju	Prekid rada	Stagnacija	2
+STANOVANJE	Življenje u kući	Smještaj	Boravak, prebivanje	2
+SKIDANJE	Svlačenje	Preuzimanje s interneta	Uklanjanje	2
+BENZIN	Gorivo za auto	Kupuje se na pumpi	Bezolovni ili super	2
+ISPRAVNOST	Tačnost	Valjanost	Korektnost	2
+SUVIŠE	Previše	Pretjerano	Odviše	2
+PRIVILEGIJA	Povlastica	Posebno pravo	Prednost	2
+PARTIJSKI	Stranački	Politički, ideološki	Kao knjižica u SKJ	2
+OBILAN	Bogat, izdašan	Velik (obrok)	Raskošan	2
+UMIJEĆE	Vještina	Majstorstvo	Znanje u rukama	2
+PRETEŽNO	Većinom	Uglavnom	Najvećim dijelom	2
+POLJUBITI	Dati pusu	Cmoknuti	Usnama dotaknuti	2
+SEZONSKI	... radnik, ljeti	Koji zavisi od doba godine	Povremen	2
+IZREKA	Poslovica	Mudra rečenica	Aforizam	2
+ŠTETITI	Biti loš po zdravlje	Škoditi	Ugrožavati (prirodu)	2
+INVESTIRANJE	Ulaganje novca	Finansiranje projekta	Plasiranje kapitala	2
+OTKAD	Od kojeg vremena	Odakad	Od kada?	2
+PREOSTAJATI	Ne biti potrošen	Biti viška	Biti jedina opcija	2
+MUČNINA	Osjećaj pred povraćanje	Gađenje	Morska bolest (simptom)	2
+OPTEREĆIVATI	Pretrpavati poslom	Tovariti	Biti teret	2
+SVETAC	Pravednik iz crkvenog kalendara	Ugodnik Božiji	Zaštitnik grada (katol.)	2
+POSREDNIK	Medijator	Agent, broker	Onaj između dvije strane	2
+REGULARAN	Propisan	Uobičajen	Normalan	2
+VIC	Šala	Smiješna priča	Fora sa poentom	2
+POBJEĐIVATI	Dobijati utakmice	Trijumfovati	Biti bolji od protivnika	2
+PRETPLATNIK	Korisnik mjesečne usluge	Abonent	Primalac časopisa	2
+PRIORITETNI	Najvažniji	Hitan	Koji ima prednost	2
+ZAHVALNICA	Diploma za doprinos	Priznanje, plaketa	Pismeno odavanje počasti	2
+NEJASAN	Mutan	Nerazumljiv	Dvosmislen	2
+NAHRANITI	Dati jesti	Najesti nekoga	Ishraniti	2
+POVRATAN	... karta, tamo i nazad	Recipročan	Koji se ponavlja (bolest)	2
+DISKOTEKA	Noćni klub za ples	Plesnjak	Mjesto s DJ-em	2
+IZLIJEČITI	Ozdraviti nekoga	Izvidati	Vratiti zdravlje	2
+POZIVANJE	Zvanje	Telefoniranje	Prozivka	2
+ANTIČKI	Starogrčki ili rimski	Iz doba Rima i Grčke	Klasičan, drevan	2
+MADRIDSKI	Kao Real ili Atletico	Iz glavnog grada Španije	Kao muzej Prado	2
+TUŽITELJICA	Žena koja podiže optužnicu	Javna ... (žena)	Glavna ... u Hagu (Del Ponte)	2
+UBLAŽAVANJE	Smanjivanje bola	Olakšavanje	Amortizacija udarca	2
+GOVORNIK	Onaj za mikrofonom na skupu	Orator	Retoričar	2
+RAZMJENJIVATI	Mijenjati jedno za drugo	Trampiti	Dijeliti (iskustva)	2
+NEDOPUSTIV	Nedozvoljen	Neprihvatljiv	Neoprostiv	2
+SOCIJALIZAM	Ideologija društvene svojine	Sistem iz doba SFRJ	Ljevičarski poredak	2
+NAVUĆI	Obući (čarape)	Privući na sebe (bijes)	Navesti na drogu	2
+POIMANJE	Shvatanje	Razumijevanje	Koncepcija	2
+NABROJATI	Izreći redom	Izlistati	Pobrojati	2
+NESUMNJIVO	Sigurno	Izvjesno	Neosporno	2
+SKLAPATI	Zatvarati (kišobran)	Sastavljati dijelove	... prijateljstva	2
+KOČENJE	Usporavanje auta	Pritiskanje pedale	Ometanje napretka	2
+TARIFA	Cjenovnik	Taksa	Stopa (poreza)	2
+SRAMOTAN	Bruka	Ponižavajući	Nečastan	2
+JEKA	Eho	Odjek u planini	Odzvanjanje	2
+ISTICANJE	Naglašavanje	Promovisanje	Ukazivanje	2
+KRIJUMČARENJE	Šverc	Ilegalna trgovina	Prenos robe preko granice	2
+SVAKODNEVICA	Rutina	Obični dani	Kolotečina	2
+SPEKULACIJA	Nagađanje	Pretpostavka	Rizično ulaganje	2
+TROPSKI	Iz žarkog pojasa	... voće, kiša	Ekvatorijalni	2
+RAŠIRITI	Razvući	Proširiti (vijest)	Otvoriti (ruke)	2
+GRADIVO	Lekcije za ispit	Materijal za učenje	Nastavni sadržaj	2
+ANALOGAN	Sličan	Odgovarajući	Suprotno od digitalan	2
+VRHBOSANSKI	Sarajevski (crkv.)	... nadbiskup	Kao nadbiskupija u Sarajevu	2
+PASTORALAN	Seoski, idiličan	Svećenički	Seoski (pejzaž)	2
+KALIBAR	Promjer cijevi	Veličina metka	Format, kvalitet	2
+FASCINANTAN	Zadivljujući	Očaravajući	Fenomenalan	2
+ŽUDJETI	Silno željeti	Čeznuti	Vapiti	2
+KRUT	Tvrd, ukočen	Nepopustljiv	Rigidan	2
+NEPODNOŠLJIV	Koji se ne može trpjeti	Užasan	Nesnosan	2
+ZADOVOLJAVANJE	Ispunjavanje potreba	Udovoljavanje	Namirivanje	2
+OPAK	Zao	Pakostan	Zlonamjeran	2
+NAPADAČKI	Ofanzivan	Usmjeren ka golu	Agresivan (stil igre)	2
+OBMANA	Prevara	Iluzija	Laž	2
+SABLJA	Hladno oružje	Mač konjanika	Disciplina mačevanja	2
+ZDJELA	Činija	Duboki tanjir	Posuda za salatu	2
+AKUMULACIJA	Gomilanje	Vještačko jezero	Nakupljanje kapitala	2
+GEOLOŠKI	Koji se tiče stijena i tla	... sloj, era	Kao karta rudnih nalazišta	2
+ODANOST	Vjernost	Lojalnost	Privrženost	2
+OPEKOTINA	Rana od vatre	Povreda od vrele vode	Rana prvog stepena	2
+IZOSTAVITI	Preskočiti	Ne spomenuti	Izbaciti s popisa	2
+IZUČAVATI	Proučavati	Istraživati	Studirati temu	2
+SULUD	Lud, besmislen	Bezuman	Apsurdan	2
+JAVLJANJE	Pozdrav telefonom	Prijavljivanje	Pojava (simptoma)	2
+NALIK	Sličan	Kao, poput	Po izgledu kao	2
+RANJENIK	Povrijeđeni u ratu	Vojnik s povredom	Pacijent s fronta	2
+VIŠEMJESEČNI	Koji traje pola godine	Dugotrajan	Polugodišnji, npr.	2
+LITURGIJA	Bogosluženje	Crkveni obred	Misa (pravoslavna)	2
+OTKUCAJ	Udarac srca	Puls	Tik sata	2
+PODMORNICA	Brod koji plovi pod vodom	Žuta ... (Beatles)	U-boot	2
+MISNI	Koji se tiče mise	... vino, ruho	Liturgijski (katol.)	2
+ODOZGO	S vrha	Iz visine	Iz visine, s neba	2
+MOKRAĆNI	... mjehur	Urinarni	Vezan za bubrege i urin	2
+MILICIJA	Policija u socijalizmu	Narodna ... (SFRJ)	Plava uniforma iz prošlosti	2
+POGRANIČAN	Koji je uz granicu	Graničan, rubni	... prelaz, pojas	2
+PRIGOVARATI	Žaliti se	Gunđati	Zamjerati	2
+OPSESIJA	Opčinjenost	Prisilna misao	Fiksacija	2
+ŽUDNJA	Snažna želja	Čežnja	Strast	3
+ONDAŠNJI	Tadašnji	Iz onog vremena	Nekadašnji	3
+USREDOTOČITI	Koncentrisati (se)	Fokusirati	Usmjeriti pažnju	3
+ROĐENDANSKI	... torta, svjećice	Slavljenički (jednom godišnje)	Kao poklon za godinu više	3
+STRUKOVNI	Profesionalni	... škola, zanat	Kao sindikat zanatlija	3
+PROGLAŠEN	Objavljen	Imenovan	Proklamovan	3
+OBJEDINITI	Ujediniti	Spojiti u cjelinu	Integrisati	3
+PRISILA	Prinuda	Nasilje	Primoravanje	3
+USKRAĆIVATI	Ne davati	Ograničavati	Zakidati	3
+NEUSPIO	Promašen	Bez uspjeha	Propao (pokušaj)	3
+IZVINUTI	Uganuti (zglob)	Iščašiti	Ozlijediti (članak)	3
+VRTOGLAVICA	Kad se sve okreće u glavi	Nesvjestica	Strah od visine	3
+UPALNI	Koji izaziva crvenilo i otok	... proces u tijelu	Inflamatoran	3
+NEPRIRODAN	Vještački	Usiljen	Afektiran	3
+PUBLICIST	Pisac članaka	Esejista	Novinar-pisac	3
+BAKTERIJSKI	Izazvan mikrobima	... infekcija	Mikrobni	3
+ARBITRAŽNI	... sud	Posrednički (u sporu)	Presudan u sporu (pridjev)	3
+KRUCIJALAN	Ključan	Presudan	Odlučujući	3
+INOVATIVNOST	Kreativnost	Novatorstvo	Sklonost novinama	3
+KONGRESNI	... dvorana, centar	Koji se tiče velikog skupa	Kao zgrada Capitola	3
+ZBLIŽITI	Približiti ljude	Sprijateljiti	Povezati	3
+SVJETOVAN	Nereligijski	Laički	Sekularan	3
+ZNATIŽELJAN	Radoznao	Ljubopitljiv	Zainteresovan	3
+BOMBARDOVATI	Napadati iz aviona	Zasipati (pitanjima)	Granatirati	3
+OVOZEMALJSKI	Zemaljski, svjetovni	Prolazni (život)	Suprotno od onostrani	3
+PLETENICA	Kika	Kosa u tri pramena	Čupava ... (kosa)	3
+OSVIJESTITI	Probuditi iz nesvijesti	Vratiti razum	Učiniti svjesnim	3
+NAKARADAN	Ružan, iskrivljen	Bezobličan	Izobličen	3
+TUĐE	Nečije drugo	Ono što nije naše	Strano	3
+MODRICA	Plavi trag od udarca	Hematom	Masnica	3
+MEHANIKA	Grana fizike o kretanju	Mašinerija	Njutnova oblast	3
+IMENICA	Vrsta riječi (kuća, pas)	Riječ za predmet	Promjenjiva vrsta riječi	3
+LJEVIČARSKI	Socijalistički	Progresivan (politički)	Suprotno od desničarski	3
+LORD	Engleski plemić	Gospodar	Član gornjeg doma u Londonu	3
+OPERISATI	Izvršiti hirurški zahvat	Raditi kao hirurg	Izvesti zahvat	3
+GADAN	Ružan, odvratan	Neprijatan	Opasan (pad)	3
+ZAPALJIV	Koji lako gori	Eksplozivan	Vatren (govor)	3
+SKRAĆIVATI	Rezati na manju dužinu	Smanjivati	Sažimati tekst	3
+DVOTREĆINSKI	Koji ima 2/3 glasova	... većina	Kvalifikovan (većina)	3
+UZGAJIVAČ	Onaj koji gaji biljke ili stoku	Farmer	Odgajivač pasa	3
+CIJEPLJENJE	Vakcinacija	Davanje vakcine	Kalemljenje voćki	3
+LUTKARSKI	... pozorište	Marionetski	Kao teatar marioneta	3
+PENETRACIJA	Prodiranje	Probijanje	Prodor na tržište	3
+DJEVOJAČKI	... prezime	Kao miraz i prezime prije udaje	Neudat (pridjev)	3
+KUPOVANJE	Šoping	Nabavka	Trošenje novca	3
+PREVODILAC	Prenosi tekst u drugi jezik	Tumač	Translator	3
+IZMJENJIVATI	Smjenjivati	Naizmjenično zamjenjivati	Varirati	3
+SVEVIŠNJI	Bog	Svemogući	Najviše biće	3
+FABRIČKI	Tvornički	Industrijski	Iz proizvodnje	3
+SUĆUT	Saučešće	Utjeha ožalošćenima	Kondolencija	3
+OBALNI	Uz more	Priobalni	... straža	3
+ŽUPAN	Starješina okruga (hrv.)	Hrvatski upravitelj	Srednjovjekovni velikaš	3
+JALOV	Neplodan	Uzaludan	Beskoristan	3
+MONUMENTALAN	Ogroman	Veličanstven	Kao spomenik	3
+ŠETAČ	Pješak na korzu	Pješak u parku	Prolaznik	3
+ŠTRAJKATI	Prestati raditi u znak protesta	Protestovati	Obustaviti rad	3
+SUOSJEĆATI	Saosjećati	Dijeliti tuđu bol	Imati empatiju	3
+MILINA	Ugodnost	Užitak	Ljepota, slast	3
+SKELET	Kostur	Kosti tijela	Okvir konstrukcije	3
+SJAJITI	Blještati	Svijetliti	Caktiti	3
+FILE	Komad mesa bez kosti	Riblji ...	Biftek	3
+ODSPAVATI	Prileći malo	Odmoriti se u snu	Dremnuti	3
+KAPICA	Pokrivalo za glavu bebe	Beretka	Klobučić	3
+SAMLJETI	Usitniti u mlinu	Smljeti kahvu	Izmrviti	3
+SLUŠALAC	Onaj koji je sav u ušima	Publika na radiju	Auditor	3
+IZBALANSIRAN	Uravnotežen	Odmjeren	Usklađen	3
+STJUARDESA	Domaćica u avionu	Kabinsko osoblje	Hostesa	3
+BRIŽLJIVO	Pažljivo	S mnogo pažnje	Savjesno	3
+DEVIJACIJA	Odstupanje	Skretanje od norme	Aberacija	3
+BAGRA	Ološ	Fukara	Svjetina	3
+HVALOSPJEV	Riječi pune slave i divljenja	Oda	Panegirik	3
+POGLAVICA	Vođa plemena	Starješina Indijanaca	Vrhovnik klana	3
+BRATIMLJENJE	Prijateljstvo gradova	Sklapanje veze dvaju gradova	Twinning gradova	3
+ČITLJIV	Jasan (rukopis)	Razgovijetan	Legibilan	3
+SADRŽAJNO	Bogato, puno smisla	Sažeto ali bogato	Smisleno	3
+PRISVAJANJE	Uzimanje tuđeg	Otimanje	Aproprijacija	3
+ZASLADITI	Dodati šećer	Ublažiti (vijest)	Zašećeriti	3
+PRAVOPISNI	... greška (zarez, slovo)	Ortografski	Kao Halilovićev priručnik	3
+KARNEVALSKI	Kao maske u Riju	Maskenbalski	Kao povorka u Veneciji	3
+PROLETERSKI	Radnički	Kao klasa bez kapitala	Kao brigade u NOB-u	3
+RATNIČKI	Borbeni	Kao duh vojnika	Militantan	3
+DOGODOVŠTINA	Zgoda	Avantura	Anegdota iz života	3
+FRIZ	Ukrasna traka na zidu	Reljefni pojas na hramu	Ornament na Partenonu	3
+KOTACIJA	Cijena dionice na berzi	Kurs	Notiranje	3
+BARBAR	Divljak	Necivilizovan čovjek	Vandal	3
+PRIJAM	Svečani doček gostiju	Koktel-zabava	Recepcija	3
+OMALOVAŽITI	Potcijeniti	Ne poštovati	Bagatelisati	3
+RATAR	Zemljoradnik	Onaj koji ore njivu	Seljak s plugom	3
+GNOJNICA	Tečno đubrivo	Osoka iz štale	Đubrivo iz jame	3
+NEDOREČENOST	Nejasnoća	Nedovršenost misli	Dvosmislenost	3
+PALENTA	Kačamak	Jelo od kukuruznog brašna	Pura	3
+PRELO	Večernje sijelo uz predenje	Sijelo	Narodna zabava na selu	3
+SKRBNIK	Staratelj	Zakonski zastupnik djeteta	Tutor	3
+ČAĐA	Crni prah iz dimnjaka	Gar	Talog dima	3
+SMJELOST	Hrabrost	Odvažnost	Drskost	3
+PASTIRSKI	Kao frula na planini	Čobanski	Bukoličan	3
+RODOLJUBIV	Patriotski	Koji voli domovinu	Domoljuban	3
+ZAPANJITI	Iznenaditi	Zaprepastiti	Ostaviti bez riječi	3
+ETANOL	Alkohol u rakiji	Biogorivo iz kukuruza	C2H5OH	3
+OMIŠKI	Iz grada na ušću Cetine	Kao gusari s Cetine	Kao festival klapa u Dalmaciji	3
+OSJETILAN	Čulni	Senzorni	Koji se tiče čula	3
+KOLEBANJE	Neodlučnost	Oklijevanje	Fluktuacija (cijena)	3
+JANJIČAR	Osmanski vojnik	Pripadnik sultanove pješadije	Vojnik iz devširme	3
+OTKOPAVANJE	Iskopavanje	Raskopavanje	Ekshumacija	3
+BOGUMIL	Pripadnik srednjovjekovne sekte	Krstjanin (pov.)	Patarenski vjernik	3
+IZRABLJIVANJE	Eksploatacija radnika	Iskorištavanje	Tlačenje	3
+BAROK	Stil nakon renesanse	Raskošni umjetnički stil	Doba Bacha i Rubensa	3
+FENIKS	Ptica iz pepela	Mitska ptica	Simbol ponovnog rođenja	3
+BEZRAZLOŽAN	Neopravdan	Bez povoda	Neutemeljen	3
+CIKLIČAN	Koji se ponavlja u krug	Periodičan	Ponovljiv	3
+MOČITI	Kvasiti	Namakati u vodi	Natapati	3
+MUŽIĆ	Seljačić	Mali seljak (pogrdno)	Ruski seljak (pej.)	3
+ŠARAF	Vijak	Zavrtanj	Okreće se odvijačem	3
+VLASTELA	Plemstvo	Feudalni gospodari	Srednjovjekovni velikaši	3
+BRUSITI	Oštriti nož	Glačati kamen	Usavršavati (stil)	3
+SAVREMENOST	Današnjica	Moderno doba	Aktuelnost	3
+URLIK	Glasan krik	Zavijanje vuka	Vrisak	3
+KRIŽAR	Učesnik pohoda na Jerusalim	Vitez s krstom	Templar, npr.	3
+MESARA	Radnja s mesom	Kasapnica	Klaonica (fig.)	3
+POPLOČAVANJE	Postavljanje kocke na ulicu	Asfaltiranje trga	Kaldrmisanje	3
+PREŠUTAN	Nijem, nekazan	Tih, implicitan	Podrazumijevan	3
+KOŠTUNJAV	Plod s tvrdim jezgrom (pridjev)	Kao breskva i trešnja	Mesnat s jezgrom	3
+OSOBITOST	Posebnost	Karakteristika	Specifičnost	3
+RESPIRATOR	Aparat za disanje	Uređaj na intenzivnoj	Ventilator za pluća	3
+VLAKNAST	Pun niti	Kao lan i konoplja	Fibrozan	3
+PARALELIZAM	Usporednost	Uporedni tok	Stilska figura ponavljanja	3
+CAKA	Trik	Fora	Kvaka	3
+PACIFIST	Protivnik rata	Mirotvorac	Gandhijev sljedbenik	3
+PRECIJENITI	Dati preveliku vrijednost	Pridati preveliku važnost	Prenaglasiti	3
+NEUMJESNO	Nepristojno	Neprikladno	Netaktično	3
+DERIŠTE	Nevaljalo dijete	Balavac	Mangupče	3
+POKAPATI	Sahranjivati	Ukopavati	Zakopavati mrtve	3
+PROTUUSLUGA	Vraćanje dobrog djela	Reciprocitet	Quid pro quo	3
+KAPETANSKI	Kao čin na brodu	Komandantski	Kao traka predvodnika tima	3
+OBGRLITI	Uzeti u naručje	Obuhvatiti rukama	Privinuti uz sebe	3
+STATIV	Tronožac za kameru	Postolje	Stalak za fotoaparat	3
+ISPUPČEN	Konveksan	Izbočen	Nabubren	3
+GARDIST	Vojnik počasne straže	Stražar pred palatom	Pretorijanac	3
+PREUREĐEN	Renoviran	Adaptiran	Prepravljen	3
+KABINETSKI	Ministarski	... sjednica vlade	Teorijski, nepraktičan	3
+ENDOSKOPIJA	Pregled kamerom iznutra	Gastroskopija, npr.	Medicinski uvid u organe	3
+NEOTVOREN	Zatvoren (paket)	Netaknut	Neraspakovan	3
+PREPAMETAN	Previše mudar	Mudrijaš	Sveznalica (pridjev)	3
+GEOGRAF	Stručnjak za zemlje i karte	Opisivač Zemlje	Naučnik poput Humboldta	3
+BLIZNAKINJA	Rođena isti dan kao sestra	Ženski dvojnik	Gemini (žensko)	3
+BEZGLAV	Paničan, neorganizovan	Bez vođe	Haotičan (bijeg)	3
+VARIRANJE	Mijenjanje	Odstupanje	Kolebanje vrijednosti	3
+KIKLOP	Div s jednim okom	Mitski jednooki div	Polifem, npr.	3
+RARITETAN	Rijedak	Neobičan, vrijedan	Kolekcionarski	3
+KUCKANJE	Lagano lupkanje	Tapkanje	Zvuk djetlića	3
+SUBVERZIJA	Rušenje iznutra	Diverzija	Podrivanje vlasti	3
+NAČAS	Na trenutak	Nakratko	Za tren	3
+NOVINSTVO	Žurnalizam	Medijska profesija	Sedma sila	3
+MRZOVOLJA	Loše raspoloženje	Zlovolja	Namrgođenost	3
+KIVAN	Ljut na nekoga	Ozlojeđen	Koji zamjera	3
+UVRIJEŽITI	Ustaliti (se)	Ukorijeniti (se)	Postati običaj (se)	3
+SEDEF	Biserni sjaj školjke	Bjelkasti ukras iz mora	Intarzija na kutijama	3
+POTKUPLJIV	Koji prima mito	Korumpiran	Podmitljiv	3
+ZAVJERENIČKI	Urotnički	Tajni, konspirativan	Kao teorija o masonima	3
+ŠUŠTANJE	Zvuk lišća	Šum papira	Šapat svilene haljine	3
+PJESMARICA	Knjižica s tekstovima uz gitaru	Antologija stihova	Kantual	3
+ZVONAR	Čovjek na crkvenom tornju	Kvazimodo, npr.	Kampanist	3
+SKEPTIČNOST	Sumnjičavost	Nepovjerenje	Rezerviranost	3
+NEOLITIK	Mlađe kameno doba	Doba Butmirske kulture	Period glačanog kamena	3
+ZADAVANJE	Postavljanje problema učenicima	Nametanje obaveze	Nanošenje (bola)	3

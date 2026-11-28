@@ -27,6 +27,8 @@ class Word:
     band: int              # 1 common, 2 medium, 3 rare
     clues: Tuple[str, ...]
     filler: bool           # abbreviations, symbols, codes: capped per puzzle
+    # difficulty -> clues written for that level (lexicon words); empty for older entries
+    clues_by_level: Dict[str, Tuple[str, ...]] = field(default_factory=dict, hash=False, compare=False)
 
 
 @dataclass
@@ -71,6 +73,7 @@ def load_pack(path: Path) -> Pack:
             band=int(w.get("band", 1)),
             clues=tuple(w["clues"]),
             filler=bool(w.get("filler", False)),
+            clues_by_level={k: tuple(v) for k, v in w.get("clues_by_level", {}).items()},
         )
         for w in raw["words"]
     ]

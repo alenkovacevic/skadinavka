@@ -48,14 +48,41 @@ Pool hits are instant. Live large puzzles miss the spec's p95 < 5 s.
 - Not built: server-side PDF with QR code, admin review page, Postgres/Redis/S3, Docker/CI.
 - Only 8 curated topics (spec: 10–15).
 
+## Word sources: the Bosnian lexicon
+
+`data/bs/lexicon.tsv` holds **41,807 Bosnian answer candidates**. 39,248 are ready to use and 2,559 are marked `review=1`. 479 of them have AI-written clues, one per difficulty, in `data/bs/lexicon_clues.tsv` (a 500-word sample: 96 clues reviewed, 92 good, the 4 bad ones removed). They are in pack `bs-2`, and a puzzle uses the clue written for its difficulty. The rest still need clues; `backend/tools/estimate_clue_cost.py` estimates the API cost of writing them.
+
+```
+make sources    # download the open sources into data/sources/ (~2.1 GB, gitignored)
+make lexicon    # count the Bosnian corpus (~4.5 min), then build data/bs/lexicon.tsv (~1 min)
+```
+
+| Source | Used for | Licence |
+| --- | --- | --- |
+| [hrLex 1.3](https://www.clarin.si/repository/xmlui/handle/11356/1232), [srLex 1.3](https://www.clarin.si/repository/xmlui/handle/11356/1233) (CLARIN.SI) | Base forms, word class, frequency | CC BY-SA 4.0 |
+| [bsWaC 1.1](https://www.clarin.si/repository/xmlui/handle/11356/1062), Bosnian web corpus, 287M tokens | Bosnian frequency, Bosnian-specific words (kahva, sevdah, akšam) | CC BY-SA |
+| [bs_BA Hunspell](https://github.com/ebukva/bs_BA) | Decides what is Bosnian | LGPL |
+
+Rules in `backend/tools/import_lexicon.py`:
+
+- **Base forms only:** noun nominative, verb infinitive, adjective masculine singular, adverb.
+- **The Bosnian spell checker must accept** the word or most of its inflected forms. This drops Croatian-only words (kruh, sustav, svibanj), Serbian spellings (istorija) and ekavian forms (reka, hteti). Words it accepts but that aren't Bosnian go in `data/bs/exclude.txt` (vlak, Europa).
+- **Bosnian-corpus words the spell checker lacks** are kept if they are common in Bosnian text but absent from the Croatian and Serbian lexicons. They are marked `review=1`, as are proper names taken from the corpus.
+- **2-letter answers** come only from the hand-made filler list.
+- **Frequency** (`freq_pm`, per million tokens) is Bosnian usage. Use it for easy/medium/hard bands.
+
+The CC BY-SA sources need attribution on the site's About page. If the word pack is ever published, share-alike may apply. The spec already lists this for the licence check.
+
 ## Layout
 
 ```
 data/bs/*.txt          source word lists, one file per topic (ANSWER;clue[;band])
-packs/bs-1.json        built dictionary pack the generator loads
+data/bs/lexicon.tsv    Bosnian answer candidates from open sources (no clues yet)
+data/sources/          downloaded sources (gitignored, `make sources`)
+packs/bs-N.json        built dictionary packs; the API loads the newest
 backend/skandi/        engine: cells (digraphs), pack + trie, generator, puzzle JSON, validator
 backend/api/           FastAPI app, puzzle pool, SQLite store
-backend/tools/         build_pack.py
+backend/tools/         build_pack.py, import_lexicon.py, count_bswac.py
 backend/tests/         engine and API tests
 web/src/               React + TypeScript player
 ```

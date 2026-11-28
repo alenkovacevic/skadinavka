@@ -30,6 +30,28 @@ MAX_CLUE = 40
 SPECIAL = {"opce", "fileri"}
 
 
+PREFIXES = ("PRED", "NAD", "POD", "RAZ", "RAS", "PRE", "PRO", "PRI", "IZ", "IS", "OD", "OT", "NA", "PO",
+            "ZA", "DO", "OB", "UZ", "US", "SA", "U", "O", "S")
+
+
+def _stems(word: str) -> list:
+    """The word, plus the word without each prefix it starts with (if 4+ letters remain)."""
+    out = [word]
+    for p in PREFIXES:
+        if word.startswith(p) and len(word) - len(p) >= 4:
+            out.append(word[len(p):])
+    return out
+
+
+def _shared_prefix(a: str, b: str) -> int:
+    n = 0
+    for x, y in zip(a, b):
+        if x != y:
+            break
+        n += 1
+    return n
+
+
 def clue_problems(answer: str, clue: str) -> list:
     """Spec rule: the clue must not contain the answer or a word from the same root."""
     out = []
@@ -40,10 +62,19 @@ def clue_problems(answer: str, clue: str) -> list:
     if len(answer) >= 3 and answer in words:
         out.append(("error", "clue contains the answer"))
     elif len(answer) >= 4:
-        root = answer[:4]
-        hits = [w for w in words if w.startswith(root)]
-        if hits:
-            out.append(("warn", f"clue word {hits[0]} shares the root {root}"))
+        # same root ~ a long enough shared start, also after a prefix (ZA-ŠTITA / ŠTIT, PO-GLED / GLEDANJE):
+        # 3 letters for short stems (JAVAN / JAVNO), else 4
+        hit = None
+        for a_stem in _stems(answer):
+            need = max(3, min(4, len(a_stem) - 2))
+            for w in words:
+                if len(w) >= 3 and any(_shared_prefix(w_stem, a_stem) >= need for w_stem in _stems(w)):
+                    hit = (w, a_stem[:need])
+                    break
+            if hit:
+                break
+        if hit:
+            out.append(("warn", f"clue word {hit[0]} shares the root {hit[1]}"))
     if re.search(r"[^\x00-\x7FčćžšđČĆŽŠĐöüäéá–—…]", clue):
         out.append(("error", "clue has characters outside the BCS Latin alphabet"))
     return out
@@ -56,8 +87,15 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
     entries: dict = {}
     errors, warnings = [], []
 
+    excluded = set()
+    if (src / "exclude.txt").exists():
+        excluded = {display(ln) for ln in (src / "exclude.txt").read_text(encoding="utf-8").splitlines()
+                    if ln.strip() and not ln.startswith("#")}
+
     for path in sorted(src.glob("*.txt")):
         slug = path.stem
+        if slug == "exclude":
+            continue
         if slug not in SPECIAL and slug not in topic_slugs:
             errors.append(f"{path.name}: no topic '{slug}' in topics.json")
             continue
@@ -99,12 +137,66 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             if clue not in e["clues"]:
                 e["clues"].append(clue)
 
+    # Lexicon words with one clue per difficulty (answer, easy, medium, hard, band[, topics]):
+    # the AI sample (lexicon_clues.tsv) and the reviewed batches (reviewed/batch_NNN.tsv).
+    leveled_files = [src / "lexicon_clues.tsv"] + sorted((src / "reviewed").glob("batch_[0-9][0-9][0-9].tsv"))
+    for leveled in [f for f in leveled_files if f.exists()]:
+        for n, line in enumerate(leveled.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip() or line.startswith("#") or line.startswith("answer\t"):
+                continue
+            where = f"{leveled.name}:{n}"
+            parts = line.split("\t")
+            if len(parts) < 5:
+                errors.append(f"{where}: expected answer, easy, medium, hard, band")
+                continue
+            raw, band = parts[0].strip(), int(parts[4] or 3)
+            try:
+                cells = to_cells(raw)
+            except CellError as e:
+                errors.append(f"{where}: {e}")
+                continue
+            if not 2 <= len(cells) <= MAX_CELLS:
+                errors.append(f"{where}: {raw} has {len(cells)} cells")
+                continue
+            answer = display(raw)
+            good = {}
+            for level, clue in zip(("easy", "medium", "hard"), parts[1:4]):
+                clue = clue.strip()
+                if not clue:
+                    continue
+                problems = clue_problems(answer, clue)
+                for sev, msg in problems:
+                    (errors if sev == "error" else warnings).append(f"{where}: {answer} ({level}) — {msg}")
+                if not any(sev == "error" for sev, _ in problems):
+                    good[level] = clue
+            if not good:
+                continue
+            e = entries.setdefault(tuple(cells), {"answer": answer, "cells": cells, "topics": set(),
+                                                   "band": band, "clues": [], "filler": False})
+            e["filler"] = False
+            e["band"] = min(e["band"], band)
+            if len(parts) > 5:
+                e["topics"] |= {t for t in parts[5].strip().split(",") if t in topic_slugs}
+            levels = e.setdefault("levels", {})
+            for level, clue in good.items():
+                levels.setdefault(level, [])
+                if clue not in levels[level]:
+                    levels[level].append(clue)
+                if clue not in e["clues"]:
+                    e["clues"].append(clue)
+
     for msg in warnings:
         print("warn ", msg)
     for msg in errors:
         print("error", msg)
     if errors and strict:
         sys.exit(f"{len(errors)} errors; pack not written")
+
+    blocked = [k for k, e in entries.items() if e["answer"] in excluded]
+    for k in blocked:
+        del entries[k]
+    if blocked:
+        print(f"skipped {len(blocked)} words from exclude.txt")
 
     words = []
     for i, e in enumerate(sorted(entries.values(), key=lambda e: e["answer"])):
@@ -116,6 +208,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             "band": e["band"],
             "clues": e["clues"],
             "filler": e["filler"],
+            **({"clues_by_level": e["levels"]} if e.get("levels") else {}),
         })
 
     out_dir = ROOT / "packs"
