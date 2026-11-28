@@ -1,0 +1,280 @@
+# Review of batch 001 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+AMERIČKI|easy|Iz SAD-a
+AMERIČKI|medium|Kao dolar i Holivud
+AMERIČKI|hard|Prekookeanski (iz SAD-a)
+EVROPSKI|easy|Kao Pariz, Rim i Beč
+EVROPSKI|medium|... unija (EU)
+EVROPSKI|hard|Sa Starog kontinenta
+REPUBLIKA|easy|Država bez kralja
+REPUBLIKA|hard|Platonovo djelo o državi
+DRŽAVNI|easy|Javni, nacionalni
+DRŽAVNI|medium|... praznik, granica
+POLICIJA|hard|Zove se na broj 122
+RJEŠENJE|hard|Ključ zagonetke
+EUROPSKI|drop|Croatian (bs: evropski)
+FEDERACIJA|hard|Entitet sa sjedištem u Sarajevu
+BOSANSKI|easy|... lonac (jelo)
+BOSANSKI|medium|Kao sevdalinka i ćevapi
+BOSANSKI|hard|Jezik Bošnjaka
+SPORTSKI|easy|... dres, teren
+SPORTSKI|medium|Takmičarski, atletski
+SPORTSKI|hard|Fer, pošten (duh)
+PRIRODAN|easy|Koji nije vještački
+PRIRODAN|medium|Neusiljen, spontan
+PRVENSTVO|easy|Liga, šampionat
+SARAJEVSKI|medium|Kao Baščaršija i Vijećnica
+SARAJEVSKI|hard|Kao atentat iz 1914.
+BOD|easy|Poen
+BOD|medium|Tri za pobjedu u ligi
+BOD|hard|Šav na tkanini (jedan)
+BORITI|easy|Ratovati (se)
+BORITI|medium|Takmičiti se za pobjedu
+BORITI|hard|Hrvati, rvati (se)
+REGIJA|hard|Oblast, kraj
+STRAN|easy|Tuđ, nepoznat
+STRAN|medium|Inostran
+STRAN|hard|Neobičan, čudan
+TEHNOLOGIJA|easy|Nauka u službi proizvodnje
+PRITISAK|medium|Stres, presija
+BOŠNJAČKI|drop|ethnic adjective, hard to clue neutrally
+TURNIR|easy|Takmičenje s eliminacijom
+ODBRANA|easy|Suprotno od napada
+ODBRANA|hard|Bekovi i štoper
+ZAPADNI|easy|Sa strane gdje sunce zalazi
+ZAPADNI|medium|... Balkan, obala
+ZAPADNI|hard|Okcidentalni
+TURSKI|easy|Iz zemlje s Ankarom
+TURSKI|medium|Jezik u Istanbulu
+TEMPERATURA|hard|Ima je bolesnik s gripom
+PREDSTAVA|hard|Pozorišni komad
+OPERACIJA|hard|Vojna akcija
+TERITORIJ|drop|Croatian form (bs: teritorija)
+VOŽNJA|easy|Putovanje autom
+VOŽNJA|medium|Upravljanje vozilom
+VOŽNJA|hard|Tura biciklom
+MEDICINSKI|easy|... sestra, fakultet
+MEDICINSKI|medium|Ljekarski
+MEDICINSKI|hard|Kao stetoskop (pribor)
+PORAZ|hard|Debakl
+MUSLIMANSKI|drop|religious adjective, keep out of puzzles
+VJERNIK|easy|Pobožan čovjek
+VJERNIK|medium|Član džemata ili župe
+MOMČAD|drop|Croatian (bs: tim, ekipa)
+EKONOMIJA|easy|Nauka o privredi
+ELEMENT|medium|Zlato ili kiseonik
+ISTOČNI|easy|Sa strane izlaska sunca
+ISTOČNI|medium|Orijentalni
+ISTOČNI|hard|Kao dio Sarajeva u RS
+GENOCID|drop|too painful for a family puzzle
+JUŽAN|medium|... vjetar, jugo
+JUŽAN|hard|Suprotno od sjeverni
+UZROK|hard|Povod, razlog
+POVREDA|medium|Ozljeda
+POVREDA|hard|Kršenje (pravila)
+FAKTOR|medium|Činilac
+FAKTOR|hard|Množitelj u proizvodu
+NAMAZ|easy|Molitva (islam)
+NAMAZ|medium|Klanja se pet puta dnevno
+NAMAZ|hard|Ajvar ili pašteta na hljebu
+MUZIČKI|easy|... instrument, festival
+MUZIČKI|medium|Kao koncert i opera
+MUZIČKI|hard|Melodičan
+POŽAR|medium|Zovu se vatrogasci
+UDAR|medium|Grom u drvo
+UDAR|hard|Moždani ..., kap
+MIRIS|hard|Parfem, aroma
+LJETNI|easy|... raspust, odmor
+LJETNI|medium|Kao juli i august
+LJETNI|hard|Estivalni
+OLIMPIJSKI|hard|... krug, plamen
+ZIMSKI|easy|... kaput, san
+ZIMSKI|medium|Kao januar i februar
+ZIMSKI|hard|Kao Sarajevo 1984. (igre)
+GORIVO|easy|Benzin ili dizel
+GORIVO|medium|Ogrjev, energent
+GORIVO|hard|Ono što pokreće motor
+UTRKA|drop|Croatian (bs: trka)
+MOSTARSKI|easy|Iz grada na Neretvi
+MOSTARSKI|medium|Kao Velež i Zrinjski
+MOSTARSKI|hard|Hercegovački, s Neretve
+OBRANA|drop|Croatian (bs: odbrana)
+MEĐUVRIJEME|easy|Interval, pauza
+MEĐUVRIJEME|medium|Prelazni period
+MEĐUVRIJEME|hard|Dotle, za to vrijeme
+POBJEĆI|easy|Uteći
+POBJEĆI|medium|Izmaći progoniocima
+POBJEĆI|hard|Dati petama vjetra
+UČINAK|hard|Efekat
+TAKMIČENJE|easy|Nadmetanje u sportu
+PRIJEM|easy|Prvi dodir lopte
+ARMIJA|hard|Crvena ... (SSSR)
+PJEVAČICA|easy|Žena s mikrofonom na sceni
+PJEVAČICA|medium|Vokalistica
+PJEVAČICA|hard|Primadona ili šansonjerka
+CRKVEN|easy|... zvono, toranj
+CRKVEN|medium|Vjerski (kod kršćana)
+CRKVEN|hard|Kao misa i krštenje
+NATJECANJE|drop|Croatian (bs: takmičenje)
+KRVNI|easy|... pritisak, grupa
+KRVNI|hard|Kao vene i arterije (sud)
+ZASTAVA|hard|Barjak
+LIJEČNIK|drop|Croatian (bs: ljekar)
+PUCATI|easy|Gađati iz puške
+PUCATI|medium|Šutirati na gol
+PUCATI|hard|Prskati od pritiska
+SUDAC|drop|Croatian (bs: sudija)
+STATISTIKA|easy|Nauka o podacima
+MEDICINA|easy|Nauka o liječenju
+MEDICINA|hard|Ljekari je studiraju
+STRIJELAC|medium|Znak zodijaka
+PREHRANA|drop|Croatian (bs: ishrana)
+ISTRAŽIVAČ|easy|Naučnik u laboratoriji
+ISTRAŽIVAČ|hard|Marko Polo, npr.
+KLANJATI|easy|Obavljati namaz (se)
+KLANJATI|medium|Pognuti glavu s poštovanjem
+KLANJATI|hard|Dodvoravati se
+INSTRUMENT|medium|Gitara ili violina
+BRIJEG|medium|Brdo, uzvisina
+BRIJEG|hard|Široki ... (grad)
+DRVEN|easy|Od hrasta ili bukve
+DRVEN|medium|Ukočen, krut (pokret)
+ISHRANA|easy|Dijeta, jelovnik
+ISHRANA|medium|Način na koji se jede
+RECEPT|easy|Uputstvo za kuhanje
+HAŠKI|easy|... tribunal (sud)
+HAŠKI|medium|Iz holandskog grada sudova
+HAŠKI|hard|Kao Palata mira u Holandiji
+JAPANSKI|easy|Kao suši i kimono
+JAPANSKI|medium|Iz zemlje izlazećeg sunca
+JAPANSKI|hard|Kao karate i haiku
+BALKANSKI|easy|Kao Sarajevo, Beograd i Skoplje
+BALKANSKI|hard|... poluostrvo
+POGINULI|drop|participle, not a base form
+SANSKI|drop|only part of the name Sanski Most
+STRANAČKI|easy|Partijski
+STRANAČKI|medium|... program, lista
+STRANAČKI|hard|Kao kongres i kandidatska lista
+POLUFINALE|easy|Utakmica pred finale
+POLUFINALE|medium|Borba za finale
+BICIK|drop|not a word (bs: bicikl)
+SLOVENSKI|easy|Iz zemlje s Ljubljanom
+SLOVENSKI|hard|Kao jezero Bled
+TRENIRATI|easy|Vježbati
+OZLJEDA|drop|Croatian form (bs: povreda)
+KONSTRUKCIJA|easy|Građevina, zdanje
+KONSTRUKCIJA|hard|Kostur zgrade
+UKUS|easy|Slatko, slano ili gorko
+UKUS|medium|Estetski osjećaj
+NAVIĆI|easy|Prilagoditi se
+NAVIĆI|medium|Sviknuti (se)
+NAVIĆI|hard|Udomaćiti se
+LIKOVNI|easy|... umjetnost, kultura
+LIKOVNI|hard|Slikarski, vizuelni
+SRBIN|drop|ethnonym, kept out like other ethnic words in this batch
+ŽUPANIJSKI|drop|Croatian administrative term
+KRAJINA|medium|Bosanska ..., Bihać i Cazin
+KOŠARKAŠKI|drop|left out (adjective)
+SERVER|easy|Računar koji daje podatke
+SERVER|medium|Kompjuter u mreži
+LOGIKA|easy|Razumno zaključivanje
+LOGIKA|hard|Nauka o ispravnom zaključivanju
+ZNANOST|drop|Croatian (bs: nauka)
+ZNANSTVENIK|drop|Croatian (bs: naučnik)
+PROSJEKA|drop|not a base form
+ZAGREBAČKI|drop|left out (adjective of a foreign city)
+BEOGRADSKI|drop|left out (adjective of a foreign city)
+IRANSKI|easy|Iz zemlje s Teheranom
+IRANSKI|medium|Perzijski
+STAKLO|medium|Prozorsko okno
+META|medium|Cilj gađanja
+META|hard|Ono što strijelac gađa
+FILOZOFIJA|medium|Platonova i Aristotelova oblast
+GORA|easy|Planina, šuma
+PLASTIČAN|easy|Savitljiv, gibak
+PLASTIČAN|medium|... kesa, flaša
+PLASTIČAN|hard|Slikovit, živopisan (opis)
+FUDBALSKI|medium|... klub, teren
+FUDBALSKI|hard|Kao penal i korner
+OKUS|drop|Croatian (bs: ukus)
+ČETNIK|drop|politically charged
+BOSANAC|medium|Čovjek iz Zenice ili Tuzle
+EGIPATSKI|easy|Kao piramide i faraoni
+HEMIJSKI|easy|... element, reakcija
+LABORATORIJ|drop|Croatian form (bs: laboratorija)
+CRNOGORSKI|medium|Kao Kotor i Budva
+CRNOGORSKI|hard|Iz zemlje s Podgoricom
+ŠPANJOLSKI|drop|Croatian (bs: španski)
+KOSOVSKI|drop|left out (adjective)
+ZNANSTVEN|drop|Croatian (bs: naučni)
+TOKA|drop|not a base form
+DOJKA|drop|unsuitable for a family puzzle
+PROTEIN|medium|Bjelančevina
+METAL|hard|Teški rok (muzika)
+HERCEGOVAČKI|easy|Iz južnog dijela BiH
+HERCEGOVAČKI|hard|Kao Mostar i Trebinje
+MJERENJE|medium|Vaganje
+MJERENJE|hard|Metrologija
+NAFTNI|easy|... platforma, derivati
+NAFTNI|medium|Kao bušotina i rafinerija
+NAFTNI|hard|Kao kompanija INA (sektor)
+KVADRATNI|easy|... metar, mjera površine
+KVADRATNI|medium|Četvrtast
+KVADRATNI|hard|... korijen (matematika)
+STUDENI|drop|Croatian month name (bs: novembar)
+MORSKI|medium|... plodovi, so
+AUTORSKI|easy|... prava, honorar
+AUTORSKI|medium|Lični, originalni
+AUTORSKI|hard|Kao album vlastitih pjesama
+VJEŽBATI|easy|Trenirati
+BILJAN|easy|Vegetabilni
+BILJAN|medium|... čaj, ulje
+ZMAJ|easy|Aždaja iz bajke
+ZMAJ|medium|Leteća igračka na koncu
+ZMAJ|hard|... od Bosne (Gradaščević)
+TABLETA|easy|Pilula
+TABLETA|medium|Lijek za gutanje
+TABLETA|hard|Ručni računar s ekranom
+LONDONSKI|drop|left out (adjective of a foreign city)
+ŽELJEZNICA|easy|Pruga i vozovi
+FRANJEVAČKI|easy|Kao samostan u Kreševu
+FRANJEVAČKI|medium|Kao fratri u Bosni
+INOZEMSTVO|drop|Croatian (bs: inostranstvo)
+SOFTVER|easy|Kompjuterski program
+PSIHOLOG|hard|Frojdov kolega
+PREHRAMBEN|medium|... industrija, proizvod
+ZAIGRATI|easy|Krenuti u ples
+ZAIGRATI|medium|Zanijeti se zabavom
+BUBREG|easy|Organ koji filtrira krv
+STOKA|easy|Domaće životinje na farmi
+ČETVRTFINALE|easy|Utakmica prije polufinala
+ČETVRTFINALE|medium|Krug sa osam ekipa
+ČETVRTFINALE|hard|Faza nakon osmine finala
+LJUBIMAC|easy|Kućni pas ili mačka
+LJUBIMAC|medium|Miljenik
+LJUBIMAC|hard|Maza
+SVEMIRSKI|easy|... brod, letjelica
+SVEMIRSKI|hard|Kosmički
+KLUPSKI|easy|... boje, grb
+KLUPSKI|medium|Kao dres tima, ne reprezentacije
+TUĆI|easy|Udarati
+TUĆI|medium|Mlatiti, lemati
+TUĆI|hard|Pobjeđivati (u utakmici)
+KAPETAN|medium|Zapovjednik broda
+NAORUŽANJE|drop|left out (military, off topic)
+ŠUMARSTVO|easy|Lugari i drvosječe
+ŠUMARSTVO|medium|Privredna grana o drveću
+REDITELJ|easy|Vodi snimanje filma
+REDITELJ|medium|Režiser
+ČEŠKI|medium|Iz zemlje s Pragom
+STATISTIČKI|hard|... podatak, zavod
+NAPITAK|medium|Sok, čaj ili limunada
+POLJSKI|easy|Iz zemlje s Varšavom
+POLJSKI|medium|... cvijeće, put
+POLJSKI|hard|Kao Šopen (porijeklom)
+IZBORNI|drop|left out (Qwen rejected)
+TUZLANSKI|drop|left out (Qwen rejected)
+NAUČAN|drop|left out (Qwen rejected)
+SIRIJSKI|drop|left out (Qwen rejected)
+PRVENSTVENO|drop|left out (Qwen rejected)
+SRBIJANSKI|drop|left out (Qwen rejected)
+GLAZBEN|drop|Croatian (bs: muzički)

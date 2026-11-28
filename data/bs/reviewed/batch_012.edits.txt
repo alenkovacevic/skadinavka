@@ -1,0 +1,129 @@
+# Review of batch 012 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+GUJA|medium|Poskok ili šarka
+GUJA|hard|Podmukla osoba (fig.)
+BRVNO|easy|Teško deblo za kuću
+BRVNO|medium|Balvan
+KARAMELA|easy|Mliječna bombona
+KARAMELA|medium|Ljepljivi slatkiš
+KARAMELA|hard|Bombon od šećera i mlijeka
+POLIJETATI|easy|Dizati se u zrak
+POLIJETATI|medium|Kretati s piste
+POLIJETATI|hard|Odvajati se od tla
+TOPOGRAFIJA|medium|Opis terena
+DOLOMIT|medium|Mineral kalcija i magnezija
+DOLOMIT|hard|Stijena u Alpama
+KUHAČA|drop|Croatian (bs: varjača)
+KUMSTVO|easy|Duhovno srodstvo s vjenčanja
+KUMSTVO|hard|Odnos svjedoka i mladenaca
+PLJUSKA|easy|Šamar
+PLJUSKA|medium|Udarac po obrazu
+PLJUSKA|hard|Zaušnica
+GRAMOFONSKI|easy|... ploča
+GRAMOFONSKI|medium|Kao stara muzika s igle
+GRAMOFONSKI|hard|Kao vinil (pridjev)
+HRĐAV|drop|Croatian (bs: rđav)
+JUNETINA|easy|Meso mladog bika
+JUNETINA|hard|Za gulaš
+PUZANJE|hard|Kretanje bebe prije hodanja
+SRNDAĆ|easy|Mužjak srne
+SRNDAĆ|medium|Parnoprstaš s rogovima
+ŠUŠKA|drop|weak
+VODILICA|easy|Šina za klizanje
+VODILICA|medium|Uzdužni žlijeb
+BAKRAČ|easy|Bakreni kotao
+BAKRAČ|medium|Kazan za rakiju
+BAKRAČ|hard|Lonac nad vatrom
+BITANGA|easy|Nevaljalac
+BITANGA|medium|Lopuža
+BITANGA|hard|Mangup
+GRBAVAC|drop|junk
+KRVOLOK|easy|Krvožedna zvijer
+KRVOLOK|medium|Okrutnik
+KRVOLOK|hard|Ubica bez milosti
+HERCEG|medium|Vojvoda
+HERCEG|hard|... Stjepan Vukčić
+PURAN|medium|Ćuran
+PONORNICA|medium|Trebišnjica, npr.
+ĆELA|drop|nickname
+SAZVIJEŽĐE|easy|Grupa zvijezda
+SAZVIJEŽĐE|medium|Veliki medvjed
+SAZVIJEŽĐE|hard|Orion
+SUSNJEŽICA|easy|Kiša sa snijegom
+SUSNJEŽICA|medium|Mokri snijeg
+SUSNJEŽICA|hard|Lapavica
+TORPEDO|medium|Podmornički projektil
+TORPEDO|hard|Udarac kao ... (fudbal)
+BUKVICA|easy|Prijekor
+BUKVICA|medium|Očitati ... (ukoriti)
+BUKVICA|hard|Strog ukor
+MOSTIĆ|easy|Pješački prelaz preko potoka
+MOSTIĆ|medium|Zubni ... (stomatologija)
+MOSTIĆ|hard|Brvno nad jarkom
+NIZVODNI|easy|Prema ušću
+NIZVODNI|medium|Kao tok ka moru
+SEOCE|medium|Zaselak
+SJEMENJE|easy|Zrnevlje za sjetvu
+UVENUTI|hard|Ostariti, izblijediti (fig.)
+VINKOVAČKI|drop|weak
+KRANJSKI|drop|weak
+KONAVOSKI|drop|weak
+ZEMUNICA|easy|Kuća ukopana u zemlju
+ZEMUNICA|medium|Partizanski bunker
+POPOV|drop|weak
+DRVENAST|easy|Ukočen, krut
+DRVENAST|medium|Kao drvo
+DRVENAST|hard|Odrvenio
+ARTIČOKA|medium|Zeleno povrće
+ARTIČOKA|hard|Bodljikavi cvjetni pupoljak
+OVČJI|easy|... sir, vuna
+OVČJI|medium|Kao jagnje (pridjev)
+OVČJI|hard|... runo
+MIŠJI|easy|... rupa
+MIŠJI|medium|Kao sir u zamci
+MIŠJI|hard|Sićušan, plah (fig.)
+PIVARSKI|drop|weak
+RASPELO|easy|Krst s Isusom
+RASPELO|hard|Križ s korpusom
+REFORMACIJA|medium|Luterov pokret
+VJENČAVATI|easy|Sklapati brak
+VJENČAVATI|medium|Matičar to radi
+VJENČAVATI|hard|Spajati u brak
+KOKOŠJI|easy|... jaje
+KOKOŠJI|medium|Kao kljucanje (pridjev)
+KOKOŠJI|hard|... supa
+ETIOPSKI|easy|Iz Adis Abebe
+ETIOPSKI|medium|... kafa
+ETIOPSKI|hard|Kao Haile Selasije (pridjev)
+BALOTA|easy|Kugla za boćanje
+BALOTA|medium|Glasački listić (staro)
+BALOTA|hard|Boća
+SNJEŠKO|easy|... Bijelić
+SNJEŠKO|medium|Lik od snijega
+SNJEŠKO|hard|Ima mrkvu za nos
+ZVJERKA|easy|Divlja životinja
+ZVJERKA|medium|Zvijer
+ZVJERKA|hard|Velika faca (žarg.)
+DIVLJE|drop|adverb, weak
+GALSKI|easy|Kao Asteriks (pridjev)
+GALSKI|medium|Francuski (staro)
+GALSKI|hard|... pijetao
+KRAMP|easy|Pijuk
+KRAMP|medium|Alat za tvrdu zemlju
+KRAMP|hard|Rudarski alat
+KRUŽOK|easy|Grupa po interesu
+KRUŽOK|medium|Školska sekcija
+KRUŽOK|hard|Uski krug ljudi
+FRAPE|easy|Hladno piće od kafe
+FRAPE|medium|Grčka kafa s ledom
+FRAPE|hard|Pjenasto piće
+LOVINA|hard|Trofej
+RIT|easy|Močvara
+RIT|medium|Bara uz Dunav
+RIT|hard|Plavljeno zemljište
+SINGAPURSKI|easy|Iz grada-države
+SINGAPURSKI|medium|Kao Marina Bay (pridjev)
+SINGAPURSKI|hard|Azijski, s ekvatora
+BAKRAČ|easy|Kotao od crvenog metala
+KRVOLOK|easy|Zvijer željna krvi
+SAZVIJEŽĐE|easy|Konstelacija
+DRVENAST|hard|Bez gracioznosti

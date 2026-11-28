@@ -1,0 +1,258 @@
+# reviewed batch 001: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+AMERIČKI	Iz SAD-a	Kao dolar i Holivud	Prekookeanski (iz SAD-a)	1	geografija
+EVROPSKI	Kao Pariz, Rim i Beč	... unija (EU)	Sa Starog kontinenta	1	geografija
+REPUBLIKA	Država bez kralja	Državni uređaj	Platonovo djelo o državi	1	bih
+DRŽAVNI	Javni, nacionalni	... praznik, granica	Službeni	1	bih
+POLICIJA	Čuvari reda	Državna služba	Zove se na broj 122	1	bih
+MINISTARSTVO	Državna uprava	Vladin organ	Resor u vladi	1	bih
+SEZONA	Vrijeme takmičenja	Godišnje doba	Period u kalendaru	1	sport
+ISTRAŽIVANJE	Naučno djelovanje	Analiza podataka	Metoda spoznaje	1	nauka
+MILION	Hiljadu hiljada	Broj sa šest nula	Veliki broj u matematici	1	nauka
+OSNOVA	Temelj nečega	Početak	Baza	1	nauka
+RJEŠENJE	Izlaz iz problema	Odgovor na zadatak	Ključ zagonetke	1	nauka
+HRANA	Jelo za tijelo	Izvor energije	Potreba za život	1	hrana
+EURO	Valuta u Evropi	Novac u Njemačkoj	Zajednička valuta EU	1	geografija
+FEDERACIJA	Državni ustroj BiH	Savez država	Entitet sa sjedištem u Sarajevu	1	bih
+BOSANSKI	... lonac (jelo)	Kao sevdalinka i ćevapi	Jezik Bošnjaka	1	bih
+SPORTSKI	... dres, teren	Takmičarski, atletski	Fer, pošten (duh)	1	sport
+PRIRODAN	Koji nije vještački	Neusiljen, spontan	Naravno, očekivano	1	priroda
+PRVENSTVO	Liga, šampionat	Titula prvaka	Takmičenje na vrhu	1	sport
+SARAJEVSKI	Pripada glavnom gradu	Kao Baščaršija i Vijećnica	Kao atentat iz 1914.	1	bih
+BOD	Poen	Tri za pobjedu u ligi	Šav na tkanini (jedan)	1	sport
+BORITI	Ratovati (se)	Takmičiti se za pobjedu	Hrvati, rvati (se)	1	sport
+REGIJA	Veliko područje	Geografska cjelina	Oblast, kraj	1	geografija
+STRAN	Tuđ, nepoznat	Inostran	Neobičan, čudan	1	geografija
+NASELJE	Mjesto gdje živiš		Ljudska zajednica	1	bih
+STANOVNIŠTVO	Ljudi u državi	Broj ljudi	Narod zemlje	1	bih
+TEHNOLOGIJA	Nauka u službi proizvodnje	Primjena nauke	Stvaranje alata	1	nauka
+PRITISAK	Sila na površinu	Stres, presija	Atmosferska mjera	1	nauka
+TURNIR	Takmičenje s eliminacijom	Sportska smotra	Takmičenje	1	sport
+NASTUP	Pojava na sceni	Izvedba	Izlaganje	1	muzika
+OPREMA	Stvari za rad ili sport	Inventar	Zaštita	1	sport
+ODBRANA	Suprotno od napada	Zaštita	Bekovi i štoper	1	sport
+ZAPADNI	Sa strane gdje sunce zalazi	... Balkan, obala	Okcidentalni	1	geografija
+ANALIZA	Razlaganje cjeline na dijelove	Proučavanje	Ispitivanje	1	nauka
+ODIGRATI	Završiti utakmicu	Izvesti	Odsvirati	1	sport
+REGION	Prostor ili područje	Područje	Zona	1	geografija
+TURSKI	Iz zemlje s Ankarom	Jezik u Istanbulu	Orijentalni	1	bih
+TEMPERATURA	Mjera toplote	Stanje vrućine ili hladnoće	Ima je bolesnik s gripom	1	priroda,nauka
+KILOMETAR	Hiljadu metara	Jedinica za dužinu		1	nauka
+PREDSTAVA	Prikaz na sceni	Umjetničko djelo	Pozorišni komad	1	muzika
+OPERACIJA	Hirurški zahvat	Radnja u matematici	Vojna akcija	1	nauka
+POEN	Rezultat u igri	Jedinica za bodovanje		1	sport
+VOŽNJA	Putovanje autom	Upravljanje vozilom	Tura biciklom	1	sport
+MEDICINSKI	... sestra, fakultet	Ljekarski	Kao stetoskop (pribor)	1	nauka
+PORAZ	Gubitak utakmice	Suprotno od pobjede	Debakl	1	sport
+TRADICIJA	Običaj iz prošlosti	Kulturno naslijeđe	Ono što se prenosi s koljena na koljeno	1	bih
+ENTITET	Jedna od dvije cjeline u BiH	Politička podjela	Federacija i Republika Srpska	1	bih
+VJERNIK	Pobožan čovjek	Član džemata ili župe	Onaj koji se klanja	1	bih
+REAKCIJA	Odgovor na podražaj	Promjena stanja	Posljedica djelovanja	1	nauka
+ŽIVOTINJA	Sisar ili ptica	Biće koje se kreće		1	zivotinje
+EKONOMIJA	Nauka o privredi	Upravljanje resursima	Grana društvenih nauka	1	nauka
+ELEMENT	Osnovna tvar u hemiji	Zlato ili kiseonik	Nedjeljiva jedinica materije	1	nauka
+ISTOČNI	Sa strane izlaska sunca	Orijentalni	Kao dio Sarajeva u RS	1	geografija
+USTAV	Osnovni zakon države	Najviši pravni akt	Konstitucija	1	bih
+NAUKA	Sistematsko spoznavanje	Znanost	Istraživanje	1	nauka
+METODA	Način rada	Postupak	Alat	1	nauka
+ELEKTRIČAN	Povezan sa strujom	Provodi struju	Nabijen	1	nauka
+JUŽAN	Smješten na jugu	... vjetar, jugo	Suprotno od sjeverni	1	geografija
+UZROK	Ono što izaziva	Početak	Povod, razlog	1	nauka
+POVREDA	Tjelesna ozljeda	Ozljeda	Kršenje (pravila)	1	sport
+ATMOSFERA	Ovojnica zraka	Okolina	Klima	1	priroda
+DALEK	Na kraju puta	Suprotno od blizu		1	geografija
+FAKTOR	Uzrok događaja	Činilac	Množitelj u proizvodu	1	nauka
+NAMAZ	Molitva (islam)	Klanja se pet puta dnevno	Ajvar ili pašteta na hljebu	1	bih,hrana
+UDARAC	Napad u boksu	Pogodak glavom		1	sport
+TERITORIJA	Područje pod kontrolom	Granice države	Zemljišni posjed	1	geografija
+MUZIČKI	... instrument, festival	Kao koncert i opera	Melodičan	1	muzika
+POŽAR	Nekontrolisana vatra	Zovu se vatrogasci	Opasnost za šumu	1	priroda
+ORGANIZAM	Živo biće	Ćelijska jedinica	Biljka ili životinja	1	nauka
+SJEVERNI	Smjer ka polarnoj zvijezdi	Suprotan od južnog	Hladni vjetar	1	geografija
+OKRUŽENJE	Priroda oko nas	Stanište vrsta	Ekološki sistem	1	priroda
+VOĆE	Jelo sa drveta	Slatki plodovi	Jagode i kruške	1	hrana
+UDAR	Napad u boksu	Grom u drvo	Moždani ..., kap	1	sport
+ALKOHOL	Piće koje opija	Etanol	Gorivo za motore	1	hrana
+PIĆE	Tekućina za gutanje	Voda ili sok		1	hrana
+OKOLINA	Šta te okružuje	Susjedstvo	Prirodni pejzaž	1	priroda
+VITAMIN	Tvar za zdravlje	Organizam štiti	C ili D	1	nauka
+POLUVRIJEME	Polovina utakmice	Pauza između		1	sport
+POVRĆE	Jelo iz vrta		Zdrava hrana	1	hrana
+POPULACIJA	Skupina istovrsnih jedinki	Broj stanovnika u gradu	Biološka grupa organizama	1	nauka
+MIRIS	Ono što osjetimo nosom	Aroma hrane ili cvijeta	Parfem, aroma	1	priroda
+TEHNIKA	Primjena znanosti u praksi	Mašina ili uređaj	Vještina rada s alatima	1	nauka
+NOGOMETAŠ	Igrač na terenu	Fudbaler	Sportaš koji udara loptu	1	sport
+LJETNI	... raspust, odmor	Kao juli i august	Estivalni	1	priroda
+OLIMPIJSKI	Povezan s igrama u Atini	Natjecanje svjetskog ranga	... krug, plamen	1	sport
+ZIMSKI	... kaput, san	Kao januar i februar	Kao Sarajevo 1984. (igre)	1	priroda
+NAMIRNICA	Sastojak za jelo	Hrana ili sastojak		1	hrana
+TERAPIJA	Liječenje bolesti	Postupak oporavka	Medicinska intervencija	1	nauka
+SUBJEKT	Ispitanik u eksperimentu	Ono o čemu se raspravlja	Filozofska kategorija	1	nauka
+GORIVO	Benzin ili dizel	Ogrjev, energent	Ono što pokreće motor	1	nauka
+STRES	Psihički pritisak	Reakcija na zahtjeve	Bolest modernog doba	1	nauka
+MOSTARSKI	Iz grada na Neretvi	Kao Velež i Zrinjski	Hercegovački, s Neretve	1	bih
+MEĐUVRIJEME	Interval, pauza	Prelazni period	Dotle, za to vrijeme	1	sport
+POBJEĆI	Uteći	Izmaći progoniocima	Dati petama vjetra	1	sport
+PLASMAN	Mjesto na ljestvici	Pozicija u ligi		1	sport
+UČINAK	Rezultat truda	Broj postignutih golova	Efekat	1	sport
+TAKMIČENJE	Nadmetanje u sportu	Događaj s medaljama	Borba za prvo mjesto	1	sport
+PRIJEM	Prvi dodir lopte	Vrsta udarca u odbojci	Kontrola lopte	1	sport
+OTPAD	Smeće koje bacamo		Proizvod nakon prerade	1	priroda
+MANJINA		Etnička zajednica	Dio stanovništva	1	bih
+JELO		Hrana koju jedemo	Obrok dana	1	bih
+LOGOR	Privremeni smještaj	Kamp za izbjeglice	Mjesto za kampiranje	1	bih
+ARMIJA	Vojska države	Oružane snage BiH	Crvena ... (SSSR)	1	bih
+PLANET	Zemlja u svemiru	Nebesko tijelo		1	nauka
+PJEVAČICA	Žena s mikrofonom na sceni	Vokalistica	Primadona ili šansonjerka	1	muzika
+CRKVEN	... zvono, toranj	Vjerski (kod kršćana)	Kao misa i krštenje	1	bih
+MEHANIZAM	Sklop zupčanika	Rad sata	Automatski sistem	1	nauka
+KRVNI	... pritisak, grupa		Kao vene i arterije (sud)	1	nauka
+DOMOVINA	Bosna i Hercegovina	Zavičaj	Otadžbina	1	bih
+ZASTAVA	Grb na platnu	Simbol države	Barjak	1	bih
+PUCATI	Gađati iz puške	Šutirati na gol	Prskati od pritiska	1	sport
+DRES	Oprema igrača		Sportska majica	1	sport
+STATISTIKA	Nauka o podacima	Grana matematike	Analiza podataka	1	nauka
+AERODROM	Mjesto za letove	Luka za avione		1	geografija
+MEDICINA	Nauka o liječenju	Grana zdravstva	Ljekari je studiraju	1	nauka
+STRIJELAC	Onaj što pogađa gol	Znak zodijaka	Napadač u fudbalu	1	sport
+LITRA	Mjera za tekućine	Jedinica zapremine	Kilogram vode je toliko	1	nauka
+SELEKCIJA	Skup najboljih igrača	Tim reprezentacije	Odabir za turnir	1	sport
+OBIČAJ	Tradicija u narodu	Navika		1	bih
+SELEKTOR	Bira sastav tima	Trener reprezentacije	Onaj što bira igrače	1	sport
+POSLUŽITI	Ponuditi gostu jelo	Dijeliti hranu	Usluga u restoranu	1	hrana
+SVJEŽ	Nedavno pripremljeno	Bez mirisa kvarenja		1	hrana
+SASTOJAK		Sirovina za kuhanje	Dio recepta	1	hrana
+ENTITETSKI		Administrativna podjela	Politička podjela BiH	1	bih
+POEZIJA	Književni žanr	Stihovi i rime	Umjetnost riječi	1	muzika
+ISTRAŽIVAČ	Naučnik u laboratoriji	Naučnik	Marko Polo, npr.	1	nauka
+KLANJATI	Obavljati namaz (se)	Pognuti glavu s poštovanjem	Dodvoravati se	1	bih
+MAŠINA	Uređaj sa pokretnim dijelovima	Motor	Mehanizam	1	nauka
+SVIRATI	Proizvoditi zvuk	Izvoditi muziku	Trubiti	1	muzika
+INSTRUMENT	Pomoćno sredstvo	Gitara ili violina	Alat	1	muzika
+BRIJEG	Niska uzvišenja	Brdo, uzvisina	Široki ... (grad)	1	priroda
+INOSTRANSTVO	Zemlje izvan domovine	Strana	Daleko	1	geografija
+DRVEN	Od hrasta ili bukve	Ukočen, krut (pokret)		1	priroda
+ISHRANA	Dijeta, jelovnik	Način na koji se jede		1	hrana
+RECEPT	Uputstvo za kuhanje	Način pripreme	Formula	1	hrana
+INFEKCIJA	Bolest od bakterija	Širenje zaraze	Medicinski problem	1	nauka
+HAŠKI	... tribunal (sud)	Iz holandskog grada sudova	Kao Palata mira u Holandiji	1	bih
+SPOT	Kratki muzički film		Muzički klip	1	muzika
+TRANSFER	Prijelaz igrača	Promjena kluba	Prenošenje vlasništva	1	sport
+PLASIRATI	Zauzeti mjesto	Kvalifikovati se	Svrstati među	1	sport
+JAPANSKI	Kao suši i kimono	Iz zemlje izlazećeg sunca	Kao karate i haiku	1	bih
+RAVAN	Geometrijski lik	Bez udubljenja		1	nauka
+FUDBALER	Igrač lopte	Član tima		1	sport
+BALKANSKI	Kao Sarajevo, Beograd i Skoplje	Regionalni pojam	... poluostrvo	1	bih
+REVOLUCIJA	Promjena vlasti silom	Prestanak starog poretka		1	bih
+BIRAČ	Onaj ko glasa na izborima	Građanin s pravom glasa		1	bih
+STRANAČKI	Partijski	... program, lista	Kao kongres i kandidatska lista	1	bih
+BRIGADA	Vojna jedinica	Velika vojska od hiljadu ljudi	Jedinica u ratu	1	bih
+POLUFINALE	Utakmica pred finale	Borba za finale	Faza takmičenja prije finala	1	sport
+EKSPLOZIJA	Nagli pritisak plina	Udarni val i zvuk	Brzo širenje energije	1	nauka
+NUKLEARAN	Veza sa atomskim jezgrom	Atomska energija	Radioaktivno zračenje	1	nauka
+SLOVENSKI	Iz zemlje s Ljubljanom	Iz te susjedne države	Kao jezero Bled	1	bih
+TRENIRATI	Vježbati	Priprema za utakmicu	Rad na kondiciji	1	sport
+KONSTRUKCIJA	Građevina, zdanje	Arhitektonski nacrt	Kostur zgrade	1	nauka
+UKUS	Slatko, slano ili gorko	Estetski osjećaj	Slano ili slatko	1	hrana
+TESTIRANJE	Provjeravanje znanja	Laboratorijska analiza	Kontrola kvalitete	1	nauka
+PREDSJEDNICA	Šefica države	Žena na čelu vlade	Najviša funkcija u BiH	1	bih
+HORMON	Hemijski glasnik u tijelu	Regulator rasta	Tvar iz žlijezda	1	nauka
+NAVIĆI	Prilagoditi se	Sviknuti (se)	Udomaćiti se	1	bih
+LIKOVNI	... umjetnost, kultura	Umjetnički izraz	Slikarski, vizuelni	1	muzika
+GLUMITI	Preuzimanje tuđe uloge	Igranje na sceni	Pretvaranje u drugog	1	muzika
+PREMIJERA	Prva izvedba komada		Početak turneje	1	muzika
+IZVOĐAČ	Onaj ko svira	Pjevač na bini	Umjetnik na sceni	1	muzika
+KALORIJA	Mjera za energiju u hrani	Jedinica toplote		1	nauka
+KRAJINA	Pogranično područje	Bosanska ..., Bihać i Cazin	Zemlja na granici	1	bih
+ŽUPA	Vjerska zajednica	Crkvena jedinica	Osnovna vjerska podjela	1	bih
+RUDNIK	Mjesto za vađenje rude	Podzemni pogon		1	nauka
+PREVENCIJA	Sprječavanje bolesti		Zaštita zdravlja	1	nauka
+ISPITANIK	Učesnik u eksperimentu		Testirani subjekt	1	nauka
+SERVER	Računar koji daje podatke	Kompjuter u mreži	Uređaj za skladištenje podataka	1	nauka
+PTICA	Živo biće s perjem		Stvor koji gradi gnijezdo	1	zivotinje
+LOGIKA	Razumno zaključivanje	Grana filozofije	Nauka o ispravnom zaključivanju	1	nauka
+IRANSKI	Iz zemlje s Teheranom	Perzijski		1	geografija
+STAKLO	Prozirni materijal	Prozorsko okno	Materijal za prozore	1	nauka
+FENOMEN	Zanimljiva pojava	Čudo	Neobičan događaj	1	nauka
+DUBINA	Mjera udaljenosti od površine	Suprotnost od plitkosti	Količina prostora prema dolje	1	nauka
+META	Cilj u strijeljanju	Cilj gađanja	Ono što strijelac gađa	1	sport
+FILOZOFIJA	Nauka o životu	Platonova i Aristotelova oblast	Grčki korijen znači ljubav	1	nauka
+GORA	Planina, šuma	Suprotno od doline	Stanište medvjeda	1	priroda
+FUNTA	Jedinica za masu	Težina od 450 grama	Britanski novac	1	nauka
+PLES	Pokret uz muziku	Parovi u ritmu	Umjetnost pokreta	1	muzika
+DIJETA	Prehrana za zdravlje	Ograničenje unosa	Plan ishrane	1	hrana
+PLASTIČAN	Savitljiv, gibak	... kesa, flaša	Slikovit, živopisan (opis)	1	nauka
+STOMAK	Trbuh kod ljudi	Organ za varenje	Dio tijela	1	zivotinje
+FUDBALSKI	Veza sa nogometom	... klub, teren	Kao penal i korner	1	sport
+BOSANAC	Stanovnik Bosne	Čovjek iz Zenice ili Tuzle	Čovjek iz Sarajeva	2	bih
+EGIPATSKI	Kao piramide i faraoni	Veza sa Nilom	Kultura faraona	2	geografija
+HEMIJSKI	... element, reakcija	Reakcije i spojevi	Laboratorijski eksperiment	2	nauka
+LOV	Potjera za divljači	Stari zanat	Aktivnost sa puškom	2	priroda
+MJERITI	Odrediti veličinu		Procijeniti dužinu	2	nauka
+UČENJAK	Pametna osoba	Profesor na fakultetu	Naučnik s doktoratom	2	nauka
+ŠVEDSKI		Skandinavski jezik	Kultura iz Stockholma	2	geografija
+CRNOGORSKI	Pridjev za Crnu Goru	Kao Kotor i Budva	Iz zemlje s Podgoricom	2	geografija
+PROGNOZA	Predviđanje vremena	Meteorološka vijest	Najava budućnosti	2	nauka
+KOMPJUTER	Elektronski uređaj za računanje	Računar		2	nauka
+DESTINACIJA	Mjesto na kojem se stiže	Odredište	Cilj putovanja	2	geografija
+CENTIMETAR	Jedinica za mjerenje dužine	Stoti dio metra	Mjera za kratke udaljenosti	2	nauka
+PRAŠINA	Sitne čestice u zraku		Nakupina sitnih čestica	2	priroda
+DIVLJI	Živi u prirodi, nije ukroćen	Neukroćen	Slobodan	2	priroda,zivotinje
+PROTEIN	Sastojak hrane	Bjelančevina		2	nauka,hrana
+PUŠKA	Oružje za gađanje	Streljački pribor	Vatreno oružje	2	sport
+METAL	Sjajan materijal	Željezo ili bakar	Teški rok (muzika)	2	nauka
+HERCEGOVAČKI	Iz južnog dijela BiH	Iz Mostara ili Trebinja	Kao Mostar i Trebinje	2	bih
+MJERENJE	Utvrđivanje veličine	Vaganje	Metrologija	2	nauka
+MASNOĆA	Tvar u hrani	Ulje ili mast	Energija u tijelu	2	hrana
+NAFTNI	... platforma, derivati	Kao bušotina i rafinerija	Kao kompanija INA (sektor)	2	nauka
+KVADRATNI	... metar, mjera površine	Četvrtast	... korijen (matematika)	2	nauka
+POKRAJINA	Administrativna jedinica	Kanton ili županija	Dio države	2	geografija
+MEDRESA	Vjerska škola	Ustanova u BiH	Školovanje učenika	2	bih
+MORSKI	Onaj iz mora	... plodovi, so	Veza s oceanom	2	priroda
+TVAR	Sve što ima masu	Materija	Suprotnost od energije	2	nauka
+AUTORSKI	... prava, honorar	Lični, originalni	Kao album vlastitih pjesama	2	muzika
+GROBNICA	Mjesto za mrtve		Sarkofag	2	bih
+OPERATER	Onaj koji upravlja		Vozač dizalice	2	nauka
+VJEŽBATI	Trenirati	Učiti pokret	Priprema za igru	2	sport
+BILJAN	Vegetabilni	... čaj, ulje		2	bih
+ZMAJ	Aždaja iz bajke	Leteća igračka na koncu	... od Bosne (Gradaščević)	2	bih
+VAKUF	Vjerska imovina	Dar za vjeru		2	bih
+METAK	Streljački pribor	Kuglica iz pištolja	Kalibar oružja	2	sport
+TABLETA	Pilula	Lijek za gutanje	Ručni računar s ekranom	2	nauka
+PRODUCENT	Onaj koji snima pjesmu	Organizator snimanja	Kreator albuma	2	muzika
+ŽELJEZNICA	Pruga i vozovi		Vozni red	2	bih
+FRANJEVAČKI	Kao samostan u Kreševu	Kao fratri u Bosni		2	bih
+FARMA	Poljoprivredno gazdinstvo	Mjesto za uzgoj životinja	Poljoprivredno gospodarstvo	2	priroda
+SOFTVER	Kompjuterski program	Programska oprema	Aplikacija za telefon	2	nauka
+PSIHOLOG	Stručnjak za dušu		Frojdov kolega	2	nauka
+UDALJENOST		Kilometri na mapi	Prostor između nas	2	nauka
+PREHRAMBEN	Odnosi se na ishranu	... industrija, proizvod	Hrana za preživljavanje	2	hrana
+ZAIGRATI	Krenuti u ples	Zanijeti se zabavom	Start u igri	2	sport
+ORGANSKI	Prirodno porijeklo	Bez vještačkih dodataka	Poljoprivredni uzgoj	2	nauka
+INOVACIJA	Nova ideja ili proizvod	Napredak u tehnologiji	Promjena u praksi	2	nauka
+BAŠTINA	Naslijeđe predaka	Kulturno blago BiH	Tradicija porodice	2	bih
+BUBREG	Organ koji filtrira krv		Parni organ u leđima	2	nauka
+FINALAN	Posljednji dio takmičenja	Završnica sezone	Odlučujuća faza	2	sport
+STOKA	Domaće životinje na farmi	Krave, ovce, koze	Poljoprivredni fond	2	zivotinje
+ČETVRTFINALE	Utakmica prije polufinala	Krug sa osam ekipa	Faza nakon osmine finala	2	sport
+ARHEOLOŠKI	Povezan sa starinama	Proučava prošlost		2	nauka
+LJUBIMAC	Kućni pas ili mačka	Miljenik	Maza	2	zivotinje
+DIJAGNOZA	Utvrđivanje bolesti	Ljekarski nalaz	Liječnička procjena	2	nauka
+SVEMIRSKI	... brod, letjelica	Izvan atmosfere	Kosmički	2	nauka
+ZAVRŠNICA	Kraj utakmice	Posljednji dio	Finalni dio	2	sport
+KLUPSKI	... boje, grb	Kao dres tima, ne reprezentacije		2	sport
+TUĆI	Udarati	Mlatiti, lemati	Pobjeđivati (u utakmici)	2	sport
+KAPETAN	Vođa tima	Zapovjednik broda		2	sport
+PARCELA	Građevinsko zemljište	Katastarski komad	Zemljišni komad	2	geografija
+ŠUMARSTVO	Lugari i drvosječe	Privredna grana o drveću	Znanost o drveću	2	priroda
+PERFORMANSA		Koncert ili predstava	Scenska pojava	2	muzika
+VLAKNO	Struktura tkiva	Građa mišića	Niti u materijalu	2	nauka
+REDITELJ	Vodi snimanje filma	Režiser		2	muzika
+ČEŠKI	Jezik iz Evrope	Iz zemlje s Pragom		2	bih
+KAMENJE	Prirodni materijal	Sastav stijena	Sirovina za gradnju	2	priroda
+AGREGAT	Izvor struje	Motor sa generatorom	Uređaj za napajanje	2	nauka
+TEKUĆINA	Stanje materije	Voda ili sok		2	nauka
+ENERGETIKA		Struka za proizvodnju struje	Sektor koji nadzire potrošnju	2	nauka
+STATISTIČKI	Odnosi se na prikupljanje podataka	Brojčani prikaz stvarnosti	... podatak, zavod	2	nauka
+NAPITAK	Tekućina za piće	Sok, čaj ili limunada	Piće na zabavi	2	hrana
+POLJSKI	Iz zemlje s Varšavom	... cvijeće, put	Kao Šopen (porijeklom)	2	geografija

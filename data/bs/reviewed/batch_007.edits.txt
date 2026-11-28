@@ -1,0 +1,461 @@
+# Review of batch 007 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+OBLAČNO|easy|Kad je nebo sivo
+OBLAČNO|medium|Nebo prekriveno
+AUTOMATIZAM|medium|Nesvjesna, mehanička radnja
+AUTOMATIZAM|hard|Refleksno ponašanje
+BIOPSIJA|hard|Pretraga uzorka na rak
+OTROVATI|medium|Ubiti cijankalijem
+OTROVATI|hard|Sipati arsen u čaj
+PANDŽA|medium|Kandža
+PANDŽA|hard|Medvjeđi nokat
+ZAČINSKI|medium|... bilje, paprika
+INŽINJERING|drop|misspelled (bs: inženjering)
+JAHAČ|easy|Konjanik
+JAHAČ|medium|Džokej
+JAHAČ|hard|Kauboj na konju
+FRANCUSKINJA|easy|Žena iz Pariza
+FRANCUSKINJA|medium|Edith Piaf po rodu
+FRANCUSKINJA|hard|Evropljanka iz Lyona
+KANADER|drop|not Bosnian (bs: Kanađanin)
+DVORSKI|easy|... luda, ples
+DVORSKI|medium|Kraljevski, palatni
+DVORSKI|hard|Kao kraljevski ceremonijal
+MENINGITIS|medium|Bolest s ukočenim vratom
+TEMPERATURNI|easy|... skala, razlika
+TEMPERATURNI|hard|Kao Celzijeva skala (pridjev)
+KRAJIŠNIK|easy|Stanovnik Bihaća i okoline
+KRAJIŠNIK|medium|Čovjek s granice
+KRAJIŠNIK|hard|Graničar u starini
+KAFANSKI|easy|... pjevač, sto
+KAFANSKI|medium|Kao sevdah uz rakiju
+KAFANSKI|hard|Kao boem uz meze
+UZVODNO|hard|Kao losos pri mriješćenju
+SLJEME|hard|Vrh krova
+TRENJE|hard|Otpor klizanju
+GOZBA|easy|Bogat obrok
+GOZBA|medium|Bogata trpeza
+GRAFIKON|medium|Dijagram
+CARICA|easy|Ruska vladarka
+CARICA|hard|Smokva (reg.)
+GLINICA|easy|Aluminijev oksid
+GLINICA|hard|Proizvod iz boksita
+SINČIĆ|drop|junk
+RONILAČKI|easy|... odijelo, maska
+RONILAČKI|medium|Kao boce i peraje (pridjev)
+PIROTEHNIČKI|medium|... sredstva, šou
+TUZLAK|easy|Stanovnik grada soli
+TUZLAK|medium|Komšija sa Panonskih jezera
+TUZLAK|hard|Stanovnik sjeveroistoka BiH
+NUTRINA|easy|Unutrašnjost
+NUTRINA|medium|Ono što je iznutra
+NUTRINA|hard|Duša, srž čovjeka
+SELEN|easy|Element Se
+SELEN|medium|Sjajni metaloid
+SELEN|hard|Mineral za imunitet
+ZELENIKA|easy|Zimzeleni grm
+ZELENIKA|medium|Božikovina
+ZELENIKA|hard|Mjesto u Boki kotorskoj
+NEURON|medium|Nervna ćelija
+NEURON|hard|Ima akson i dendrite
+OTELITI|easy|Roditi tele
+OTELITI|medium|Što krava uradi u štali
+OTELITI|hard|Okotiti se (o kravi)
+VATERPOLIST|medium|Igrač s kapicom u bazenu
+VATERPOLIST|hard|Plivač s loptom
+ŠAPA|easy|Noga mačke
+ŠAPA|medium|Prednja noga medvjeda
+ŠAPA|hard|Mekani dio noge životinje
+BODLJIKAV|easy|Kao kaktus
+BODLJIKAV|medium|Trnovit
+BODLJIKAV|hard|Kao jež
+KOMPOT|medium|Desert od kuhanog voća
+MARATONSKI|medium|Dugoprugaški
+MARATONSKI|hard|... trka, 42 km
+PORTA|hard|Visoka ... (osmanska vlada)
+DEGUSTACIJA|easy|Kušanje vina
+JORDANSKI|easy|Iz Amana
+JORDANSKI|medium|... dolina, Mrtvo more
+JORDANSKI|hard|Kao Petra (pridjev)
+NAPADAJ|easy|... epilepsije
+NAPADAJ|medium|Iznenadni nastup bolesti
+NAPADAJ|hard|Grč, nastup kašlja
+ANATOMSKI|medium|... atlas, model
+DRŽAVICA|easy|Malena zemlja, kao Monako
+DRŽAVICA|medium|San Marino, npr.
+DRŽAVICA|hard|Andora ili Lihtenštajn
+USTANIK|hard|Pobunjenik
+HEMOTERAPIJA|easy|Liječenje citostaticima
+HEMOTERAPIJA|hard|Zbog nje opada kosa
+HARMONIČAN|hard|Skladan
+NOVOGRADNJA|easy|Novi stan u izgradnji
+NOVOGRADNJA|medium|Zgrada tek sagrađena
+NOVOGRADNJA|hard|Suprotno od starogradnje
+OSJEČKI|medium|... katedrala, Tvrđa
+OSJEČKI|hard|Iz grada na Dravi
+DERVIŠ|easy|Sufijski redovnik
+DERVIŠ|medium|Mevlevija koji se vrti
+NOSIVOST|easy|Koliko tereta vozilo podnese
+NOSIVOST|medium|Kapacitet tereta broda
+NOSIVOST|hard|Težina koju most izdrži
+STREMITI|easy|Težiti nečemu
+STREMITI|medium|Žudjeti za ciljem
+STREMITI|hard|Ići ka visinama
+VILAJET|easy|Osmanska pokrajina
+VRAPČIĆ|medium|Ptičica s krova
+VRAPČIĆ|hard|Sitna smeđa ptica
+GENITALNI|medium|Spolni
+NERAVNOTEŽA|easy|Disbalans
+NERAVNOTEŽA|hard|Nestabilnost
+CENTRIRATI|hard|Dodati loptu u šesnaesterac
+VOĆARSTVO|easy|Uzgoj jabuka i šljiva
+VOĆARSTVO|hard|Pomologija
+POMOL|drop|wrong meaning
+MALEZIJSKI|easy|Iz Kuala Lumpura
+MALEZIJSKI|medium|... tigar
+MALEZIJSKI|hard|Iz zemlje Petronas tornjeva
+TOBOGAN|easy|Vodeni spust
+TOBOGAN|medium|Klizalica u akvaparku
+TOBOGAN|hard|Spust na sankama
+VIŠNJI|drop|weak
+REZONANCA|hard|Odjek, odziv
+TAJLANDSKI|easy|Iz Bangkoka
+TAJLANDSKI|medium|... boks, masaža
+TAJLANDSKI|hard|Kao pad thai (pridjev)
+DRUM|easy|Put, cesta
+DRUM|hard|Kolski put (staro)
+ŽANROVSKI|easy|Koji pripada određenoj vrsti djela
+PANJ|hard|Ostatak posječenog drveta
+GAD|easy|Odvratna osoba
+GAD|medium|Gamad, nakaza
+GAD|hard|Ološ
+MJESEČNICA|hard|Ženski ciklus
+PLAVAC|medium|Crno vino s Hvara
+ISPALJIVATI|medium|Pucati rafalno
+ODUDARATI|easy|Razlikovati se
+ODUDARATI|medium|Štrčati iz prosjeka
+ODUDARATI|hard|Ne uklapati se
+OPANAK|hard|Obuća sa šiljatim vrhom
+PUSTOŠ|easy|Pustara bez ičega
+PUSTOŠ|medium|Divljina
+PORODILJA|easy|Žena koja rađa
+PORODILJA|medium|Mlada majka u bolnici
+PORODILJA|hard|Pacijentkinja u rađaonici
+GLISTA|easy|Kišna ...
+GLISTA|medium|Mamac za ribu
+GLISTA|hard|Crv iz zemlje
+OLOVAN|drop|weak
+KLAONICA|medium|Mjesto gdje rade mesari
+OKLIJEVANJE|easy|Kolebanje
+OKLIJEVANJE|medium|Neodlučnost
+OKLIJEVANJE|hard|Dvoumljenje
+PRITOKA|medium|Kao Bosna za Savu
+OPERNI|easy|... pjevač, arija
+OPERNI|medium|... kuća, scena
+OPERNI|hard|Kao Verdijeva arija (pridjev)
+VIDIKOVAC|medium|Tačka s panoramom
+KONSTITUCIJA|hard|Tjelesna građa
+KORONARNI|easy|... arterija
+KORONARNI|medium|Srčani (o žilama)
+SMRZAVANJE|hard|Nulti stepen Celzija
+LUNA|hard|Noćno nebesko tijelo
+MARMELADA|easy|Namaz od voća
+MARMELADA|hard|Gusti džem od narandže
+PROCVJETATI|easy|Otvoriti pupoljke
+PROCVJETATI|hard|Doživjeti uspon (fig.)
+RAČUNARSTVO|easy|Informatika
+RAČUNARSTVO|medium|Kompjuterska nauka
+BOJNA|drop|Croatian military term
+PEKARSKI|easy|... kvasac, peć
+PEKARSKI|medium|Kao kifla i somun (pridjev)
+PEKARSKI|hard|Što se tiče pečenja hljeba
+STRUJNI|easy|... udar, krug
+STRUJNI|medium|Električni
+STRUJNI|hard|Kao utičnica (pridjev)
+VIJETNAMSKI|easy|Iz Hanoja
+VIJETNAMSKI|medium|... rat
+VIJETNAMSKI|hard|Kao pho supa (pridjev)
+MLIJEČ|drop|rare
+ZARONITI|easy|Spustiti se pod vodu
+ZARONITI|medium|Skočiti glavom u bazen
+ZARONITI|hard|Kao podmornica
+ŠEVA|drop|ambiguous / vulgar
+PALANKA|easy|Učmala varošica
+PALANKA|medium|Gradić u unutrašnjosti
+PALANKA|hard|Bačka ... (grad)
+JELKA|easy|Četinarsko stablo
+JELKA|hard|Novogodišnje drvce
+SAZREO|drop|not a base form
+UTRKIVATI|drop|not a base form (utrkivati se)
+SUNČATI|medium|Ležati na plaži
+KAŠTELANSKI|drop|weak
+KALORIJSKI|hard|... unos, tablica
+JEZERSKI|easy|... pastrmka, obala
+JEZERSKI|medium|Kao obala Jablaničkog (pridjev)
+JEZERSKI|hard|Kao Plivsko (pridjev)
+MASIV|medium|Planinski sklop
+USKRŠNJI|easy|... jaja, zeko
+USKRŠNJI|medium|Vaskršnji
+GAZIJA|easy|Junak, ratnik za vjeru
+GAZIJA|medium|Počasni naslov junaka
+GAZIJA|hard|Titula Husrev-bega
+KARBONSKI|drop|weak
+VRAN|easy|Planina iznad Blidinja
+VRAN|medium|Crn (o konju)
+VRAN|hard|Planina kod Tomislavgrada
+MARŠIRATI|easy|Korakati u ritmu
+APLAUDIRATI|easy|Pljeskati rukama
+APLAUDIRATI|medium|Odobravati na kraju predstave
+JAGODICA|easy|Vrh prsta
+JAGODICA|medium|Jabučica na licu
+JAGODICA|hard|Otisak prsta ostaje s nje
+VANZEMALJSKI|easy|Kao E.T. (pridjev)
+VANZEMALJSKI|medium|Iz svemira
+PROTEINSKI|easy|... šejk, pločica
+PROTEINSKI|medium|Kao hrana sportista
+INERCIJA|medium|Newtonov prvi zakon
+INERCIJA|hard|Tromost
+PATETIKA|hard|Pretjerana dramatičnost
+PROIGRATI|drop|ambiguous meaning
+ROJ|medium|Pčele s maticom
+ROJ|hard|Mnoštvo, gomila
+PŠENIČNI|easy|Od zrnevlja žita
+PŠENIČNI|medium|... brašno, klas
+PŠENIČNI|hard|Žut kao klas
+STRELJAČKI|easy|... klub, puška
+STRELJAČKI|hard|Kao olimpijski stav s puškom
+TALOG|medium|Ono na dnu džezve
+DRŽAVLJANKA|easy|Građanka neke zemlje
+DRŽAVLJANKA|hard|Žena s pasošem
+PLOVAN|easy|Po kojem mogu brodovi
+PLOVAN|medium|Kao Sava za šlepove
+PLOVAN|hard|Prohodan za čamce
+JARAK|easy|Kanal uz put
+JARAK|medium|Rov
+JARAK|hard|Iskopani odvod za vodu
+ZASTAVICA|easy|Mali barjak
+ZASTAVICA|medium|Oznaka na mapi
+ZASTAVICA|hard|Signal pomoćnog sudije
+LISAC|easy|Mužjak riđe zvijeri
+LISAC|medium|Prepredenjak, lukavac
+LISAC|hard|Riđi lovac na kokoške
+STAKLENIK|easy|Plastenik od stakla
+STAKLENIK|medium|Plastenik
+STAKLENIK|hard|Topla kuća za biljke
+ZATOPLJENJE|medium|Globalno ...
+ŠTETOČINA|easy|Insekt koji uništava usjeve
+ŠTETOČINA|medium|Krompirova zlatica, npr.
+ŠTETOČINA|hard|Neko ko pravi kvar
+SEPTIČKI|easy|... jama
+SEPTIČKI|medium|... šok (sepsa)
+SEPTIČKI|hard|Zaražen gnojem
+BUTINA|medium|Gornji dio noge
+BUTINA|hard|Svinjska ... (meso)
+KOMPRESIJA|medium|Zip arhiva
+KOMPRESIJA|hard|Sabijanje
+METALURGIJA|medium|Industrija Zenice
+POKOLJENJE|easy|Generacija
+POKOLJENJE|medium|Naraštaj
+POKOLJENJE|hard|Djeca, unuci, praunuci
+ROTOR|medium|Elisa helikoptera
+ROTOR|hard|Okretni dio generatora
+NERETVANSKI|easy|... bitka (1943)
+NERETVANSKI|medium|... kanjon, mandarine
+NERETVANSKI|hard|Kao rijeka kroz Mostar (pridjev)
+BADNJAK|medium|Hrastova grana na Božić
+BADNJAK|hard|Pravoslavni božićni običaj
+KUVAJTSKI|easy|... dinar
+KUVAJTSKI|medium|Iz države uz Irak
+KUVAJTSKI|hard|Iz emirata uz Saudijsku Arabiju
+NEKTAR|medium|Izlučevina cvijeta za pčele
+STOJ|easy|... na rukama
+STOJ|medium|Gimnastički položaj
+STOJ|hard|Komanda za zaustavljanje
+ZBROJITI|drop|Croatian (bs: sabrati)
+JURIŠ|hard|Napad na bajonete
+EVOLUCIJSKI|medium|Darwinov (pridjev)
+SERVIRANJE|hard|Početni udarac u tenisu
+CEREBRALNI|medium|Moždani
+PLIJESAN|drop|Croatian (bs: buđ)
+HANUMA|easy|Supruga, gospođa (tur.)
+HANUMA|medium|Muslimanska dama
+HANUMA|hard|Ženski par efendiji
+TRAVNAT|easy|Zelen od bilja
+TRAVNAT|medium|Kao livada
+TRAVNAT|hard|Obrastao djetelinom
+ROBINJA|hard|Zarobljenica na pazaru
+HIDRAULIČAN|easy|Na pritisak ulja
+HIDRAULIČAN|medium|Kao dizalica u servisu
+AKUMULIRATI|medium|Gomilati
+LJUBICA|easy|Mirisni cvijet ranog proljeća
+GELER|easy|Komadić granate
+GELER|medium|Šrapnel
+GELER|hard|Ostao u nozi od rata
+GRANIT|hard|Tvrdi kamen za spomenike
+SIMBIOZA|hard|Suživot gljive i alge
+ZAPLESATI|easy|Izaći na podij
+ZAPLESATI|hard|Uhvatiti se u kolo
+PREREZATI|easy|Rasjeći nožem
+PREREZATI|medium|Presjeći vrpcu
+PROTIVNICA|hard|Suparnica na terenu
+RITMIČKI|easy|... gimnastika
+RITMIČKI|hard|Taktni
+ŠIBENSKI|easy|Iz grada na ušću Krke
+ŠIBENSKI|medium|... katedrala
+LISNAT|medium|Pun listova
+LISNAT|hard|Kao kupus
+OTADŽBINA|easy|Domovina
+OTADŽBINA|medium|Zemlja predaka
+OSMICA|hard|Brojka nalik dvama kolutima
+PURA|easy|Ženka purana
+PURA|medium|Kukuruzna kaša (reg.)
+PURA|hard|Palenta po bosanski
+MAROKANSKI|easy|Iz Rabata
+MAROKANSKI|hard|Kao Casablanca (pridjev)
+PRIŠTIĆ|easy|Bubuljica
+PRIŠTIĆ|medium|Mala akna
+PRIŠTIĆ|hard|Ispupčenje na koži
+KONSTELACIJA|easy|Sazviježđe
+KONSTELACIJA|medium|Raspored snaga (fig.)
+PERUT|easy|Ljuspice u kosi
+PERUT|medium|Problem za šampon
+PERUT|hard|Bijelo na ramenima
+PLITVIČKI|easy|... jezera
+PLITVIČKI|medium|Kao nacionalni park u Lici
+UTRČATI|easy|Ući trčeći
+UTRČATI|medium|Upasti u sobu
+UTRČATI|hard|Banuti unutra
+ZAHLAĐENJE|medium|Dolazak hladnog fronta
+ZAHLAĐENJE|hard|Pogoršanje odnosa (fig.)
+PROKOCKATI|medium|Spiskati na ruletu
+PROKOCKATI|hard|Izgubiti priliku
+USNICA|drop|weak
+DRŽAVNIČKI|easy|Kao predsjednik (pridjev)
+DRŽAVNIČKI|medium|Mudar i ugledan u politici
+DRŽAVNIČKI|hard|... potez
+ISPITIVAČ|medium|Profesor koji pita
+ISPITIVAČ|hard|Islednik
+MIG|medium|Ruski lovac (avion)
+MIG|hard|Kratki signal okom
+POMPA|easy|Raskoš, sjaj
+POMPA|medium|Svečani sjaj
+POMPA|hard|Uz veliku ... (svečano)
+SKOKNUTI|easy|Na brzinu otići (razg.)
+SKOKNUTI|medium|Svratiti nakratko
+SKOKNUTI|hard|Navratiti
+STRIJELJATI|drop|grim
+MOČVARAN|medium|Pun bare
+PRIJELOM|hard|Raspored stranica u novinama
+CIJEPATI|medium|Lomiti drva sjekirom
+SPORTAŠICA|drop|Croatian (bs: sportistkinja)
+STATIČKI|medium|... elektricitet
+PSIĆ|medium|Štene
+PULEN|drop|junk
+SIMFONIJSKI|medium|Kao Beethovenova Deveta
+MLADUNČE|medium|Štene ili mače
+STOPITI|easy|Spojiti u cjelinu
+STOPITI|medium|Sliti se u jedno
+STOPITI|hard|Uklopiti se potpuno
+ISUŠIVATI|easy|Odvoditi vodu iz močvare
+MUNJEVIT|easy|Brz kao strijela
+MUNJEVIT|medium|Trenutan
+PROGRAMIRATI|hard|Pisati u Pythonu
+RECITACIJA|easy|Kazivanje pjesme naglas
+RECITACIJA|hard|Školska priredba s pjesmom
+UDICA|easy|Kuka za pecanje
+UDICA|medium|Mamac s kukicom
+UDICA|hard|Zakačiti se na ... (fig.)
+MARTOVSKI|easy|... mačke, snijeg
+MARTOVSKI|medium|Proljetni (treći mjesec)
+MARTOVSKI|hard|... ide (Cezar)
+POTKOLJENICA|medium|Dio noge s listom
+POTKOLJENICA|hard|Golijenica i lisna kost
+VELESLALOM|easy|Skijaška disciplina
+VELESLALOM|medium|Alpska disciplina s kapijama
+VELESLALOM|hard|Olimpijska disciplina na Bjelašnici
+LEPTIRIĆ|easy|Mala šarena krilata buba
+LEPTIRIĆ|medium|Kravata u obliku mašne
+LEPTIRIĆ|hard|Sitni noćni insekt
+NOMAD|easy|Čergar, skitnica
+NOMAD|medium|Beduin
+NOĆITI|medium|Prespavati u hotelu
+PACIFIČKI|easy|... ocean, ostrva
+PACIFIČKI|medium|Tihookeanski
+PACIFIČKI|hard|Kao Havaji (pridjev)
+SKIJAŠICA|easy|Sportistkinja na snijegu
+SKIJAŠICA|medium|Mikaela Shiffrin, npr.
+SKIJAŠICA|hard|Takmičarka u slalomu
+ŠUMARIJA|medium|Lugarska služba
+ŠUMARIJA|hard|Ured lugara i drvosječa
+ENDEMSKI|medium|Kao Pančićeva omorika
+ENDEMSKI|hard|Kao bosanski ljiljan
+KARTATI|easy|Igrati remi ili belot
+KARTATI|medium|Bacati špil na sto
+KARTATI|hard|Igrati poker
+SALVETA|medium|Ubrus
+SALVETA|hard|Platneni ubrus za sto
+ŠAHIST|hard|Kasparov po zanimanju
+KATALIZATOR|medium|Dio auspuha
+KATALIZATOR|hard|Pokretač promjena (fig.)
+KORELACIJA|medium|Međusobna veza
+KORELACIJA|hard|Odnos dvije varijable
+KOZJI|easy|... sir, mlijeko
+KOZJI|medium|Kao jarčeva brada (pridjev)
+KOZJI|hard|... rogovi
+PRELJEV|easy|Sos za salatu
+PRELJEV|medium|Čokoladni ... za kolač
+PRELJEV|hard|Ono što se sipa preko torte
+ORANICA|hard|Zemlja za plug
+STRELJAŠTVO|easy|Olimpijski sport gađanja
+STRELJAŠTVO|hard|Sport s metom
+UBRIZGATI|medium|Dati injekciju
+UBRIZGATI|hard|Ušpricati
+UTAPANJE|easy|Gušenje u vodi
+UTAPANJE|hard|Spasilac ga sprečava
+ŽUTICA|easy|Bolest jetre
+ŽUTICA|medium|Hepatitis
+ŽUTICA|hard|Žuta boja kože i očiju
+PODRAŽAJ|easy|Stimulus
+PODRAŽAJ|medium|Nadražaj
+UZLET|easy|Polijetanje aviona
+KMET|easy|Seljak bez zemlje
+KMET|medium|Feudalni seljak
+KMET|hard|Ukinut agrarnom reformom
+MLETAČKI|hard|Kao Venecijanska republika
+VODIK|drop|Croatian (bs: vodonik)
+DIVLJAK|easy|Necivilizovan čovjek
+DIVLJAK|medium|Primitivac
+DIVLJAK|hard|Grubijan
+TUR|drop|junk
+ŠERPA|easy|Posuda za kuhanje
+ŠERPA|medium|Lonac, tava
+ŠERPA|hard|Nosač na Himalaji
+PARENJE|medium|Sezona ljubavi kod životinja
+PARENJE|hard|Kuhanje na pari
+TAMBURAŠ|easy|Svirač bisernice
+TAMBURAŠ|medium|Član starogradskog orkestra
+DISKOGRAFSKI|easy|... kuća, ugovor
+DISKOGRAFSKI|hard|Kao etiketa za albume
+TEKSTOPISAC|easy|Autor stihova pjesme
+TELEGRAF|hard|Uređaj za Morseovu azbuku
+TRANSFUZIJA|easy|Davanje krvi pacijentu
+STOČAR|medium|Uzgajivač krava i ovaca
+GUŠA|easy|Natečen vrat
+GUŠA|medium|Ptičji džep u jednjaku
+GUŠA|hard|Bolest štitnjače
+BORILIŠTE|easy|Arena za borbu
+BORILIŠTE|medium|Ring ili poprište
+BORILIŠTE|hard|Poprište dvoboja
+GROZD|medium|Hrpa bobica na peteljci
+# fixes after first apply
+NUTRINA|easy|Unutarnji dio
+NUTRINA|medium|Srž, jezgro
+SELEN|easy|Hemijski simbol Se
+PUSTOŠ|easy|Prazan, opustošen kraj
+STAKLENIK|easy|Bašta pod staklenim krovom
+PURA|easy|Ženka ćurke
+PODRAŽAJ|medium|Iritacija živca
+PREDATOR|medium|Mesožder
+PREDATOR|hard|Grabežljivac
+PUSTOŠ|easy|Razoren, prazan kraj
+STAKLENIK|easy|Bašta pod providnim krovom
+PURA|easy|Ženka ćurana

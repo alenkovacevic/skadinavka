@@ -1,0 +1,74 @@
+# Qwen-rejected topic words rescued with clues by Claude (2026-11-28)
+answer	easy	medium	hard	band	topics
+IGRALIŠTE	Teren za djecu u parku	Mjesto s toboganom i ljuljaškom	Fudbalski teren	1	sport
+HVATATI	Loviti rukama	Primati loptu (golman)	Bilježiti, pratiti (fig.)	1	sport
+RIBLJI	... čorba, paprikaš	Kao krljušt (pridjev)	... štapić	1	hrana
+MACA	Mačkica	Mjaukalica	Umiljata djevojka (razg.)	1	zivotinje
+ZAMRZNUTI	Staviti u frizer	Pretvoriti u led	Blokirati račun (fig.)	1	priroda
+SJEVEROISTOK	Strana svijeta između N i E	Pravac odakle puše bura	Smjer prema Tuzli iz Sarajeva	1	geografija
+KORMILO	Volan broda	Upravljač na krmi	Vlast, rukovođenje (fig.)	1	sport
+ATLANTSKI	... okean	Kao Azori (pridjev)	... pakt (NATO)	1	geografija
+REPA	Šećerna ...	Krmno povrće	Ona iz bajke koju su vukli svi	1	zivotinje
+GAĐENJE	Odvratnost	Osjećaj mučnine od nečega	Suprotno od dopadanja	1	sport
+BENIGAN	Bezopasan (tumor)	Dobroćudan	Suprotno od maligan	2	nauka
+OBREZIVANJE	Rezanje voćki u zimu	Rezanje loze u proljeće	Uklanjanje suvišnih grana	2	priroda
+PIR	Svadbeno veselje	Gozba (staro)	Svatovsko slavlje	2	hrana
+SALMONELA	Bakterija iz jaja	Uzročnik trovanja hranom	Ljetna crijevna infekcija	2	nauka
+SUNOVRAT	Narcis	Žuti proljetni cvijet	Strmoglavi pad (fig.)	2	sport
+PATOGEN	Uzročnik bolesti	Virus ili bakterija	Mikroorganizam koji zarazi	2	nauka
+HALUCINACIJA	Privid	Viđenje nepostojećeg	Fatamorgana uma	2	nauka
+KENIJSKI	Iz Najrobija	... maratonac	Kao safari u Masai Mari	2	bih
+LEGURA	Mješavina metala	Bronza ili mesing, npr.	Čelik, npr.	2	nauka
+FORINTA	Mađarski novac	Valuta Budimpešte	Novčanica s Dunava	2	bih
+VOŽD	Vođa ustanka	Karađorđe, titulom	Vrhovni starješina	2	bih
+ORAŠČIĆ	Muškatni ...	Začin za bešamel	Mali plod lijeske	2	bih
+POMRČINA	Mrak usred dana	Kad Mjesec zakloni Sunce	Potpuni mrak (fig.)	2	nauka
+MOSTARAC	Stanovnik grada na Neretvi	Komšija Kriva ćuprija	Hercegovac s Neretve	2	bih
+KILOVAT	Hiljadu vati	Jedinica snage	Mjera na računu za struju	2	nauka
+KURA	Liječenje, terapija	Banjsko liječenje	Režim ishrane	2	bih
+PREPLIVATI	Prijeći rijeku do druge obale	Savladati kanal u vodi	Preživjeti krizu (fig.)	2	sport
+DJEVER	Muževljev brat	Mladoženjin brat	Svat uz mladu	2	bih
+GOLUBICA	Ptica mira	Simbol mira	Nježna djevojka (od milja)	2	zivotinje
+SUBRAĆA	Braća po sudbini	Sunarodnici	Drugovi istog roda	2	bih
+PRIOBALJE	Pojas uz more	Primorje	Kraj uz more	2	geografija
+DINOSAURUS	Izumrli gmizavac	Tiranosaurus, npr.	Star kao ... (fig.)	2	zivotinje
+KAMPER	Kuća na točkovima	Kombi s krevetom	Turista s prikolicom	2	sport
+DIKTAFON	Uređaj za snimanje glasa	Novinarski snimač	Mali magnetofon	2	muzika
+PEDIGRE	Rodoslov psa	Porijeklo rasne životinje	Papiri za čistokrvnog	2	zivotinje
+SFERA	Kugla	Oblast, područje	Nebeska ... (svod)	1	nauka
+KAZNENI	... udarac, penal	... prostor (fudbal)	Krivični	1	sport
+MAKEDONSKI	Iz Skoplja	... jezik	Kao Ohrid (pridjev)	1	bih
+SPLITSKI	Iz Dioklecijanovog grada	... Hajduk	Kao Marjan (pridjev)	1	bih
+POLUFINALNI	... meč, utakmica	Pretposljednji krug (pridjev)	Kao borba za finale	1	sport
+RASHLADNI	... uređaj, tečnost	Kao frižider (pridjev)	... toranj	1	nauka
+HRASTOV	... žir, list	Od tvrdog drveta	Kao bure za vino (pridjev)	2	priroda
+INDIJANSKI	... poglavica, perje	Kao Apači (pridjev)	... ljeto	2	bih
+PASJI	... život, vrućina	Kao lajanje (pridjev)	... dani (žega)	2	zivotinje
+LAVLJI	... griva, srce	Kao rika (pridjev)	... dio (najveći)	2	zivotinje
+KORALJNI	... greben	Kao Velika barijera (pridjev)	... ostrvo atol	2	priroda
+JAVOROV	... list (Kanada)	Kao sirup iz Kanade (pridjev)	... sirup	2	priroda
+JANJEĆI	... pečenje	Kao meso s ražnja (pridjev)	... kotlet	2	bih
+MALTEŠKI	Iz La Valette	... vitez	... krst	2	bih
+ESTONSKI	Iz Talina	Baltički (pridjev)	... jezik	2	geografija
+FILIPINSKI	Iz Manile	... ostrva	Kao tajfun u Aziji (pridjev)	2	geografija
+TAJVANSKI	Iz Tajpeja	Kineski otočki (pridjev)	... čipovi	2	geografija
+VUČNI	... konj, kuka	Za tegljenje	... sila	2	zivotinje
+AERODROMSKI	... pista, toranj	Kao kontrola letenja (pridjev)	... taksi	1	geografija
+PČELARSKI	... odijelo, maska	Kao košnica (pridjev)	... dimilica	1	zivotinje
+PRIOBALNI	... pojas, put	Primorski	Kao jadranski gradovi (pridjev)	1	geografija
+METALURŠKI	... kombinat	Kao Zenica (pridjev)	... inženjer	2	nauka
+DESANT	Iskrcavanje vojske	Padobranski napad	Akcija na Drvar 1944.	2	sport
+URAČUNATI	Ubrojati	Uzeti u obzir	Dodati u zbir	1	nauka
+SUMIRATI	Sažeti	Svesti na kraće	Napraviti rezime	1	nauka
+PLJUVAČKA	Slina	Tečnost u ustima	Ono čime lama gađa	1	zivotinje
+OPSERVACIJA	Posmatranje	Praćenje stanja pacijenta	Zapažanje	1	nauka
+RAŽANJ	Pečenje na vatri	Janje na ...	Šipka koja se okreće nad žarom	1	priroda
+ZEKO	Zečić (od milja)	... Peko	Nadimak za uplašenog	1	zivotinje
+STARTOVATI	Krenuti	Upaliti motor	Početi trku	1	sport
+FLUIDAN	Tečan	Promjenljiv, nestalan	Gladak i neprekidan	2	nauka
+POSTAN	Bez mesa (o jelu)	Kao hrana u korizmi	Bljutav, bezukusan (fig.)	2	bih
+KARLICA	Zdjelica	Kosti kukova	Pelvis	2	bih
+AGENS	Pokretač, uzročnik	Djelatni faktor	Vršilac radnje (gramatika)	2	nauka
+NAORUŽAVATI	Opremati puškama	Davati puške	Spremati se za rat	2	sport
+EKVIVALENTAN	Jednakovrijedan	Ravnopravan	Odgovarajući	2	nauka
+ORONUO	Trošan, star	Iznemogao	Kao ruševna kuća	1	priroda

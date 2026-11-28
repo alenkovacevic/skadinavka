@@ -1,0 +1,226 @@
+# reviewed batch 003: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+ZAPREMINA	Prostor unutar tijela	Količina prostora	Volumen predmeta	2	nauka
+TOPLOTAN	... udar, talas	Termički	Kao izolacija kuće	2	nauka
+SORTA	Vrsta voća	Kategorija hrane	Rod jabuke	2	hrana
+FETVA	Pravno mišljenje	Islamska presuda		2	bih
+ČULO	Vid, sluh ili njuh	Osjet	Šesto ... (intuicija)	2	nauka
+PLANUTI	Zapaliti se naglo	Razljutiti se	Buknuti	2	priroda
+PROJEKTIL	Letjelica u zraku	Raketa ili metak	Ispaljeno tijelo	2	nauka
+KILA	Mjera za težinu	Hernija		2	nauka
+KINEZ	Stanovnik Pekinga	Konfucije po narodnosti		2	bih
+ZARAZAN	Koji se prenosi (bolest)	Infektivan	Kao smijeh (fig.)	2	nauka
+PILULA	Tableta za liječenje	Lijek u čvrstom obliku	Farmaceutska tvar	2	nauka
+DERIVAT	Proizvod od nečega	Izvedena vrijednost	Posljedica	2	nauka
+INFORMATIKA	Nauka o računarima	Računarstvo		2	nauka
+VENA	Krvni sud koji nosi krv		Žila	2	nauka
+IGRAČICA	Članica ženskog tima	Članica ženskog tima	Ona koja nastupa na terenu	2	sport
+ALKOHOLNI	... piće, pivo	Opojan	Kao rakija i vino (pridjev)	2	hrana
+RUTA	Putanja kretanja	Linija na mapi	Odredište putovanja	2	geografija
+DŽENAZA	Islamski pogreb	Klanja se prije ukopa	Posljednji ispraćaj	2	bih
+KOFEIN	Stimulans u kafi	Budi nas ujutro		2	hrana,nauka
+HALA	Velika dvorana za sport	Gledalište na utakmici	Prostor za koncerte	2	bih
+MRVICA	Krupica hljeba	Najmanji komad hrane	Ostatak od stola	2	hrana
+PASTA	Tjestenina iz Italije	Jelo od brašna i vode	Glavno jelo uz sos	2	hrana
+MEHANIČKI	... sat, pogon	Mašinski	Automatski, bez razmišljanja	2	nauka
+IZRAČUNATI		Odrediti matematički	Zbrojiti i podijeliti	2	nauka
+SODA	Bezalkoholno piće	Natrijev bikarbonat	Gazirana voda	2	hrana
+PČELAR	Čuva košnice	Proizvođač meda		2	zivotinje
+PROBAVA	Tjelesna funkcija	Sistem za varenje	Proces razgradnje hrane	2	nauka
+UZROČNIK	Onaj koji pokreće događaj	Izazivač bolesti	Klica, virus	2	nauka
+RUŽ	Karmin	Boja za usne	Crveni trag na čaši	2	priroda
+ZARAZA	Bolest koja se širi		Prijenos s osobe na osobu	2	nauka
+PORTUGALAC	Stanovnik Lisabona	Ronaldo po narodnosti	Luzitanac	2	geografija
+EPIDEMIJA	Širenje bolesti		Veliki broj oboljelih	2	nauka
+ŽLIJEZDA	Organ koji luči hormone	Endokrini sistem		2	nauka
+ORDINACIJA	Doktorov kabinet	Kabinet doktora	Posjeta stručnjaku	2	nauka
+ARHEOLOG	Kopa po prošlosti	Istraživač starina	Učenjak o starim kulturama	2	nauka
+BEŽIČAN	Bez kablova		Sloboda kretanja	2	nauka
+INDIKATOR	Prikazivač stanja	Simbol na instrumentu	Označava vrijednost	2	nauka
+PROTIVNIČKI	U suprotnom taboru	Neprijateljski stav	Odnosi se na suparnika	2	sport
+ZVJEZDICA	Mala zvijezda	Znak * u tekstu	Mala slava, starleta	2	priroda
+TAKSA	Pristojba, naknada	Boravišna ... za turiste	Jazavičar	2	zivotinje
+BICIKLIZAM	Vožnja dvotočkaša kao sport	Olimpijski sport	Vrsta rekreacije	2	sport
+BORILAČKI	... vještine, sportovi	Srodno borbi	Vještina samoodbrane	2	sport
+SKIJAŠKI	... staza, lift	Zimska oprema	Disciplina na snijegu	2	sport
+NASLAGA	Sloj taloga	Geološki sloj	Sediment na dnu	2	priroda,nauka
+OŽILJAK	Trag na koži	Posljedica rane		2	priroda
+SKUHATI	Pripremiti juhu na vatri	Pripremiti kahvu	Dovesti tekućinu do ključanja	2	hrana
+JUŽNO	Smjer prema ekvatoru	Suprotno od sjevera	Karta pokazuje put ka jugu	2	geografija
+PLANINAR	Ljubitelj vrhova	Osoba koja penje		2	sport,priroda
+SUSJEDSTVO	Komšiluk	Zajednica u kvartu		2	geografija
+DRVNI	... industrija, masa	Kao pilana i stolarija		2	priroda
+IZRASTI	Postati veći i jači		Stići do zrelosti	2	priroda
+REKREACIJA	Odmor i opuštanje	Vrsta sporta za sve	Aktivnost za zdravlje	2	sport
+KOZMETIKA	Ruž, puder i krema	Njega lica i tijela		2	nauka
+CENT	Jedinica za novac	Dijelovi od stotinu	Valuta u SAD-u	2	nauka
+RELATIVAN	Zavisan od nečega	Nije apsolutan	U odnosu na drugo	2	nauka
+VOKAL	Samoglasnik	Pjevač benda	Pjevački registar	2	muzika
+MRAZ	Zimska pojava	Led na staklu	Hladnoća zimi	2	priroda
+SONDA	Instrument za ispitivanje	Cijev za uzorke	Medicinski alat	2	nauka
+REVANŠ	Osveta u sportu	Drugi meč	Vraćanje udarca	2	sport
+PADAVINA	Kiša ili snijeg	Voda iz oblaka	Vlaženje tla	2	priroda
+HORIZONT	Linija gdje nebo dodiruje zemlju	Granica vidika	Geometrijska linija u daljini	2	priroda
+TROVANJE	Intoksikacija	Pokvarena hrana ga izaziva	Stanje nakon unosa toksina	2	nauka
+MILJA	Povijesna jedinica za udaljenost	Oko 1609 metara	Statutarna mjera dužine	2	geografija
+HITAC	Pucanj	Šut na gol	Oštar pokret tijela	2	sport
+SLATKO	Okus meda i voća	Suprotno od kiselog	Ukus šećerne otopine	2	hrana
+AKCENT	Istaknuti naglasak u govoru	Ton u izgovoru riječi	Glazbeni ton ili naglasak	2	muzika
+OPTIČKI	Što se tiče vida i svjetla	Veza sa lećama i naočalama	... vlakno, iluzija	2	nauka
+LAN	Biljka za laneno ulje	Tkanina za ljetne košulje	Prošla godina (narodski)	2	priroda
+UBACIVATI	Stavljati unutra	Centrirati loptu u šesnaesterac		2	sport
+SPECIJALITET	Posebno jelo u restoranu		Posebna ponuda u kuhinji	2	hrana,bih
+IMUN	Otporan na bolesti	Otporan	Zaštićen od gonjenja	2	nauka
+ELEKTRONIKA	Grana tehnike i nauke		Nauka o uređajima	2	nauka
+TRICA	Sitnica		Malenkost	2	sport
+DIJAGNOSTIKA	Grana medicine	Utvrđivanje bolesti	Ljekarska vještina	2	nauka
+BRDSKI	... biciklizam, put	Planinski put	Reljef sa nagibom	2	sport
+GITARIST	Svira šest žica	Član benda s trzalicom	Muzičar s četiri žice	2	muzika
+TREPAVICA	Dlaka na kapku	Štiti oči		2	zivotinje
+PLIJEN	Žrtva predatora		Hrana za grabežljivce	2	zivotinje
+ENERGENT	Izvor snage	Hrana ili gorivo		2	nauka
+POSTIGNUĆE	Uspjeh na takmičenju		Rezultat truda	2	sport
+OBJEKTIV	Dio kamere	Nepristrasan	Optički uređaj	2	nauka
+VJEŠTICA	Baba Jaga	Leti na metli	Coprnica	2	zivotinje
+GOSPA	Naslov za Mariju	Poštovana žena	Bosanska tradicija	2	bih
+PORCIJA	Dio hrane na tanjuru	Mjera u restoranu	Količina za jednog	2	hrana
+ATLETSKI	... staza, miting	Disciplina na stazi	Vrsta sporta	2	sport
+POSLASTICA	Slatkiš nakon jela	Užitak u hrani		2	hrana
+VRPCA	Gimnastički pribor	Traka za ples	Oprema za vježbanje	2	sport
+POLIGON	Mjesto za gađanje	Terenski test	Vježbalište za vojsku	2	sport
+ĆEVAP	Bosanski specijalitet	Ide u somun s lukom	Mesni valjušak s roštilja	2	hrana,bih
+DIV	Gorostas	Golijat	Kiklop, npr.	2	zivotinje
+FINIŠ	Kraj utrke	Linija cilja	Završna tačka takmičenja	2	sport
+TJESTENINA	Hrana od brašna i vode	Špageti ili makaroni	Jelo koje se kuha	2	hrana
+DIZANJE	... tegova (disciplina)	Vježba snage	Teretna disciplina	2	sport
+KATA	Serija pokreta u borilačkim vještinama	Forma u karateu	Vježbanje tehnika	2	sport
+SADNICA	Mladica za voćnjak	Presadak		2	priroda
+OGNJIŠTE	Mjesto za vatru u kući	Simbol doma	Centralno mjesto u domaćinstvu	2	bih
+VOJVODA	Visoki vojni zapovjednik	Titula plemića	Komandant vojske	2	bih
+NAPAJANJE	Davanje vode životinjama	Navodnjavanje polja	Snabdijevanje tečnošću	2	priroda
+FOLKLOR	Tradicionalni ples naroda	Ples uz tamburicu	Kulturna baština naroda	2	bih
+BRITANAC	Državljanin Ujedinjenog Kraljevstva	Stanovnik Engleske		2	bih
+GROZNICA	Visoka temperatura tijela	Bolest koja slabi	Simptom infekcije	2	bih
+HIRURGIJA	Grana medicine	Operativni zahvat	Liječenje nožem	2	nauka
+MLIJEČAN	... zub, proizvod	Kao sir i jogurt (pridjev)		2	hrana
+ZET	Kćerin muž	Muž od sestre		2	bih
+UZVRAT	Druga utakmica u paru	Odgovor na poziv	Drugi krug takmičenja	2	sport
+INČ	Jedinica za dužinu	1/12 stope	Širina ekrana	2	nauka
+KACIGA	Zaštita za glavu bicikliste	Oklop za glavu		2	sport
+KUHINJSKI	... sto, nož	Kao lonac i tava (pridjev)		2	hrana
+METROPOLA	Veliki grad	Središte kulture		2	geografija
+UMJETNICA	Slikarka ili kiparka	Pjevačica na sceni	Autorica skulptura	2	muzika
+ZAČINITI	Dodati biber i so	Popapriti		2	hrana
+RAFTING	Spust niz brzake (Una, Tara)	Splavarenje	Vodeni ekstremni sport	2	sport
+ASTMA	Bolest pluća	Bolest otežanog disanja		2	nauka
+OPUS	Djelo umjetnika	Kreativni rad	Kompozicija	2	muzika
+INSEKT	Šestonožac	Kukac	Buba	2	zivotinje
+ŠAMPON	Sredstvo za pranje kose	Ide uz regenerator		2	sport
+ŠTIT		Heraldika	Oklop protiv udaraca	2	sport
+ZAVIČAJ	Rodno mjesto	Domovina	Rodni kraj	2	bih
+SKIJAŠ	Takmičar na snijegu	Spušta se niz Jahorinu		2	sport
+SVETINJA	Hram ili crkva		Religijski objekat	2	bih
+KONJICA		Kavalerija	Grana vojske	2	bih
+VOLUMEN	Mjera zapremine	Prostor koji nešto zauzima	Fizikalna veličina	2	nauka
+GLAVICA	... kupusa, luka	Vrh čiode	Sredina nečega	2	priroda
+HEPATITIS	Upala jetre	Virusna bolest	Infekcija organa	2	nauka
+LOPTICA	Teniska ...	Dječja igračka	Predmet za bacanje	2	sport
+IZVORIŠTE	Mjesto nastanka rijeke	Početak toka		2	geografija,priroda
+MILIMETAR	Jedinica dužine	Hiljaditi dio metra	Mjera za preciznost	2	nauka
+ISTRČATI	Izaći trčeći	Izletjeti na teren		2	sport
+ŠAHOVSKI	... tabla, figura	Igra figura	Strategija na ploči	2	sport
+DRŽAVNIK	Vodeći političar	Lider nacije	Odgovorna osoba	2	bih
+SUNČANJE	Ležanje na plaži	Tamnjenje kože	Kožna njega	2	priroda
+PRVOLIGAŠ	Član najjače lige	Vrhunski klub		2	sport
+VODOSTAJ	Razina vode u rijeci	Mjera protoka	Stanje rijeke	2	geografija
+PARADOKS	Navodna nemogućnost	Logička zagonetka	Suprotnost očekivanom	2	nauka
+JAHTA	Luksuzni brod	Brod za razonodu	Plovilo za sport	2	sport
+RAČUNARSKI	... igra, program	Digitalna obrada		2	nauka
+STANIŠTE	Mjesto za život	Prirodno okruženje	Dom za životinje	2	priroda
+ARGENTINAC	Stanovnik Buenos Airesa	Mesi po narodnosti		2	bih
+ŠKOLJKA	Oklop mekušca	Zaštitna ljuska		2	priroda
+LASERSKI	... štampač, zrak	Usmjereni snop	Precizna tehnologija	2	nauka
+RIBOLOV	Hobi uz vodu	Vještina hvatanja ribe	Aktivnost s udicom i štapom	2	sport
+OSIP	Ispupčenja na koži	Alergijska reakcija	Dijagnostički znak bolesti	2	nauka
+NESANICA	Nemogućnost spavanja	Poremećaj sna	Stanje bez odmora noću	2	nauka
+TABOR	Kamp ili logor	Ljetni boravak mladih	Historijski vojni kamp	2	bih
+NORMALA	Okomica na tangentu	Geometrijska linija	Ono što je uobičajeno	2	nauka
+POSAVSKI	Iz kraja uz Savu	Kao Orašje i Odžak (pridjev)		2	bih
+PEKARA	Mjesto za kupovinu hljeba	Radnja s pecivom	Gdje miriše svježe pečenje	2	hrana
+ANESTEZIJA	Lijek za gubitak osjeta	Medicinska procedura	Bezbolno stanje za operaciju	2	nauka
+STATIVA	Sastavni dio fudbalskog gola	Metalna konstrukcija	Gdje lopta ulazi u mrežu	2	sport
+URAGAN	Snažna tropska oluja	Vrtlog vjetra i kiše	Prirodna nepogoda s niskim pritiskom	2	priroda
+GLUKOZA	Šećer u krvi	Izvor energije za stanice		2	nauka
+STANKA	Kratko odmaranje	Pauza u radu	Vrijeme za odmor od obaveza	2	bih
+BRONČAN	Boja medalje trećeg mjesta	Kao treća medalja	Metalni predmet starinskih datuma	2	sport
+KAMENICA	Vodeni mekušac	Plod mora za jelo	Organizam s dvije školjke	2	bih,priroda
+ADA	Ostrvo na rijeci u BiH	Prirodno ostrvo	Geografska cjelina okružena vodom	2	bih,geografija
+MORNARICA	Grana oružanih snaga na moru	Pomorska vojska		2	sport
+AROMA	Miris hrane ili pića	Izražaj ukusa i mirisa	Hemijski spoj koji miriše	2	hrana
+EMIRAT	Katar ili Dubai	Teritorija na Bliskom istoku	Politička jedinica na arapskom istoku	2	geografija
+JELOVNIK	Popis jela u restoranu	Kartica s ponudom hrane	Spisak obroka za dan	2	hrana
+MIRISAN	Aromatičan	Kao jorgovan i lavanda		2	priroda
+ZRETI	Postati spremno za jelo	Proces sazrijevanja voća	Dozrijevati na suncu	2	priroda
+UDVOSTRUČITI	Pomnožiti sa dva		Povećati na duplo	2	nauka
+SVJEŽINA	Osjećaj nakon sna		Suprotno od ustajalosti	2	priroda
+BJELANČEVINA	Sastojak jaja	Protein u hrani	Građevni materijal tijela	2	hrana,nauka
+ETERIČAN	... ulje (aroma)	Nježan, prozračan	Vrsta mirisa u nauci	2	nauka
+IZLETIŠTE	Mjesto za odmor	Park za šetnju	Cilj piknika	2	priroda
+SMRTNOST	Konačan kraj života	Stopa umiranja	Svojstvo bića	2	nauka
+VOĆNJAK	Mjesto za jabuke	Bašta sa voćem	Gaj voćaka	2	priroda,hrana
+KOMPOZITOR	Stvara simfonije	Autor partiture	Muzički tvorac	2	muzika
+PSIHA	Duša i um	Duševno stanje	Mentalno stanje	2	nauka
+NAMAZATI		Nanijeti masnoću	Prekriti slojem	2	hrana
+VENTIL	Zatvara protok	Regulator pritiska	Ploča u cijevi	2	nauka
+ASTRONAUT	Putuje u svemir	Kosmonaut	Istraživač zvijezda	2	nauka
+NOŠNJA	Narodno odijelo	Bosanska haljina	Kostim za ples	2	bih
+SOJA	Bijelo zrno	Izvor proteina		2	hrana,bih
+ROTACIJA	Okretanje oko osi	Promjena smjera	Kružni pokret	2	nauka
+KONDICIJA	Tjelesna spremnost	Izdržljivost	Fizička forma	2	sport
+REPER	Izvođač hip-hopa	Muzičar s rimama	Autor tekstova na ritmu	2	muzika
+ČETVORKA	Četiri igrača u timu	Grupa od četiri člana	Ocjena vrlo dobar	2	sport
+ZEMLJIŠNI	... knjige, parcela	Koji se odnosi na parcelu	Vezan za nekretnine	2	bih
+BARIKADA	Prepreka na ulici	Zatrpana cesta	Obrambeni zid od otpada	2	bih
+IZMJERITI	Odrediti veličinu		Utvrđivanje dimenzija	2	nauka
+TOKSIN	Štetna supstanca u tijelu	Bakterijski otrov		2	nauka
+PLINSKI	... boca, peć	Gasni		2	nauka
+ALFA	Prvo grčko slovo	Početak (... i omega)		2	nauka
+ULTRAZVUK	Zvuk iznad ljudskog sluha	Medicinska dijagnostika		2	nauka
+PAHULJICA	Snježni kristal	Zimi pada s neba	Sastavni dio snijega	2	priroda
+PROTOTIP	Prvi uzorak nečega	Predložak za proizvod	Prva verzija proizvoda	2	nauka
+FINALIST	Učesnik završnog meča	Jedan od posljednja dva		2	sport
+ZOVA	Grm sa sokom od cvijeta	Bazga		2	priroda
+ŠEĆERNI	... repa, bolest		Sastojak za desert	2	hrana
+TELEFONIJA	Pozivi putem mobitela	Komunikacijska tehnologija		2	nauka
+PROMJER	Dužina linije kroz krug		Geometrijska veličina	2	nauka
+SJEVERNO	Smjer suprotan jugu		Polarna regija	2	geografija
+CVJETATI	Proizvesti cvijet	Biljka se budi	Pojaviti se u vrtu	2	priroda
+UNIVERZUM	Sve što postoji	Kosmos	Svemir	2	nauka
+ENZIM	Biološki katalizator		Ubrzava reakcije	2	nauka
+PODNEBLJE	Klimatski uslovi	Vremenske prilike	Prirodni uslovi	2	priroda
+ZVIJER	Divlja životinja	Četveronožac	Predator	2	zivotinje
+OPALITI	Dati udarac		Lupiti šamar	2	priroda
+VINOGRAD		Brdo s lozom za berbu	Poljoprivredno zemljište	2	priroda,hrana
+PRŽITI	Peći na tavi		Toplinska obrada	2	hrana
+PEJZAŽ	Prikaz prirode	Panorama		2	priroda
+INZULIN	Hormon iz gušterače	Smanjuje šećer u krvi	Lijek za dijabetes	2	nauka
+REAKTOR	Srce nuklearke	Srce nuklearne elektrane	Gdje nastaje energija	2	nauka
+PLOVITI	Kretati se brodom po vodi	Radnja na rijeci ili moru	Suprotno od ronjenja	2	sport
+PRIGRADSKI		Suburbani	Lokacija vikendica	2	geografija
+UBOD	Trag pčele na koži	Bol nakon ujeda pčele		2	zivotinje
+ALERGIJSKI	... reakcija, osip	Reakcija tijela na podražaj	Kožni osip ili curenje	2	nauka
+TOPLANA	Postrojenje za grijanje	Grije stanove zimi		2	nauka
+MAGNEZIJ	Metal za vatromet	Metal iz minerala	Važan za mišiće	2	nauka
+KOLESTEROL	Masni alkohol u krvi	Vrijedi za zdravlje srca	Laboratorijski nalaz	2	nauka
+IMPULS	Povod za akciju	Fizička sila pokreta		2	nauka
+STARLETA	Mlada glumica u usponu	Zvjezdica	Zvijezda filma	2	muzika
+ODIGRAVANJE	Izvođenje utakmice	Izvođenje komada na sceni	Realizacija plana	2	sport
+SKENIRANJE	Snimanje papira u kompjuter	Pregled tijela u bolnici	Pretvaranje slike u bitove	2	nauka
+FONTANA	Ukrasni izvor vode	Simbol grada u parku	Sebilj je jedna takva	2	bih
+UPAD	Provala	Ulazak bez poziva	Nespretna opaska	2	sport
+RESTAURACIJA	Obnova stare zgrade	Vraćanje prvobitnom stanju	Popravak oštećenja	2	bih
+ETER	Radio i TV prostor	Hemijski anestetik	Program u ... (TV)	2	nauka
+KLASIK	Bezvremensko djelo	Uzor stilova	Kanonski autor	2	muzika
+ESTRADNI	... zvijezda, pjevač	Zabavna muzika	Javni nastup	2	muzika
+MEHANIZACIJA	Uvođenje mašina	Automatizacija procesa	Tehnološki napredak	2	nauka
+PADINA	Nagib terena	Strmina	Zemljopisni pojam	2	priroda

@@ -1,0 +1,262 @@
+# reviewed batch 007: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+OBLAČNO	Kad je nebo sivo	Nebo prekriveno	Bez sunca	3	priroda
+PEDIJATRIJA	Grana medicine	Liječenje djece	Specijalnost za djecu	3	nauka
+AUTOMATIZAM	Postupak bez ljudske intervencije	Nesvjesna, mehanička radnja	Refleksno ponašanje	3	nauka
+BIOPSIJA	Uzorak tkiva za analizu	Uzimanje dijela tijela	Pretraga uzorka na rak	3	nauka
+OTROVATI	Nanijeti štetnu supstancu	Ubiti cijankalijem	Sipati arsen u čaj	3	nauka
+PANDŽA	Oštar nokat grabežljivca	Kandža	Medvjeđi nokat	3	zivotinje
+ZAČINSKI	Koji daje ukus hrani	... bilje, paprika	Aromatični dodatak	3	hrana
+JAHAČ	Konjanik	Džokej	Kauboj na konju	3	sport
+FRANCUSKINJA	Žena iz Pariza	Edith Piaf po rodu	Evropljanka iz Lyona	3	bih
+DVORSKI	... luda, ples	Kraljevski, palatni	Kao kraljevski ceremonijal	3	bih
+MENINGITIS	Upala moždanih ovojnica	Bolest s ukočenim vratom	Teška neurološka bolest	3	nauka
+TEMPERATURNI	... skala, razlika	Toplotni pokazatelj	Kao Celzijeva skala (pridjev)	3	nauka
+KRAJIŠNIK	Stanovnik Bihaća i okoline	Čovjek s granice	Graničar u starini	3	bih
+KAFANSKI	... pjevač, sto	Kao sevdah uz rakiju	Kao boem uz meze	3	bih
+KAPATI	Padati u kapi	Kiša pada	Voda curi niz zid	3	priroda
+UZVODNO	Smjer ka izvoru	Protiv toka rijeke	Kao losos pri mriješćenju	3	geografija
+OGNJEN	Vatreni	Povezan s vatrom	Simbol strasti	3	priroda
+SLJEME	Vrh planine	Najviša tačka	Vrh krova	3	priroda
+TRENJE	Sila pri kretanju	Otpor površina	Otpor klizanju	3	nauka
+GOZBA	Bogat obrok	Bogata trpeza	Proslava hranom	3	hrana
+MAESTRO	Vrhunski muzičar	Dirigent orkestra	Učitelj u umjetnosti	3	muzika
+RUM	Tamni alkohol	Napitak od šećerne trske	Piće za koktele	3	hrana
+GRAFIKON	Prikaz podataka	Dijagram	Crtež sa osama	3	nauka
+CARICA	Ruska vladarka	Supruga cara	Smokva (reg.)	3	bih
+GLINICA	Aluminijev oksid	Mineral za metalurgiju	Proizvod iz boksita	3	nauka
+UŽAREN	Vruć metal	Crven od vatre	Stanje materijala na visokoj temperaturi	3	nauka
+RONILAČKI	... odijelo, maska	Kao boce i peraje (pridjev)	Pridjev vezan za ronjenje	3	sport
+PIROTEHNIČKI	Vatromet na nebu	... sredstva, šou	Vezano za eksplozive i vatromet	3	nauka
+TUZLAK	Stanovnik grada soli	Komšija sa Panonskih jezera	Stanovnik sjeveroistoka BiH	3	bih
+NUTRINA	Unutarnji dio	Srž, jezgro	Duša, srž čovjeka	3	nauka
+RAZMNOŽAVATI	Stvarati potomstvo	Proizvoditi nove jedinke	Biološki proces opstanka	3	priroda
+SELEN	Hemijski simbol Se	Sjajni metaloid	Mineral za imunitet	3	nauka
+KUMOVATI	Biti kum na vjenčanju	Učestvovati u obredu	Uloga na vjenčanju ili krštenju	3	bih
+ZELENIKA	Zimzeleni grm	Božikovina	Mjesto u Boki kotorskoj	3	priroda
+NEURON	Ćelija u mozgu	Nervna ćelija	Ima akson i dendrite	3	nauka
+OTELITI	Roditi tele	Što krava uradi u štali	Okotiti se (o kravi)	3	priroda
+VATERPOLIST	Igrač u bazenu	Igrač s kapicom u bazenu	Plivač s loptom	3	sport
+ŠAPA	Noga mačke	Prednja noga medvjeda	Mekani dio noge životinje	3	zivotinje
+BODLJIKAV	Kao kaktus	Trnovit	Kao jež	3	priroda
+KOMPOT	Voće u sirupu	Desert od kuhanog voća	Slatko jelo od voća	3	hrana
+MARATONSKI	Trka od 42 km	Dugoprugaški	... trka, 42 km	3	sport
+PORTA	Stari gradski ulaz	Kapija u utvrdi	Visoka ... (osmanska vlada)	3	bih
+DEGUSTACIJA	Kušanje vina	Probiranje hrane ili pića	Stručno ocjenjivanje okusa	3	hrana
+OKRUŽJE	Prirodni ambijent	Prostor oko nekog objekta	Sredina u kojoj se nalazimo	3	priroda
+JORDANSKI	Iz Amana	... dolina, Mrtvo more	Kao Petra (pridjev)	3	geografija
+NAPADAJ	... epilepsije	Iznenadni nastup bolesti	Grč, nastup kašlja	3	sport
+ANATOMSKI	Odnosi se na tijelo	... atlas, model	Građa organizma	3	nauka
+DRŽAVICA	Malena zemlja, kao Monako	San Marino, npr.	Andora ili Lihtenštajn	3	bih
+USTANIK	Borac za slobodu	Hercegovački junak	Pobunjenik	3	bih
+HEMOTERAPIJA	Liječenje citostaticima	Terapija raka	Zbog nje opada kosa	3	nauka
+HARMONIČAN	U skladu sa zvukom	Ugodan za uho	Skladan	3	muzika
+NOVOGRADNJA	Novi stan u izgradnji	Zgrada tek sagrađena	Suprotno od starogradnje	3	bih
+OSJEČKI	Pripada Osijeku	... katedrala, Tvrđa	Iz grada na Dravi	3	bih
+DERVIŠ	Sufijski redovnik	Mevlevija koji se vrti	Mistični duhovnik	3	bih
+SANDŽAK	Regija na Balkanu	Historijska oblast	Novi Pazar i okolina	3	bih
+NOSIVOST	Koliko tereta vozilo podnese	Kapacitet tereta broda	Težina koju most izdrži	3	nauka
+STREMITI	Težiti nečemu	Žudjeti za ciljem	Ići ka visinama	3	sport
+VILAJET	Osmanska pokrajina	Pokrajina u BiH	Stara upravna jedinica	3	bih
+VRAPČIĆ	Mali vrabac	Ptičica s krova	Sitna smeđa ptica	3	zivotinje
+GENITALNI	Pripada spolnim organima	Spolni	Anatomski dio tijela	3	nauka
+NERAVNOTEŽA	Disbalans	Nestabilnost sistema	Nestabilnost	3	nauka
+CENTRIRATI	Usmjeriti prema sredini	Poravnati oko osi	Dodati loptu u šesnaesterac	3	nauka
+KREČ	Bijeli prah od vapnenca	Građevinski materijal	Proizvod od pečenja kamena	3	nauka
+VOĆARSTVO	Uzgoj jabuka i šljiva	Ogranak poljoprivrede	Pomologija	3	priroda
+MALEZIJSKI	Iz Kuala Lumpura	... tigar	Iz zemlje Petronas tornjeva	3	geografija
+TOBOGAN	Vodeni spust	Klizalica u akvaparku	Spust na sankama	3	sport
+REZONANCA	Pojava pojačanja titranja	Fizički fenomen	Odjek, odziv	3	nauka
+TAJLANDSKI	Iz Bangkoka	... boks, masaža	Kao pad thai (pridjev)	3	geografija
+DRUM	Put, cesta	Put za vozila	Kolski put (staro)	3	geografija
+ŽANROVSKI	Koji pripada određenoj vrsti djela	Klasifikacija djela	Umjetnički pravac	3	muzika
+PANJ	Preostali dio stabla		Ostatak posječenog drveta	3	priroda
+GAD	Odvratna osoba	Gamad, nakaza	Ološ	3	zivotinje
+MJESEČNICA	Pojavljivanje krvi kod žena	Menstruacija	Ženski ciklus	3	priroda
+PLAVAC	Hrvatsko vino iz Dalmacije	Crno vino s Hvara	Sorta grožđa za vino	3	sport
+ISPALJIVATI	Pucati iz oružja	Pucati rafalno	Izbiti zrna iz cijevi	3	sport
+ODUDARATI	Razlikovati se	Štrčati iz prosjeka	Ne uklapati se	3	sport
+OPANAK	Tradicionalna kožna obuća	Domaća cipela	Obuća sa šiljatim vrhom	3	bih
+PUSTOŠ	Razoren, prazan kraj	Divljina	Prostor bez vegetacije	3	priroda
+SOČIVO	Staklo u naočalama	Leća	Optički element koji sabire svjetlost	3	nauka
+PORODILJA	Žena koja rađa	Mlada majka u bolnici	Pacijentkinja u rađaonici	3	bih
+RUŽMARIN	Aromatična biljka	Začin za jela	Vječna zelena biljka	3	priroda,hrana
+GLISTA	Kišna ...	Mamac za ribu	Crv iz zemlje	3	zivotinje
+KLAONICA	Mjesto klanja stoke	Mjesto gdje rade mesari	Postrojenje za meso	3	bih,hrana
+OKLIJEVANJE	Kolebanje	Neodlučnost	Dvoumljenje	3	priroda
+EROZIJA	Ispiranje tla	Uticaj vode na zemlju	Proces trošenja stijena	3	priroda
+PRITOKA	Rijeka koja utiče	Kao Bosna za Savu	Dodatak glavnoj rijeci	3	geografija,priroda
+OPERNI	... pjevač, arija	... kuća, scena	Kao Verdijeva arija (pridjev)	3	muzika
+VIDIKOVAC	Visoko mjesto za pogled	Tačka s panoramom	Gledalište s visine	3	geografija,priroda
+ALPINIST	Penjač planina	Penjač stijena	Planinski penjač	3	sport
+KONSTITUCIJA	Osnovni zakon države	Ustav	Tjelesna građa	3	nauka
+KORONARNI	... arterija	Srčani (o žilama)	Pridjev za arterije	3	nauka
+SMRZAVANJE	Proces pretvaranja u led	Hlađenje do krutog stanja	Nulti stepen Celzija	3	priroda
+LUNA	Mjesečev latinski naziv	Satelit Zemlje	Noćno nebesko tijelo	3	priroda
+MARMELADA	Namaz od voća	Širok naziv za voćne namaze	Gusti džem od narandže	3	hrana
+PROCVJETATI	Otvoriti pupoljke	Početi cvasti	Doživjeti uspon (fig.)	3	priroda
+RAČUNARSTVO	Informatika	Kompjuterska nauka	Znanost o podacima	3	nauka
+PEKARSKI	... kvasac, peć	Kao kifla i somun (pridjev)	Što se tiče pečenja hljeba	3	hrana
+STRUJNI	... udar, krug	Električni	Kao utičnica (pridjev)	3	nauka
+VIJETNAMSKI	Iz Hanoja	... rat	Kao pho supa (pridjev)	3	geografija
+ZARONITI	Spustiti se pod vodu	Skočiti glavom u bazen	Kao podmornica	3	sport
+PALANKA	Učmala varošica	Gradić u unutrašnjosti	Bačka ... (grad)	3	bih
+JELKA	Četinarsko stablo	Božićni simbol	Novogodišnje drvce	3	priroda
+SEKVENCA	Slijed događaja	Korak u nizu	Logički niz	3	nauka
+SUNČATI	Grijati se na suncu	Ležati na plaži	Izlagati se zracima	3	priroda
+KALORIJSKI	Energetska vrijednost	Broj na pakovanju	... unos, tablica	3	nauka
+JEZERSKI	... pastrmka, obala	Kao obala Jablaničkog (pridjev)	Kao Plivsko (pridjev)	3	priroda
+MASIV	Planinski lanac	Planinski sklop	Geološka cjelina	3	priroda
+USKRŠNJI	... jaja, zeko	Vaskršnji	Proljetni blagdan	3	bih
+GAZIJA	Junak, ratnik za vjeru	Počasni naslov junaka	Titula Husrev-bega	3	bih
+VRAN	Planina iznad Blidinja	Crn (o konju)	Planina kod Tomislavgrada	3	zivotinje
+MARŠIRATI	Korakati u ritmu	Vojska ide naprijed	Parada na stadionu	3	sport
+GEOTERMALAN	Toplo iz zemlje	Energija iz vrućine	Podrijetlo topline	3	nauka
+APLAUDIRATI	Pljeskati rukama	Odobravati na kraju predstave	Oduševljenje publike	3	muzika
+JAGODICA	Vrh prsta	Jabučica na licu	Otisak prsta ostaje s nje	3	hrana
+VANZEMALJSKI	Kao E.T. (pridjev)	Iz svemira	Izvan planeta	3	nauka
+TURISTA	Putnik na odmoru	Gleda spomenike	Posjetilac grada	3	bih
+PROTEINSKI	... šejk, pločica	Kao hrana sportista	Izgrađuje tkivo	3	hrana
+FUZIJA	Spajanje jezgri	Energija sunca	Nuklearna reakcija	3	nauka
+INERCIJA	Otpor promjeni kretanja	Newtonov prvi zakon	Tromost	3	nauka
+PATETIKA	Preuveličani izraz emocija	Stilska figura	Pretjerana dramatičnost	3	muzika
+PLIMA	Dizanje mora	Mjesečev uticaj	Obrnuto od oseke	3	priroda
+ROJ	Grupa pčela	Pčele s maticom	Mnoštvo, gomila	3	zivotinje
+PŠENIČNI	Od zrnevlja žita	... brašno, klas	Žut kao klas	3	hrana
+STRELJAČKI	... klub, puška	Disciplina sa pištoljem	Kao olimpijski stav s puškom	3	sport
+TALOG	Sediment u tečnosti	Ono na dnu džezve	Čestice na dnu čaše	3	priroda
+DRŽAVLJANKA	Građanka neke zemlje	Pripadnica nacije	Žena s pasošem	3	bih
+PLOVAN	Po kojem mogu brodovi	Kao Sava za šlepove	Prohodan za čamce	3	sport
+BRUCELOZA	Bolest stoke	Zoonoza	Bakterijska infekcija	3	nauka
+JARAK	Kanal uz put	Rov	Iskopani odvod za vodu	3	priroda
+ZASTAVICA	Mali barjak	Oznaka na mapi	Signal pomoćnog sudije	3	bih
+LISAC	Mužjak riđe zvijeri	Prepredenjak, lukavac	Riđi lovac na kokoške	3	zivotinje
+STAKLENIK	Bašta pod providnim krovom	Plastenik	Topla kuća za biljke	3	priroda
+ZATOPLJENJE	Povišenje temperature	Globalno ...	Grijanje klime	3	priroda
+ŠTETOČINA	Insekt koji uništava usjeve	Krompirova zlatica, npr.	Neko ko pravi kvar	3	zivotinje
+SEPTIČKI	... jama	... šok (sepsa)	Zaražen gnojem	3	nauka
+BUTINA	Dio noge životinje	Gornji dio noge	Svinjska ... (meso)	3	zivotinje
+KOMPRESIJA	Smanjenje volumena	Zip arhiva	Sabijanje	3	nauka
+METALURGIJA	Vrsta industrije	Industrija Zenice	Proizvodnja čelika	3	nauka
+POKOLJENJE	Generacija	Naraštaj	Djeca, unuci, praunuci	3	bih
+ROTOR	Dio motora koji se vrti	Elisa helikoptera	Okretni dio generatora	3	nauka
+NERETVANSKI	... bitka (1943)	... kanjon, mandarine	Kao rijeka kroz Mostar (pridjev)	3	bih
+BADNJAK	Drvo za Božić	Hrastova grana na Božić	Pravoslavni božićni običaj	3	bih
+KARBON	Hemijski element	Grafit u olovci		3	nauka
+KUVAJTSKI	... dinar	Iz države uz Irak	Iz emirata uz Saudijsku Arabiju	3	geografija
+NEKTAR	Slatki sok voća	Izlučevina cvijeta za pčele	Napitak od voća	3	priroda,hrana
+STOJ	... na rukama	Gimnastički položaj	Komanda za zaustavljanje	3	sport
+JURIŠ	Napad u borbi	Brzi napad	Napad na bajonete	3	sport
+EVOLUCIJSKI	Veza s razvojem	Darwinov (pridjev)	Biološki razvoj	3	nauka
+PRŽENJE	Kuhanje u ulju	Priprema hrane	Toplinska obrada	3	hrana
+SERVIRANJE	Posluživanje jela	Stavljanje na tanjur	Početni udarac u tenisu	3	hrana
+CEREBRALNI	Veza s mozgom	Moždani	Intelektualan	3	nauka
+HANUMA	Supruga, gospođa (tur.)	Muslimanska dama	Ženski par efendiji	3	bih
+TRAVNAT	Zelen od bilja	Kao livada	Obrastao djetelinom	3	priroda
+ROBINJA	Žena u ropstvu	Rob u prošlosti	Zarobljenica na pazaru	3	bih
+HIDRAULIČAN	Na pritisak ulja	Kao dizalica u servisu	Koristi tekućinu	3	nauka
+AKUMULIRATI	Prikupljati energiju	Gomilati	Punjenje baterije	3	nauka
+LJUBICA	Mirisni cvijet ranog proljeća	Plavi cvijet	Ime djevojke	3	priroda
+GELER	Komadić granate	Šrapnel	Ostao u nozi od rata	3	bih
+EMPIRIJSKI	Na osnovu iskustva	Znanstveni pristup	Potvrđeno praksom	3	nauka
+GRANIT	Vrsta stijene	Čvrst kamen	Tvrdi kamen za spomenike	3	priroda
+SIMBIOZA	Život u zajednici	Međusobna korist	Suživot gljive i alge	3	nauka
+ZAPLESATI	Izaći na podij	Pokret uz ritam	Uhvatiti se u kolo	3	muzika
+KOORDINATA	Tačka na grafikonu	Pozicija u prostoru	Osnovni pojam geometrije	3	nauka
+MASNO	Puno ulja	Teško za probavu	Sadrži lipide	3	hrana
+PREREZATI	Rasjeći nožem	Presjeći vrpcu	Prekinuti nit	3	hrana
+PROTIVNICA	Suparnik u igri	Ženski rival	Suparnica na terenu	3	sport
+RITMIČKI	... gimnastika	Prateći tempo	Taktni	3	muzika
+ŠIBENSKI	Iz grada na ušću Krke	... katedrala	Dalmatinski grad	3	bih
+LISNAT	Ima mnogo lišća	Pun listova	Kao kupus	3	priroda
+PRIMORAC	Stanovnik obale		Obalni stanovnik	3	bih
+OTADŽBINA	Domovina	Zemlja predaka	Rodni kraj	3	bih
+EKOSISTEM	Živi svijet i okolina	Biljke i životinje zajedno	Uravnotežena priroda	3	priroda
+OSMICA	Broj 8	Znak za osam	Brojka nalik dvama kolutima	3	zivotinje
+PURA	Ženka ćurana	Kukuruzna kaša (reg.)	Palenta po bosanski	3	zivotinje
+MAROKANSKI	Iz Rabata	Afrička zemlja	Kao Casablanca (pridjev)	3	geografija
+PRIŠTIĆ	Bubuljica	Mala akna	Ispupčenje na koži	3	bih
+KONSTELACIJA	Sazviježđe	Raspored snaga (fig.)	Grupa zvijezda	3	nauka
+PERUT	Ljuspice u kosi	Problem za šampon	Bijelo na ramenima	3	zivotinje
+RJEČICA	Mala rijeka	Potok	Vodeni tok	3	geografija,priroda
+PLITVIČKI	... jezera	Kao nacionalni park u Lici	Vodopadi i jezera	3	bih
+PREDATOR	Lovac u prirodi	Mesožder	Grabežljivac	3	zivotinje
+UTRČATI	Ući trčeći	Upasti u sobu	Banuti unutra	3	sport
+ZAHLAĐENJE	Pad temperature zraka	Dolazak hladnog fronta	Pogoršanje odnosa (fig.)	3	priroda
+PROKOCKATI	Izgubiti novac na igri	Spiskati na ruletu	Izgubiti priliku	3	sport
+REANIMACIJA	Oživljavanje tijela	Medicinska intervencija	Vraćanje disanja	3	nauka
+DRŽAVNIČKI	Kao predsjednik (pridjev)	Mudar i ugledan u politici	... potez	3	bih
+SARKOFAG	Kamen za mrtvace	Grobni sanduk	Posmrtni sanduk	3	nauka
+ISPITIVAČ	Onaj ko postavlja pitanja	Profesor koji pita	Islednik	3	nauka
+KREDA	Bijeli materijal za pisanje	Pisalo za ploču	Bijeli trag na zidu	3	nauka
+MIG	Brzi pokret oka	Ruski lovac (avion)	Kratki signal okom	3	nauka
+POMPA	Raskoš, sjaj	Svečani sjaj	Uz veliku ... (svečano)	3	nauka
+BRDOVIT	Terenski oblik sa uzvišenjima	Reljef pun brda	Zemljište sa naglim usponima	3	priroda
+SKOKNUTI	Na brzinu otići (razg.)	Svratiti nakratko	Navratiti	3	sport
+MOČVARAN	Teren pun bare i blata	Pun bare	Vodeno područje	3	priroda
+PRIJELOM	Puknuće kosti	Fraktura	Raspored stranica u novinama	3	nauka
+CIJEPATI		Lomiti drva sjekirom	Ubrizgati cjepivo	3	nauka
+MUVA	Leteći insekt	Dvokrilac	Bubica koja zuji	3	zivotinje
+METAFIZIKA	Filozofska disciplina	Ontologija	Nauka o bitku	3	nauka
+PRESUŠITI	Kada rijeka nestane	Suša na polju	Potok bez vode	3	priroda
+EKSTENZIJA	Dodatak u kodu	Proširenje funkcije	Programski dodatak	3	nauka
+STATIČKI	Bez pokreta	... elektricitet	Nepomičan	3	nauka
+PSIĆ	Mali pas	Štene	Pas u kući	3	zivotinje
+SIMFONIJSKI	Orkestarski zvuk	Kao Beethovenova Deveta	Glazbeni	3	muzika
+KREČNJAK	Stijena za gradnju	Bijeli kamen	Sediment	3	nauka
+MLADUNČE	Beba životinje	Štene ili mače	Ptić	3	zivotinje
+STOPITI	Spojiti u cjelinu	Sliti se u jedno	Uklopiti se potpuno	3	nauka
+ISUŠIVATI	Odvoditi vodu iz močvare	Sušenje rublja	Gubitak vode	3	priroda
+MUNJEVIT	Brz kao strijela	Trenutan	Nagao napad	3	priroda
+NIKNUTI	Početak rasta biljke	Probuđena sjemenka	Prvi listići	3	priroda
+PROGRAMIRATI	Pisanje koda za računar	Logičke instrukcije	Pisati u Pythonu	3	nauka
+RECITACIJA	Kazivanje pjesme naglas	Poezija na sceni	Školska priredba s pjesmom	3	muzika
+UDICA	Kuka za pecanje	Mamac s kukicom	Zakačiti se na ... (fig.)	3	sport
+MARTOVSKI	... mačke, snijeg	Proljetni (treći mjesec)	... ide (Cezar)	3	priroda
+POTKOLJENICA	Dio noge ispod koljena	Dio noge s listom	Golijenica i lisna kost	3	sport
+PREDVEČERJE	Kraj dana prije noći	Sumrak	Vrijeme prije mraka	3	priroda
+VELESLALOM	Skijaška disciplina	Alpska disciplina s kapijama	Olimpijska disciplina na Bjelašnici	3	sport
+BINARAN	Dvojni sistem	Brojevi 0 i 1	Računarski zapis	3	nauka
+LEPTIRIĆ	Mala šarena krilata buba	Kravata u obliku mašne	Sitni noćni insekt	3	zivotinje
+MAGNITUDA	Jačina potresa	Brojčana vrijednost	Snaga zemljotresa	3	nauka
+NOMAD	Čergar, skitnica	Beduin	Onaj koji luta	3	bih
+NOĆITI	Spavati noću	Prespavati u hotelu	Proći kroz noć	3	priroda
+PACIFIČKI	... ocean, ostrva	Tihookeanski	Kao Havaji (pridjev)	3	geografija
+SKIJAŠICA	Sportistkinja na snijegu	Mikaela Shiffrin, npr.	Takmičarka u slalomu	3	sport
+ŠUMARIJA	Šumsko gazdinstvo	Lugarska služba	Ured lugara i drvosječa	3	priroda
+LINEARAN	Pravac bez zakrivljenosti	Matematički pojam	Odnos dviju veličina	3	nauka
+ENDEMSKI	Vrsta samo na jednom mjestu	Kao Pančićeva omorika	Kao bosanski ljiljan	3	priroda
+KARTATI	Igrati remi ili belot	Bacati špil na sto	Igrati poker	3	sport
+SALVETA	Papir za brisanje usta	Ubrus	Platneni ubrus za sto	3	hrana
+ŠAHIST	Igrač šaha	Šahovski velemajstor	Kasparov po zanimanju	3	sport
+KATALIZATOR	Ubrzava hemijsku reakciju	Dio auspuha	Pokretač promjena (fig.)	3	nauka
+KORELACIJA	Statistička povezanost	Međusobna veza	Odnos dvije varijable	3	nauka
+KOZJI	... sir, mlijeko	Kao jarčeva brada (pridjev)	... rogovi	3	zivotinje,hrana
+PRELJEV	Sos za salatu	Čokoladni ... za kolač	Ono što se sipa preko torte	3	nauka
+SEDLO	Sjedalo za jahanje	Dio bicikla	Oprema za konja	3	sport
+ORANICA	Polje za žito	Plodna zemlja	Zemlja za plug	3	priroda
+STRELJAŠTVO	Olimpijski sport gađanja	Disciplina s pištoljem	Sport s metom	3	sport
+UBRIZGATI	Unijeti tekućinu	Dati injekciju	Ušpricati	3	nauka
+UTAPANJE	Gušenje u vodi	Opasna pojava	Spasilac ga sprečava	3	sport
+ŽUTICA	Bolest jetre	Hepatitis	Žuta boja kože i očiju	3	nauka
+LITIJA	Povorka vjernika	Crkveni obred	Procesija	3	bih
+PODRAŽAJ	Stimulus	Iritacija živca	Reakcija organizma	3	nauka
+UZLET	Polijetanje aviona	Početak leta	Polet ptice	3	sport
+KMET	Seljak bez zemlje	Feudalni seljak	Ukinut agrarnom reformom	3	bih
+MLETAČKI	Pridjev vezan uz Mlečane	Iz Venecije	Kao Venecijanska republika	3	bih
+DIVLJAK	Necivilizovan čovjek	Primitivac	Grubijan	3	zivotinje
+RIBNJAK	Mjesto za uzgoj riba	Umjetno jezero	Poljoprivredni objekt	3	zivotinje,priroda
+ŠERPA	Posuda za kuhanje	Lonac, tava	Nosač na Himalaji	3	hrana
+PARENJE	Ptičje razmnožavanje	Sezona ljubavi kod životinja	Kuhanje na pari	3	priroda
+TAMBURAŠ	Svirač bisernice	Član starogradskog orkestra	Orkestarski član	3	muzika
+VEDRO	Vremenski uslov	Bez oblaka	Sunčan dan	3	priroda
+DISKOGRAFSKI	... kuća, ugovor	Katalog izdanja	Kao etiketa za albume	3	muzika
+MESNICA	Trgovina mesom	Prodavaonica mesa	Gdje kupuju meso	3	hrana
+TEKSTOPISAC	Autor stihova pjesme	Pjesnik	Kreator stihova	3	muzika
+TELEGRAF	Stari uređaj za poruke	Brza komunikacija	Uređaj za Morseovu azbuku	3	nauka
+TRANSFUZIJA	Davanje krvi pacijentu	Medicinski zahvat	Spajanje krvotoka	3	nauka
+STOČAR	Poljoprivrednik koji čuva stoku	Uzgajivač krava i ovaca	Stručnjak za uzgoj životinja	3	priroda
+GUŠA	Natečen vrat	Ptičji džep u jednjaku	Bolest štitnjače	3	zivotinje
+BORILIŠTE	Arena za borbu	Ring ili poprište	Poprište dvoboja	3	sport
+GROZD	Voće koje raste na lozi	Hrpa bobica na peteljci	Sastojak za vino	3	hrana,priroda
+HRLITI	Kretati se velikom brzinom	Trčati što je moguće brže	Jurnuti prema cilju	3	sport

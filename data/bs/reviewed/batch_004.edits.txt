@@ -1,0 +1,239 @@
+# Review of batch 004 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+POSTOTAN|drop|odd form
+MODEM|medium|Spaja kompjuter na internet
+BICIKLA|drop|not a base form
+PRESJEK|easy|Rez kroz tijelo
+PRESJEK|medium|Zajednički dio skupova
+NETAKNUT|easy|Nedirnut
+NETAKNUT|medium|Djevičanski (priroda)
+PILEĆI|easy|... supa, krilca
+PILEĆI|medium|Od kokoši
+NAUČNO|drop|adverb
+GUBA|medium|Lepra
+SOFTVERSKI|drop|dull adjective
+ZARAZITI|medium|Inficirati
+BAZNI|drop|weak
+OBLINA|drop|weak
+PROGRAMIRANJE|medium|Posao IT stručnjaka
+JUGOZAPADNI|drop|weak
+HRT|drop|not a word
+SUP|drop|not a usable word
+KONTRAKCIJA|easy|Stezanje mišića
+IMPERIJA|medium|Carevina
+RADIOAKTIVAN|easy|Kao uran i plutonijum
+BRANIČ|easy|Igrač u odbrani
+KUBNI|easy|... metar, korijen
+SIDA|drop|unsuitable
+GEOGRAFIJA|medium|Školski predmet o kartama
+ASTEROID|hard|Ceres ili Vesta
+HIRURŠKI|easy|... nož, zahvat
+POETIKA|drop|weak
+REKORDER|drop|not a usual word
+SUDAČKI|drop|weak
+VATIKANSKI|drop|weak
+VITEŠKI|easy|... turnir, oklop
+VITEŠKI|hard|Plemenit, kavaljerski
+PJEŠADIJSKI|drop|weak
+BIBLIJSKI|easy|Kao Mojsije i Noa (pridjev)
+PANONSKI|easy|... nizija, more
+PREDJELO|easy|Jelo prije glavnog
+ČOKOLADNI|easy|... torta, krem
+KAPLJICA|easy|Rosa na listu (jedna)
+VOKALAN|drop|weak
+ŠUPLJINA|easy|Rupa u zubu
+ODBOJKAŠKI|drop|dull adjective
+ZABIJATI|hard|Ukucavati ekser
+ZASELAK|easy|Malo selo
+BRANILAC|easy|Bek ili štoper
+BRANILAC|medium|Advokat na sudu
+METEOROLOG|hard|Prognozer
+POLUOTOK|drop|Croatian (bs: poluostrvo)
+MAGNETNI|easy|... polje, pol
+VOSAK|easy|Za svijeće (pčelinji)
+PIVARA|easy|Sarajevska iz 1864.
+PIVARA|medium|Proizvodi ječmeni napitak
+TRAVNIČKI|easy|Iz grada pod Vlašićem
+TRAVNIČKI|medium|Kao Andrićev rodni grad (pridjev)
+VALENCIJA|medium|Grad u Španiji
+JESENSKI|drop|variant (bs: jesenji)
+SJEČA|easy|Obaranje šume
+SJEČA|medium|Rezanje drva u šumi
+HLAD|easy|Sjena
+HLAD|medium|Zaklon od sunca
+BANJOLUČKI|drop|weak
+SABORSKI|drop|weak
+ADRENALIN|medium|Hormon uzbuđenja
+UGLJEN|medium|Gorivo iz rudnika
+PARALELA|easy|Uporedna linija
+PARALELA|medium|Krug geografske širine
+OTOMANSKI|easy|Osmanski
+OTOMANSKI|medium|Kao turski sultan (pridjev)
+KRIŠKA|easy|Komad hljeba
+KRIŠKA|medium|Šnita
+NOVOSADSKI|drop|weak
+SLAVONSKI|drop|weak
+EKSTRAKT|easy|Izvod iz biljke
+EKSTRAKT|hard|Koncentrat
+RIJEČNI|easy|... korito, rak
+UTVRDA|medium|Tvrđava
+HULIGAN|medium|Divljak na tribini
+ELEKTRO|drop|not a word
+ZEMLJANI|drop|weak
+RAJČICA|drop|Croatian (bs: paradajz)
+ASTRONOM|easy|Proučava zvijezde
+METEOROLOŠKI|drop|weak
+SADNJA|easy|Stavljanje mladica u zemlju
+OMEGA|easy|Posljednje grčko slovo
+OMEGA|medium|Masna kiselina (... 3)
+DESERT|easy|Slatko nakon ručka
+DESERT|medium|Kolač ili sladoled
+VOĆKA|easy|Voćno drvo
+VOĆKA|medium|Šljiva ili jabuka u bašti
+PREHRANITI|drop|Croatian
+ŽENKA|medium|Ženski primjerak vrste
+HRANJENJE|easy|Davanje hrane
+HRANJENJE|medium|Ishrana
+ŠPINAT|drop|Croatian (bs: spanać)
+SISA|drop|junk
+SOLITI|easy|Dodavati so
+SOLITI|medium|Začinjavati morskom solju
+RASELJEN|drop|war-related
+VLAS|easy|Jedna dlaka kose
+VLAS|medium|Visi o koncu (o ...)
+OBRUČ|medium|Prsten bačve
+PREČKA|easy|Stepenik ljestava
+ZVONIK|easy|Kula sa zvonima
+AUTIZAM|medium|Poremećaj iz spektra
+MUDŽAHEDIN|drop|sensitive
+MUTACIJA|easy|Promjena u DNK
+SELJAČKI|easy|... kuća, posao
+SELJAČKI|medium|Kao njiva i plug (pridjev)
+INFARKT|easy|Začepljenje krvnog suda
+DUBRAVA|easy|Hrastova šuma
+DUBRAVA|medium|Lug, gaj
+GORICA|drop|junk
+STABLJIKA|easy|Nosi cvijet i listove
+SPASILAČKI|drop|weak
+RADIJACIJA|easy|Emisija energije u talasima
+POSADITI|easy|Staviti biljku u zemlju
+ABORTUS|drop|unsuitable
+PRIMORJE|easy|Područje uz more
+TOR|easy|Ograđeni prostor za ovce
+TOR|medium|Obor
+PARAZIT|medium|Krpelj ili vaš
+ULTRAZVUČAN|drop|weak
+ISPLIVATI|easy|Izroniti
+ISPLIVATI|medium|Doći na površinu
+GRADAC|drop|junk
+ULJAN|drop|weak
+HELSINŠKI|drop|weak
+PROLJEV|drop|unsuitable
+ATLETIČAR|easy|Takmičar na stazi
+VUNA|medium|Pređa za pletenje
+NADGROBNI|easy|... spomenik, ploča
+NADGROBNI|medium|Kao stećak (pridjev)
+ZVJEZDAN|medium|Kao noć bez oblaka
+TENISERKA|easy|Serena Vilijams, npr.
+TENISERKA|medium|Igračica s reketom
+RIBOLOVAC|easy|Ide na rijeku sa štapom
+BAVARSKI|drop|weak
+SJETVA|easy|Sijanje žita
+SJETVA|medium|Proljetni posao na njivi
+RIJEČKI|drop|weak
+GEODETSKI|drop|weak
+MEĐUDRŽAVNI|easy|Između dvije zemlje
+MEĐUDRŽAVNI|medium|Kao granični prelaz (pridjev)
+PLIVAČ|medium|Takmičar u bazenu
+KLADITI|easy|Staviti novac na ishod (se)
+PLESAČ|easy|Izvođač baleta
+MLAĐ|easy|Mlade ribe
+PČELINJI|easy|... vosak, rojevi
+DOGURATI|easy|Stići do cilja
+DOGURATI|medium|Dospjeti daleko
+OVACIJA|easy|Burni aplauz
+OVACIJA|medium|Klicanje publike
+MIGRENA|easy|Jaka glavobolja
+OBRAN|drop|not a base form
+MEDO|easy|Mali medvjed (od milja)
+MEDO|medium|Plišana igračka
+KAMENAC|easy|Naslaga u kotliću
+KAMENAC|medium|Zubni ... (talog)
+PREPUCAVANJE|easy|Razmjena vatre
+PREPUCAVANJE|medium|Verbalni okršaj
+KOMPARATIVAN|drop|not the usual form
+ASTRONOMSKI|hard|Ogroman (iznos)
+PECARA|drop|junk
+UŽINA|easy|Popodnevni obrok
+UŽINA|medium|Doručak u školi
+ZEMLJAK|easy|Čovjek iz istog kraja
+ZEMLJAK|medium|Sunarodnik
+TERMALAN|easy|... izvor, banja
+KRAVLJI|easy|... mlijeko, sir
+SUĐE|drop|not a word
+NOBELOVAC|medium|Andrić, npr.
+NAREZATI|easy|Isjeći na kriške
+VINSKI|medium|... podrum, čaša
+SPIRALA|easy|Zavojnica
+REZULTATSKI|drop|weak
+BUBNJAR|easy|Muzičar s palicama
+BUBNJAR|medium|Član benda iza seta
+ŠAMPANJAC|easy|Pjenušavo vino
+ŠAMPANJAC|medium|Piće za doček Nove godine
+UNSKI|drop|weak
+TESTIS|drop|unsuitable
+MOLEKULARAN|drop|weak
+KONTAKTAN|drop|weak
+BOKSER|easy|Takmičar u ringu
+BOKSER|medium|Ali ili Tajson
+ČEŠNJAK|drop|Croatian (bs: bijeli luk)
+RODICA|easy|Rođaka
+RODICA|medium|Kći strica ili ujaka
+RODICA|hard|Sestra od tetke
+ZOOLOŠKI|easy|... vrt
+HEMIKALIJA|easy|Hemijska supstanca
+SJEVEROZAPAD|medium|Smjer prema Atlantiku od nas
+ALERGIČAN|easy|Preosjetljiv (na polen)
+SLUZ|easy|Ljepljiva izlučevina
+SLUZ|medium|Puž je ostavlja
+SLUZ|hard|Mukozni sekret
+LOGIČKI|easy|Razuman
+LOGIČKI|medium|... zadatak, zagonetka
+KOTAO|medium|Kazan
+KOLEKTOR|easy|Sabirnik
+KOLEKTOR|medium|Solarni ... (krov)
+IZRAELAC|drop|ethnonym, sensitive
+MOKRAĆA|drop|unsuitable
+SKENER|easy|Uređaj za snimanje papira
+MRK|easy|Namrgođen
+MRK|medium|Tamnosmeđ (medvjed)
+MRK|hard|Sumoran pogled
+TURBINA|easy|Dio elektrane
+DOBACITI|easy|Prebaciti preko mreže
+DOBACITI|medium|Doviknuti
+ARTILJERIJSKI|drop|military
+ODSVIRATI|easy|Izvesti na instrumentu
+ODSVIRATI|medium|Zatrubiti kraj (sudija)
+UBACIVANJE|drop|weak
+SJEVEROISTOK|easy|Smjer između sjevera i istoka
+POSOLITI|easy|Dodati so
+BOGORODICA|easy|Isusova majka
+BOGORODICA|medium|Marija
+TOPLINSKI|drop|weak
+NAVIJANJE|easy|Bodrenje s tribina
+TROVATI|easy|Davati otrov
+ŠAMPIONSKI|drop|weak
+TRK|easy|Brz korak, trčanje
+TRK|medium|U ... (žurno)
+OTOPITI|medium|Rastopiti
+PLIVAČKI|easy|... bazen, stil
+PREDJELO|hard|Meze uz rakiju
+VOĆKA|easy|Stablo jabuke ili kruške
+ŽENKA|hard|Kokoš u odnosu na pijetla
+HRANJENJE|easy|Davanje obroka
+HRANJENJE|medium|Tov stoke
+MEDO|hard|Padington ili Pu
+NAREZATI|medium|Sjeckati na tanke listove
+SJEVEROISTOK|medium|Smjer ka Moskvi od nas
+TROVATI|easy|Davati smrtonosnu dozu
+TROVATI|medium|Kao Lukrecija Bordžija
+OTOPITI|medium|Rastaliti

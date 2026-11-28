@@ -1,0 +1,384 @@
+# Review of batch 010 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+ANAMNEZA|easy|Historija bolesti
+DUPLJA|hard|Očna ...
+KIŠOVIT|easy|Kad pada često
+KIŠOVIT|medium|Pun pljuskova
+KIŠOVIT|hard|... dan, april
+SKAKAONICA|easy|Mjesto za skokove na skijama
+SKAKAONICA|medium|Odskočna daska na bazenu
+SKAKAONICA|hard|Igman ima dvije
+VUKOJEBINA|drop|vulgar
+SUHOMESNAT|easy|... proizvodi (sudžuka)
+SUHOMESNAT|medium|Kao pršut (pridjev)
+SUHOMESNAT|hard|Od dimljenog mesa
+ISUŠITI|medium|Pretvoriti močvaru u polje
+JEZERCE|easy|Bara u parku
+JEZERCE|hard|Planinsko oko
+NAVIJAČICA|easy|Ona koja bodri tim
+NAVIJAČICA|hard|Ljubiteljica sporta
+TRČKARATI|easy|Lagano trčati
+TRČKARATI|medium|Juriti tamo-amo
+TRČKARATI|hard|Ići sitnim koracima
+KLONIRANJE|hard|Ovca Dolly
+ROSULJA|easy|Sitna kiša
+ROSULJA|medium|Kišica
+ROSULJA|hard|Lagana prolazna kiša
+BRODICA|easy|Mali čamac
+ENDOKRINOLOG|hard|Liječi štitnjaču
+JEDNINA|easy|Gramatički broj za jedno
+IZUMIRATI|medium|Nestajati polako
+IZUMIRATI|hard|Kao dinosaurusi nekad
+KAMELEON|hard|Prevrtljiva osoba (fig.)
+KUJA|hard|Majka štenadi
+PALMIN|easy|... ulje
+PALMIN|medium|Od tropskog drveta
+PALMIN|hard|... list
+HAJVAN|hard|Glupan (pogrdno)
+DIJAMANTAN|easy|Od brilijanta
+DIJAMANTAN|medium|Tvrd i sjajan
+DIJAMANTAN|hard|Sjajan kao brilijant
+AKVARIJ|drop|Croatian (bs: akvarijum)
+DERATIZACIJA|easy|Uništavanje štakora
+DERATIZACIJA|medium|Borba protiv glodara
+TRUPLO|hard|Leš
+BOA|medium|Zmija davilja
+BOA|hard|Pernati šal
+KOBILA|easy|Ženka konja
+KOBILA|medium|Majka ždrijebeta
+KUGLANA|easy|Sala s čunjevima
+KUGLANA|medium|Gdje se ruše čunjevi
+KUGLANA|hard|Dvorana za bowling
+LEDENJAK|drop|Croatian (bs: glečer)
+MRENA|medium|Riba iz porodice šarana
+MRENA|hard|... na oku
+STRUJATI|easy|Teći
+STRUJATI|medium|Kretati se kao zrak
+FUGA|easy|Polifoni oblik
+FUGA|medium|Bachova forma
+FUGA|hard|Spoj između pločica
+PRELET|hard|Let iznad grada
+ZALIJEVANJE|easy|Polijevanje cvijeća
+IMPERIJ|drop|Croatian (bs: imperija)
+ŠLJIVOVICA|medium|Rakija iz kazana
+ŠLJIVOVICA|hard|Domaća prepečenica
+IZBOČINA|easy|Ispupčenje
+URAVNOTEŽITI|easy|Izbalansirati
+URAVNOTEŽITI|medium|Stabilizovati sistem
+ZAKUSKA|easy|Predjelo
+ZAKUSKA|medium|Meze uz piće
+ZAKUSKA|hard|Užina, mali obrok
+ČEČENSKI|drop|weak
+PČELICA|easy|Vrijedna radilica
+PČELICA|hard|Marljiva osoba (fig.)
+KIŠNICA|easy|Voda s neba
+KIŠNICA|medium|Voda u buretu za vrt
+KIŠNICA|hard|Voda za pranje kose (staro)
+KUNIĆ|medium|Rođak zeca
+KUNIĆ|hard|Pitomi zec
+ZBROJ|drop|Croatian (bs: zbir)
+KRSTARITI|easy|Ploviti morem
+KRSTARITI|medium|Obilaziti luke
+KRSTARITI|hard|Lutati gradom autom
+NEGATIV|easy|Suprotno od pozitiva
+TESTER|easy|Ispitivač kvaliteta
+TESTER|medium|Probni uzorak parfema
+TESTER|hard|Alat za struju
+USTAŠTVO|hard|Pokret Ante Pavelića
+ŠILJAK|hard|Vrh planinskog grebena
+VISAK|easy|Uteg na koncu
+VISAK|medium|Instrument za vertikalu
+IMPOTENCIJA|drop|not family-friendly
+INZULINSKI|easy|... pumpa, šok
+INZULINSKI|medium|Kao terapija dijabetesa
+INZULINSKI|hard|... injekcija
+KATARAKT|easy|Zamućenje očne leće
+KATARAKT|hard|Mrena na oku
+RELATIVNOST|hard|Einsteinova teorija
+SHIZOFRENIJA|medium|Halucinacije i deluzije
+SLIKARICA|easy|Umjetnica sa štafelajem
+UZORKOVANJE|easy|Prikupljanje proba
+GUDAČ|easy|Violinista ili čelista
+GUDAČ|medium|Član kvarteta
+KOVINSKI|drop|Croatian (bs: metalni)
+CRNKA|easy|Žena crne kose
+CRNKA|medium|Brineta
+CRNKA|hard|Tamnokosa djevojka
+GOSTIONICA|hard|Svratište
+SEPARATIZAM|hard|Suprotno od unitarizma
+AJATOLAH|easy|Šiitski vjerski vođa
+AJATOLAH|medium|Homeini, npr.
+AJATOLAH|hard|Iranski kler
+KOLERA|easy|Infektivna bolest crijeva
+MONARH|easy|Vladar
+OKOMITO|easy|Vertikalno
+SEPARACIJA|medium|Odvojenost
+BULEVAR|hard|Avenija
+DŽELAT|medium|Krvnik
+GNOJ|easy|Đubrivo
+GNOJ|medium|Stajsko đubrivo
+GNOJ|hard|Žuta tekućina iz rane
+RASPEĆE|easy|Smrt na krstu
+RASPEĆE|medium|Kazna na krstu
+RASPEĆE|hard|Isusova muka
+ZEMLJORADNIK|easy|Seljak s plugom
+PERUANSKI|easy|Iz Lime
+PERUANSKI|medium|Kao Ande (pridjev)
+PERUANSKI|hard|Kao Machu Picchu (pridjev)
+RALJE|easy|Čeljusti
+RALJE|medium|Zubi zvijeri
+RALJE|hard|Smrtne ... (fig.)
+REAKTIVAN|medium|Impulsivan
+REAKTIVAN|hard|Hemijski aktivan
+SEDMERAC|easy|Kazneni udarac u rukometu
+SEDMERAC|medium|Rukometni penal
+SEDMERAC|hard|Šut sa sedam metara
+TURBOFOLK|easy|Ceca i Lepa Brena, npr.
+TURBOFOLK|medium|Folk pop
+KATRAN|hard|Crna tvar za puteve
+TJESNAC|easy|Morski prolaz
+TJESNAC|medium|Gibraltarski ...
+TJESNAC|hard|Uski kanal
+TOPIV|easy|Koji se otapa u vodi
+TOPIV|hard|Kao šećer u čaju
+ŽDRIJELO|hard|Grlo vulkana
+BIPOLARAN|hard|... poremećaj
+FIZIČKO|easy|... vaspitanje
+NJEDRA|easy|Grudi
+NJEDRA|medium|Prsa (poet.)
+NJEDRA|hard|Krilo, toplo okrilje
+PODGRIJATI|easy|Ugrijati ručak od juče
+USPINJATI|drop|not a base form (uspinjati se)
+RIVA|medium|Splitska promenada
+PREDGRUPA|easy|Bend prije glavnog
+PREDGRUPA|hard|Manje poznati bend
+TROJANSKI|easy|... konj, rat
+TROJANSKI|medium|Kao Helena i Paris (pridjev)
+TROJANSKI|hard|Kao virus u računaru
+CVJEĆAR|easy|Prodavac cvijeća
+CVJEĆAR|hard|Florist
+GRANATI|drop|junk
+TUROPOLJSKI|drop|weak
+EKOSUSTAV|drop|Croatian (bs: ekosistem)
+TUROBAN|medium|Mračan, sumoran
+TUROBAN|hard|Kao kišni novembar
+KOŠENJE|easy|Rezanje trave
+MELODIČAN|medium|Pjevljiv
+PJEŠADIJA|medium|Vojnici bez konja
+PJEŠADIJA|hard|Kraljica bojnog polja
+USKOK|medium|Senjski ratnik
+USKOK|hard|Antiturski gerilac
+KONOBA|hard|Podrum s vinom i pršutom
+OKSIDACIJA|medium|Rđanje metala
+OKSIDACIJA|hard|Hemijski proces
+EPIDEMIOLOG|hard|Prati širenje virusa
+RULET|easy|Kasinska igra s kuglicom
+SANKA|drop|not a base form (sanke)
+MEGAFON|medium|Razglas u ruci
+KRIZMA|easy|Katolički sakrament
+TRENIRKA|medium|Odjeća za trčanje
+MARIJANSKI|easy|... svetište
+MARIJANSKI|medium|Kao Međugorje (pridjev)
+NAVIJEŠTATI|easy|Najavljivati
+NAVIJEŠTATI|medium|Proricati
+NAVIJEŠTATI|hard|Biti predznak nečega
+SVETOSAVSKI|medium|Kao praznik 27. januara
+MEDVJEDIĆ|easy|Plišana igračka
+MEDVJEDIĆ|medium|Mladunče mrkog
+MEDVJEDIĆ|hard|Teddy
+TANIN|medium|Prirodni adstringens
+HABSBURŠKI|easy|... monarhija
+REŽANJ|easy|Kriška
+REŽANJ|medium|Komadić limuna
+REŽANJ|hard|Plućni ...
+ZVONAK|drop|weak
+AGRUM|hard|Citrus
+SISAR|easy|Životinja koja doji mladunce
+SISAR|hard|Toplokrvni dlakavac
+KLAVIRSKI|easy|... koncert, tipke
+KLAVIRSKI|medium|Kao Chopinova etida (pridjev)
+KLAVIRSKI|hard|... trio
+GITARSKI|easy|... solo, žice
+GITARSKI|medium|Kao Hendrixov rif (pridjev)
+GITARSKI|hard|... pojačalo
+IZRASLINA|medium|Kvrga na drvetu
+IZRASLINA|hard|Polip, bradavica
+PSIHODELIČAN|easy|Kao muzika šezdesetih
+PSIHODELIČAN|medium|Halucinantan
+PSIHODELIČAN|hard|Kao Pink Floyd (pridjev)
+CAKLINA|easy|Zubna gleđ
+CAKLINA|medium|Emajl
+CAKLINA|hard|Tvrdi sloj zuba
+KOMORSKI|easy|... orkestar, muzika
+KOMORSKI|medium|Za mali ansambl
+KOMORSKI|hard|Suprotno od simfonijskog
+LOVOROV|medium|... vijenac (pobjeda)
+PEKA|easy|Sač za pečenje
+PEKA|medium|Metalni poklopac sa žarom
+PEKA|hard|Teletina ispod ...
+SVJETINA|easy|Mnoštvo ljudi
+SVJETINA|medium|Rulja
+SVJETINA|hard|Gomila na trgu
+SOLINSKI|drop|weak
+DALMATINAC|easy|Pas s crnim tačkama
+DALMATINAC|medium|Stanovnik Splita
+DALMATINAC|hard|Pas iz 101 crtića
+LUKOVICA|medium|Kod tulipana
+MIRIŠLJAV|easy|Aromatičan
+MIRIŠLJAV|medium|Kao jorgovan
+MIRIŠLJAV|hard|Pun parfema
+GRANITNI|easy|... kocke, ploča
+GRANITNI|hard|Stjenovit
+PLATANA|drop|not standard (bs: platan)
+ZUJANJE|medium|Zvuk komarca
+BALVAN|easy|Debelo deblo
+BALVAN|medium|Trupac za brvnaru
+BALVAN|hard|... revolucija (1990.)
+GNOJAN|drop|weak
+PENJAČ|easy|Alpinist
+PENJAČ|medium|Planinar
+ŠOKAČKI|drop|weak
+NESLAN|medium|Bljutav
+NESLAN|hard|Glup (o vicu)
+PATAK|medium|Mužjak u jatu na bari
+PATAK|hard|Mužjak sa zelenom glavom
+UDOMAĆITI|easy|Pripitomiti
+UDOMAĆITI|hard|Primiti psa iz azila
+BOJNIK|drop|Croatian military rank
+MOLJAC|easy|Noćni leptirić
+MOLJAC|hard|Grize vunu u ormaru
+OTROVNICA|easy|Zmija poskok, npr.
+OTROVNICA|medium|Zmija s otrovom
+OTROVNICA|hard|Gljiva koja šteti zdravlju
+PATRIJARHAT|easy|Muška vlast u porodici
+CETINSKI|drop|weak
+GERMANSKI|medium|... jezici
+GERMANSKI|hard|Kao Goti i Vandali
+KOTARSKI|drop|weak
+MEDVJEĐI|easy|... šapa, brlog
+MEDVJEĐI|medium|Kao jazbina mrkog (pridjev)
+MEDVJEĐI|hard|... luk (biljka)
+ŽIVINA|easy|Perad
+ŽIVINA|medium|Kokoši i patke
+ŽIVINA|hard|Domaće ptice
+GLISER|easy|Brzi motorni čamac
+GLISER|medium|Brod koji klizi po vodi
+GLISER|hard|Čamac za skijanje na vodi
+SOMALIJSKI|easy|Iz Mogadiša
+SOMALIJSKI|medium|... gusari
+SOMALIJSKI|hard|Iz Roga Afrike
+ŠTITNIK|easy|Zaštita za koljeno
+ŠTITNIK|medium|Golmanova oprema
+ŠTITNIK|hard|Kaciga ili kostobran
+GURMANSKI|easy|... užitak
+GURMANSKI|medium|Za sladokusce
+KINOTEKA|easy|Arhiv filmova
+KINOTEKA|medium|Mjesto za stare filmove
+MENTOL|medium|U pastama za zube
+REPICA|medium|Žuta polja u maju
+SUDANSKI|easy|Iz Kartuma
+SUDANSKI|hard|Kao Nil (pridjev)
+POTOČIĆ|easy|Žubor kroz livadu
+POTOČIĆ|hard|Rječica
+TAMBUR|drop|not standard (bs: tambura)
+ŠUMARAK|easy|Gaj
+SUNET|easy|Obrezivanje dječaka
+SUNET|medium|Muslimanski običaj za dječake
+SUNET|hard|Svečanost uz obrezivanje
+GOLOBRAD|easy|Bez brade
+GOLOBRAD|medium|Mladić bez dlaka na licu
+GOLOBRAD|hard|Žutokljunac
+HARAČ|hard|Turska taksa nevjernika
+KUKOLJ|easy|Štetni korov
+NIZBRDICA|medium|Spust
+NIZBRDICA|hard|Pad, propadanje (fig.)
+GUSJENICA|medium|Lanac tenka
+GUSJENICA|hard|Postaje leptir
+PRIRAST|hard|Godišnji rast stabla
+SLJEZ|easy|Ljekovita biljka
+SLJEZ|medium|Biljka za grlo
+STRELJANA|hard|Poligon s metama
+TOPOGRAFSKI|easy|... karta
+TOPOGRAFSKI|hard|Kao izohipse (pridjev)
+VENUTI|easy|Sahnuti
+VENUTI|medium|Gubiti svježinu
+VENUTI|hard|Kopnjeti od tuge
+VINOGRADAR|easy|Uzgajivač loze
+VINOGRADAR|medium|Berač grožđa
+VINOGRADAR|hard|Proizvođač žilavke
+DUPIN|drop|Croatian (bs: delfin)
+PAPIGA|drop|Croatian (bs: papagaj)
+PLESANJE|medium|Igranje uz muziku
+UKRUG|easy|Kružno
+UKRUG|medium|Bez izlaza (o priči)
+PERISTIL|hard|Dvorište sa stubovima
+JABLAN|easy|Visoko vitko drvo
+JABLAN|medium|Topola
+JABLAN|hard|Simbol ponosa u pjesmi
+FENA|drop|acronym
+VEGETATIVAN|easy|Biljni
+VEGETATIVAN|medium|... nervni sistem
+VEGETATIVAN|hard|Nesvjestan (stanje)
+AKROBATSKI|easy|... skok, ples
+AKROBATSKI|medium|Kao cirkusni artista (pridjev)
+ERGELA|easy|Stado konja
+ERGELA|medium|Uzgajalište konja
+ERGELA|hard|Lipicaneri u Lipici
+MATIČNJAK|hard|Melisa
+SONG|drop|English
+KATUN|hard|Pastirsko naselje
+LJUŠTURA|medium|Kućica puža
+LJUŠTURA|hard|Kora oraha
+ANEKSIJA|easy|Pripajanje teritorija
+ANEKSIJA|hard|1908. u BiH
+GMIZAVAC|medium|Reptil
+GMIZAVAC|hard|Zmija ili gušter
+OPJEVATI|easy|Proslaviti u pjesmi
+OPJEVATI|medium|Ispjevati ep o junaku
+OPJEVATI|hard|Ovjekovječiti stihom
+PJEŠČARA|easy|Pustinja od pijeska
+PJEŠČARA|medium|Deliblatska ...
+PJEŠČARA|hard|Pjeskovito tlo
+SLANO|easy|Suprotno od slatkog
+SLANO|medium|Kao more
+SLANO|hard|Platiti ... (fig.)
+STUDENAC|hard|Hladni bunar
+ZVONJAVA|easy|Zvuk s tornja
+ZVONJAVA|hard|Zvuk budilnika
+LJUTO|medium|Kao čili papričica
+NABUJATI|easy|Narasti (rijeka)
+NABUJATI|hard|Oteći
+PJENUŠAV|easy|... vino
+PJENUŠAV|medium|Kao šampanjac
+ŠEĆERANA|easy|Fabrika šećera
+ŠEĆERANA|medium|Pogon za repu
+ŠEĆERANA|hard|Fabrika u Bijeljini
+FEREDŽA|easy|Ženski ogrtač s velom
+FEREDŽA|medium|Tradicionalno pokrivalo
+FEREDŽA|hard|Odjeća bosanskih hanuma
+BUMBAR|medium|Debeli dlakavi insekt
+BUMBAR|hard|Zujalica u cvijeću
+FILIGRANSKI|easy|... nakit
+FILIGRANSKI|medium|Precizan, sitan
+FILIGRANSKI|hard|Kao zlatni vez od žice
+KRSTARICA|hard|Aurora, npr.
+PRIJEVOJ|hard|Sedlo između vrhova
+VESLATI|hard|Pokretati kajak
+VIOLINIST|easy|Svirač gudačkog instrumenta
+# fixes after first apply
+JEDNINA|easy|Suprotno od množine
+ZALIJEVANJE|easy|Navodnjavanje cvijeća
+CRNKA|easy|Tamnokosa žena
+CRNKA|hard|Suprotno od plavuše
+PODGRIJATI|easy|Zagrijati ručak od juče
+OTROVNICA|medium|Zmija koja ujeda smrtonosno
+ŠTITNIK|easy|Oprema za koljeno
+PRIRAST|hard|Godišnji prinos drveta
+SLJEZ|easy|Biljka za čaj
+UKRUG|easy|Kružnim tokom
+OPJEVATI|medium|Napisati ep o junaku
+SLANO|easy|Kao more
+SLANO|medium|Začinjeno solju
+ŠEĆERANA|easy|Fabrika za repu
+ŠEĆERANA|medium|Pogon kristala za kafu
+PODGRIJATI|easy|Ponovo staviti ručak na šporet
+UKRUG|easy|Bez prestanka okolo

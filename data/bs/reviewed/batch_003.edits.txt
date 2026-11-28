@@ -1,0 +1,259 @@
+# Review of batch 003 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+IMUNOLOŠKI|drop|dull adjective
+TOPLOTAN|easy|... udar, talas
+TOPLOTAN|medium|Termički
+TOPLOTAN|hard|Kao izolacija kuće
+ČULO|easy|Vid, sluh ili njuh
+ČULO|medium|Osjet
+ČULO|hard|Šesto ... (intuicija)
+ODZIV|drop|weak clues
+PLANUTI|easy|Zapaliti se naglo
+PLANUTI|medium|Razljutiti se
+PLANUTI|hard|Buknuti
+PROJEKTIL|medium|Raketa ili metak
+PROJEKTIL|hard|Ispaljeno tijelo
+BRADAVICA|drop|unsuitable
+KILA|medium|Hernija
+KINEZ|easy|Stanovnik Pekinga
+KINEZ|medium|Konfucije po narodnosti
+GRAĐANKA|drop|weak
+MATEMATIČKI|drop|dull adjective
+ZARAZAN|easy|Koji se prenosi (bolest)
+ZARAZAN|medium|Infektivan
+ZARAZAN|hard|Kao smijeh (fig.)
+MATERNICA|drop|unsuitable
+TESTNI|drop|Qwen rejected
+NATJECATI|drop|Croatian
+PRIPREMANJE|drop|weak
+TEN|drop|not a usable word
+IGRAČICA|easy|Članica ženskog tima
+ALKOHOLNI|easy|... piće, pivo
+ALKOHOLNI|medium|Opojan
+ALKOHOLNI|hard|Kao rakija i vino (pridjev)
+PAKISTANSKI|drop|Qwen clues wrong
+DŽENAZA|medium|Klanja se prije ukopa
+FOLKLORAN|drop|not the usual form (folklorni)
+ARGENTINSKI|drop|weak
+MEHANIČKI|easy|... sat, pogon
+MEHANIČKI|medium|Mašinski
+MEHANIČKI|hard|Automatski, bez razmišljanja
+SVINJSKI|drop|weak
+LEŠ|drop|unsuitable
+IZRAČUNATI|easy|Sračunati
+IZRAČUNATI|medium|Odrediti matematički
+IZRAČUNATI|hard|Zbrojiti i podijeliti
+VALA|drop|not a base form
+SODA|medium|Natrijev bikarbonat
+BERLINSKI|drop|weak
+PČELAR|easy|Čuva košnice
+PČELAR|medium|Proizvođač meda
+UZROČNIK|medium|Izazivač bolesti
+UZROČNIK|hard|Klica, virus
+RUŽ|easy|Karmin
+RUŽ|medium|Boja za usne
+RUŽ|hard|Crveni trag na čaši
+PORTUGALAC|easy|Stanovnik Lisabona
+PORTUGALAC|medium|Ronaldo po narodnosti
+PORTUGALAC|hard|Luzitanac
+ŽLIJEZDA|easy|Organ koji luči hormone
+ORDINACIJA|easy|Doktorov kabinet
+ARHEOLOG|easy|Kopa po prošlosti
+TRENERSKI|drop|dull adjective
+ZVJEZDICA|medium|Znak * u tekstu
+ZVJEZDICA|hard|Mala slava, starleta
+TAKSA|easy|Pristojba, naknada
+TAKSA|medium|Boravišna ... za turiste
+TAKSA|hard|Jazavičar
+BICIKLIZAM|easy|Vožnja dvotočkaša kao sport
+LJUBLJANSKI|drop|weak
+BORILAČKI|easy|... vještine, sportovi
+SKIJAŠKI|easy|... staza, lift
+SKUHATI|medium|Pripremiti kahvu
+PLANINAR|easy|Ljubitelj vrhova
+SUSJEDSTVO|easy|Komšiluk
+KRAJIŠKI|drop|Qwen rejected
+DRVNI|easy|... industrija, masa
+DRVNI|medium|Kao pilana i stolarija
+IZRASTI|medium|Nići, porasti
+URIN|drop|unsuitable
+SREBREN|drop|Qwen rejected
+PROBAVNI|drop|Qwen rejected
+KOZMETIKA|easy|Ruž, puder i krema
+KOZMETIKA|medium|Njega lica i tijela
+DŽIHAD|drop|sensitive
+VOKAL|easy|Samoglasnik
+VOKAL|medium|Pjevač benda
+TROVANJE|easy|Intoksikacija
+TROVANJE|medium|Pokvarena hrana ga izaziva
+IRSKI|drop|Qwen rejected
+MILJA|medium|Oko 1609 metara
+HITAC|easy|Pucanj
+HITAC|medium|Šut na gol
+VELIKOSRPSKI|drop|political
+OPTIČKI|hard|... vlakno, iluzija
+LAN|easy|Biljka za laneno ulje
+LAN|medium|Tkanina za ljetne košulje
+LAN|hard|Prošla godina (narodski)
+UBACIVATI|easy|Stavljati unutra
+UBACIVATI|medium|Centrirati loptu u šesnaesterac
+NJUJORŠKI|drop|weak
+IMUN|medium|Otporan
+IMUN|hard|Zaštićen od gonjenja
+STARTATI|drop|Qwen rejected
+TERETAN|drop|not a word
+TRICA|easy|Sitnica
+TRICA|medium|Šut za tri poena
+TRICA|hard|Malenkost
+BRDSKI|easy|... biciklizam, put
+GITARIST|easy|Svira šest žica
+GITARIST|medium|Član benda s trzalicom
+RUDARSKI|drop|Qwen rejected
+FINSKI|drop|Qwen rejected
+SENIORSKI|drop|Qwen rejected
+AKUTAN|drop|Qwen rejected
+TEATARSKI|drop|Qwen rejected
+OBJEKTIV|medium|Nepristrasan
+VJEŠTICA|easy|Baba Jaga
+VJEŠTICA|medium|Leti na metli
+VJEŠTICA|hard|Coprnica
+NIZOZEMSKI|drop|Croatian usage
+ATLETSKI|easy|... staza, miting
+ĆEVAP|medium|Ide u somun s lukom
+ĆEVAP|hard|Mesni valjušak s roštilja
+DIV|easy|Gorostas
+DIV|medium|Golijat
+DIV|hard|Kiklop, npr.
+TJESTENINA|medium|Špageti ili makaroni
+DIZANJE|easy|... tegova (disciplina)
+SADNICA|easy|Mladica za voćnjak
+SADNICA|medium|Presadak
+CAZINSKI|drop|weak
+ALUMINIJSKI|drop|weak
+VOZATI|drop|not a standard word
+GLAZBENIK|drop|Croatian
+KOPNEN|drop|not a usual form
+MLIJEČAN|easy|... zub, proizvod
+MLIJEČAN|medium|Kao sir i jogurt (pridjev)
+DIZELSKI|drop|weak
+ZET|easy|Kćerin muž
+ZET|medium|Muž od sestre
+KAPITEN|drop|Croatian form
+CVJETAN|drop|Qwen rejected
+KUPAĆI|drop|Qwen rejected
+KUHINJSKI|easy|... sto, nož
+KUHINJSKI|medium|Kao lonac i tava (pridjev)
+NASELJEN|drop|Qwen rejected
+UMJETNICA|easy|Slikarka ili kiparka
+VAGINA|drop|unsuitable
+ZAČINITI|easy|Dodati biber i so
+ZAČINITI|medium|Popapriti
+RAFTING|easy|Spust niz brzake (Una, Tara)
+KATALONSKI|drop|weak
+ASTMA|medium|Bolest otežanog disanja
+INSEKT|easy|Šestonožac
+INSEKT|medium|Kukac
+ŠAMPON|easy|Sredstvo za pranje kose
+ŠAMPON|medium|Ide uz regenerator
+ŠAMPIONAT|drop|Qwen rejected
+OBDUKCIJA|drop|unsuitable
+ŠTIT|easy|Zaštita viteza
+ŠTIT|hard|Oklop protiv udaraca
+BAROKAN|drop|not a usual form
+SKIJAŠ|easy|Takmičar na snijegu
+SKIJAŠ|medium|Spušta se niz Jahorinu
+KONJICA|easy|Vojska na konjima
+KONJICA|medium|Kavalerija
+GLAVICA|easy|... kupusa, luka
+GLAVICA|medium|Vrh čiode
+LOPTICA|easy|Teniska ...
+HEPATITIS|easy|Upala jetre
+MILIMETAR|medium|Hiljaditi dio metra
+ISTRČATI|easy|Izaći trčeći
+ISTRČATI|medium|Pretrčati maraton
+ŠAHOVSKI|easy|... tabla, figura
+SUNČANJE|easy|Ležanje na plaži
+SUNČANJE|medium|Tamnjenje kože
+RAČUNARSKI|easy|... igra, program
+MOSKOVSKI|drop|weak
+ARGENTINAC|easy|Stanovnik Buenos Airesa
+ARGENTINAC|medium|Mesi po narodnosti
+OPLODNJA|drop|unsuitable
+KOREJSKI|drop|Qwen rejected
+LASERSKI|easy|... štampač, zrak
+KONCERTNI|drop|weak
+NATJECATELJ|drop|Croatian
+KIŠAN|drop|not a usual word
+NORMALA|easy|Okomica na tangentu
+ŽENICA|drop|not a usable word
+POSAVSKI|easy|Iz kraja uz Savu
+POSAVSKI|medium|Kao Orašje i Odžak (pridjev)
+BRONČAN|medium|Kao treća medalja
+OZRAČJE|drop|weak
+LIVANJSKI|drop|weak
+EMIRAT|easy|Katar ili Dubai
+DOIGRAVANJE|drop|Croatian
+JUŽNOAFRIČKI|drop|weak
+CJEPIVO|drop|Croatian (bs: vakcina)
+MIRISAN|easy|Aromatičan
+MIRISAN|medium|Kao jorgovan i lavanda
+SLOVAČKI|drop|weak
+ZRETI|hard|Dozrijevati na suncu
+ETERIČAN|easy|... ulje (aroma)
+ETERIČAN|medium|Nježan, prozračan
+SPERMA|drop|unsuitable
+DLAČICA|drop|weak
+PSIHA|medium|Duševno stanje
+NAMAZATI|easy|Premazati puterom
+VENTIL|medium|Regulator pritiska
+ASTRONAUT|medium|Kosmonaut
+NOŠNJA|easy|Narodno odijelo
+REPER|easy|Izvođač hip-hopa
+REPER|medium|Muzičar s rimama
+ČETVORKA|hard|Ocjena vrlo dobar
+ANTIFAŠIST|drop|political
+ZEMLJIŠNI|easy|... knjige, parcela
+PLINSKI|easy|... boca, peć
+ALFA|easy|Prvo slovo grčkog alfabeta
+ALFA|medium|Početak (... i omega)
+KRONIČAN|drop|Croatian form (bs: hroničan)
+FINALIST|easy|Učesnik završnog meča
+ZOVA|easy|Grm sa sokom od cvijeta
+ZOVA|medium|Bazga
+FIZIKALAN|drop|weak
+OVOSEZONSKI|drop|weak
+ŠEĆERNI|easy|... repa, bolest
+PROMJER|medium|Mjera širine kruga
+UNIVERZUM|medium|Kosmos
+OPALITI|medium|Ispaliti metak
+VINOGRAD|easy|Zasad vinove loze
+PRŽITI|easy|Peći na tavi
+REAKTOR|easy|Srce nuklearke
+PRIGRADSKI|easy|Kao naselja oko grada
+PRIGRADSKI|medium|Suburbani
+UBOD|easy|Trag pčele na koži
+ALERGIJSKI|easy|... reakcija, osip
+TOPLANA|medium|Proizvodi toplu vodu
+DALMATINSKI|drop|weak
+ZAVIČAJAN|drop|not the usual form
+MAGNEZIJ|easy|Metal za vatromet
+KRUMPIR|drop|Croatian (bs: krompir)
+STARLETA|easy|Mlada glumica u usponu
+STARLETA|medium|Zvjezdica
+SKENIRANJE|easy|Snimanje papira u kompjuter
+FONTANA|hard|Sebilj je jedna takva
+UPAD|easy|Provala
+UPAD|medium|Ulazak bez poziva
+UPAD|hard|Nespretna opaska
+ETER|medium|Hemijski anestetik
+ETER|hard|Program u ... (TV)
+KLASIK|easy|Bezvremensko djelo
+TALIJAN|drop|Croatian (bs: Italijan)
+KOŠTAN|drop|weak
+ESTRADNI|easy|... zvijezda, pjevač
+ISTRČATI|medium|Izletjeti na teren
+PLINSKI|medium|Gasni
+ALFA|easy|Prvo grčko slovo
+FINALIST|medium|Jedan od posljednja dva
+OPALITI|hard|Lupiti šamar
+VINOGRAD|medium|Brdo s lozom za berbu
+TOPLANA|medium|Grije stanove zimi

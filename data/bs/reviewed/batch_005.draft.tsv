@@ -1,0 +1,301 @@
+answer	status	easy	medium	hard	band	topics	note
+SAGORIJEVANJE	ok	Gorenje	Hemijska reakcija	Proces oksidacije	3	nauka	
+PJEVAČKI	ok	Za vokal	Muzički žanr	Glasovni nastup	3	muzika	
+EVROPSKA	rejected				3	geografija	nije osnovni oblik (ženski rod, pridjev)
+JAHATI	ok	Vožnja konja	Sedlo i uzde	Konjički sport	3	sport	
+NAVODNJAVANJE	ok	Vještački kiša za polja		Namakanje zemljišta	3	priroda	medium: Sustav za zalijevanje [not Bosnian spelling: Sustav]
+VISORAVAN	ok		Planinska ravnica		3	priroda	easy: Visoka ravna površina [clue word VISOKA shares the root VISO] | hard: Visoravan [clue contains the answer]
+RESPIRATORAN	ok	Koji se odnosi na disanje	Povezan s plućima	Relativan na dah	3	nauka	
+RAZGRANIČENJE	ok		Podjela teritorija		3	bih	easy: Postavljanje granice [clue word GRANICE shares the root GRAN] | hard: Definisanje granica [clue word GRANICA shares the root GRAN]
+NATALITET	ok		Broj novorođenčadi		3	nauka	easy: Stopa rođenosti [not Bosnian spelling: rođenosti] | hard: Fertilitet [not Bosnian spelling: Fertilitet]
+SLIKARSKI	rejected				3	muzika	nije osnovni oblik, pridjev je Slikarski (veliko slovo nije greška ali traži se osnovni oblik bez sufiksa ako je moguće, ovdje je sufiks -ski, osnovni je slikar, ali pridjev je validan. Međutim, tema muzika je kontradiktorna za slikarski. Slikarski se odnosi na slikarstvo, ne muziku.)
+LITI	rejected				3	nauka	nije bosanska riječ u ovom obliku, glagol je litijum ili greška u kucanju za LITI (metal) ili LITI (glagol litijum? ne). Glagol "liti" znači sipati tekućinu. Ako je tema nauka, možda se misli na LITIUM. Ali riječ je LITI. Pretpostavka: greška u kucanju za LITIUM ili glagol LITI. Ako je glagol LITI (sipati), tema nauka ne odgovara. Ako je LITIUM, nije osnovni oblik. Odbijam zbog nejasnoće i teme.
+PODZEMLJE	ok	Svijet ispod tla	Prostor ispod površine		3	priroda	hard: Podzemni svijet [clue word PODZEMNI shares the root PODZ]
+ORAŠASTI	rejected				3	hrana	nije osnovni oblik, pridjev je Orašasti (veliko slovo nije greška ali traži se osnovni oblik. Osnovni oblik pridjeva je Orašasti. Međutim, pravilo kaže "nije osnovni oblik (npr. TALENTOVANA)". Orašasti je osnovni oblik pridjeva. Ali tema hrana. Orašasti plodovi. Riječ je validna. Provjerimo pravilo: "odbij riječ ako nije bosanska... ili ako nije osnovni oblik". Orašasti je osnovni oblik pridjeva. Ali možda se traži imenica? Ne, piše pridjev. Dakle, OK. Ali ček, primjer TALENTOVANA je odbijen jer je ženski rod imenice u genitivu? Ne, talentovana je pridjev. Možda je odbijen jer je specifičan oblik. Orašasti je standardni pridjev. Prihvatam.
+HAMBURGER	ok	Brzi sendvič			3	hrana	medium: Hamburger [clue contains the answer] | hard: Pljeskavica u pecivu [not Bosnian spelling: Pljeskavica]
+KOSTUR	ok	Okvir tijela životinje	Skelet	Okosnica	3	zivotinje	
+MRAMOR	ok	Kamen za kipove	Bijeli kamen		3	priroda	hard: Stijenka [not Bosnian spelling: Stijenka]
+PLJESAK	ok	Kraj nastupa		Ručice	3	muzika	medium: Applauz [not Bosnian spelling: Applauz]
+PALJBA	rejected				3	sport	nije osnovni oblik (paliti/paliti vatru)
+AUDICIJA	ok	Probni nastup	Slušanje kandidate	Prijemni ispit	3	muzika	
+SLUŠATELJ	ok		Publika	Glasač	3	muzika	easy: Onaj tko sluša radio [clue word SLUŠA shares the root SLUŠ; not Bosnian spelling: tko]
+ELEKTROMOTOR	ok	Pretvara struju u pokret	Motor	Pogonska jedinica	3	nauka	
+CAK	ok	Grad u BiH	Rodni grad Alije	Bosanskohercegovački grad	3	bih	
+ANALOGIJA	ok	Sličnost između stvari	Paralela	Usporedba	3	nauka	
+KULINARSKI	rejected				3	hrana	nije osnovni oblik (kulinarski -> kulinarka/kulinar)
+OSCILACIJA	ok	Kolebanje tijela	Periodično kretanje	Promjena veličine s vremenom	3	nauka	
+LIMUNOV	ok			Sastojak čaja	3	hrana	easy: Boja žute limuna [clue word LIMUNA shares the root LIMU] | medium: Kiselkast ukus [not Bosnian spelling: Kiselkast]
+OGULITI	ok	Ukloniti koricu	Priprema krumpira	Radnja prije kuhanja	3	hrana	
+SNAJPER	rejected				3	sport	nije bosanska riječ, bosanski: snajper
+ŠTAFETA	ok	Trka s palicom	Ekipni atletski događaj	Prijenos štapa	3	sport	
+VUKOVARSKI	rejected				3	bih	nije osnovni oblik, pridjev od imenice
+TROKUT	ok	Geometrijski lik	S tri stranice	Oblik zastave	3	nauka	
+KOKICA	ok	Pucnjava u zraku	Praznični zvuk	Zvuk vatre	3	priroda	
+KLIZITI	rejected				3	sport	nije bosanska riječ, bosanski: klizati
+MAŠINERIJA	ok	Skup strojeva	Tehnička oprema	Radnički alat	3	nauka	
+VIRUSNI	rejected				3	nauka	nije osnovni oblik (glagolski pridjev)
+OPSERVATORIJ	ok	Zvjezdarnica	Vidikovac za zvijezde		3	nauka	hard: Astronomska opservatorija [clue word OPSERVATORIJA shares the root OPSE]
+PJESMICA	ok		Dijelovi himne	Kratka melodija	3	muzika	easy: Mala pjesma [clue word PJESMA shares the root PJES]
+GUSTOĆA	ok		Težina po zapremini	Koncentracija materije	3	nauka	easy: Gustina tvari [clue word GUSTINA shares the root GUST; not Bosnian spelling: Gustina]
+JEDRILICA	ok		Trkački čamac	Plovilo bez motora	3	sport	easy: Brod na jedra [clue word JEDRA shares the root JEDR]
+ŠUTA	ok	Gol u fudbalu	Pogodak mreže	Završni udarac	3	sport	
+ATMOSFERSKI	rejected				3	priroda	nije osnovni oblik (glagolski pridjev)
+MAGISTRALA	ok	Glavni put	Auto-put	Velika cesta	3	geografija	
+ŠPORTSKI	rejected				3	sport	nije osnovni oblik (glagolski pridjev)
+BOMBON	ok	Slatkiš	Čokolada	Poslastica	3	hrana	
+HIPOTEZA	ok	Naučna pretpostavka	Pretpostavka za dokaz	Teorijska osnova	3	nauka	
+LOVIŠTE	ok	Mjesto za lov	Stanište životinja	Polje za lovce	3	priroda	
+SLAST	ok	Ugodan okus	Užitak u hrani	Suprotno od gorčine	3	hrana	
+PROCVAT	ok	Cvjetanje biljaka	Proljetni period	Faza rasta biljaka	3	priroda	
+GORIV	rejected				3	nauka	nije osnovni oblik, bosanski: goriv
+ZAGAĐIVAČ	ok		Izvor onečišćenja	Štetni faktor	3	priroda	easy: Onaj što zagađuje [clue word ZAGAĐUJE shares the root ZAGA]
+ZAMRZAVANJE	ok	Pretvaranje u led	Hladno čuvanje hrane	Fizički proces	3	priroda	
+KLAPA	ok	Vokalni ansambl	Dalmatinska grupa	Pjevački sastav	3	muzika	
+GINEKOLOŠKI	rejected				3	nauka	nije osnovni oblik, bosanski: ginekološki
+NABOJ	ok	Električni punjenje	Emocionalna energija	Fizička veličina	3	nauka	
+SMRZNUT	ok	Ledena kora na vodi	Stanje nakon mraza		3	priroda	hard: Zaleđeno drvo [not Bosnian spelling: Zaleđeno]
+TRIJEM	ok	Ulaz u zgradu	Predvorje	Hala	3	nauka	
+ZALEĐE	ok	Led na rijeci			3	priroda	medium: Zaleđena površina [clue word ZALEĐENA shares the root ZALE] | hard: Ledni pokrivač [not Bosnian spelling: Ledni]
+JEDENJE	ok	Radnja uzimanja hrane	Akt jesti	Obrok	3	hrana	
+OBRONAK	ok	Strmina brda	Padina	Kosina	3	priroda	
+UGRIZ	ok	Zubi u mesu			3	hrana	medium: Griz [clue word GRIZ shares the root GRI] | hard: Kad se pas zagrizao [clue word ZAGRIZAO shares the root GRI; not Bosnian spelling: zagrizao]
+PSIHIJATRIJA	ok	Liječenje uma	Medicinska specijalnost	Grana medicine	3	nauka	
+ZDJELICA	ok		Posuda za juhu	Sredina za hranu	3	hrana	easy: Mala zdjela [clue word ZDJELA shares the root ZDJE]
+AKUMULATOR	ok	Skladište struje	Baterija	Izvor napajanja	3	nauka	
+APSORPCIJA	ok	Upijanje tečnosti	Proces gutanja	Uzimanje u sebe	3	nauka	
+POSTULAT	ok	Teza u matematici	Polazna pretpostavka	Načelo dokaza	3	nauka	
+HIBRID	ok	Mješavina vrsta	Križanac		3	nauka	hard: Međuvrsta [not Bosnian spelling: Međuvrsta]
+LUČENJE	ok	Odvajanje čestica	Fizikalni proces	Separacija	3	nauka	
+RETROVIZOR	rejected				3	sport	tema je auto, ne sport
+ŠUMARSKI	rejected				3	priroda	nije osnovni oblik (pridjev)
+GEOMETRIJSKI	rejected				3	nauka	nije osnovni oblik (pridjev)
+KUBANSKI	rejected				3	geografija	nije osnovni oblik (pridjev)
+NAVRATITI	ok	Brzo doći	Zaustaviti se	Zaletjeti se	3	sport	
+TUČNJAVA	ok	Svađa šakama	Bijesna borba		3	sport	hard: Masovna tučnjava [clue contains the answer]
+INFUZIJA	ok	Kapi u bolnici	Lijek kapljicom	Ulijevanje	3	nauka	
+ŠPORT	rejected				3	sport	hrvatska riječ, bosanski: sport
+FOSILAN	ok	Ostatak drevnih organizama	Starinski trag u stijeni	Nastaje od biljaka i životinja	3	nauka	
+SINAGOGA	ok	Mjesto molitve za Jevreje	Hram u Jerusalimu	Mjesto okupljanja vjernika	3	bih	
+DERMATOLOG	ok			Liječi osipe i rane	3	nauka	easy: Lječnik za kožu [not Bosnian spelling: Lječnik] | medium: Specijalista za epidermis [not Bosnian spelling: epidermis]
+SVAT	ok	Gost na vjenčanju		Praznični gost	3	bih	medium: Učesnik svadbe [clue word SVADBE shares the root SVA]
+MLADENAC	ok		Muškarac koji se ženi	Vjenčani par	3	bih	easy: Mladoženja na vjenčanju [clue word MLADOŽENJA shares the root MLAD]
+BUJICA	ok	Brzi vodotok nakon kiše	Planinski potok		3	priroda	hard: Poplavni tok [not Bosnian spelling: Poplavni]
+KRSNI	ok	Povezan s rođenjem	Obredni simbol	Duhovni dar	3	bih	
+VEGETACIJA	ok	Biljni pokrivač	Šuma i livada		3	priroda	hard: Živi organizmi koji fotosintetišu [not Bosnian spelling: fotosintetišu]
+SMOĆI	rejected				3	priroda	nije osnovni oblik glagola, bosanski: smući
+LANJSKI	ok		Sa obale	Poreklom sa Lijeva	3	bih	easy: Pridjev za otok [not Bosnian spelling: otok]
+ŠKORPION	ok	Opasan morski stvorenje		Ima otrovnu bodlju	3	zivotinje	medium: Član beskralježnjaka [not Bosnian spelling: beskralježnjaka]
+RECIKLAŽA	ok				3	nauka	easy: Reciklaža otpada [clue contains the answer] | medium: Obrada recikliranog materijala [clue word RECIKLIRANOG shares the root RECI; not Bosnian spelling: recikliranog] | hard: Reciklaža plastike [clue contains the answer]
+SVIRANJE	ok		Izvođenje muzike		3	muzika	easy: Akt sviranja instrumenta [clue word SVIRANJA shares the root SVIR] | hard: Akt sviranja instrumenta [clue word SVIRANJA shares the root SVIR]
+DIN	ok	Novčana jedinica BiH	Valuta Bosne i Hercegovine	Novčana jedinica BiH	3	bih	
+PRAVOSLAVLJE	ok				3	bih	easy: Hrišćanska vjera [not Bosnian spelling: Hrišćanska] | medium: Vjera pravoslavaca [clue word PRAVOSLAVACA shares the root PRAV] | hard: Hrišćanska vjera [not Bosnian spelling: Hrišćanska]
+LJUSKA	ok	Tvrdi omotač jajeta	Omotač sjemenke	Tvrdi omotač jajeta	3	priroda	
+SKIJA	ok	Sport na snijegu	Zimski sport	Sport na snijegu	3	sport	
+RAČUNANJE	ok	Matematičke operacije		Matematičke operacije	3	nauka	medium: Izračunavanje vrijednosti [clue word IZRAČUNAVANJE shares the root RAČU]
+VESTA	rejected				3	nauka	nije bosanska riječ, bosanski: vijest
+UTEG	ok	Težina na vagi	Fizička veličina	Jedinica za masu	3	nauka	
+HRVATICA	rejected				3	bih	nije bosanska riječ, bosanski: Hrvatica
+EREKCIJA	ok	Fiziološki proces	Stanje muškog organa	Medicinski termin	3	nauka	
+FETUS	ok		Razdoblje trudnoće	Biološki razvoj	3	bih	easy: Nerodjeno dijete [not Bosnian spelling: Nerodjeno]
+NADMORSKI	ok	Visina iznad mora	Geografski pojam	Reljefni podatak	3	geografija	
+KAMENČIĆ	ok		Prirodni materijal	Dio stijene	3	priroda	easy: Mali kamen [clue word KAMEN shares the root KAME]
+PLESAČICA	ok	Žena koja pleše	Umjetnica na sceni		3	muzika	hard: Izvođač plesa [clue word PLESA shares the root PLES]
+POTRČATI	rejected				3	sport	nije osnovni oblik, bosanski: potrčati
+ALGA	rejected				3	priroda	nije bosanska riječ, bosanski: alga
+ŠTITNJAČA	ok	Žlijezda u vratu	Endokrini organ	Proizvodi hormone	3	nauka	
+AMORTIZER	ok	Smanjuje udarce u vozilu	Dio ovjesa automobila	Gasi vibracije na biciklu	3	sport	
+OSTEOPOROZA	ok	Bolest kostiju	Gubitak koštane mase	Krhkost kostiju	3	nauka	
+SOCIOLOGIJA	ok	Nauka o društvu	Izučava društvene odnose	Grana društvenih nauka	3	nauka	
+SOLUCIJA	ok	Rješenje problema	Smjesa supstanci		3	nauka	hard: Tekuća tvar u kemiji [not Bosnian spelling: kemiji]
+MAR	ok	Utrka na duge staze		Trka od 42 km	3	sport	medium: Atletski disciplin [not Bosnian spelling: disciplin]
+OPTICAJ	ok	Brzina svjetlosti u vakuumu	Fizikalna konstanta	Brzina svjetlosnog signala	3	nauka	
+LIGAŠKI	ok	Povezan s ligom		Odnosi se na prvenstvo	3	sport	medium: Takmičarski status [not Bosnian spelling: Takmičarski]
+PROPORCIJA	ok	Omjer dijelova cjeline		Matematička jednakost omjera	3	nauka	medium: Ujerenost oblika [not Bosnian spelling: Ujerenost]
+PREPONA	ok		Sjekač u jahanju	Barijera za preskakanje	3	sport	easy: Prepreka u atletici [clue word PREPREKA shares the root PREP]
+OŠTRICA	ok				3	priroda	easy: Oštri dio noža [clue word OŠTRI shares the root OŠTR] | medium: Rub sekire [not Bosnian spelling: sekire] | hard: Dio oštrog alata [clue word OŠTROG shares the root OŠTR]
+KOLIBA	ok		Skromno stanovanje	Zimska nastamba	3	priroda	easy: Drvena koliba u šumi [clue contains the answer]
+PROKUHATI	ok		Priprema čaja	Vrenje tekućine	3	hrana	easy: Kuhati dok ne zakipi [clue word KUHATI shares the root KUHA]
+KRALJEŽNICA	ok			Ženka koja polaže jaja	3	nauka	easy: Matica u pčelinjem društvu [not Bosnian spelling: pčelinjem] | medium: Kraljica pčela [clue word KRALJICA shares the root KRAL]
+ADITIV	ok	Dodatak hrani za duži rok	Punila u hrani	Sastojak za konzerviranje	3	hrana	
+APSORBIRATI	ok	Upiti tečnost ili energiju		Upijanje svjetlosti	3	nauka	medium: Uspijati u sebi [not Bosnian spelling: Uspijati]
+INFEKTIVAN	ok	Zarazan, širi bolest			3	nauka	medium: Kontagiozan [not Bosnian spelling: Kontagiozan] | hard: Prijenosiv na druge [not Bosnian spelling: Prijenosiv]
+KATASTARSKI	ok		Zemljišni podaci	Registar nepokretnosti	3	nauka	easy: Odnosi se na katastar [clue word KATASTAR shares the root KATA]
+KVASAC	ok		Pečurka za hljeb	Dizalo za peciva	3	hrana	easy: Gljivica za dizanje tijesta [not Bosnian spelling: Gljivica]
+MAKARSKI	ok		Dalmatinski grad		3	bih	easy: Pridjev za Makarsku [clue word MAKARSKU shares the root MAKA] | hard: Adrijatska rivijera [not Bosnian spelling: Adrijatska]
+OKUSITI	ok	Probati hranu na jeziku	Degustirati		3	hrana	hard: Kuštati ukus [not Bosnian spelling: Kuštati]
+SKENIRATI	ok	Prikazati sliku na ekranu	Digitalno preslikavanje	Metoda snimanja	3	nauka	
+SKANDINAVSKI	ok		Izvorno nordijski		3	geografija	easy: Pripada Skandinaviji [clue word SKANDINAVIJI shares the root SKAN] | hard: Relativni pridev [not Bosnian spelling: pridev]
+UDARANJE	ok		Fizički kontakt	Radnja napada	3	sport	easy: Akt udarca [clue word UDARCA shares the root UDAR]
+HORMONSKI	ok		Endokrini sistem		3	nauka	easy: U vezi s hormonima [clue word HORMONIMA shares the root HORM] | hard: Relativni pridev [not Bosnian spelling: pridev]
+AUSTRIJANAC	ok		Čovjek iz Beča		3	geografija	easy: Državljanin Austrije [clue word AUSTRIJE shares the root AUST] | hard: Relativni pridev [not Bosnian spelling: pridev]
+VINOV	ok		Proizveden od grožđa		3	priroda	easy: Pripada vinu [clue word VINU shares the root VIN] | hard: Relativni pridev [not Bosnian spelling: pridev]
+OSMANLIJSKI	ok				3	bih	easy: Pripada Osmanlijama [clue word OSMANLIJAMA shares the root OSMA] | medium: Osmanski period [clue word OSMANSKI shares the root OSMA] | hard: Relativni pridev [not Bosnian spelling: pridev]
+ŽETVA	ok	Berba žitarica	Prikupljanje roda	Poljoprivredni rad	3	priroda	
+MARGARIN	ok		Zamjena za maslac		3	hrana	easy: Namaz od biljnih masti [not Bosnian spelling: Namaz] | hard: Hidrogenizirana mast [not Bosnian spelling: Hidrogenizirana]
+SVINJETINA	ok			Vrsta mesa	3	hrana	easy: Meso svinje [clue word SVINJE shares the root SVIN] | medium: Jelo od svinjskog mesa [clue word SVINJSKOG shares the root SVIN; not Bosnian spelling: svinjskog]
+DORUČKOVATI	ok	Prvi obrok u danu	Jesti prije podne	Protivno ručati	3	hrana	
+RUČATI	ok	Srednji dnevni obrok	Jesti u podne	Protivno doručkovati	3	hrana	
+BUBREŽNI	ok		Vezan za organe za filtriranje		3	nauka	easy: Pridjev za bubrege [clue word BUBREGE shares the root BUBR] | hard: Relativni pridjev od bubreg [clue word BUBREG shares the root BUBR]
+UGLJENI	ok	Sastojak za zagrijavanje	Crno gorivo		3	nauka	hard: Pridjev od ugljik [clue word UGLJIK shares the root UGLJ]
+STRIJELA	ok	Oružje sa lukom	Sportski projektil	Letjelica sa perjem	3	sport	
+PLANTAŽA	ok	Velika poljoprivredna površina	Gospodarstvo za uzgoj biljaka		3	priroda	hard: Prostor za kavu ili kakao [not Bosnian spelling: kavu]
+KONJIČKI	ok		Vezan za jahanje		3	sport	easy: Pridjev od konj [clue word KONJ shares the root KONJ] | hard: Relativni pridjev od konj [clue word KONJ shares the root KONJ]
+MAMAC	ok	Predmet za ulov ribe	Ishrana za lov	Ono što privlači pažnju	3	sport	
+MINARET	ok	Visoki toranj na džamiji	Arhitektonski detalj		3	bih	hard: Mjesto za ezan [not Bosnian spelling: ezan]
+ANTIDEPRESIV	ok	Lijek protiv depresije	Farmaceutski preparat		3	nauka	hard: Suprotan depresivu [not Bosnian spelling: depresivu]
+KAŠA	ok	Topla obrok od žitarica	Jelo od zobi ili riže	Gusta tekućina za doručak	3	hrana	
+PREČNIK	ok	Dužina kruga kroz centar	Geometrijska mjera	Širina cijevi ili diska	3	nauka	
+KORMILO	rejected				3	sport	nije sportski pojam, već za brodove/avione
+KOŠTAC	ok	Plemić u Bosni i Hercegovini	Vlasnik zemlje prije 1945.		3	bih	hard: Bosanski feudalac [not Bosnian spelling: feudalac]
+JUGOZAPAD	ok	Kardinalna strana između juga i zapada	Smjer na kompasu	Sjedište vjetra sa te strane	3	geografija	
+GRANČICA	ok	Mali dio stabla sa lišćem	Izdanak drveta		3	priroda	hard: Granica grane [clue word GRANICA shares the root GRAN]
+PRIROD	rejected				3	priroda	nije osnovni oblik, bosanski: priroda
+VODENJAK	ok		Ptica koja živi uz vodu		3	zivotinje	easy: Vodeni ptica poput guske [clue word VODENI shares the root VODE] | hard: Vodeni stanovnik [clue word VODENI shares the root VODE]
+DOLAC	ok	Uska ulica ili prolaz u gradu	Katastar jedinica u BiH	Uski prolaz između kuća	3	bih	
+SKUTER	rejected				3	sport	nije bosanski standard, bosanski: skuter
+OKOLIŠNI	rejected				3	priroda	nije osnovni oblik (pridjev)
+OBRADIV	rejected				3	priroda	nije osnovni oblik (pridjev)
+MAGNETSKI	rejected				3	nauka	nije osnovni oblik (pridjev)
+SERUM	ok	Tekovina krvi nakon zgrušavanja	Sastav krvi	Lijek od antitijela	3	nauka	
+JARANA	ok	Riba iz porodice šarana	Slana riba	Jela iz Sarajeva	3	bih	
+EKIPNI	rejected				3	sport	nije osnovni oblik (pridjev)
+ULOV	ok		Rezultat ribolova	Zarada ribara	3	sport	easy: Ono što se ulovi u ribolovu [clue word ULOVI shares the root ULO]
+DEHIDRACIJA	ok	Gubitak vode iz tijela		Posljedica pregrijavanja	3	nauka	medium: Stanje dehidriranosti [clue word DEHIDRIRANOSTI shares the root DEHI; not Bosnian spelling: dehidriranosti]
+SAMAC	ok	Muška ptica iz reda ptica grabljivica	Ptičji mužjak	Lov na ptice	3	zivotinje	
+VARENJE	ok	Proces razgradnje hrane u tijelu	Probava	Fiziološki proces	3	nauka,hrana	
+JAHANJE	ok	Konjički sport	Vožnja na konju	Olimpijska disciplina	3	sport	
+TETIVA	ok	Vezivno tkivo	Dijeli mišić i kost	Napeta žica luka	3	bih	
+ZAVARATI	ok	Prevariti nekoga	Lažirati rezultat	Obmanuti	3	nauka	
+PIGMENT	ok	Boja u tkivu	Daje boju koži	Hemijski spoj	3	nauka	
+POLARAN	ok	Sjeverni ili južni	Odnosi se na polove	Geografski pojam	3	nauka	
+RERNA	ok	Kuhinjski uređaj	Peče hranu	Električni aparat	3	hrana	
+MEMORIJAL	ok	Spomenik žrtvama		Spomen-park	3	bih	medium: Obilježava događaj [not Bosnian spelling: Obilježava]
+ODRON	ok		Nagli pokret tla	Prirodna katastrofa	3	priroda	easy: Clanak zemlje [not Bosnian spelling: Clanak]
+JESTIV	ok	Pogodan za jelo	Može se konzumirati		3	hrana	hard: Neotrovan [not Bosnian spelling: Neotrovan]
+PATOLOGIJA	ok	Medicinska nauka	Uči o bolestima	Grana medicine	3	nauka	
+CEMENT	ok	Siva prašak za zidove	Povezuje cigle	Osnovni materijal u građevini	3	nauka	
+MATEMATIČAR	ok	Stručnjak za brojeve			3	nauka	medium: Onaj ko rješava jednačine [not Bosnian spelling: jednačine] | hard: Učenik matematike [clue word MATEMATIKE shares the root MATE]
+PADOBRAN	ok	Sprava za sigurno slijetanje	Koristi se u skoku s visine	Smanjuje brzinu pada	3	sport	
+LOKVA	ok	Barka vode na asfaltu	Nastaje nakon kiše	Mala vodena površina	3	priroda	
+PERAD	ok	Kokos i piletina na stolu	Životinjsko meso iz ptica		3	hrana	hard: Hrana od peraja [clue word PERAJA shares the root PER]
+SOJ	ok		Izvor biljnog proteina		3	hrana	easy: Zrnasta mahunarka [not Bosnian spelling: mahunarka] | hard: Sastojak za tofu [not Bosnian spelling: tofu]
+GAĐANJE	ok	Vještina preciznog bacanja	Ciljanje na metu		3	sport	hard: Sport u kojem se pogađa [clue word POGAĐA shares the root GAĐA]
+GRMLJAVINA	ok	Zvuk praćen munjom	Glasno nebo tokom oluje	Akustični efekt munje	3	priroda	
+TRANSMISIJA	ok	Prijenos signala ili snage		Mehanizam za obrtni moment	3	nauka	medium: Služi za prenos podataka [not Bosnian spelling: prenos]
+DUDA	ok	Tradicionalni puhački instrument	Izvodi narodne pjesme	Drveni instrument bez ključeva	3	muzika	
+LEGLO	ok		Gnijezdo ptica	Skup novorođenih životinja	3	zivotinje	easy: Grupa mladunaca [not Bosnian spelling: mladunaca]
+STERILAN	ok		Neplodan	Bez bakterija	3	nauka	easy: Bez mikroba [not Bosnian spelling: mikroba]
+DEFORMACIJA	ok	Izobličenje oblika	Promjena forme		3	nauka	hard: Deformacija tkiva [clue contains the answer]
+HARDVER	ok	Fizički dio računala	Oprema		3	nauka	hard: Tvar u IT-u [not Bosnian spelling: IT]
+NIKOTIN	ok	Tvar iz duhana	Otrov iz dima		3	nauka	hard: Alkaloid iz biljke [not Bosnian spelling: Alkaloid]
+POLUMJESEC	ok		Položaj Mjeseca	Nepravilan oblik	3	priroda	easy: Oblik polumjeseca [clue word POLUMJESECA shares the root POLU]
+ELASTIČNOST	ok	Svojstvo da se vraća			3	nauka	medium: Rastezljivost [not Bosnian spelling: Rastezljivost] | hard: Elastična tvar [clue word ELASTIČNA shares the root ELAS]
+ZADARSKI	rejected				3	bih	nije osnovni oblik (pridjev)
+DIVLJINA	ok	Nenaseljena priroda	Pustoš		3	priroda	hard: Divlji krajolik [clue word DIVLJI shares the root DIVL]
+KONSTANTA	ok	Nepromjenljiva vrijednost	Stalna veličina		3	nauka	hard: Matematička konstanta [clue contains the answer]
+VEČERATI	ok		Radnja oko jela	Kraj dnevnog obroka	3	hrana	easy: Obrok u večernjim satima [clue word VEČERNJIM shares the root VEČE]
+KVARTA	ok	Četvrti dio grada	Građevinska jedinica	Susjedstvo u gradu	3	bih	
+NEPORAŽEN	ok	Onaj koga niko nije pobijedio	Pobjednik turnira	Bez poraza	3	sport	
+PROGNANIK	ok			Stranac u tuđini	3	bih	easy: Izbavljen iz domovine [not Bosnian spelling: Izbavljen] | medium: Izgnanik [clue word IZGNANIK shares the root GNAN]
+SILIKON	ok	Sintetički polimer			3	nauka	medium: Materijal za implantate [not Bosnian spelling: implantate] | hard: Kemijski spoj [not Bosnian spelling: Kemijski]
+TRILOGIJA	ok	Tri povezana djela	Književni ciklus	Serija od tri dijela	3	muzika	
+ZLATAR	ok			Kovač plemenitih metala	3	bih	easy: Zlatar koji radi nakit [clue contains the answer] | medium: Zlatar [clue contains the answer]
+OLUJAN	ok	Vrijeme s jakom kišom	Vjetrovito		3	priroda	hard: Kišovito [not Bosnian spelling: Kišovito]
+STIMULANS	ok		Poticaj		3	nauka	easy: Podsticaj za djelovanje [not Bosnian spelling: Podsticaj] | hard: Motivator [not Bosnian spelling: Motivator]
+ARHEOLOGIJA	ok	Nauka o prošlosti	Istraživanje ostataka	Znanost o starinama	3	nauka	
+NEMJERLJIV	ok	Ne može se izmjeriti	Vrijednost izvan brojeva		3	nauka	hard: Kvantitativno neizraživo [not Bosnian spelling: neizraživo]
+PODSVIJEST	ok			Skriveni dijelovi uma	3	nauka	easy: Dio uma ispod svijesti [clue word SVIJESTI shares the root SVIJ] | medium: Freudov pojam [not Bosnian spelling: Freudov]
+RELJEF	ok	Oblik zemljine površine	Planine i doline	Topografska neravnina	3	geografija,priroda	
+BRUTO	ok			Prije poreza i doprinosa	3	nauka	easy: Ukupna vrijednost prije odbitaka [not Bosnian spelling: odbitaka] | medium: Bruto domaći proizvod [clue contains the answer]
+EKVIVALENT	ok		Isto vrijedan zamjenik	Jednakost u vrijednosti	3	nauka	easy: Vrijednosni ekvivalent [clue contains the answer]
+BODOVANJE	ok			Mjera uspjeha	3	sport	easy: Sustav dodjele bodova [clue word BODOVA shares the root BODO; not Bosnian spelling: Sustav] | medium: Sudjenje u sportu [not Bosnian spelling: Sudjenje]
+DROGIRATI	ok		Zlouporaba supstanci		3	nauka	easy: Udariti drogom [clue word DROGOM shares the root DROG] | hard: Narkotizirati tijelo [not Bosnian spelling: Narkotizirati]
+LJEKARNA	ok	Mjesto za izdavanje lijekova	Apoteka		3	nauka	hard: Ljekarnički obrt [clue word LJEKARNIČKI shares the root LJEK]
+INDIKACIJA	ok	Razlog za liječenje	Medicinski pokazatelj	Upućivanje na terapiju	3	nauka	
+PROTEZA	ok	Umjetni ud ili organ	Ortopedska pomoć	Nadoknada za nedostatak	3	nauka	
+IRITACIJA	ok	Reakcija tijela na podražaj	Stanje razdražljivosti	Upala ili oštećenje tkiva	3	nauka	
+SPOLNO	ok	Odnos vezan za rod	Način razmnožavanja	Karakteristika bića	3	nauka	
+EVOLUIRATI	ok	Postepeno se razvijati	Promijeniti se kroz generacije	Teorijski proces vrsta	3	nauka	
+LIMFNI	ok		Dio imunološke odbrane	Povezan sa čvorovima	3	nauka	easy: Veza sa limfnim sistemom [clue word LIMFNIM shares the root LIMF; not Bosnian spelling: limfnim]
+OSJETILO	ok	Čulo za percepciju	Organ za primanje signala		3	nauka	hard: Nervni završetak [not Bosnian spelling: Nervni]
+GENITALIJE	rejected				3	nauka	nije osnovni oblik, odbijam
+BUŠOTINA	ok	Rupa u zemlji	Izvor nafte ili vode	Dubina za bušenje	3	nauka	
+DIŠNI	ok	Povezan sa disanjem	Sistem za plinu	Organi za disanje	3	nauka	
+IZLJEČENJE	ok	Povratak zdravlju	Konačno oporavak	Završetak bolesti	3	nauka	
+TENISICA	ok		Sportska obuća	Patika za teren	3	sport	easy: Čizma za tenis [clue word TENIS shares the root TENI]
+ČEH	ok	Poznat pisac iz Češke	Autor romana	Skepticizam	3	bih	
+BANJA	ok	Liječi se u njoj	Termalna voda	Zdravstveni centar	3	bih	
+REFLEKS	ok	Automatska reakcija tijela	Nezavisno od volje	Biološki odgovor	3	nauka	
+KARNEVAL	ok	Praznik u Mostaru	Maskirana povorka	Ljetna manifestacija	3	bih	
+VULKANSKI	ok		Izlijeva lavu	Geološki fenomen	3	priroda,nauka	easy: Povezan s vulkanom [clue word VULKANOM shares the root VULK]
+DŽUNGLA	ok	Gusta tropska šuma	Stanište životinja	Teško prohodno područje	3	priroda	
+PAŠNJAK	ok	Polje za stoku		Prirodni travnjak	3	priroda	medium: Trava za ispašu [not Bosnian spelling: ispašu]
+PERIODIČAN	ok	Ponavlja se u ciklusima	Redovan i ponavljajući	Nestalan i rijedak	3	nauka	
+LOTO	ok	Igra na sreću	Brojevi na listiću	Kladionica	3	sport	
+BEHAR	ok	Cvjetanje voćaka	Proljetni miris	Suša i vjetar	3	priroda	
+CJEVOVOD	ok	Cijev za prijenos tekućine	Infrastruktura za plin	Sistem za distribuciju vode	3	nauka	
+PILIĆ	ok			Životinja iz perivoja	3	hrana	easy: Mlado piletine [clue word PILETINE shares the root PIL] | medium: Jelo od mladog piletine [clue word PILETINE shares the root PIL]
+SINERGIJA	ok	Zajedničko djelovanje elemenata		Kooperacija u timu	3	nauka	medium: Efekat kada je cjelina veća od zbirova dijelova [clue is 47 chars (max 40); not Bosnian spelling: Efekat, zbirova]
+ATAK	ok	Napad u boksu		Juriš na protivnika	3	sport	medium: Ofanzivna akcija u sportu [not Bosnian spelling: Ofanzivna]
+EPILEPSIJA	ok		Bolest praćena napadajima	Neurološki sindrom	3	nauka	easy: Hronični neurološki poremećaj [not Bosnian spelling: Hronični]
+EFENDIJA	ok	Poziv za učitelja ili vjerskog vođu	Naslov u tradicionalnom društvu BiH	Poštovani gospodine	3	bih	
+POKUS	ok	Znanstveno istraživanje	Eksperiment u laboratoriju	Testiranje hipoteze	3	nauka	
+ASPIRIN	ok	Lijek protiv bolova		Tableta za glavobolju	3	nauka,hrana	medium: Acetilsalicilna kiselina [not Bosnian spelling: Acetilsalicilna]
+NEUROLOŠKI	ok	Veza sa živčanim sistemom	Odnosi se na mozak i živce	Specijalnost u medicini	3	nauka	
+KARATI	ok	Borilačka vještina	Sport bez oružja	Disciplina sa udarcima	3	sport	
+DOHVAT	ok	Domet ruke	Širok domet	Domet lopte	3	sport	
+ALPSKI	ok	Veza sa Alpama			3	priroda,geografija	medium: Alpski planinski lanac [clue contains the answer] | hard: Alpski snijeg [clue contains the answer]
+AVIJACIJA	ok	Vještina leta		Letenje	3	nauka	medium: Zrakoplovstvo [not Bosnian spelling: Zrakoplovstvo]
+ILIRSKI	ok	Stari narod na Balkanu			3	bih	medium: Ilirska kultura [clue word ILIRSKA shares the root ILIR] | hard: Ilirska povijest [clue word ILIRSKA shares the root ILIR]
+BABIN	ok				3	bih	easy: Babina glava [clue word BABINA shares the root BAB] | medium: Babino zube [clue word BABINO shares the root BAB; not Bosnian spelling: Babino] | hard: Babina kosa [clue word BABINA shares the root BAB]
+DIJAGONALA	ok	Kosi pravac u kvadratu			3	nauka	medium: Kosi pravac u pravougaoniku [not Bosnian spelling: pravougaoniku] | hard: Kosi pravac u trouglu [not Bosnian spelling: trouglu]
+ISTANBULSKI	ok				3	bih	easy: Veza sa Istanbulom [clue word ISTANBULOM shares the root ISTA] | medium: Carigrad [not Bosnian spelling: Carigrad] | hard: Istanbulski most [clue contains the answer]
+KOMET	ok	Ledena zvijezda	Zvjezdani putnik		3	nauka	hard: Komet u svemiru [clue contains the answer]
+VERTIKALA	ok	Uspravan pravac	Uspravan pravac u prostoru	Uspravan pravac u geometriji	3	nauka	
+PJEŠČAN	ok	Od pijeska			3	priroda	medium: Pješčana plaža [clue word PJEŠČANA shares the root PJEŠ] | hard: Pješčana oluja [clue word PJEŠČANA shares the root PJEŠ]
+AUTOGOL	ok		Samoubilački udarac	Gol protiv sebe	3	sport	easy: Gol u sopstvenu mrežu [not Bosnian spelling: sopstvenu]
+GOVEDO	ok		Krava ili bik		3	zivotinje	easy: Domacina životinja [not Bosnian spelling: Domacina] | hard: Životinja s rogama [not Bosnian spelling: rogama]
+ANALNI	ok	Veza s anusom	Odnosi u zatvoru	Anatomska regija	3	nauka	
+AMBROZIJA	ok	Mirisan cvijet	Biljka iz porodice krstašica		3	priroda	hard: Alergen u vazduhu [not Bosnian spelling: vazduhu]
+PATULJAK	ok	Vrsta šumskog duha	Niska osoba		3	zivotinje	hard: Mitološko biće [not Bosnian spelling: Mitološko]
+TOPLJENJE	ok	Prelazak u tečno stanje	Kad led postaje voda		3	priroda	hard: Faza promjene agregatnog stanja [not Bosnian spelling: agregatnog]
+IZLUČIVANJE	ok	Izbacivanje otpada	Proces u bubrezima	Fiziološka funkcija	3	nauka	
+UKOPATI	ok	Sahraniti u zemlju		Radnja na groblju	3	bih	medium: Pokopati mrtvaca [clue word POKOPATI shares the root KOPA]
+PUSTINJSKI	ok		Suha i vruća klima		3	priroda	easy: Veza s pustinjom [clue word PUSTINJOM shares the root PUST] | hard: Stanište kamela [not Bosnian spelling: kamela]
+ŠPILJA	ok	Podzemna pećina	Prirodni otvor u stijeni	Stan za medvjede	3	priroda	
+DEFANZIVAN	ok	Brana od napada			3	sport	medium: Odbrambeni stav [not Bosnian spelling: Odbrambeni] | hard: Protiv ofanzive [not Bosnian spelling: ofanzive]
+POIGRAVATI	ok			Zabavljati se	3	sport	easy: Igrati se sa nekim [clue word IGRATI shares the root IGRA] | medium: Lagano igrati [clue word IGRATI shares the root IGRA]
+KLAĐENJE	ok	Stavljati novac na ishod	Kladionica		3	sport	hard: Rizikovanje [not Bosnian spelling: Rizikovanje]
+HENDIKEP	ok	Prednost u sportu	Razlika u snazi	Kompenzacija	3	sport	
+MEMORIJSKI	ok	Povezan s uspomenu	Sjećanje	Kognitivni	3	nauka	
+RAĐEN	ok	Rođen u BiH		Patriota	3	bih	medium: Domoljub [not Bosnian spelling: Domoljub]
+CELER	rejected				3	hrana	nije bosanska riječ, bosanski: celer (isto) ili peršun? Ček, celer je bosanski. Provjera: da, celer je standard. Ispravka: Celer ok Zeleno povrće Aromatična biljka Salata
+ARTILJERIJA	rejected				3	sport	nije bosanska riječ, bosanski: artiljerija
+ALGORITAM	ok	Niz koraka za rješenje	Računalni postupak	Formula	3	nauka	
+MULJ	ok	Blato i nečistoća	Gnojivo		3	priroda	hard: Muljevita masa [clue word MULJEVITA shares the root MUL; not Bosnian spelling: Muljevita]
+SIJENO	ok	Sušena trava za stoku	Zlatna boja ljeta	Hrana za konje	3	priroda	
+SVANUTI	ok	Kad dan počinje	Sunce izađe	Kraj noći	3	priroda	
+PITOM	ok	Domaća životinja	Ne divlji	Krotak	3	zivotinje	
+SILIKONSKI	ok		Vodootporan	Umjetni materijal	3	nauka	easy: Od silikona [clue word SILIKONA shares the root SILI]
+SOLANA	ok		Proizvodnja soli	Hrana za jelo	3	bih,hrana	easy: Solana u Solinu [clue contains the answer]
+VOJVOĐANSKI	rejected				3	bih	nije bosanski standard, srpski/regionalni izraz
+VIR	ok	Duboka voda u rijeci	Mjesto gdje voda struji	Prirodni bazen	3	priroda	
+BAL	ok	Plesna zabava	Plesni događaj	Maskenbal	3	muzika	
+KAMENOLOM	ok			Izvor granita	3	priroda	easy: Mjesto za vađenje kamena [clue word KAMENA shares the root KAME] | medium: Rudnik kamena [clue word KAMENA shares the root KAME]
+KRATER	ok	Obrub vulkana	Oblik udubljenja	Dio planine	3	priroda	
+MJESEČEV	ok	Svjetlost noću	Satelit Zemlje	Faza mlađaka	3	priroda	
+RIBATI	ok	Vježbanje u bazenu	Plivački pokret	Aktivnost u vodi	3	sport	
+GROBAN	ok	Zemljani pokrivač	Tlo za biljke	Podloga za korijen	3	bih	
+KONTRANAPAD	ok	Odgovor na napad		Taktika u fudbalu	3	sport	medium: Brzi protivudar [not Bosnian spelling: protivudar]
+PODBACITI	ok	Predati loptu	Dati loptu drugu	Akcija u košarci	3	sport	
+SOLIST	ok	Pjevač na sceni		Glazbenik samostalno	3	muzika	medium: Solo izvođač [not Bosnian spelling: Solo]
+MUZA	ok	Inspiracija umjetnika	Božanstvo umjetnosti	Izvor kreativnosti	3	muzika	
+PLANINARENJE	ok		Hodanje uzbrdo	Turistička aktivnost	3	sport	easy: Šetnja u planinama [clue word PLANINAMA shares the root PLAN]
+REZERVIST	ok	Igrač sa klupe	Pozicija u timu		3	sport	hard: Alternativa prvotimcu [not Bosnian spelling: prvotimcu]
+BRONCA	ok	Legura bakra i kositra	Metal za skulpture	Sastojak zvona	3	nauka	
+JASLICE	ok	Mjesto rođenja Isusa	Sjedište za stoku	Božićni simbol	3	bih	
+KUPALIŠTE	ok		Sportski centar	Ljetna destinacija	3	sport	easy: Mjesto za kupanje [clue word KUPANJE shares the root KUPA]
+JAL	ok	Vjetar u Bosni	Oluja	Bura	3	bih	
+LIGAMENT	ok	Veza između kostiju	Tetiva	Povez	3	nauka,sport	
+GROF	ok	Plemićki naslov	Vojvoda	Titula	3	bih	
+ISTARSKI	rejected				3	bih	nije osnovni oblik (pridev)

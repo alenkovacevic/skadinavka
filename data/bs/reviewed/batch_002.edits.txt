@@ -1,0 +1,297 @@
+# Review of batch 002 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+GRANATA|drop|military, wrong topic tag
+NAUK|easy|Učenje, doktrina
+NAUK|medium|Pouka
+NAUK|hard|Šegrtovanje kod majstora
+METALAN|easy|Od željeza ili čelika
+METALAN|hard|Kao zvuk gonga
+OSMANSKI|easy|... carstvo, sultani
+OSMANSKI|medium|Turski iz doba sultana
+OSMANSKI|hard|Kao Gazi Husrev-begov period
+BIOLOŠKI|easy|... sat, roditelj
+BIOLOŠKI|hard|Kao ćelija i gen (pridjev)
+NAVIJATI|easy|Bodriti tim s tribine
+NAVIJATI|hard|Podržavati skandiranjem
+TAJNIK|drop|Croatian (bs: sekretar)
+ŽELUDAC|medium|Stomak
+ŽELUDAC|hard|Organ za varenje
+KLIMATSKI|easy|... promjene, zona
+KLIMATSKI|hard|Kao globalno zatopljenje
+IZBORNIK|drop|Croatian (bs: selektor)
+PROLJETNI|easy|... cvijeće, kiša
+PROLJETNI|medium|Kao mart i april
+PROLJETNI|hard|Vernalni
+POVELJA|hard|Kulinova iz 1189.
+BRAZILSKI|easy|Kao samba i karneval u Riju
+BRAZILSKI|medium|Iz najveće zemlje J. Amerike
+BRAZILSKI|hard|Kao Pele (porijeklom)
+ŽIVOTINJSKI|medium|... carstvo, svijet
+POZORNICA|medium|Bina, scena
+STAKLEN|easy|Proziran, providan
+STAKLEN|medium|Kao čaša i flaša
+STAKLEN|hard|Krhak, lomljiv
+ISTOČNO|medium|Suprotno od zapadno
+ISTOČNO|hard|Prema Aziji
+MAĐARSKI|easy|Iz zemlje s Budimpeštom
+MAĐARSKI|medium|Kao gulaš i čarda
+MAĐARSKI|hard|Neindoevropski jezik u Evropi
+PLANINSKI|easy|... vijenac, vrh
+PLANINSKI|medium|Brdovit
+PLANINSKI|hard|Alpski
+POBJEDNIČKI|easy|... postolje, pehar
+POBJEDNIČKI|medium|Trijumfalan
+POBJEDNIČKI|hard|Kao zlatna medalja (pridjev)
+TEMPO|hard|Alegro ili adađo
+UKUSAN|easy|Prijatan za jelo
+SUNČEV|easy|... zrak, sistem
+SUNČEV|medium|Kao pjega i eklipsa
+SUNČEV|hard|Solarni
+RIVAL|hard|Konkurent
+BILJE|medium|Ljekovito ... (čaj)
+SUMA|medium|Iznos novca
+OBLASTI|drop|plural, not a base form
+TAKMIČITI|easy|Nadmetati se
+KOČNICA|easy|Pedala koja zaustavlja
+KOČNICA|medium|Ručna ... u autu
+TOPLINA|easy|Toplota
+TOPLINA|medium|Srdačnost
+TOPLINA|hard|Ugodna temperatura u sobi
+NEDALEKO|medium|Na kratkoj udaljenosti
+NEDALEKO|hard|Nadomak
+ŽELJEZNIČAR|easy|Radnik na pruzi
+ŽELJEZNIČAR|medium|Sarajevski klub s Grbavice
+ŽELJEZNIČAR|hard|Klub čiji su navijači Manijaci
+HOLANDSKI|easy|Iz zemlje lala i vjetrenjača
+HOLANDSKI|medium|Kao sir edam i gauda
+HOLANDSKI|hard|Nizozemski
+ANTIBIOTIK|easy|Lijek protiv bakterija
+ANTIBIOTIK|medium|Penicilin, npr.
+ANTIBIOTIK|hard|Flemingovo otkriće (vrsta)
+FRANCUZ|easy|Stanovnik Pariza
+FRANCUZ|medium|Napoleon po narodnosti
+FRANCUZ|hard|Gal
+SOVJETSKI|hard|Kao Lenjin i Staljin (doba)
+SMJESA|easy|Mješavina
+SMJESA|hard|Kao zrak ili morska voda
+MODUL|easy|Sastavni dio sistema
+MODUL|medium|Apsolutna vrijednost broja
+MODUL|hard|Svemirski ... (letjelica)
+LIBIJSKI|easy|Iz zemlje s Tripolijem
+LIBIJSKI|medium|Iz zemlje Gadafija
+LIBIJSKI|hard|... pustinja (Sahara)
+DEBLJINA|easy|Pretilost
+DEBLJINA|hard|Treća dimenzija daske
+POSTOTAK|hard|Procenat
+FRANJEVAC|easy|Fratar
+LEDEN|easy|Hladan kao zima
+GRADIĆ|easy|Malo mjesto, varošica
+GRADIĆ|hard|Kasaba
+TABLET|medium|Ručni računar s ekranom
+TABLET|hard|iPad, npr.
+SUPSTANCA|easy|Tvar, materija
+SUPSTANCA|hard|Suština, srž
+GLUMA|easy|Posao Ljubiše Samardžića
+GLUMA|medium|Scenska umjetnost
+GLUMA|hard|Pretvaranje, fol
+LISTIĆ|hard|Glasački ... na izborima
+LOGORAŠ|drop|war-related, too painful for a family puzzle
+TENISER|easy|Novak Đoković, npr.
+TENISER|medium|Igrač s reketom
+TENISER|hard|Kao Federer i Nadal
+POZORIŠNI|easy|... predstava, sezona
+POZORIŠNI|medium|Teatarski
+POZORIŠNI|hard|Kao zavjesa i kulise
+DUHAN|medium|Tabak
+DUHAN|hard|Hercegovačka biljka za cigarete
+ALBANSKI|drop|left out (Qwen rejected)
+AFRIČKI|drop|left out (Qwen rejected)
+RUKOMETAŠ|easy|Igrač u timu od sedam
+RUKOMETAŠ|medium|Sportista koji gađa gol rukom
+ZAČIN|easy|Biber ili cimet
+ZAČIN|medium|Daje jelu aromu
+ZAČIN|hard|Kim, origano ili šafran
+INOZEMAN|drop|Croatian (bs: stranac)
+DOMOVINSKI|drop|Croatian usage
+NEBESKI|easy|... plavo, svod
+NEBESKI|medium|Kao zvijezde i oblaci
+NEBESKI|hard|Božanski
+PLESNI|easy|... podij, korak
+PLESNI|medium|Kao valcer i tango (pridjev)
+PLESNI|hard|Baletski
+KRST|medium|Raspelo
+KRST|hard|Znak plus
+BICIKLIST|easy|Vozač dvotočkaša
+BICIKLIST|medium|Učesnik Tour de Francea
+BICIKLIST|hard|Pedalaš
+MUSLIMANKA|drop|religious identity, kept out like MUSLIMANSKI
+VETERINARSKI|medium|... stanica, ambulanta
+VETERINARSKI|hard|Kao vakcina za psa
+MASLINOV|easy|... ulje, grana
+MASLINOV|medium|Zelenkasto smeđ (boja)
+MASLINOV|hard|Kao grančica mira
+KRIZAN|drop|not a base form
+PARAMETAR|hard|Ulazni podatak u programu
+PROTOK|medium|Kubici u sekundi (rijeka)
+PROTOK|hard|Tok, strujanje
+GENETSKI|medium|... kod, materijal
+GENETSKI|hard|Nasljedni
+ŽANR|medium|Rok, džez ili pop
+ŽANR|hard|Vrsta djela
+SPEKTAR|medium|Raspon, lepeza
+SPEKTAR|hard|Duga je njegov primjer
+ZRAKA|medium|Sunčev ..., trak svjetla
+ZRAKA|hard|Rendgenska ... (X)
+KRALJEVINA|medium|Država s kraljem
+KRALJEVINA|hard|... Jugoslavija (1929.)
+HERCEGOVAC|easy|Stanovnik Hercegovine
+HERCEGOVAC|medium|Čovjek iz Mostara ili Trebinja
+HERCEGOVAC|hard|Južnjak iz BiH
+SPORTAŠ|drop|Croatian form (bs: sportista)
+TENK|drop|left out (Qwen rejected, military)
+SNJEŽAN|drop|left out (Qwen rejected)
+NIŠAN|medium|Ciljnik na puški
+NIŠAN|hard|Nadgrobni kamen (muslimanski)
+ODA|hard|Pjesma u slavu nekoga
+PROCESOR|easy|Mozak kompjutera
+PLANINARSKI|easy|... dom, staza
+PLANINARSKI|hard|Alpinistički
+STROJ|drop|Croatian (bs: mašina)
+ŠUM|easy|Tihi zvuk
+ŠUM|medium|Šuštanje lišća
+ŠUM|hard|Smetnja u signalu
+CURICA|drop|left out (Qwen rejected)
+SLATKIŠ|easy|Bombona, lizalica
+VEZNI|drop|left out (Qwen rejected)
+IGRAČKI|drop|left out (Qwen rejected)
+MINERALAN|medium|... voda, so
+TENISKI|easy|... reket, teren
+TENISKI|medium|Kao Vimbldon (turnir)
+TENISKI|hard|Kao as i gem
+KANADSKI|easy|Iz zemlje s Otavom
+KANADSKI|medium|Kao javorov list (simbol)
+KANADSKI|hard|Sjevernoamerički
+SKAKATI|easy|Odrazom se dizati u vis
+SREBRENIČKI|drop|war association, kept out
+PRVENSTVEN|drop|not a base form
+SATELITSKI|easy|... antena, snimak
+SATELITSKI|hard|Kao GPS signal
+MARIHUANA|drop|drug, unsuitable for a family puzzle
+BUGARSKI|easy|Iz zemlje sa Sofijom
+BUGARSKI|hard|Kao jogurt i ruže (porijeklom)
+GRČ|easy|Bolno stezanje mišića
+GRČ|medium|Spazam
+GRČ|hard|Napetost lica
+BRANA|medium|Kao kod Jablaničkog jezera
+PARTIZANSKI|drop|political, kept out
+VOZAČKI|easy|... dozvola, ispit
+VOZAČKI|medium|Šoferski
+VOZAČKI|hard|Kao volan i kočnica (pridjev)
+PJEŠAK|easy|Hoda po trotoaru
+PJEŠAK|medium|Pješadinac
+PJEŠAK|hard|Najslabija šahovska figura
+DRŽAVNOST|drop|political, kept out
+MATICA|easy|Pčela kraljica
+MATICA|medium|Šaraf ide u nju
+PORTUGALSKI|drop|left out (Qwen rejected)
+TIMSKI|drop|left out (Qwen rejected)
+BISER|medium|Ukras na ogrlici
+BISER|hard|Sedefasto zrno iz školjke
+STOŽER|drop|Croatian (bs: štab)
+ODRED|easy|Vojna jedinica
+ODRED|hard|Izviđački ...
+USTAŠA|drop|politically charged
+USTAŠKI|drop|politically charged
+NAVIJAČKI|easy|... grupa, šal
+NAVIJAČKI|medium|Kao skandiranje s tribine
+NAVIJAČKI|hard|Ultraški
+GRADINA|easy|Stara tvrđava na brdu
+GRADINA|hard|Doboj ima jednu
+JUNIORSKI|drop|left out (Qwen rejected)
+ATOMSKI|easy|... bomba, jezgro
+FARMACEUTSKI|medium|Kao industrija lijekova
+VODOPRIVREDA|easy|Upravljanje rijekama i jezerima
+VODOPRIVREDA|medium|Grana o vodovodu i kanalima
+BETA|easy|Drugo slovo grčkog alfabeta
+BETA|medium|Probna verzija programa
+BETA|hard|Vrsta radioaktivnog zračenja
+VLAŽAN|easy|Mokar, ovlažen
+NORVEŠKI|easy|Iz zemlje s Oslom
+NIJEMAC|medium|Stanovnik Berlina
+JAMA|medium|Rupa, ponor
+LJETI|easy|U julu i augustu
+LOVAČKI|hard|... pas, puška
+SVADBA|easy|Vjenčanje
+SVADBA|medium|Pir
+SVADBA|hard|Slavlje mladenaca
+UGLJIKOHIDRAT|drop|Croatian (bs: ugljeni hidrat)
+SIPA|easy|Morska životinja s mastilom
+SIPA|medium|Lignjin rođak
+SIPA|hard|Crni rižoto se pravi s njom
+VOĆNI|easy|... sok, salata
+VOĆNI|medium|Kao jabuka i kruška (pridjev)
+BAREL|easy|Bure nafte
+BAREL|medium|Mjera za naftu
+DUBROVAČKI|drop|left out (Qwen rejected)
+BELGIJSKI|drop|left out (Qwen rejected)
+KONEKCIJA|drop|left out (Qwen rejected)
+IRAČKI|drop|left out (Qwen rejected)
+AZIJSKI|drop|left out (Qwen rejected)
+MORA|drop|not a clear base form
+DANSKI|easy|Iz zemlje s Kopenhagenom
+DANSKI|medium|Kao Hamlet (porijeklom)
+DANSKI|hard|Skandinavski
+VOLAN|hard|Badmintonska loptica
+SVLAČIONICA|easy|Garderoba igrača
+SVLAČIONICA|medium|Tu trener drži govor na poluvremenu
+JESENJI|easy|... lišće, kiša
+JESENJI|medium|Kao septembar i oktobar
+JESENJI|hard|Autumnalni
+RUKAVICA|hard|Bacila se kao izazov (fig.)
+JADRANSKI|easy|... more, obala
+JADRANSKI|hard|Kao Neum i Split (more)
+MIŠIĆNI|easy|... masa, tkivo
+MJERNI|easy|... instrument, jedinica
+TRESTI|easy|Drmati
+TRESTI|medium|Mućkati (bocu)
+TRESTI|hard|Vibrirati
+POGONSKI|easy|... gorivo, motor
+POGONSKI|hard|Kao kaiš na mašini
+MENSTRUACIJA|drop|unsuitable for a family puzzle
+TUČA|easy|Fizički obračun
+TUČA|medium|Makljaža
+TUČA|hard|Grad (regionalno)
+PLAMEN|easy|Jezik vatre
+PLAMEN|medium|Buktinja
+PLAMEN|hard|Olimpijski ... (baklja)
+BIHAĆKI|drop|left out (Qwen rejected)
+OSVANUTI|hard|Svanuti, razdaniti se
+KOKAIN|drop|drug, unsuitable for a family puzzle
+EKSPLODIRATI|easy|Prasnuti, raspasti se
+HIBRIDAN|medium|... automobil (struja i benzin)
+UKRAJINSKI|easy|Iz zemlje s Kijevom
+POSTROJBA|drop|Croatian (bs: jedinica)
+VOZAN|drop|not a common word
+EKSPLOZIV|easy|Tvar za miniranje
+SUIGRAČ|easy|Kolega iz tima
+SUIGRAČ|medium|Partner na terenu
+MEKSIČKI|easy|Kao sombrero i tako
+MEKSIČKI|medium|Iz zemlje Asteka
+HAREM|hard|Sultanove žene
+OKRILJE|easy|Zaštita, pokroviteljstvo
+OKRILJE|medium|Pod ... noći
+REŽIRATI|easy|Voditi snimanje filma
+REŽIRATI|medium|Postaviti predstavu
+MAČ|medium|Oružje viteza
+PENJATI|easy|Uspinjati se
+PENJATI|medium|Ići uzbrdo (se)
+PENJATI|hard|Kao alpinista na stijenu (se)
+ŽIDOV|drop|Croatian form (bs: Jevrej)
+TERENSKI|easy|... rad, vozilo
+TERENSKI|medium|Kao džip (vozilo)
+AUSTRALSKI|easy|Kao klokan i koala (pridjev)
+AUSTRALSKI|medium|Iz zemlje sa Sidnejem
+KISIK|drop|Croatian (bs: kiseonik)
+ĆIRILICA|easy|Pismo azbuke
+ARAPIN|drop|ethnonym; Qwen's clues were offensive
+RUKOMETAŠ|medium|Igrač na terenu od 40 metara
+VODOPRIVREDA|medium|Brine o rijekama i branama

@@ -1,0 +1,338 @@
+# Review of batch 006 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+RUDO|medium|Općina u istočnoj BiH
+RUDO|hard|Grad na Limu
+ISPUCATI|medium|Potrošiti sve hice
+KADIJA|easy|Sudija u Osmanskom carstvu
+KADIJA|hard|Šerijatski sudija
+MLADOŽENJA|easy|Muškarac koji se ženi
+MLADOŽENJA|medium|Pored mlade na vjenčanju
+BIBER|medium|Crni papar
+GLASOVNI|easy|Povezan sa glasom
+GLASOVNI|hard|... promjene u gramatici
+KVANTNI|easy|... fizika
+KVANTNI|medium|... skok
+KVANTNI|hard|... računar
+MITROPOLIT|medium|Visoki pravoslavni episkop
+MITROPOLIT|hard|Pravoslavni arhijerej
+DUŠICA|easy|Majčina ..., čaj
+DUŠICA|medium|Mirisna biljka timijan
+SRETNIK|easy|Onaj kome se posrećilo
+SRETNIK|hard|Dobitnik na lotu
+IMOTSKI|easy|Grad u Dalmatinskoj zagori
+IMOTSKI|medium|Grad s Modrim i Crvenim jezerom
+IMOTSKI|hard|Grad blizu Gruda, u Hrvatskoj
+SISATI|easy|Piti mlijeko iz dojke
+SISATI|medium|Hraniti se kao beba
+SISATI|hard|Kao tele uz kravu
+STRIJELJANJE|easy|Smaknuće puškama
+STRIJELJANJE|medium|Kazna pred vodom vojnika
+STRIJELJANJE|hard|Pogubljenje vatrenim oružjem
+KOTLINA|hard|Sarajevska ili Zenička ...
+POENTIRATI|hard|Zabiti koš ili gol
+UGRISTI|easy|Zariti zube u nešto
+UGRISTI|medium|Što pas uradi poštaru
+BREŽULJAK|medium|Malo brdo
+DOJILJA|easy|Žena koja hrani tuđu bebu svojim mlijekom
+DOJILJA|hard|Hraniteljica u starini
+BOBICA|easy|Mali sočni plod
+BOBICA|medium|Borovnica ili ribizla
+BOBICA|hard|Kao ... grožđa
+AVOKADO|hard|Osnova za guacamole
+RIMA|medium|Slaganje završetaka stihova
+RIMA|hard|Srok
+ALERGEN|easy|Tvar koja izaziva kihanje i osip
+ALERGEN|hard|Pelud, grinja ili orah
+GENETIČKI|medium|... kod, materijal
+GENETIČKI|hard|Nasljedni
+UGLJIČAN|drop|weak
+HUM|easy|Brdo iznad Mostara
+HUM|medium|Brežuljak, uzvisina
+HUM|hard|Srednjovjekovna oblast (Zahumlje)
+TALASATI|drop|not a base form (talasati se)
+KUHARICA|hard|Žena koja kuha
+PJEŠAČITI|easy|Ići na nogama
+PJEŠAČITI|hard|Hodati planinom
+SANTA|easy|Ledena ... u moru
+SANTA|medium|Ledeni brijeg
+SANTA|hard|Plutajući led koji je potopio Titanik
+ISPARITI|medium|Nestati kao voda na suncu
+ISPARITI|hard|Nestati bez traga (fig.)
+STRATIŠTE|easy|Mjesto masovnog pogubljenja
+STRATIŠTE|medium|Gubilište
+GETO|easy|Izdvojena gradska četvrt
+GETO|medium|Varšavski ...
+GETO|hard|Zatvoreno područje za manjinu
+VRTLOG|easy|Kovitlac vode
+VRTLOG|medium|Vir u rijeci
+VRTLOG|hard|Mjesto gdje se voda vrti
+ANATOMIJA|hard|Grey's ... (serija)
+MJERAČ|easy|Brojilo, sat za struju
+MJERAČ|medium|Uređaj kao termometar
+SLASTICA|drop|Croatian (bs: poslastica)
+OTOPINA|drop|Croatian (bs: rastvor)
+PLINOVOD|easy|Cijev za transport gasa
+PLINOVOD|medium|Južni tok, npr.
+ČELJUST|hard|Vilica (zoologija)
+INDIJAC|easy|Stanovnik Delhija
+INDIJAC|medium|Gandijev zemljak
+INDIJAC|hard|Pripadnik naroda s Gangesa
+TERENAC|easy|Džip za loš put
+TERENAC|medium|Vozilo s pogonom 4x4
+TERENAC|hard|Land Rover, npr.
+RASADNIK|medium|Mjesto gdje rastu sadnice
+ŽUPLJANIN|easy|Vjernik katoličke parohije
+BUBULJICA|easy|Prištić na licu
+BUBULJICA|medium|Akna
+BUBULJICA|hard|Crvena tačka na koži tinejdžera
+ZADUŽBINA|medium|Vakuf
+DAŠAK|easy|Lagani povjetarac
+DAŠAK|medium|Blagi ... vjetra
+DAŠAK|hard|Tračak, nagovještaj
+GASTRONOMSKI|medium|Kulinarski
+GASTRONOMSKI|hard|... vodič, užitak
+KVADRATURA|medium|Površina stana u m²
+KVADRATURA|hard|... kruga (nemoguć zadatak)
+SLAMA|easy|Suhe stabljike žitarica
+BLUZA|easy|Ženska košulja
+BLUZA|medium|Gornji dio odjeće
+BLUZA|hard|Majica s dugmadima
+SPUŽVA|hard|Upija vodu
+GOVEDINA|easy|Meso od krave i vola
+ISLAMIZACIJA|easy|Prelazak u vjeru Muhamedovu
+FEŠTA|easy|Zabava, slavlje
+FEŠTA|medium|Narodno veselje
+BORIK|easy|Šuma četinara
+BORIK|medium|Četinarska šuma na pijesku
+BORIK|hard|Naselje u Banjoj Luci
+METABOLIČKI|easy|... sindrom
+TOPNIK|drop|Croatian (bs: artiljerac)
+VUČA|easy|Šlepanje vozila
+VUČA|medium|Pomoć kad se auto pokvari
+VUČA|hard|Rad konja pred kolima
+STRAGA|drop|Croatian adverb
+TEPSIJA|medium|Okrugla posuda za pitu
+TEPSIJA|hard|Posuda za baklavu
+FAUNA|hard|Par flori
+HLADOVINA|easy|Sjena pod drvetom
+HLADOVINA|medium|Mjesto bez sunca
+HLADOVINA|hard|Gdje se odmara u podne ljeti
+DIJALIZA|medium|Pročišćavanje krvi aparatom
+KONJANIK|easy|Jahač
+KONJANIK|medium|Vojnik na konju
+KONJANIK|hard|Kauboj ili husar
+SLIJEVATI|drop|not a base form (slijevati se)
+SNAJPERSKI|easy|... hitac, puška
+SNAJPERSKI|medium|Kao precizni hitac iz daljine
+SNAJPERSKI|hard|Kao pogodak iz zasjede
+TAKA|drop|junk
+FARMACIJA|medium|Apotekarstvo
+DOGODINE|easy|Za dvanaest mjeseci
+DOGODINE|medium|Ne ove, nego iduće
+DOGODINE|hard|U narednom kalendaru
+SURFATI|hard|Pretraživati internet
+GIPS|hard|Za slomljenu ruku
+ŽIRO|easy|... račun u banci
+ŽIRO|medium|Tekući račun (staro)
+ŽIRO|hard|Bankovni transfer
+KARIJES|easy|Kvar na zubu
+KARIJES|medium|Bolest zuba od šećera
+KARIJES|hard|Ono što stomatolog buši
+MLADICA|easy|Riba, dunavski losos
+MLADICA|medium|Riba u Uni i Drini
+MLADICA|hard|Mladi izdanak biljke
+AMBIJENTALAN|easy|... muzika, rasvjeta
+AMBIJENTALAN|medium|Vezan za okolinu
+AMBIJENTALAN|hard|Koji stvara atmosferu
+PADOBRANAC|easy|Skakač iz aviona
+AEROBIK|easy|Grupna vježba uz muziku
+ZAGAĐIVATI|hard|Trovati rijeke otpadom
+PJESNIŠTVO|easy|Poezija
+RECIKLIRANJE|medium|Ponovna prerada stakla i plastike
+IZDAN|drop|wrong meaning
+PROMIL|medium|Hiljaditi dio
+PROMIL|hard|Mjera koju mjeri alkotest
+RAFAL|medium|Niz hitaca iz automata
+ASTRONOMIJA|easy|Nauka o zvijezdama
+ASTRONOMIJA|medium|Proučavanje svemira
+ASTRONOMIJA|hard|Nauka Galileja i Keplera
+BIOMASA|easy|Živa tvar u ekosistemu
+POPLAVITI|medium|Izliti se preko obala
+GREJP|hard|Citrus ružičastog mesa
+PREMAC|drop|junk
+GOVEĐI|easy|Od krave ili vola
+GOVEĐI|medium|... gulaš
+OTKLON|medium|Skretanje igle kompasa
+RAKA|easy|Grob, jama za mrtvaca
+RAKA|medium|Mezarska jama
+RAKA|hard|Iskopana jama za ukop
+SPASTI|easy|Izvući iz opasnosti
+SPASTI|medium|Izbaviti
+MILIGRAM|easy|Oznaka mg
+VEZIVNI|medium|... tkivo
+KUKURUZNI|medium|... hljeb, proja
+KUKURUZNI|hard|Kao palenta (pridjev)
+BIOLOG|medium|Naučnik prirodoslovac
+BIOLOG|hard|Darwin po struci
+BEZALKOHOLAN|medium|Kao sok, ne kao pivo
+GRBAČA|drop|junk
+KOLUMBIJSKI|easy|Iz Bogote
+KOLUMBIJSKI|medium|... kafa
+KOLUMBIJSKI|hard|Iz zemlje Shakire
+ODBOJNIK|medium|Amortizer na vagonu
+TORNADO|medium|Pijavica na kopnu
+REKORDNO|easy|Kao nikad prije
+ISTEZANJE|medium|Zagrijavanje mišića prije trčanja
+ISTEZANJE|hard|Joga pokret
+PAPIROLOGIJA|easy|Birokratija
+PAPIROLOGIJA|medium|Gomila obrazaca i pečata
+PAPIROLOGIJA|hard|Administrativna gnjavaža
+VISKI|hard|Škotsko piće
+VINARIJA|easy|Podrum gdje se pravi žilavka
+BODOVNI|drop|weak
+SLOVENAC|easy|Stanovnik Ljubljane
+RITA|drop|personal name
+ZAKUHATI|medium|Dovesti do ključanja
+KONOPLJA|hard|Kanabis
+UGRUŠAK|easy|Zgrušana krv
+UGRUŠAK|medium|Tromb
+BASIST|medium|Član benda uz bubnjara
+BASIST|hard|Svirač četiri debele žice
+PLOVILO|hard|Jahta, trajekt ili splav
+GLASOVIT|easy|Čuven, slavan
+GLASOVIT|medium|Poznat nadaleko
+GLASOVIT|hard|Proslavljen
+SKIJATI|easy|Spuštati se niz snijeg
+SKIJATI|hard|Voziti se na Jahorini
+BOKSERSKI|easy|... rukavice, ring
+PNEUMATIK|medium|Automobilska guma
+POTOP|easy|Velika poplava
+SKANDIRATI|easy|Uzvikivati u horu
+KOMPLEKSNOST|hard|Zamršenost
+PROTA|easy|Pravoslavni svećenik višeg ranga
+PROTA|medium|Protojerej
+PROTA|hard|... Mateja Nenadović
+MEMBRANA|medium|Opna
+MEMBRANA|hard|Dio zvučnika koji treperi
+VIBRATOR|drop|not family-friendly
+KOLAC|easy|Šiljato drvo za vampira
+KOLAC|medium|Kolje u vinogradu
+KOLAC|hard|Drveni stup za ogradu
+KONZERVACIJA|hard|Očuvanje spomenika
+POKER|medium|Igra sa žetonima
+TRAJEKT|hard|Brod između kopna i otoka
+IZLJEV|hard|... krvi u mozak
+TURBAN|medium|Saruk, ahmedija
+TURBAN|hard|Nosi se na Bliskom istoku
+BUBICA|easy|Sitni insekt
+BUBICA|medium|Mikrofon za prisluškivanje
+BUBICA|hard|Draga, mila (od milja)
+STANIČNI|hard|... membrana
+RADARSKI|easy|... kontrola brzine
+TONSKI|hard|... majstor u studiju
+ŠPAROGA|hard|Bijelo ili zeleno povrće u proljeće
+BALTIČKI|hard|Kao Riga i Talin
+SNOP|medium|Svežanj žita
+MAJSKI|easy|... cvijeće, kiša
+MAJSKI|hard|Kao 1. ... praznik
+CRPKA|drop|Croatian (bs: pumpa)
+EKSTREMITET|easy|Ud tijela
+KORIJENJE|easy|Podzemni dio biljke
+KORIJENJE|medium|Porijeklo, preci (fig.)
+NESVIJEST|hard|Nakon nokauta
+NARKOMANIJA|hard|Bolest heroina
+BOROV|drop|weak
+PIVSKI|drop|weak
+SKLEROZA|medium|Multipla ...
+SKLEROZA|hard|Zaboravnost u starosti
+ĐUBRE|hard|Smeće
+MUŠICA|medium|Sitni insekt oko voća
+MUŠICA|hard|Hir, kapric (fig.)
+OVČAR|medium|Šarplaninac ili tornjak
+SAZRIJEVATI|easy|Postajati zreo
+NORDIJSKI|easy|Skandinavski
+ISLANDSKI|easy|Iz Rejkjavika
+ISLANDSKI|medium|... konj, jezik
+BOMBARDER|medium|Avion B-52
+LUBANJA|drop|Croatian (bs: lobanja)
+GRAF|easy|Dijagram funkcije
+GRAF|medium|Crtež funkcije
+GRAF|hard|Njemački grof
+KUKAC|drop|Croatian (bs: insekt)
+AKUSTIČAN|hard|Kao dvorana dobrog zvuka
+KLIZNI|medium|... vrata
+KLIZNI|hard|... spoj
+NARODNJAK|easy|Folk pjesma (razg.)
+NARODNJAK|medium|Turbofolk hit
+NARODNJAK|hard|Pjesma s harmonikom
+SJEMENIŠTE|easy|Katolička škola za svećenike
+SJEMENIŠTE|medium|Bogoslovija
+SJEMENIŠTE|hard|Travničko ... (škola)
+DŽEPARAC|easy|Novac za djecu od roditelja
+DŽEPARAC|medium|Kradljivac novčanika
+DŽEPARAC|hard|Sedmični novac za užinu
+BALISTIČKI|medium|... projektil, raketa
+KOKOSOV|hard|... mlijeko
+NADREALIST|easy|Salvador Dalí
+NADREALIST|medium|Slikar snova
+KASABA|medium|Malo provincijsko mjesto
+ŽIVALJ|easy|Stanovništvo, narod
+ŽIVALJ|medium|Pučanstvo
+ŽIVALJ|hard|Ljudi koji žive na nekom području
+DETEKTOR|hard|Mašina za laži
+MIKRO|medium|Predmetak za sitno
+JEDRO|easy|Platno na jarbolu
+JEDRO|medium|Pokreće ga vjetar na brodu
+JEDRO|hard|Bijelo platno barke
+SKAUT|easy|Izviđač
+SKAUT|medium|Tragač za talentima
+SKAUT|hard|Mladi planinar u uniformi
+EKCEM|easy|Upala kože koja svrbi
+EKCEM|medium|Kožna bolest
+EKCEM|hard|Dermatitis
+KALORIČAN|easy|Koji deblja
+KALORIČAN|medium|Bogat energijom (hrana)
+KALORIČAN|hard|Kao baklava
+MAKEDONAC|easy|Stanovnik Skoplja
+MAKEDONAC|medium|Aleksandar Veliki po rodu
+MAKEDONAC|hard|Zemljak s Ohrida
+PTIČJI|easy|... gnijezdo, pjev
+PTIČJI|medium|Koji pripada ptici
+PTIČJI|hard|Kao kljun i perje
+KRSTARENJE|easy|Putovanje brodom
+KRSTARENJE|medium|Odmor na velikom brodu
+KRSTARENJE|hard|Plovidba od luke do luke
+MASLO|easy|Pročišćeni maslac
+MASLO|medium|Domaća mast od mlijeka
+MASLO|hard|Bosanski ghee
+METALSKI|easy|Od željeza ili čelika
+METALSKI|medium|... zvuk, oklop
+METALSKI|hard|Kao zvuk čekića po nakovnju
+# fixes after first apply
+MLADOŽENJA|medium|Ženik
+GLASOVNI|easy|Vokalni, govorni
+DOJILJA|easy|Žena koja doji tuđe dijete
+KUHARICA|hard|Knjiga recepata
+RASADNIK|medium|Uzgajalište mladih biljaka
+KVADRATURA|medium|Površina stana u metrima
+KONJANIK|medium|Vojnik na sedlu
+MLADICA|hard|Novi izdanak biljke
+SPASTI|easy|Izbaviti od smrti
+SPASTI|medium|Odbraniti udarac (golman)
+PROTA|medium|Pop višeg čina
+KOLAC|medium|Potpora za vinovu lozu
+MASLO|easy|Pročišćeni puter
+MASLO|medium|Topljeni puter za pite
+NADREALIST|easy|Salvador Dali
+PADOBRANAC|medium|Sportista sa neba
+PADOBRANAC|hard|Vojnik koji skače iz aviona
+TRKAČ|easy|Takmičar na stazi
+TRKAČ|medium|Maratonac ili sprinter
+TRKAČ|hard|Brzi atletičar
+ZAPADNJAK|easy|Osoba sa zapada
+ZAPADNJAK|medium|Evropljanin ili Amerikanac
+DIFERENCIJAL|easy|Prenosi snagu na točkove
+DIFERENCIJAL|medium|Zupčasti mehanizam
+DIFERENCIJAL|hard|Dio pogonskog sklopa auta
+DOJILJA|easy|Žena koja hrani tuđu bebu
+ZAPADNJAK|easy|Čovjek iz Evrope ili Amerike
+ZAPADNJAK|medium|Stranac iz EU
