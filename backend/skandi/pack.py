@@ -14,7 +14,7 @@ from typing import Dict, FrozenSet, List, Optional, Tuple
 
 from .cells import ALPHABET, TOKEN_ID
 
-PACK_DIR = Path(__file__).resolve().parents[2] / "packs"
+PACK_DIR = Path(__file__).resolve().parents[1] / "packs"  # backend/packs, deployed with the API
 
 
 @dataclass(frozen=True)

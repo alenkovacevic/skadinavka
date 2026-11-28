@@ -16,7 +16,7 @@ For development run `make dev-api` and `make dev-web` (Vite on :5173 proxies `/a
 | Area | Status |
 | --- | --- |
 | Engine (`backend/skandi`) | Fills 10×9, 13×10 and 16×12 grids to the spec's grid rules: clue cells only in the frame and inside, max two clues per cell, every letter in a word, every clue cell starts a word, no repeated answers, LJ/NJ/DŽ as one cell, title area with clue cells right of and below it. Topic weighting, difficulty (frequency bands), hidden solution word, deterministic seeds. |
-| Dictionary pack (`data/bs` → `packs/bs-1.json`) | 2,044 hand-written BCS answers with clues in 8 topics plus general vocabulary and fillers. `backend/tools/build_pack.py` checks clue length (≤ 40), answers or same-root words inside clues, and non-BCS characters. |
+| Dictionary pack (`data/bs` → `backend/packs/bs-N.json`) | 2,044 hand-written BCS answers with clues in 8 topics plus general vocabulary and fillers. `backend/tools/build_pack.py` checks clue length (≤ 40), answers or same-root words inside clues, and non-BCS characters. |
 | API (`backend/api`) | The six v1 endpoints except PDF. Ready-puzzle pool per topic × size × difficulty, refilled in worker processes; live jobs on separate workers; per-IP limit on live generation; SQLite for puzzles and reports; clues hidden after 3 reports. |
 | Web player (`web/`) | Topic and option picker, SVG grid, typing/arrows/Space/Tab, on-screen keyboard with LJ/NJ/DŽ keys, L+J → LJ on a physical keyboard when the cell is a digraph, check and reveal (letter/word/all), timer, progress in localStorage, solution strip, finish screen, share link, report a clue, phone layout with clue bar and zoom, screen-reader clue list, dark mode. |
 | Print | Browser print: page 1 puzzle, page 2 answer key (A4). Stand-in for the server-side PDF. |
@@ -79,7 +79,7 @@ The CC BY-SA sources need attribution on the site's About page. If the word pack
 data/bs/*.txt          source word lists, one file per topic (ANSWER;clue[;band])
 data/bs/lexicon.tsv    Bosnian answer candidates from open sources (no clues yet)
 data/sources/          downloaded sources (gitignored, `make sources`)
-packs/bs-N.json        built dictionary packs; the API loads the newest
+backend/packs/bs-N.json  built dictionary packs; the API loads the newest
 backend/skandi/        engine: cells (digraphs), pack + trie, generator, puzzle JSON, validator
 backend/api/           FastAPI app, puzzle pool, SQLite store
 backend/tools/         build_pack.py, import_lexicon.py, count_bswac.py

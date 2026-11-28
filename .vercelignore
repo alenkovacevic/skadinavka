@@ -1,0 +1,9 @@
+# Only web/ and backend/ (with backend/packs) are deployed.
+data/
+spec/
+var/
+.venv/
+web/node_modules/
+web/dist/
+backend/tests/
+backend/tools/

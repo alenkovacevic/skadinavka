@@ -68,3 +68,24 @@ def test_bad_requests(client):
     assert client.post("/api/puzzles", json={"topic": "nope"}).status_code == 400
     assert client.post("/api/puzzles", json={"size": "huge"}).status_code == 400
     assert client.get("/api/puzzles/doesnotexist").status_code == 404
+
+
+def test_sync_mode_generates_in_request(tmp_path, monkeypatch):
+    """Vercel mode: no worker pool, the puzzle is built inside POST /api/puzzles."""
+    from api import main
+    monkeypatch.setattr(main, "SYNC", True)
+    monkeypatch.setattr(main, "DB_PATH", tmp_path / "sync.db")
+    saved = dict(main.state)
+    main.state.clear()
+    try:
+        c = TestClient(main.app)
+        r = c.post("/api/puzzles", json={"topic": "bih", "size": "small"}).json()
+        assert r["status"] == "ready", r
+        p = c.get(f"/api/puzzles/{r['code']}").json()
+        assert p["width"] == 10 and p["clues"]
+        h = c.get("/api/health").json()
+        assert h["mode"] == "sync" and h["pool"] is None
+        assert c.get("/api/jobs/whatever").status_code == 404
+    finally:
+        main.state.clear()
+        main.state.update(saved)

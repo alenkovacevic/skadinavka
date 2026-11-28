@@ -10,7 +10,7 @@ setup:            ## create venv, install Python and web dependencies
 	$(PY) -m pip install -q -r backend/requirements.txt
 	cd web && npm install
 
-pack:             ## rebuild the dictionary pack from data/bs (writes packs/bs-N.json)
+pack:             ## rebuild the dictionary pack from data/bs (writes backend/packs/bs-N.json)
 	$(PY) backend/tools/build_pack.py bs --strict
 
 test:             ## engine + API tests, web type-check

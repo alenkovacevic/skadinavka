@@ -211,7 +211,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             **({"clues_by_level": e["levels"]} if e.get("levels") else {}),
         })
 
-    out_dir = ROOT / "packs"
+    out_dir = ROOT / "backend" / "packs"
     out_dir.mkdir(exist_ok=True)
     if version is None:
         existing = [int(p.stem.split("-")[-1]) for p in out_dir.glob(f"{lang}-*.json")]
