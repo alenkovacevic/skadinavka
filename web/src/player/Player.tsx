@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { reportClue } from '../api'
 import type { Dir, Puzzle } from '../types'
 import { LETTERS } from '../types'
@@ -278,8 +278,12 @@ export function Player({ puzzle, onNew, creating }: Props) {
     }
   }
 
-  const sizeName = { small: 'mala', medium: 'srednja', large: 'velika' }[puzzle.options.size]
-  const diffName = { easy: 'lako', medium: 'srednje', hard: 'teško' }[puzzle.options.difficulty]
+  const sizeName = { small: 'Mala', medium: 'Srednja', large: 'Velika' }[puzzle.options.size]
+  const diffName = { easy: 'Lako', medium: 'Srednje', hard: 'Teško' }[puzzle.options.difficulty]
+  const filledCount = m.letterCells.filter((i) => entries[i]).length
+  const total = m.letterCells.length
+  const dirName = clue?.dir === 'down' ? 'Uspravno' : 'Vodoravno'
+  const clueKicker = clue ? `${dirName} · ${clue.length} ${clue.length === 1 ? 'slovo' : 'slova'}` : ''
 
   return (
     <div className="player">
@@ -287,83 +291,119 @@ export function Player({ puzzle, onNew, creating }: Props) {
         <div>
           <h1 className="puzzle-title">{puzzle.title}</h1>
           <p className="puzzle-meta">
-            {sizeName} · {diffName} · br. {puzzle.code.toUpperCase()}
+            {sizeName} · {m.W} × {m.H} · {diffName} · br. {puzzle.code.toUpperCase()}
           </p>
         </div>
         <div className="head-actions">
-          <span className={`timer${timerHidden ? ' is-hidden' : ''}`} aria-live="off">
-            {timerHidden ? '–:––' : fmtTime(elapsed)}
-          </span>
-          <button className="btn btn-quiet" onClick={() => setTimerHidden((h) => !h)}>
-            {timerHidden ? 'Prikaži vrijeme' : 'Sakrij vrijeme'}
+          <div className="timer-pill">
+            <IconClock />
+            <span className={`timer${timerHidden ? ' is-hidden' : ''}`} aria-live="off">
+              {timerHidden ? '–:––' : fmtTime(elapsed)}
+            </span>
+            <button type="button" className="btn btn-icon" onClick={() => setTimerHidden((h) => !h)}
+                    aria-label={timerHidden ? 'Prikaži vrijeme' : 'Sakrij vrijeme'} title={timerHidden ? 'Prikaži vrijeme' : 'Sakrij vrijeme'}>
+              {timerHidden ? <IconEye /> : <IconEyeOff />}
+            </button>
+          </div>
+          <button type="button" className="btn" onClick={share} aria-label="Podijeli">
+            <IconShare /><span className="btn-label">Podijeli</span>
+          </button>
+          <button type="button" className="btn" onClick={() => window.print()} aria-label="Štampaj">
+            <IconPrint /><span className="btn-label">Štampaj</span>
+          </button>
+          <button type="button" className="btn btn-primary" onClick={onNew} disabled={creating}>
+            {creating ? 'Slažem…' : 'Nova skandinavka'}
           </button>
         </div>
       </div>
 
-      <div className="toolbar" role="toolbar" aria-label="Pomoć">
-        <div className="tool-group">
-          <span className="tool-label">Provjeri</span>
-          <button className="btn" onClick={() => check([sel])}>slovo</button>
-          <button className="btn" onClick={() => check(wordList)}>riječ</button>
-          <button className="btn" onClick={() => check(m.letterCells)}>sve</button>
-        </div>
-        <div className="tool-group">
-          <span className="tool-label">Otkrij</span>
-          <button className="btn" onClick={() => reveal([sel])}>slovo</button>
-          <button className="btn" onClick={() => reveal(wordList)}>riječ</button>
-          <button className="btn" onClick={() => { if (confirm('Prikazati cijelo rješenje?')) reveal(m.letterCells) }}>rješenje</button>
-        </div>
-        <div className="tool-group tool-right">
-          <button className="btn" onClick={share}>Podijeli</button>
-          <button className="btn" onClick={() => window.print()}>Štampaj</button>
-          <button className="btn btn-accent" onClick={onNew} disabled={creating}>{creating ? 'Slažem…' : 'Nova skandinavka'}</button>
-        </div>
-      </div>
-
-      <div className="grid-wrap">
-        <div className="grid-scroll" ref={scrollRef}>
-          <div className="grid-inner" style={zoom === 1
-            ? { maxWidth: `calc((100vh - 230px) * ${m.W / m.H})`, margin: '0 auto' }
-            : { width: `${zoom * 100}%` }}>
-            <Grid m={m} entries={entries} revealed={revealed} wrong={wrong} sel={sel}
-                  activeWord={word} onCell={onCell} />
+      <div className="player-body">
+        <section className="panel board" aria-label="Mreža">
+          <div className="grid-wrap">
+            <div className="grid-scroll" ref={scrollRef}>
+              <div className="grid-inner" style={zoom === 1
+                ? { maxWidth: `calc((100vh - 200px) * ${m.W / m.H})` }
+                : { width: `${zoom * 100}%` }}>
+                <Grid m={m} entries={entries} revealed={revealed} wrong={wrong} sel={sel}
+                      activeWord={word} onCell={onCell} />
+              </div>
+            </div>
+            <div className="zoom">
+              <button type="button" className="btn btn-icon" aria-label="Umanji" onClick={() => setZoom((z) => Math.max(1, z - 0.7))} disabled={zoom === 1}><IconMinus /></button>
+              <button type="button" className="btn btn-icon" aria-label="Uvećaj" onClick={() => setZoom((z) => Math.min(2.4, z + 0.7))}><IconPlus /></button>
+            </div>
           </div>
-        </div>
-        <div className="zoom">
-          <button className="btn btn-icon" aria-label="Uvećaj" onClick={() => setZoom((z) => Math.min(2.4, z + 0.7))}>+</button>
-          <button className="btn btn-icon" aria-label="Umanji" onClick={() => setZoom((z) => Math.max(1, z - 0.7))} disabled={zoom === 1}>−</button>
-        </div>
-      </div>
+        </section>
 
-      {puzzle.solution && (
-        <div className="solution-strip" aria-label="Skriveno rješenje">
-          <span className="tool-label">Rješenje</span>
-          <div className="sol-boxes">
-            {solutionTyped.map((t, k) => (
-              <span className="sol-box" key={k}><small>{k + 1}</small>{t}</span>
-            ))}
+        <aside className="side" aria-label="Pomoć pri rješavanju">
+          <div className="panel card clue-card" aria-live="polite">
+            <div className="clue-dir-label">
+              {clue?.dir === 'down' ? <IconArrowDown /> : <IconArrowRight />}
+              {clueKicker}
+            </div>
+            <p className="clue-big">{clue ? clue.text : '—'}</p>
+            <div className="clue-nav">
+              <button type="button" className="btn" onClick={() => jumpWord(-1)}><IconChevronLeft />Prethodni</button>
+              <button type="button" className="btn" onClick={() => jumpWord(1)}>Sljedeći<IconChevronRight /></button>
+            </div>
+            {clue && <button type="button" className="link-btn" onClick={() => setReportOpen(true)}>Prijavi pogrešan trag</button>}
           </div>
-        </div>
-      )}
+
+          <div className="panel card" role="toolbar" aria-label="Provjeri i otkrij">
+            <h2>Pomoć</h2>
+            <div className="help-grid">
+              <span className="label">Provjeri</span>
+              <button type="button" className="btn btn-sm" onClick={() => check([sel])}>Slovo</button>
+              <button type="button" className="btn btn-sm" onClick={() => check(wordList)}>Riječ</button>
+              <button type="button" className="btn btn-sm" onClick={() => check(m.letterCells)}>Sve</button>
+              <span className="label">Otkrij</span>
+              <button type="button" className="btn btn-sm" onClick={() => reveal([sel])}>Slovo</button>
+              <button type="button" className="btn btn-sm" onClick={() => reveal(wordList)}>Riječ</button>
+              <button type="button" className="btn btn-sm" onClick={() => { if (confirm('Prikazati cijelo rješenje?')) reveal(m.letterCells) }}>Sve</button>
+            </div>
+          </div>
+
+          {puzzle.solution && (
+            <div className="panel card">
+              <div className="card-row">
+                <h2>Rješenje</h2>
+                <span className="muted">{puzzle.solution.length} slova</span>
+              </div>
+              <div className="sol-boxes" aria-label={`Skriveno rješenje: ${solutionTyped.map((t) => t || 'prazno').join(', ')}`}>
+                {solutionTyped.map((t, k) => (
+                  <span className="sol-box" key={k}><small>{k + 1}</small>{t}</span>
+                ))}
+              </div>
+              <p className="hint">Slova iz polja s brojem, poredana od 1 do {puzzle.solution.length}, daju rješenje.</p>
+            </div>
+          )}
+
+          <div className="panel card">
+            <div className="card-row">
+              <h2>Popunjeno</h2>
+              <span className="muted">{filledCount} od {total} polja</span>
+            </div>
+            <div className="progress" role="progressbar" aria-label="Popunjena polja"
+                 aria-valuemin={0} aria-valuemax={total} aria-valuenow={filledCount}>
+              <div style={{ width: `${total ? (filledCount / total) * 100 : 0}%` }} />
+            </div>
+          </div>
+        </aside>
+      </div>
 
       <div className="dock">
         <div className="clue-bar" aria-live="polite">
-          <button className="btn btn-icon" aria-label="Prethodni pojam" onClick={() => jumpWord(-1)}>‹</button>
-          <div className="clue-bar-text" onClick={toggleDir}>
-            {clue ? (
-              <>
-                <span className="clue-dir">{clue.dir === 'right' ? '→' : '↓'}</span>
-                <span>{clue.text}</span>
-                <span className="clue-len">({clue.length})</span>
-              </>
-            ) : '—'}
-          </div>
-          <button className="btn btn-icon" aria-label="Prijavi trag" title="Prijavi trag" onClick={() => setReportOpen(true)}>⚑</button>
-          <button className="btn btn-icon" aria-label="Sljedeći pojam" onClick={() => jumpWord(1)}>›</button>
+          <button type="button" className="btn btn-ghost btn-icon" aria-label="Prethodni pojam" onClick={() => jumpWord(-1)}><IconChevronLeft /></button>
+          <button type="button" className="clue-bar-text" onClick={toggleDir} aria-label={clue ? `${clueKicker}: ${clue.text}. Promijeni smjer` : 'Promijeni smjer'}>
+            <span className="clue-bar-kicker">{clueKicker}</span>
+            <span className="clue-bar-clue">{clue ? clue.text : '—'}</span>
+          </button>
+          {clue && <button type="button" className="btn btn-ghost btn-icon" aria-label="Prijavi trag" title="Prijavi trag" onClick={() => setReportOpen(true)}><IconFlag /></button>}
+          <button type="button" className="btn btn-ghost btn-icon" aria-label="Sljedeći pojam" onClick={() => jumpWord(1)}><IconChevronRight /></button>
         </div>
         {kbOpen && <Keyboard onLetter={typeLetter} onBackspace={backspace} onToggle={toggleDir} />}
-        <button className="kb-toggle" onClick={() => setKbOpen((o) => !o)}>
-          {kbOpen ? 'Sakrij tipkovnicu' : 'Prikaži tipkovnicu'}
+        <button type="button" className="kb-toggle" onClick={() => setKbOpen((o) => !o)}>
+          {kbOpen ? 'Sakrij tastaturu' : 'Prikaži tastaturu'}
         </button>
       </div>
 
@@ -381,9 +421,9 @@ export function Player({ puzzle, onNew, creating }: Props) {
             <h2>Prijavi trag</h2>
             <p className="modal-clue">„{clue.text}”</p>
             <div className="modal-list">
-              {REASONS.map((r) => <button key={r} className="btn" onClick={() => sendReport(r)}>{r}</button>)}
+              {REASONS.map((r) => <button type="button" key={r} className="btn" onClick={() => sendReport(r)}>{r}</button>)}
             </div>
-            <button className="btn btn-quiet" onClick={() => setReportOpen(false)}>Odustani</button>
+            <button type="button" className="btn btn-ghost" onClick={() => setReportOpen(false)}>Odustani</button>
           </div>
         </div>
       )}
@@ -391,12 +431,12 @@ export function Player({ puzzle, onNew, creating }: Props) {
       {showDone && (
         <div className="modal-backdrop" onClick={() => setShowDone(false)}>
           <div className="modal modal-done" role="dialog" aria-modal="true" aria-label="Riješeno" onClick={(e) => e.stopPropagation()}>
-            <p className="done-kicker">Riješeno!</p>
+            <p className="done-kicker">Riješeno</p>
             {solutionWord && <p className="done-word">{solutionWord}</p>}
             <p className="done-time">Vrijeme: {fmtTime(elapsed)}</p>
             <div className="modal-list">
-              <button className="btn btn-accent" onClick={() => { setShowDone(false); onNew() }}>Nova skandinavka na ovu temu</button>
-              <button className="btn" onClick={() => window.print()}>Štampaj</button>
+              <button type="button" className="btn btn-primary" onClick={() => { setShowDone(false); onNew() }}>Nova skandinavka na ovu temu</button>
+              <button type="button" className="btn" onClick={() => window.print()}>Štampaj</button>
             </div>
           </div>
         </div>
@@ -425,3 +465,23 @@ export function Player({ puzzle, onNew, creating }: Props) {
     </div>
   )
 }
+
+/* Stroke icons, 16 px, drawn in the current text colour. */
+function Icon({ children, size = 16 }: { children: ReactNode; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1"
+         strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{children}</svg>
+  )
+}
+const IconClock = () => <Icon><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2.5M9 2h6" /></Icon>
+const IconEye = () => <Icon><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></Icon>
+const IconEyeOff = () => <Icon><path d="M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-2.6 3.6M6.6 6.6C3.9 8.3 2 12 2 12s3.5 7 10 7c1.9 0 3.5-.6 4.9-1.4M3 3l18 18M9.9 9.9a3 3 0 0 0 4.2 4.2" /></Icon>
+const IconShare = () => <Icon><circle cx="18" cy="5" r="2.5" /><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="19" r="2.5" /><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" /></Icon>
+const IconPrint = () => <Icon><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><path d="M6 14h12v7H6z" /></Icon>
+const IconPlus = () => <Icon><path d="M12 5v14M5 12h14" /></Icon>
+const IconMinus = () => <Icon><path d="M5 12h14" /></Icon>
+const IconArrowRight = () => <Icon><path d="M5 12h14M13 6l6 6-6 6" /></Icon>
+const IconArrowDown = () => <Icon><path d="M12 5v14M6 13l6 6 6-6" /></Icon>
+const IconChevronLeft = () => <Icon><path d="M15 6l-6 6 6 6" /></Icon>
+const IconChevronRight = () => <Icon><path d="M9 6l6 6-6 6" /></Icon>
+const IconFlag = () => <Icon><path d="M5 21V4M5 4h11l-2 4 2 4H5" /></Icon>

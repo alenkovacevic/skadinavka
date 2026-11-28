@@ -35,7 +35,7 @@ export function PuzzlePage({ code }: { code: string }) {
     return (
       <div className="empty">
         <p>{error}</p>
-        <button className="btn btn-accent" onClick={() => navigate('/')}>Na početnu</button>
+        <button className="btn btn-primary" onClick={() => navigate('/')}>Na početnu</button>
       </div>
     )
   }

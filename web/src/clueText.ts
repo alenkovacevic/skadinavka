@@ -1,7 +1,7 @@
 // Fit a clue into a box of the SVG grid: pick the largest font that fits,
 // wrapping on spaces and hyphenating words that are too long for a line.
 
-const CHAR_W = 0.47 // average glyph width of Archivo Narrow, in em
+const CHAR_W = 0.5 // average glyph width of Inter Tight (500), in em
 
 export interface ClueLayout {
   lines: string[]

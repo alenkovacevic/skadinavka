@@ -12,7 +12,7 @@ interface Props {
 
 export function Keyboard({ onLetter, onBackspace, onToggle }: Props) {
   return (
-    <div className="keyboard" role="group" aria-label="Tipkovnica">
+    <div className="keyboard" role="group" aria-label="Tastatura">
       {ROWS.map((row, k) => (
         <div className="kb-row" key={k}>
           {row.map((key) => {
