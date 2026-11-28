@@ -1,0 +1,5436 @@
+[
+ {
+  "n": 1,
+  "answer": "HTJETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Željeti, imati volju",
+   "medium": "Imati namjeru",
+   "hard": "Glagol za građenje futura"
+  },
+  "problems": []
+ },
+ {
+  "n": 2,
+  "answer": "PITANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Rečenica s upitnikom",
+   "medium": "Ono na što se odgovara",
+   "hard": "Sporna stvar, problem"
+  },
+  "problems": []
+ },
+ {
+  "n": 3,
+  "answer": "NEKOLIKO",
+  "status": "ok",
+  "clues": {
+   "easy": "Par, malo njih",
+   "medium": "Više od dva, ne mnogo",
+   "hard": "Ni malo ni mnogo (broj)"
+  },
+  "problems": []
+ },
+ {
+  "n": 4,
+  "answer": "REZULTAT",
+  "status": "ok",
+  "clues": {
+   "easy": "Ishod utakmice",
+   "medium": "Ishod, učinak",
+   "hard": "Plod truda"
+  },
+  "problems": []
+ },
+ {
+  "n": 5,
+  "answer": "ODLUKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ono što donosimo kad biramo",
+   "medium": "Zaključak, rješenje",
+   "hard": "Presuda, rezolucija"
+  },
+  "problems": []
+ },
+ {
+  "n": 6,
+  "answer": "JAVAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Suprotno od privatan",
+   "medium": "Dostupan svima",
+   "hard": "Koji nije tajan"
+  },
+  "problems": []
+ },
+ {
+  "n": 7,
+  "answer": "AKTIVNOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Djelatnost, rad",
+   "medium": "Bavljenje nečim",
+   "hard": "Suprotno od pasivnosti"
+  },
+  "problems": []
+ },
+ {
+  "n": 8,
+  "answer": "ZAŠTITA",
+  "status": "ok",
+  "clues": {
+   "easy": "Odbrana od napada",
+   "medium": "Čuvanje od opasnosti",
+   "hard": "Sigurnosna mjera"
+  },
+  "problems": []
+ },
+ {
+  "n": 9,
+  "answer": "DJELO",
+  "status": "ok",
+  "clues": {
+   "easy": "Rad, učinak",
+   "medium": "Umjetničko ostvarenje",
+   "hard": "Krivično ... (prekršaj)"
+  },
+  "problems": []
+ },
+ {
+  "n": 10,
+  "answer": "TRŽIŠTE",
+  "status": "ok",
+  "clues": {
+   "easy": "Mjesto kupovine i prodaje",
+   "medium": "Ponuda i potražnja na okupu",
+   "hard": "Ekonomski prostor razmjene"
+  },
+  "problems": []
+ },
+ {
+  "n": 11,
+  "answer": "OKVIR",
+  "status": "ok",
+  "clues": {
+   "easy": "Ram za sliku",
+   "medium": "Granice, oblast",
+   "hard": "Konstrukcija prozora"
+  },
+  "problems": []
+ },
+ {
+  "n": 12,
+  "answer": "ISTO",
+  "status": "ok",
+  "clues": {
+   "easy": "Jednako",
+   "medium": "Bez razlike",
+   "hard": "Identično"
+  },
+  "problems": []
+ },
+ {
+  "n": 13,
+  "answer": "PRATITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ići za nekim",
+   "medium": "Gledati redovno (seriju)",
+   "hard": "Biti uz nekoga, eskortirati"
+  },
+  "problems": []
+ },
+ {
+  "n": 14,
+  "answer": "POGLED",
+  "status": "ok",
+  "clues": {
+   "easy": "Ono što bacimo očima",
+   "medium": "Vidik s planine",
+   "hard": "Stav, mišljenje"
+  },
+  "problems": []
+ },
+ {
+  "n": 15,
+  "answer": "IZJAVA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ono što neko kaže novinarima",
+   "medium": "Saopćenje",
+   "hard": "Iskaz svjedoka"
+  },
+  "problems": []
+ },
+ {
+  "n": 16,
+  "answer": "POTVRDITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Reći da je tačno",
+   "medium": "Odobriti, ovjeriti",
+   "hard": "Dokazati ispravnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 17,
+  "answer": "OPŠTINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Lokalna uprava",
+   "medium": "Općina",
+   "hard": "Jedinica lokalne samouprave"
+  },
+  "problems": []
+ },
+ {
+  "n": 18,
+  "answer": "UPOZNATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Sresti nekoga prvi put",
+   "medium": "Ispitati, istražiti",
+   "hard": "Predstaviti jedno drugom"
+  },
+  "problems": []
+ },
+ {
+  "n": 19,
+  "answer": "NJEMAČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Jezik u Berlinu",
+   "medium": "Jezik Goethea",
+   "hard": "Jezik iz Beča i Berna"
+  },
+  "problems": []
+ },
+ {
+  "n": 20,
+  "answer": "PRIPADNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Član grupe",
+   "medium": "Član, sljedbenik",
+   "hard": "Vojnik neke jedinice"
+  },
+  "problems": []
+ },
+ {
+  "n": 21,
+  "answer": "SEKTOR",
+  "status": "ok",
+  "clues": {
+   "easy": "Dio područja",
+   "medium": "Oblast djelatnosti",
+   "hard": "Isječak kruga"
+  },
+  "problems": []
+ },
+ {
+  "n": 22,
+  "answer": "POSLATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Otpremiti pismo",
+   "medium": "Uputiti nekome",
+   "hard": "Proslijediti (mail)"
+  },
+  "problems": []
+ },
+ {
+  "n": 23,
+  "answer": "OSTAJATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne odlaziti",
+   "medium": "Zadržavati se",
+   "hard": "Biti i dalje na mjestu"
+  },
+  "problems": []
+ },
+ {
+  "n": 24,
+  "answer": "DESITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dogoditi (se)",
+   "medium": "Zbiti (se)",
+   "hard": "Odigrati (se)"
+  },
+  "problems": []
+ },
+ {
+  "n": 25,
+  "answer": "PRIVATAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji nije javni",
+   "medium": "Lični, osobni",
+   "hard": "Nedržavni (škola, klinika)"
+  },
+  "problems": []
+ },
+ {
+  "n": 26,
+  "answer": "KORIŠTENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Upotreba",
+   "medium": "Primjena",
+   "hard": "Eksploatacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 27,
+  "answer": "STANDARD",
+  "status": "ok",
+  "clues": {
+   "easy": "Norma, mjerilo",
+   "medium": "Uobičajena razina",
+   "hard": "Životni ... (nivo)"
+  },
+  "problems": []
+ },
+ {
+  "n": 28,
+  "answer": "ŠEF",
+  "status": "ok",
+  "clues": {
+   "easy": "Nadređeni na poslu",
+   "medium": "Rukovodilac",
+   "hard": "Glavni u kuhinji"
+  },
+  "problems": []
+ },
+ {
+  "n": 29,
+  "answer": "ISKORISTITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Upotrijebiti",
+   "medium": "Ne propustiti priliku",
+   "hard": "Eksploatisati"
+  },
+  "problems": []
+ },
+ {
+  "n": 30,
+  "answer": "PROČITATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Pregledati tekst",
+   "medium": "Odgonetnuti napisano",
+   "hard": "Saznati iz knjige"
+  },
+  "problems": []
+ },
+ {
+  "n": 31,
+  "answer": "SUKOB",
+  "status": "ok",
+  "clues": {
+   "easy": "Svađa, konflikt",
+   "medium": "Okršaj",
+   "hard": "Neslaganje strana"
+  },
+  "problems": []
+ },
+ {
+  "n": 32,
+  "answer": "VRŠITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Obavljati",
+   "medium": "Provoditi (dužnost)",
+   "hard": "... nuždu"
+  },
+  "problems": []
+ },
+ {
+  "n": 33,
+  "answer": "KREDIT",
+  "status": "ok",
+  "clues": {
+   "easy": "Pozajmica od banke",
+   "medium": "Zajam",
+   "hard": "Povjerenje, ugled"
+  },
+  "problems": []
+ },
+ {
+  "n": 34,
+  "answer": "RAZUMJETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Shvatiti",
+   "medium": "Pojmiti",
+   "hard": "Uvidjeti smisao"
+  },
+  "problems": []
+ },
+ {
+  "n": 35,
+  "answer": "IZRADA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pravljenje",
+   "medium": "Proizvodnja",
+   "hard": "Izvođenje (projekta)"
+  },
+  "problems": []
+ },
+ {
+  "n": 36,
+  "answer": "ODRŽAVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Čuvati u redu",
+   "medium": "Servisirati",
+   "hard": "Organizovati (sastanak)"
+  },
+  "problems": []
+ },
+ {
+  "n": 37,
+  "answer": "POSTOJEĆI",
+  "status": "ok",
+  "clues": {
+   "easy": "Sadašnji, aktuelni",
+   "medium": "Koji već jeste",
+   "hard": "Raspoloživ, prisutan"
+  },
+  "problems": []
+ },
+ {
+  "n": 38,
+  "answer": "LOKACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Mjesto",
+   "medium": "Položaj",
+   "hard": "Adresa, koordinate"
+  },
+  "problems": []
+ },
+ {
+  "n": 39,
+  "answer": "TELEVIZIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Mali ekran",
+   "medium": "Medij sa slikom i tonom",
+   "hard": "Program, kanali, daljinski"
+  },
+  "problems": []
+ },
+ {
+  "n": 40,
+  "answer": "TUŽILAŠTVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Ured koji goni počinioce",
+   "medium": "Zastupa državu na sudu",
+   "hard": "Krivično gonjenje (ustanova)"
+  },
+  "problems": []
+ },
+ {
+  "n": 41,
+  "answer": "OPASNOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Prijetnja",
+   "medium": "Rizik",
+   "hard": "Ugroženost"
+  },
+  "problems": []
+ },
+ {
+  "n": 42,
+  "answer": "DIJELITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Računska operacija (:)",
+   "medium": "Davati drugima",
+   "hard": "Razlikovati"
+  },
+  "problems": []
+ },
+ {
+  "n": 43,
+  "answer": "GOSPODIN",
+  "status": "ok",
+  "clues": {
+   "easy": "Uljudno obraćanje muškarcu",
+   "medium": "Mister",
+   "hard": "Džentlmen"
+  },
+  "problems": []
+ },
+ {
+  "n": 44,
+  "answer": "BRIGA",
+  "status": "ok",
+  "clues": {
+   "easy": "Strah za nekoga",
+   "medium": "Nespokoj",
+   "hard": "Staranje"
+  },
+  "problems": []
+ },
+ {
+  "n": 45,
+  "answer": "NOGOMETNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Fudbalski",
+   "medium": "Vezan za loptu i gol",
+   "hard": "... savez"
+  },
+  "problems": []
+ },
+ {
+  "n": 46,
+  "answer": "ČEST",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji se ponavlja",
+   "medium": "Mnogobrojan",
+   "hard": "Nerijedak"
+  },
+  "problems": []
+ },
+ {
+  "n": 47,
+  "answer": "ODBITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Reći ne",
+   "medium": "Odbaciti ponudu",
+   "hard": "Oduzeti od iznosa"
+  },
+  "problems": []
+ },
+ {
+  "n": 48,
+  "answer": "POGODAK",
+  "status": "ok",
+  "clues": {
+   "easy": "Gol",
+   "medium": "Tačan hitac",
+   "hard": "Dobitak na lotu"
+  },
+  "problems": []
+ },
+ {
+  "n": 49,
+  "answer": "SPECIJALAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Poseban",
+   "medium": "Naročit",
+   "hard": "Namjenski"
+  },
+  "problems": []
+ },
+ {
+  "n": 50,
+  "answer": "PROCJENA",
+  "status": "ok",
+  "clues": {
+   "easy": "Približna vrijednost",
+   "medium": "Ekspertiza",
+   "hard": "Mišljenje stručnjaka"
+  },
+  "problems": []
+ },
+ {
+  "n": 51,
+  "answer": "SVAKODNEVAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Uobičajen, redovan",
+   "medium": "Rutinski",
+   "hard": "Običan, prozaičan"
+  },
+  "problems": []
+ },
+ {
+  "n": 52,
+  "answer": "OBJAŠNJAVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Tumačiti",
+   "medium": "Predavati, podučavati",
+   "hard": "Davati razloge"
+  },
+  "problems": []
+ },
+ {
+  "n": 53,
+  "answer": "PROTIVNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Neprijatelj",
+   "medium": "Suparnik",
+   "hard": "Oponent"
+  },
+  "problems": []
+ },
+ {
+  "n": 54,
+  "answer": "TRENUTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Momentalan",
+   "medium": "Sadašnji",
+   "hard": "Kratkotrajan"
+  },
+  "problems": []
+ },
+ {
+  "n": 55,
+  "answer": "DIZAJN",
+  "status": "ok",
+  "clues": {
+   "easy": "Oblikovanje",
+   "medium": "Izgled proizvoda",
+   "hard": "Industrijsko oblikovanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 56,
+  "answer": "KOMPLETAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Potpun",
+   "medium": "Cijeli",
+   "hard": "Sav, bez ostatka"
+  },
+  "problems": []
+ },
+ {
+  "n": 57,
+  "answer": "VJEŽBA",
+  "status": "ok",
+  "clues": {
+   "easy": "Trening",
+   "medium": "Zadatak za ponavljanje",
+   "hard": "Sklek ili čučanj"
+  },
+  "problems": []
+ },
+ {
+  "n": 58,
+  "answer": "GODIŠNJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Jednom u 12 mjeseci",
+   "medium": "Svakog ljeta i svake zime",
+   "hard": "Per annum"
+  },
+  "problems": []
+ },
+ {
+  "n": 59,
+  "answer": "STAMBENI",
+  "status": "ok",
+  "clues": {
+   "easy": "... blok, zgrada",
+   "medium": "Za stanovanje",
+   "hard": "Rezidencijalni"
+  },
+  "problems": []
+ },
+ {
+  "n": 60,
+  "answer": "KLUPA",
+  "status": "ok",
+  "clues": {
+   "easy": "Sjedalo u parku",
+   "medium": "Đačko sjedalo",
+   "hard": "Rezervni igrači sjede na njoj"
+  },
+  "problems": []
+ },
+ {
+  "n": 61,
+  "answer": "REDOVNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Uvijek na vrijeme",
+   "medium": "Stalno",
+   "hard": "Bez izostanka"
+  },
+  "problems": []
+ },
+ {
+  "n": 62,
+  "answer": "SPASITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Izbaviti iz opasnosti",
+   "medium": "Sačuvati",
+   "hard": "Osloboditi nevolje"
+  },
+  "problems": []
+ },
+ {
+  "n": 63,
+  "answer": "UBRZO",
+  "status": "ok",
+  "clues": {
+   "easy": "Za kratko vrijeme",
+   "medium": "Uskoro",
+   "hard": "Nakon malo vremena"
+  },
+  "problems": []
+ },
+ {
+  "n": 64,
+  "answer": "NAFTA",
+  "status": "ok",
+  "clues": {
+   "easy": "Crno zlato",
+   "medium": "Sirovina za benzin",
+   "hard": "Fosilno gorivo"
+  },
+  "problems": []
+ },
+ {
+  "n": 65,
+  "answer": "VALJATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Biti dobar",
+   "medium": "Kotrljati",
+   "hard": "Vrijediti"
+  },
+  "problems": []
+ },
+ {
+  "n": 66,
+  "answer": "BESPLATAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji ništa ne košta",
+   "medium": "Gratis",
+   "hard": "Džaba"
+  },
+  "problems": []
+ },
+ {
+  "n": 67,
+  "answer": "ŽALITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kajati se",
+   "medium": "Tugovati",
+   "hard": "Oplakivati"
+  },
+  "problems": []
+ },
+ {
+  "n": 68,
+  "answer": "PREŽIVJETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne stradati u nesreći",
+   "medium": "Spasiti se",
+   "hard": "Proći kroz nevolju"
+  },
+  "problems": []
+ },
+ {
+  "n": 69,
+  "answer": "TRETMAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Liječenje",
+   "medium": "Postupak",
+   "hard": "Odnos prema nekome"
+  },
+  "problems": []
+ },
+ {
+  "n": 70,
+  "answer": "PRISUSTVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Nazočnost",
+   "medium": "Bivanje na licu mjesta",
+   "hard": "Prozivka u školi"
+  },
+  "problems": []
+ },
+ {
+  "n": 71,
+  "answer": "OBILJEŽAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Proslava godišnjice",
+   "medium": "Komemoracija",
+   "hard": "Markiranje"
+  },
+  "problems": []
+ },
+ {
+  "n": 72,
+  "answer": "SIMPTOM",
+  "status": "ok",
+  "clues": {
+   "easy": "Znak bolesti",
+   "medium": "Pokazatelj",
+   "hard": "Kašalj kod gripe, npr."
+  },
+  "problems": []
+ },
+ {
+  "n": 73,
+  "answer": "POGREŠAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Netačan",
+   "medium": "Neispravan",
+   "hard": "Kriv (odgovor)"
+  },
+  "problems": []
+ },
+ {
+  "n": 74,
+  "answer": "PRORAČUN",
+  "status": "ok",
+  "clues": {
+   "easy": "Budžet",
+   "medium": "Kalkulacija",
+   "hard": "Plan prihoda i rashoda"
+  },
+  "problems": []
+ },
+ {
+  "n": 75,
+  "answer": "OPISATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Prikazati riječima",
+   "medium": "Dočarati",
+   "hard": "Okarakterisati"
+  },
+  "problems": []
+ },
+ {
+  "n": 76,
+  "answer": "INCIDENT",
+  "status": "ok",
+  "clues": {
+   "easy": "Neugodan događaj",
+   "medium": "Ispad",
+   "hard": "Nemio slučaj"
+  },
+  "problems": []
+ },
+ {
+  "n": 77,
+  "answer": "USPOSTAVITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Uvesti, zasnovati",
+   "medium": "Osnovati",
+   "hard": "Obnoviti (vezu)"
+  },
+  "problems": []
+ },
+ {
+  "n": 78,
+  "answer": "PAPA",
+  "status": "ok",
+  "clues": {
+   "easy": "Poglavar Katoličke crkve",
+   "medium": "Rimski biskup",
+   "hard": "Stanuje u Vatikanu"
+  },
+  "problems": []
+ },
+ {
+  "n": 79,
+  "answer": "NAJAVA",
+  "status": "ok",
+  "clues": {
+   "easy": "Obavijest unaprijed",
+   "medium": "Trejler filma",
+   "hard": "Reklama za događaj"
+  },
+  "problems": []
+ },
+ {
+  "n": 80,
+  "answer": "PRIMIJETITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Opaziti",
+   "medium": "Zapaziti",
+   "hard": "Uočiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 81,
+  "answer": "TUĐ",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji nije moj",
+   "medium": "Strani",
+   "hard": "Nepoznat, stran"
+  },
+  "problems": []
+ },
+ {
+  "n": 82,
+  "answer": "PERSPEKTIVA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pogled u budućnost",
+   "medium": "Izgledi",
+   "hard": "Gledište"
+  },
+  "problems": []
+ },
+ {
+  "n": 83,
+  "answer": "POTROŠITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Spiskati pare",
+   "medium": "Iskoristiti do kraja",
+   "hard": "Proćerdati"
+  },
+  "problems": []
+ },
+ {
+  "n": 84,
+  "answer": "ISPLATA",
+  "status": "ok",
+  "clues": {
+   "easy": "Davanje novca radniku",
+   "medium": "Novac na šalteru",
+   "hard": "Penzija na računu"
+  },
+  "problems": []
+ },
+ {
+  "n": 85,
+  "answer": "CIVILAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Nevojni",
+   "medium": "Građanski",
+   "hard": "Koji nije u uniformi"
+  },
+  "problems": []
+ },
+ {
+  "n": 86,
+  "answer": "OBAVLJANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Vršenje",
+   "medium": "Izvođenje posla",
+   "hard": "Rad na zadatku"
+  },
+  "problems": []
+ },
+ {
+  "n": 87,
+  "answer": "VLADAJUĆI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji je na vlasti",
+   "medium": "Dominantan",
+   "hard": "... koalicija"
+  },
+  "problems": []
+ },
+ {
+  "n": 88,
+  "answer": "PORAST",
+  "status": "ok",
+  "clues": {
+   "easy": "Povećanje",
+   "medium": "Uzlet",
+   "hard": "Skok cijena"
+  },
+  "problems": []
+ },
+ {
+  "n": 89,
+  "answer": "USPOSTAVLJANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Uvođenje",
+   "medium": "Osnivanje",
+   "hard": "Obnavljanje veze"
+  },
+  "problems": []
+ },
+ {
+  "n": 90,
+  "answer": "BANJALUČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz grada na Vrbasu",
+   "medium": "Krajiški, s Vrbasa",
+   "hard": "Od grada s Kastelom"
+  },
+  "problems": []
+ },
+ {
+  "n": 91,
+  "answer": "OPOZICIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Stranke koje nisu na vlasti",
+   "medium": "Protivnici vlasti",
+   "hard": "Suprotnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 92,
+  "answer": "ROĐENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Dolazak na svijet",
+   "medium": "Početak života",
+   "hard": "Porod"
+  },
+  "problems": []
+ },
+ {
+  "n": 93,
+  "answer": "MOLITVA",
+  "status": "ok",
+  "clues": {
+   "easy": "Obraćanje Bogu",
+   "medium": "Dova",
+   "hard": "Namaz ili misa (dio)"
+  },
+  "problems": []
+ },
+ {
+  "n": 94,
+  "answer": "ROĐENDAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Dan kad se gase svjećice",
+   "medium": "Lični praznik",
+   "hard": "Godišnjica dolaska na svijet"
+  },
+  "problems": []
+ },
+ {
+  "n": 95,
+  "answer": "RASPORED",
+  "status": "ok",
+  "clues": {
+   "easy": "Plan časova",
+   "medium": "Redoslijed",
+   "hard": "Satnica"
+  },
+  "problems": []
+ },
+ {
+  "n": 96,
+  "answer": "PODIZANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Povećanje (cijena)",
+   "medium": "Gradnja",
+   "hard": "Odgajanje djece"
+  },
+  "problems": []
+ },
+ {
+  "n": 97,
+  "answer": "SASTATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Naći (se)",
+   "medium": "Okupiti (se)",
+   "hard": "Susresti (se)"
+  },
+  "problems": []
+ },
+ {
+  "n": 98,
+  "answer": "NORMALNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Obično",
+   "medium": "Naravno",
+   "hard": "Uobičajeno"
+  },
+  "problems": []
+ },
+ {
+  "n": 99,
+  "answer": "RAJ",
+  "status": "ok",
+  "clues": {
+   "easy": "Dženet",
+   "medium": "Mjesto za pravednike",
+   "hard": "Edenski vrt"
+  },
+  "problems": []
+ },
+ {
+  "n": 100,
+  "answer": "LAGATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne govoriti istinu",
+   "medium": "Izmišljati",
+   "hard": "Obmanjivati"
+  },
+  "problems": []
+ },
+ {
+  "n": 101,
+  "answer": "POVRATNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Onaj koji se vratio kući",
+   "medium": "Izbjeglica koja se vraća",
+   "hard": "Recidivist (u zatvor)"
+  },
+  "problems": []
+ },
+ {
+  "n": 102,
+  "answer": "DVORIŠTE",
+  "status": "ok",
+  "clues": {
+   "easy": "Avlija",
+   "medium": "Prostor oko kuće",
+   "hard": "Školsko ... za odmor"
+  },
+  "problems": []
+ },
+ {
+  "n": 103,
+  "answer": "RASPOLAGATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Imati u posjedu",
+   "medium": "Upravljati imovinom",
+   "hard": "Posjedovati, imati"
+  },
+  "problems": []
+ },
+ {
+  "n": 104,
+  "answer": "AUSTRIJSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz zemlje s Bečom",
+   "medium": "Bečki, salzburški",
+   "hard": "Kao Mozart po rođenju"
+  },
+  "problems": []
+ },
+ {
+  "n": 105,
+  "answer": "NEPOSREDAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Direktan",
+   "medium": "Bez posrednika",
+   "hard": "Spontan, iskren"
+  },
+  "problems": []
+ },
+ {
+  "n": 106,
+  "answer": "DIJASPORA",
+  "status": "ok",
+  "clues": {
+   "easy": "Naši ljudi u svijetu",
+   "medium": "Iseljeništvo",
+   "hard": "Zajednica izvan domovine"
+  },
+  "problems": []
+ },
+ {
+  "n": 107,
+  "answer": "RELEVANTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Bitan, važan",
+   "medium": "Mjerodavan",
+   "hard": "Koji je na mjestu (dokaz)"
+  },
+  "problems": []
+ },
+ {
+  "n": 108,
+  "answer": "KRŠENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Nepoštivanje pravila",
+   "medium": "Prekršaj",
+   "hard": "Povreda zakona"
+  },
+  "problems": []
+ },
+ {
+  "n": 109,
+  "answer": "ZABRANITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne dozvoliti",
+   "medium": "Spriječiti propisom",
+   "hard": "Staviti veto"
+  },
+  "problems": []
+ },
+ {
+  "n": 110,
+  "answer": "ČUDITI",
+  "status": "ok",
+  "clues": {
+   "easy": "(se) Iznenađivati",
+   "medium": "(se) Diviti nečem neobičnom",
+   "hard": "(se) Ne vjerovati očima"
+  },
+  "problems": []
+ },
+ {
+  "n": 111,
+  "answer": "AKTIVNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Djelatno",
+   "medium": "Angažovano",
+   "hard": "Suprotno od pasivno"
+  },
+  "problems": []
+ },
+ {
+  "n": 112,
+  "answer": "JUGOISTOČNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Između juga i istoka",
+   "medium": "Smjer kompasa (JI)",
+   "hard": "Smjer Albanije od Sarajeva"
+  },
+  "problems": []
+ },
+ {
+  "n": 113,
+  "answer": "ZAŠTITNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji štiti",
+   "medium": "... kombinezon, kaciga",
+   "hard": "Preventivni"
+  },
+  "problems": []
+ },
+ {
+  "n": 114,
+  "answer": "ZATVOREN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji nije otvoren",
+   "medium": "Povučen, šutljiv",
+   "hard": "Zaključan"
+  },
+  "problems": []
+ },
+ {
+  "n": 115,
+  "answer": "OPSTANAK",
+  "status": "ok",
+  "clues": {
+   "easy": "Preživljavanje",
+   "medium": "Borba za ... (Darvin)",
+   "hard": "Trajanje, egzistencija"
+  },
+  "problems": []
+ },
+ {
+  "n": 116,
+  "answer": "NASTAVNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Školski",
+   "medium": "... plan i program",
+   "hard": "Didaktički"
+  },
+  "problems": []
+ },
+ {
+  "n": 117,
+  "answer": "LOKALITET",
+  "status": "ok",
+  "clues": {
+   "easy": "Nalazište",
+   "medium": "Mjesto iskopavanja",
+   "hard": "Arheološki ..."
+  },
+  "problems": []
+ },
+ {
+  "n": 118,
+  "answer": "KOŠARKAŠ",
+  "status": "ok",
+  "clues": {
+   "easy": "Igrač basketa",
+   "medium": "Visok sportista s loptom",
+   "hard": "Član tima pod obručem"
+  },
+  "problems": []
+ },
+ {
+  "n": 119,
+  "answer": "PREZIME",
+  "status": "ok",
+  "clues": {
+   "easy": "Porodično ime",
+   "medium": "Ono iza imena",
+   "hard": "Hadžić ili Kovačević"
+  },
+  "problems": []
+ },
+ {
+  "n": 120,
+  "answer": "DUGOROČAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji traje godinama",
+   "medium": "Strateški (plan)",
+   "hard": "Suprotno od kratkoročan"
+  },
+  "problems": []
+ },
+ {
+  "n": 121,
+  "answer": "ANALIZIRATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Pažljivo proučiti",
+   "medium": "Raščlaniti",
+   "hard": "Ispitivati u detalje"
+  },
+  "problems": []
+ },
+ {
+  "n": 122,
+  "answer": "UKIDANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Poništavanje",
+   "medium": "Prestanak važenja",
+   "hard": "Abolicija"
+  },
+  "problems": []
+ },
+ {
+  "n": 123,
+  "answer": "PREBACITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Premjestiti",
+   "medium": "Prenijeti (novac)",
+   "hard": "Prigovoriti nekome"
+  },
+  "problems": []
+ },
+ {
+  "n": 124,
+  "answer": "NAREDITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Zapovjediti",
+   "medium": "Izdati komandu",
+   "hard": "Komandovati"
+  },
+  "problems": []
+ },
+ {
+  "n": 125,
+  "answer": "MODA",
+  "status": "ok",
+  "clues": {
+   "easy": "Trend u odijevanju",
+   "medium": "Pariz, Milano, piste",
+   "hard": "Hit sezone"
+  },
+  "problems": []
+ },
+ {
+  "n": 126,
+  "answer": "USTATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dići se iz kreveta",
+   "medium": "Stati na noge",
+   "hard": "Pobuniti se"
+  },
+  "problems": []
+ },
+ {
+  "n": 127,
+  "answer": "REGISTRACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Tablice na autu",
+   "medium": "Upis, prijava",
+   "hard": "Evidentiranje"
+  },
+  "problems": []
+ },
+ {
+  "n": 128,
+  "answer": "KAMION",
+  "status": "ok",
+  "clues": {
+   "easy": "Teretno vozilo",
+   "medium": "Šleper",
+   "hard": "Vozilo s prikolicom"
+  },
+  "problems": []
+ },
+ {
+  "n": 129,
+  "answer": "PRIPASTI",
+  "status": "ok",
+  "clues": {
+   "easy": "Postati nečiji",
+   "medium": "Zapasti (dio)",
+   "hard": "Biti dodijeljen"
+  },
+  "problems": []
+ },
+ {
+  "n": 130,
+  "answer": "SKROMAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Nehvalisav",
+   "medium": "Jednostavan, umjeren",
+   "hard": "Nepretenciozan"
+  },
+  "problems": []
+ },
+ {
+  "n": 131,
+  "answer": "TRAVANJ",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 132,
+  "answer": "DOSTIĆI",
+  "status": "ok",
+  "clues": {
+   "easy": "Postići",
+   "medium": "Sustići",
+   "hard": "Doseći (cilj)"
+  },
+  "problems": []
+ },
+ {
+  "n": 133,
+  "answer": "VEĆINOM",
+  "status": "ok",
+  "clues": {
+   "easy": "Uglavnom",
+   "medium": "Pretežno",
+   "hard": "Najčešće"
+  },
+  "problems": []
+ },
+ {
+  "n": 134,
+  "answer": "AKTIVIST",
+  "status": "ok",
+  "clues": {
+   "easy": "Borac za neki cilj",
+   "medium": "Član inicijative",
+   "hard": "Društveno angažovan čovjek"
+  },
+  "problems": []
+ },
+ {
+  "n": 135,
+  "answer": "OBRAČUN",
+  "status": "ok",
+  "clues": {
+   "easy": "Konačni račun",
+   "medium": "Sukob, razračunavanje",
+   "hard": "Mjesečni ... plata"
+  },
+  "problems": []
+ },
+ {
+  "n": 136,
+  "answer": "OSUDITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Izreći presudu",
+   "medium": "Kritikovati",
+   "hard": "Kazniti"
+  },
+  "problems": []
+ },
+ {
+  "n": 137,
+  "answer": "IZVANREDAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Odličan",
+   "medium": "Vanredan",
+   "hard": "Iznimno dobar"
+  },
+  "problems": []
+ },
+ {
+  "n": 138,
+  "answer": "BROJKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Cifra",
+   "medium": "Podatak u tabeli",
+   "hard": "Statistički podatak"
+  },
+  "problems": []
+ },
+ {
+  "n": 139,
+  "answer": "TRETIRATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Postupati s nekim",
+   "medium": "Liječiti",
+   "hard": "Smatrati (nečim)"
+  },
+  "problems": []
+ },
+ {
+  "n": 140,
+  "answer": "FAVORIT",
+  "status": "ok",
+  "clues": {
+   "easy": "Glavni kandidat za pobjedu",
+   "medium": "Miljenik",
+   "hard": "Prvi izbor kladionica"
+  },
+  "problems": []
+ },
+ {
+  "n": 141,
+  "answer": "VJENČANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Svadba",
+   "medium": "Ceremonija uz prstenje",
+   "hard": "Sklapanje braka"
+  },
+  "problems": []
+ },
+ {
+  "n": 142,
+  "answer": "OMOGUĆIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dozvoljavati",
+   "medium": "Činiti izvodljivim",
+   "hard": "Pružati priliku"
+  },
+  "problems": []
+ },
+ {
+  "n": 143,
+  "answer": "MAKSIMALNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Najviše moguće",
+   "medium": "Do kraja",
+   "hard": "Punom snagom"
+  },
+  "problems": []
+ },
+ {
+  "n": 144,
+  "answer": "GLAD",
+  "status": "ok",
+  "clues": {
+   "easy": "Želja za jelom",
+   "medium": "Nestašica hrane",
+   "hard": "Suprotno od sitosti"
+  },
+  "problems": []
+ },
+ {
+  "n": 145,
+  "answer": "TEZA",
+  "status": "ok",
+  "clues": {
+   "easy": "Tvrdnja",
+   "medium": "Postavka",
+   "hard": "Doktorska ... (disertacija)"
+  },
+  "problems": []
+ },
+ {
+  "n": 146,
+  "answer": "TEHNOLOŠKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Inženjerski",
+   "medium": "... napredak",
+   "hard": "Kao napredak u industriji"
+  },
+  "problems": []
+ },
+ {
+  "n": 147,
+  "answer": "EVIDENCIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Spisak, popis",
+   "medium": "Registar",
+   "hard": "Vođenje podataka"
+  },
+  "problems": []
+ },
+ {
+  "n": 148,
+  "answer": "SIROMAŠTVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Neimaština",
+   "medium": "Bijeda",
+   "hard": "Oskudica"
+  },
+  "problems": []
+ },
+ {
+  "n": 149,
+  "answer": "PATNJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Bol, muka",
+   "medium": "Stradanje",
+   "hard": "Agonija"
+  },
+  "problems": []
+ },
+ {
+  "n": 150,
+  "answer": "VJEČAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji traje zauvijek",
+   "medium": "Besmrtan",
+   "hard": "Neprolazan"
+  },
+  "problems": []
+ },
+ {
+  "n": 151,
+  "answer": "VRHOVNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Najviši",
+   "medium": "... sud",
+   "hard": "Glavni (komandant)"
+  },
+  "problems": []
+ },
+ {
+  "n": 152,
+  "answer": "ČETNIK",
+  "status": "sensitive",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 153,
+  "answer": "NAMETATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Prisiljavati",
+   "medium": "Natovariti obavezu",
+   "hard": "Silom uvoditi"
+  },
+  "problems": []
+ },
+ {
+  "n": 154,
+  "answer": "ZLOUPOTREBA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pogrešna upotreba",
+   "medium": "Malverzacija",
+   "hard": "... položaja"
+  },
+  "problems": []
+ },
+ {
+  "n": 155,
+  "answer": "MASKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Krinka na licu",
+   "medium": "Karnevalski rekvizit",
+   "hard": "Zaštita za lice"
+  },
+  "problems": []
+ },
+ {
+  "n": 156,
+  "answer": "PREGLEDATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Provjeriti",
+   "medium": "Pogledati detaljno",
+   "hard": "Ljekarski ispitati"
+  },
+  "problems": []
+ },
+ {
+  "n": 157,
+  "answer": "BATERIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Izvor struje u satu",
+   "medium": "Akumulator",
+   "hard": "Puni se punjačem"
+  },
+  "problems": []
+ },
+ {
+  "n": 158,
+  "answer": "ŠIRINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Dimenzija s lijeva na desno",
+   "medium": "Geografska koordinata",
+   "hard": "Prostranstvo"
+  },
+  "problems": []
+ },
+ {
+  "n": 159,
+  "answer": "SABOR",
+  "status": "ok",
+  "clues": {
+   "easy": "Hrvatski parlament",
+   "medium": "Skupština",
+   "hard": "Narodno vijeće"
+  },
+  "problems": []
+ },
+ {
+  "n": 160,
+  "answer": "NIJANSA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ton boje",
+   "medium": "Sitna razlika",
+   "hard": "Prelaz, tonalitet"
+  },
+  "problems": []
+ },
+ {
+  "n": 161,
+  "answer": "ZAPITATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Postaviti pitanje",
+   "medium": "Upitati",
+   "hard": "(se) Zamisliti"
+  },
+  "problems": []
+ },
+ {
+  "n": 162,
+  "answer": "NAPROTIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Upravo suprotno",
+   "medium": "Obratno",
+   "hard": "Baš drugačije"
+  },
+  "problems": []
+ },
+ {
+  "n": 163,
+  "answer": "FOKUS",
+  "status": "ok",
+  "clues": {
+   "easy": "Žarište",
+   "medium": "Usmjerena pažnja",
+   "hard": "Oštrina slike"
+  },
+  "problems": []
+ },
+ {
+  "n": 164,
+  "answer": "MAST",
+  "status": "ok",
+  "clues": {
+   "easy": "Salo",
+   "medium": "Masnoća",
+   "hard": "Krema za kožu"
+  },
+  "problems": []
+ },
+ {
+  "n": 165,
+  "answer": "ARANŽMAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Turistički paket",
+   "medium": "Raspored cvijeća",
+   "hard": "Ugovor o putovanju"
+  },
+  "problems": []
+ },
+ {
+  "n": 166,
+  "answer": "TRUDNICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Buduća majka",
+   "medium": "Žena u blagoslovenom stanju",
+   "hard": "Čeka bebu"
+  },
+  "problems": []
+ },
+ {
+  "n": 167,
+  "answer": "KRVAV",
+  "status": "ok",
+  "clues": {
+   "easy": "Pun krvi",
+   "medium": "Okrutan (rat)",
+   "hard": "Natopljen crvenim"
+  },
+  "problems": []
+ },
+ {
+  "n": 168,
+  "answer": "MATERIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Tvar",
+   "medium": "Gradivo",
+   "hard": "Tema, oblast"
+  },
+  "problems": []
+ },
+ {
+  "n": 169,
+  "answer": "PALESTINSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz Gaze",
+   "medium": "... narod, Gaza",
+   "hard": "Iz Ramallaha"
+  },
+  "problems": []
+ },
+ {
+  "n": 170,
+  "answer": "POVEZATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Spojiti",
+   "medium": "Uvezati",
+   "hard": "Ujediniti"
+  },
+  "problems": []
+ },
+ {
+  "n": 171,
+  "answer": "INSTALACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ugradnja",
+   "medium": "Električna mreža u kući",
+   "hard": "Postavljanje programa"
+  },
+  "problems": []
+ },
+ {
+  "n": 172,
+  "answer": "NACIONALIZAM",
+  "status": "ok",
+  "clues": {
+   "easy": "Pretjerana ljubav prema svom narodu",
+   "medium": "Šovinizam",
+   "hard": "Ideologija etničke isključivosti"
+  },
+  "problems": []
+ },
+ {
+  "n": 173,
+  "answer": "IZVIJESTITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Obavijestiti",
+   "medium": "Javiti",
+   "hard": "Podnijeti izvještaj"
+  },
+  "problems": []
+ },
+ {
+  "n": 174,
+  "answer": "ROMSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ciganski",
+   "medium": "... jezik, muzika",
+   "hard": "Etnički (jezik romani)"
+  },
+  "problems": []
+ },
+ {
+  "n": 175,
+  "answer": "NOVINSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... članak",
+   "medium": "Iz dnevnih listova",
+   "hard": "Žurnalistički"
+  },
+  "problems": []
+ },
+ {
+  "n": 176,
+  "answer": "PROVINCIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pokrajina",
+   "medium": "Unutrašnjost zemlje",
+   "hard": "Daleko od prijestolnice"
+  },
+  "problems": []
+ },
+ {
+  "n": 177,
+  "answer": "MORAL",
+  "status": "ok",
+  "clues": {
+   "easy": "Etika",
+   "medium": "Čestitost",
+   "hard": "Pouka basne"
+  },
+  "problems": []
+ },
+ {
+  "n": 178,
+  "answer": "OBILAZAK",
+  "status": "ok",
+  "clues": {
+   "easy": "Tura",
+   "medium": "Posjeta mjestima",
+   "hard": "Zaobilazak"
+  },
+  "problems": []
+ },
+ {
+  "n": 179,
+  "answer": "SMRTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji nije vječan",
+   "medium": "Fatalan",
+   "hard": "... grijeh"
+  },
+  "problems": []
+ },
+ {
+  "n": 180,
+  "answer": "HVALITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Govoriti lijepo o nekome",
+   "medium": "Uzdizati do neba",
+   "hard": "Veličati"
+  },
+  "problems": []
+ },
+ {
+  "n": 181,
+  "answer": "PORTPAROL",
+  "status": "ok",
+  "clues": {
+   "easy": "Glasnogovornik",
+   "medium": "Predstavnik za medije",
+   "hard": "Zastupnik za javnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 182,
+  "answer": "DOKUMENTARAN",
+  "status": "ok",
+  "clues": {
+   "easy": "... film",
+   "medium": "Zasnovan na činjenicama",
+   "hard": "Nefikcijski"
+  },
+  "problems": []
+ },
+ {
+  "n": 183,
+  "answer": "SILOVANJE",
+  "status": "sensitive",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 184,
+  "answer": "SMJESTITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Postaviti na mjesto",
+   "medium": "Ugostiti, udomiti",
+   "hard": "Uvrstiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 185,
+  "answer": "TRGOVINSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... centar",
+   "medium": "Komercijalan",
+   "hard": "Koji se tiče razmjene robe"
+  },
+  "problems": []
+ },
+ {
+  "n": 186,
+  "answer": "CRIJEVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Dio probavnog sistema",
+   "medium": "Gumena cijev za vodu",
+   "hard": "Šlauf"
+  },
+  "problems": []
+ },
+ {
+  "n": 187,
+  "answer": "ŠUMSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz šume",
+   "medium": "... put, plodovi",
+   "hard": "Lugarski"
+  },
+  "problems": []
+ },
+ {
+  "n": 188,
+  "answer": "RASPAD",
+  "status": "ok",
+  "clues": {
+   "easy": "Propadanje",
+   "medium": "Rastakanje (države)",
+   "hard": "Dezintegracija"
+  },
+  "problems": []
+ },
+ {
+  "n": 189,
+  "answer": "HRVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Rvati (se)",
+   "medium": "Mjeriti snagu na strunjači",
+   "hard": "Boriti se hvatima"
+  },
+  "problems": []
+ },
+ {
+  "n": 190,
+  "answer": "PROCIJENITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Odrediti vrijednost",
+   "medium": "Prosuditi",
+   "hard": "Odvagnuti"
+  },
+  "problems": []
+ },
+ {
+  "n": 191,
+  "answer": "PREDRASUDA",
+  "status": "ok",
+  "clues": {
+   "easy": "Unaprijed stvoreno mišljenje",
+   "medium": "Stereotip",
+   "hard": "Pristrasnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 192,
+  "answer": "ARENA",
+  "status": "ok",
+  "clues": {
+   "easy": "Stadion za borbe",
+   "medium": "Gladijatorsko borilište",
+   "hard": "Poprište"
+  },
+  "problems": []
+ },
+ {
+  "n": 193,
+  "answer": "SKROZ",
+  "status": "ok",
+  "clues": {
+   "easy": "Sasvim",
+   "medium": "Potpuno",
+   "hard": "Od početka do kraja"
+  },
+  "problems": []
+ },
+ {
+  "n": 194,
+  "answer": "POGRIJEŠITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Napraviti propust",
+   "medium": "Promašiti",
+   "hard": "Zabrljati"
+  },
+  "problems": []
+ },
+ {
+  "n": 195,
+  "answer": "ODAZVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "(se) Doći na poziv",
+   "medium": "(se) Javiti",
+   "hard": "(se) Reagovati"
+  },
+  "problems": []
+ },
+ {
+  "n": 196,
+  "answer": "ISKAZ",
+  "status": "ok",
+  "clues": {
+   "easy": "Izjava svjedoka",
+   "medium": "Svjedočenje",
+   "hard": "Tvrdnja na sudu"
+  },
+  "problems": []
+ },
+ {
+  "n": 197,
+  "answer": "BIRAČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... spisak, mjesto",
+   "medium": "Izborni",
+   "hard": "Vezan za glasanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 198,
+  "answer": "KARDINAL",
+  "status": "ok",
+  "clues": {
+   "easy": "Crkveni velikodostojnik",
+   "medium": "Bira papu",
+   "hard": "Crveni šešir u Vatikanu"
+  },
+  "problems": []
+ },
+ {
+  "n": 199,
+  "answer": "SJAJNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Odlično",
+   "medium": "Briljantno",
+   "hard": "Fantastično"
+  },
+  "problems": []
+ },
+ {
+  "n": 200,
+  "answer": "RUKOMETNI",
+  "status": "ok",
+  "clues": {
+   "easy": "... klub, golman",
+   "medium": "Kao sport sa sedam igrača",
+   "hard": "Kao Borac iz Banje Luke 1976."
+  },
+  "problems": []
+ },
+ {
+  "n": 201,
+  "answer": "KONTINUIRAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Neprekidan",
+   "medium": "Stalan, bez pauze",
+   "hard": "Postojan u vremenu"
+  },
+  "problems": []
+ },
+ {
+  "n": 202,
+  "answer": "BERZA",
+  "status": "ok",
+  "clues": {
+   "easy": "Mjesto trgovine dionicama",
+   "medium": "Burza",
+   "hard": "Wall Street, npr."
+  },
+  "problems": []
+ },
+ {
+  "n": 203,
+  "answer": "NJEGOVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Brinuti o nekome",
+   "medium": "Paziti bolesnika",
+   "hard": "Gajiti (tradiciju)"
+  },
+  "problems": []
+ },
+ {
+  "n": 204,
+  "answer": "PRAVILNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Ispravno",
+   "medium": "Tačno po propisu",
+   "hard": "Bez greške"
+  },
+  "problems": []
+ },
+ {
+  "n": 205,
+  "answer": "POMOĆAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji pomaže",
+   "medium": "Sporedan, dodatni",
+   "hard": "... glagol (biti, htjeti)"
+  },
+  "problems": []
+ },
+ {
+  "n": 206,
+  "answer": "ISPOSTAVITI",
+  "status": "ok",
+  "clues": {
+   "easy": "(se) Pokazati se kao",
+   "medium": "Izdati (račun)",
+   "hard": "(se) Otkriti na kraju"
+  },
+  "problems": []
+ },
+ {
+  "n": 207,
+  "answer": "FOTELJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Udobna stolica s rukohvatima",
+   "medium": "Naslonjač",
+   "hard": "Ministarski položaj (fig.)"
+  },
+  "problems": []
+ },
+ {
+  "n": 208,
+  "answer": "OTETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Silom uzeti",
+   "medium": "Kidnapovati",
+   "hard": "Ugrabiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 209,
+  "answer": "MANEKENKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Model na pisti",
+   "medium": "Žena koja pozira",
+   "hard": "Revijska ljepotica"
+  },
+  "problems": []
+ },
+ {
+  "n": 210,
+  "answer": "DOSTAVLJATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Donositi na adresu",
+   "medium": "Isporučivati",
+   "hard": "Raznositi poštu"
+  },
+  "problems": []
+ },
+ {
+  "n": 211,
+  "answer": "PRETRES",
+  "status": "ok",
+  "clues": {
+   "easy": "Pretraga stana",
+   "medium": "Premetačina",
+   "hard": "Policijska kontrola"
+  },
+  "problems": [
+   {
+    "level": "easy",
+    "severity": "warn",
+    "message": "clue word PRETRAGA shares the root PRET"
+   }
+  ]
+ },
+ {
+  "n": 212,
+  "answer": "DRŽANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Ponašanje",
+   "medium": "Stav tijela",
+   "hard": "Poza"
+  },
+  "problems": []
+ },
+ {
+  "n": 213,
+  "answer": "OPTIMALAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Najbolji mogući",
+   "medium": "Idealan",
+   "hard": "Najpovoljniji"
+  },
+  "problems": []
+ },
+ {
+  "n": 214,
+  "answer": "KRASITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dekorisati",
+   "medium": "Uljepšavati",
+   "hard": "Resiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 215,
+  "answer": "OFICIR",
+  "status": "ok",
+  "clues": {
+   "easy": "Vojni starješina",
+   "medium": "Časnik",
+   "hard": "Poručnik ili kapetan"
+  },
+  "problems": []
+ },
+ {
+  "n": 216,
+  "answer": "ZAOSTATAK",
+  "status": "ok",
+  "clues": {
+   "easy": "Ostatak od ranije",
+   "medium": "Nezavršen posao",
+   "hard": "Dug koji kasni"
+  },
+  "problems": []
+ },
+ {
+  "n": 217,
+  "answer": "DOBAVLJAČ",
+  "status": "ok",
+  "clues": {
+   "easy": "Isporučilac robe",
+   "medium": "Snabdjevač",
+   "hard": "Liferant"
+  },
+  "problems": []
+ },
+ {
+  "n": 218,
+  "answer": "ULAZAN",
+  "status": "ok",
+  "clues": {
+   "easy": "... vrata",
+   "medium": "Koji vodi unutra",
+   "hard": "... karta za kino"
+  },
+  "problems": []
+ },
+ {
+  "n": 219,
+  "answer": "GLASAČ",
+  "status": "ok",
+  "clues": {
+   "easy": "Birač",
+   "medium": "Onaj koji izlazi na izbore",
+   "hard": "Elektor"
+  },
+  "problems": []
+ },
+ {
+  "n": 220,
+  "answer": "OČEV",
+  "status": "ok",
+  "clues": {
+   "easy": "Tatin",
+   "medium": "Kao tatin sat",
+   "hard": "Roditeljski (muški)"
+  },
+  "problems": []
+ },
+ {
+  "n": 221,
+  "answer": "POBITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Opovrgnuti",
+   "medium": "Ubiti mnoge",
+   "hard": "Zabiti kolce"
+  },
+  "problems": []
+ },
+ {
+  "n": 222,
+  "answer": "PARKET",
+  "status": "ok",
+  "clues": {
+   "easy": "Drveni pod",
+   "medium": "Daščice na podu",
+   "hard": "Plesni podij"
+  },
+  "problems": []
+ },
+ {
+  "n": 223,
+  "answer": "DOČEK",
+  "status": "ok",
+  "clues": {
+   "easy": "Proslava Nove godine",
+   "medium": "Svečani prijem gosta",
+   "hard": "Odbrambeni stav"
+  },
+  "problems": []
+ },
+ {
+  "n": 224,
+  "answer": "TROJKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ocjena dobar",
+   "medium": "Broj tri kao cifra",
+   "hard": "Tri konja u zaprezi"
+  },
+  "problems": []
+ },
+ {
+  "n": 225,
+  "answer": "ZASTOJ",
+  "status": "ok",
+  "clues": {
+   "easy": "Gužva u saobraćaju",
+   "medium": "Prekid rada",
+   "hard": "Stagnacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 226,
+  "answer": "STANOVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Življenje u kući",
+   "medium": "Smještaj",
+   "hard": "Boravak, prebivanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 227,
+  "answer": "SKIDANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Svlačenje",
+   "medium": "Preuzimanje s interneta",
+   "hard": "Uklanjanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 228,
+  "answer": "BENZIN",
+  "status": "ok",
+  "clues": {
+   "easy": "Gorivo za auto",
+   "medium": "Kupuje se na pumpi",
+   "hard": "Bezolovni ili super"
+  },
+  "problems": []
+ },
+ {
+  "n": 229,
+  "answer": "ISPRAVNOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Tačnost",
+   "medium": "Valjanost",
+   "hard": "Korektnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 230,
+  "answer": "SUVIŠE",
+  "status": "ok",
+  "clues": {
+   "easy": "Previše",
+   "medium": "Pretjerano",
+   "hard": "Odviše"
+  },
+  "problems": []
+ },
+ {
+  "n": 231,
+  "answer": "PRIVILEGIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Povlastica",
+   "medium": "Posebno pravo",
+   "hard": "Prednost"
+  },
+  "problems": []
+ },
+ {
+  "n": 232,
+  "answer": "PARTIJSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Stranački",
+   "medium": "Politički, ideološki",
+   "hard": "Kao knjižica u SKJ"
+  },
+  "problems": []
+ },
+ {
+  "n": 233,
+  "answer": "OBILAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Bogat, izdašan",
+   "medium": "Velik (obrok)",
+   "hard": "Raskošan"
+  },
+  "problems": []
+ },
+ {
+  "n": 234,
+  "answer": "UMIJEĆE",
+  "status": "ok",
+  "clues": {
+   "easy": "Vještina",
+   "medium": "Majstorstvo",
+   "hard": "Znanje u rukama"
+  },
+  "problems": []
+ },
+ {
+  "n": 235,
+  "answer": "PRETEŽNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Većinom",
+   "medium": "Uglavnom",
+   "hard": "Najvećim dijelom"
+  },
+  "problems": []
+ },
+ {
+  "n": 236,
+  "answer": "POLJUBITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dati pusu",
+   "medium": "Cmoknuti",
+   "hard": "Usnama dotaknuti"
+  },
+  "problems": []
+ },
+ {
+  "n": 237,
+  "answer": "SEZONSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... radnik, ljeti",
+   "medium": "Koji zavisi od doba godine",
+   "hard": "Povremen"
+  },
+  "problems": []
+ },
+ {
+  "n": 238,
+  "answer": "IZREKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Poslovica",
+   "medium": "Mudra rečenica",
+   "hard": "Aforizam"
+  },
+  "problems": []
+ },
+ {
+  "n": 239,
+  "answer": "ŠTETITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Biti loš po zdravlje",
+   "medium": "Škoditi",
+   "hard": "Ugrožavati (prirodu)"
+  },
+  "problems": []
+ },
+ {
+  "n": 240,
+  "answer": "INVESTIRANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Ulaganje novca",
+   "medium": "Finansiranje projekta",
+   "hard": "Plasiranje kapitala"
+  },
+  "problems": []
+ },
+ {
+  "n": 241,
+  "answer": "OTKAD",
+  "status": "ok",
+  "clues": {
+   "easy": "Od kojeg vremena",
+   "medium": "Odakad",
+   "hard": "Od kada?"
+  },
+  "problems": []
+ },
+ {
+  "n": 242,
+  "answer": "PREOSTAJATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne biti potrošen",
+   "medium": "Biti viška",
+   "hard": "Biti jedina opcija"
+  },
+  "problems": []
+ },
+ {
+  "n": 243,
+  "answer": "MUČNINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Osjećaj pred povraćanje",
+   "medium": "Gađenje",
+   "hard": "Morska bolest (simptom)"
+  },
+  "problems": []
+ },
+ {
+  "n": 244,
+  "answer": "OPTEREĆIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Pretrpavati poslom",
+   "medium": "Tovariti",
+   "hard": "Biti teret"
+  },
+  "problems": []
+ },
+ {
+  "n": 245,
+  "answer": "SVETAC",
+  "status": "ok",
+  "clues": {
+   "easy": "Pravednik iz crkvenog kalendara",
+   "medium": "Ugodnik Božiji",
+   "hard": "Zaštitnik grada (katol.)"
+  },
+  "problems": []
+ },
+ {
+  "n": 246,
+  "answer": "POSREDNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Medijator",
+   "medium": "Agent, broker",
+   "hard": "Onaj između dvije strane"
+  },
+  "problems": []
+ },
+ {
+  "n": 247,
+  "answer": "REGULARAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Propisan",
+   "medium": "Uobičajen",
+   "hard": "Normalan"
+  },
+  "problems": []
+ },
+ {
+  "n": 248,
+  "answer": "VIC",
+  "status": "ok",
+  "clues": {
+   "easy": "Šala",
+   "medium": "Smiješna priča",
+   "hard": "Fora sa poentom"
+  },
+  "problems": []
+ },
+ {
+  "n": 249,
+  "answer": "POBJEĐIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dobijati utakmice",
+   "medium": "Trijumfovati",
+   "hard": "Biti bolji od protivnika"
+  },
+  "problems": []
+ },
+ {
+  "n": 250,
+  "answer": "PRETPLATNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Korisnik mjesečne usluge",
+   "medium": "Abonent",
+   "hard": "Primalac časopisa"
+  },
+  "problems": []
+ },
+ {
+  "n": 251,
+  "answer": "PRIORITETNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Najvažniji",
+   "medium": "Hitan",
+   "hard": "Koji ima prednost"
+  },
+  "problems": []
+ },
+ {
+  "n": 252,
+  "answer": "ZAHVALNICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Diploma za doprinos",
+   "medium": "Priznanje, plaketa",
+   "hard": "Pismeno odavanje počasti"
+  },
+  "problems": []
+ },
+ {
+  "n": 253,
+  "answer": "NEJASAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Mutan",
+   "medium": "Nerazumljiv",
+   "hard": "Dvosmislen"
+  },
+  "problems": []
+ },
+ {
+  "n": 254,
+  "answer": "PAO",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 255,
+  "answer": "NAHRANITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dati jesti",
+   "medium": "Najesti nekoga",
+   "hard": "Ishraniti"
+  },
+  "problems": []
+ },
+ {
+  "n": 256,
+  "answer": "POVRATAN",
+  "status": "ok",
+  "clues": {
+   "easy": "... karta, tamo i nazad",
+   "medium": "Recipročan",
+   "hard": "Koji se ponavlja (bolest)"
+  },
+  "problems": []
+ },
+ {
+  "n": 257,
+  "answer": "DISKOTEKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Noćni klub za ples",
+   "medium": "Plesnjak",
+   "hard": "Mjesto s DJ-em"
+  },
+  "problems": []
+ },
+ {
+  "n": 258,
+  "answer": "IZLIJEČITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ozdraviti nekoga",
+   "medium": "Izvidati",
+   "hard": "Vratiti zdravlje"
+  },
+  "problems": []
+ },
+ {
+  "n": 259,
+  "answer": "POZIVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Zvanje",
+   "medium": "Telefoniranje",
+   "hard": "Prozivka"
+  },
+  "problems": []
+ },
+ {
+  "n": 260,
+  "answer": "ANTIČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Starogrčki ili rimski",
+   "medium": "Iz doba Rima i Grčke",
+   "hard": "Klasičan, drevan"
+  },
+  "problems": []
+ },
+ {
+  "n": 261,
+  "answer": "MADRIDSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kao Real ili Atletico",
+   "medium": "Iz glavnog grada Španije",
+   "hard": "Kao muzej Prado"
+  },
+  "problems": []
+ },
+ {
+  "n": 262,
+  "answer": "TUŽITELJICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Žena koja podiže optužnicu",
+   "medium": "Javna ... (žena)",
+   "hard": "Glavna ... u Hagu (Del Ponte)"
+  },
+  "problems": []
+ },
+ {
+  "n": 263,
+  "answer": "UBLAŽAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Smanjivanje bola",
+   "medium": "Olakšavanje",
+   "hard": "Amortizacija udarca"
+  },
+  "problems": []
+ },
+ {
+  "n": 264,
+  "answer": "GOVORNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Onaj za mikrofonom na skupu",
+   "medium": "Orator",
+   "hard": "Retoričar"
+  },
+  "problems": []
+ },
+ {
+  "n": 265,
+  "answer": "RAZMJENJIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Mijenjati jedno za drugo",
+   "medium": "Trampiti",
+   "hard": "Dijeliti (iskustva)"
+  },
+  "problems": []
+ },
+ {
+  "n": 266,
+  "answer": "NEDOPUSTIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Nedozvoljen",
+   "medium": "Neprihvatljiv",
+   "hard": "Neoprostiv"
+  },
+  "problems": [
+   {
+    "level": "easy",
+    "severity": "warn",
+    "message": "clue word NEDOZVOLJEN shares the root NEDO"
+   }
+  ]
+ },
+ {
+  "n": 267,
+  "answer": "SOCIJALIZAM",
+  "status": "ok",
+  "clues": {
+   "easy": "Ideologija društvene svojine",
+   "medium": "Sistem iz doba SFRJ",
+   "hard": "Ljevičarski poredak"
+  },
+  "problems": []
+ },
+ {
+  "n": 268,
+  "answer": "NAVUĆI",
+  "status": "ok",
+  "clues": {
+   "easy": "Obući (čarape)",
+   "medium": "Privući na sebe (bijes)",
+   "hard": "Navesti na drogu"
+  },
+  "problems": []
+ },
+ {
+  "n": 269,
+  "answer": "POIMANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Shvatanje",
+   "medium": "Razumijevanje",
+   "hard": "Koncepcija"
+  },
+  "problems": []
+ },
+ {
+  "n": 270,
+  "answer": "NABROJATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Izreći redom",
+   "medium": "Izlistati",
+   "hard": "Pobrojati"
+  },
+  "problems": []
+ },
+ {
+  "n": 271,
+  "answer": "NESUMNJIVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Sigurno",
+   "medium": "Izvjesno",
+   "hard": "Neosporno"
+  },
+  "problems": []
+ },
+ {
+  "n": 272,
+  "answer": "SKLAPATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Zatvarati (kišobran)",
+   "medium": "Sastavljati dijelove",
+   "hard": "... prijateljstva"
+  },
+  "problems": []
+ },
+ {
+  "n": 273,
+  "answer": "KOČENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Usporavanje auta",
+   "medium": "Pritiskanje pedale",
+   "hard": "Ometanje napretka"
+  },
+  "problems": []
+ },
+ {
+  "n": 274,
+  "answer": "TARIFA",
+  "status": "ok",
+  "clues": {
+   "easy": "Cjenovnik",
+   "medium": "Taksa",
+   "hard": "Stopa (poreza)"
+  },
+  "problems": []
+ },
+ {
+  "n": 275,
+  "answer": "SRAMOTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Bruka",
+   "medium": "Ponižavajući",
+   "hard": "Nečastan"
+  },
+  "problems": []
+ },
+ {
+  "n": 276,
+  "answer": "JEKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Eho",
+   "medium": "Odjek u planini",
+   "hard": "Odzvanjanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 277,
+  "answer": "ISTICANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Naglašavanje",
+   "medium": "Promovisanje",
+   "hard": "Ukazivanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 278,
+  "answer": "KRIJUMČARENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Šverc",
+   "medium": "Ilegalna trgovina",
+   "hard": "Prenos robe preko granice"
+  },
+  "problems": []
+ },
+ {
+  "n": 279,
+  "answer": "SVAKODNEVICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Rutina",
+   "medium": "Obični dani",
+   "hard": "Kolotečina"
+  },
+  "problems": []
+ },
+ {
+  "n": 280,
+  "answer": "SPEKULACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Nagađanje",
+   "medium": "Pretpostavka",
+   "hard": "Rizično ulaganje"
+  },
+  "problems": []
+ },
+ {
+  "n": 281,
+  "answer": "POVJESNIČAR",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 282,
+  "answer": "TROPSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz žarkog pojasa",
+   "medium": "... voće, kiša",
+   "hard": "Ekvatorijalni"
+  },
+  "problems": []
+ },
+ {
+  "n": 283,
+  "answer": "RAŠIRITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Razvući",
+   "medium": "Proširiti (vijest)",
+   "hard": "Otvoriti (ruke)"
+  },
+  "problems": []
+ },
+ {
+  "n": 284,
+  "answer": "GRADIVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Lekcije za ispit",
+   "medium": "Materijal za učenje",
+   "hard": "Nastavni sadržaj"
+  },
+  "problems": []
+ },
+ {
+  "n": 285,
+  "answer": "ŽLICA",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 286,
+  "answer": "ANALOGAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Sličan",
+   "medium": "Odgovarajući",
+   "hard": "Suprotno od digitalan"
+  },
+  "problems": []
+ },
+ {
+  "n": 287,
+  "answer": "VRHBOSANSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Sarajevski (crkv.)",
+   "medium": "... nadbiskup",
+   "hard": "Kao nadbiskupija u Sarajevu"
+  },
+  "problems": []
+ },
+ {
+  "n": 288,
+  "answer": "PASTORALAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Seoski, idiličan",
+   "medium": "Svećenički",
+   "hard": "Seoski (pejzaž)"
+  },
+  "problems": []
+ },
+ {
+  "n": 289,
+  "answer": "KALIBAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Promjer cijevi",
+   "medium": "Veličina metka",
+   "hard": "Format, kvalitet"
+  },
+  "problems": []
+ },
+ {
+  "n": 290,
+  "answer": "FASCINANTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Zadivljujući",
+   "medium": "Očaravajući",
+   "hard": "Fenomenalan"
+  },
+  "problems": []
+ },
+ {
+  "n": 291,
+  "answer": "ŽUDJETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Silno željeti",
+   "medium": "Čeznuti",
+   "hard": "Vapiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 292,
+  "answer": "KRUT",
+  "status": "ok",
+  "clues": {
+   "easy": "Tvrd, ukočen",
+   "medium": "Nepopustljiv",
+   "hard": "Rigidan"
+  },
+  "problems": []
+ },
+ {
+  "n": 293,
+  "answer": "NEPODNOŠLJIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji se ne može trpjeti",
+   "medium": "Užasan",
+   "hard": "Nesnosan"
+  },
+  "problems": []
+ },
+ {
+  "n": 294,
+  "answer": "ZADOVOLJAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Ispunjavanje potreba",
+   "medium": "Udovoljavanje",
+   "hard": "Namirivanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 295,
+  "answer": "OPAK",
+  "status": "ok",
+  "clues": {
+   "easy": "Zao",
+   "medium": "Pakostan",
+   "hard": "Zlonamjeran"
+  },
+  "problems": []
+ },
+ {
+  "n": 296,
+  "answer": "NAPADAČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ofanzivan",
+   "medium": "Usmjeren ka golu",
+   "hard": "Agresivan (stil igre)"
+  },
+  "problems": []
+ },
+ {
+  "n": 297,
+  "answer": "OBMANA",
+  "status": "ok",
+  "clues": {
+   "easy": "Prevara",
+   "medium": "Iluzija",
+   "hard": "Laž"
+  },
+  "problems": []
+ },
+ {
+  "n": 298,
+  "answer": "SABLJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Hladno oružje",
+   "medium": "Mač konjanika",
+   "hard": "Disciplina mačevanja"
+  },
+  "problems": []
+ },
+ {
+  "n": 299,
+  "answer": "ZDJELA",
+  "status": "ok",
+  "clues": {
+   "easy": "Činija",
+   "medium": "Duboki tanjir",
+   "hard": "Posuda za salatu"
+  },
+  "problems": []
+ },
+ {
+  "n": 300,
+  "answer": "AKUMULACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Gomilanje",
+   "medium": "Vještačko jezero",
+   "hard": "Nakupljanje kapitala"
+  },
+  "problems": []
+ },
+ {
+  "n": 301,
+  "answer": "GEOLOŠKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji se tiče stijena i tla",
+   "medium": "... sloj, era",
+   "hard": "Kao karta rudnih nalazišta"
+  },
+  "problems": []
+ },
+ {
+  "n": 302,
+  "answer": "ODANOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Vjernost",
+   "medium": "Lojalnost",
+   "hard": "Privrženost"
+  },
+  "problems": []
+ },
+ {
+  "n": 303,
+  "answer": "OPEKOTINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Rana od vatre",
+   "medium": "Povreda od vrele vode",
+   "hard": "Rana prvog stepena"
+  },
+  "problems": []
+ },
+ {
+  "n": 304,
+  "answer": "IZOSTAVITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Preskočiti",
+   "medium": "Ne spomenuti",
+   "hard": "Izbaciti s popisa"
+  },
+  "problems": []
+ },
+ {
+  "n": 305,
+  "answer": "IZUČAVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Proučavati",
+   "medium": "Istraživati",
+   "hard": "Studirati temu"
+  },
+  "problems": []
+ },
+ {
+  "n": 306,
+  "answer": "SULUD",
+  "status": "ok",
+  "clues": {
+   "easy": "Lud, besmislen",
+   "medium": "Bezuman",
+   "hard": "Apsurdan"
+  },
+  "problems": []
+ },
+ {
+  "n": 307,
+  "answer": "JAVLJANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Pozdrav telefonom",
+   "medium": "Prijavljivanje",
+   "hard": "Pojava (simptoma)"
+  },
+  "problems": []
+ },
+ {
+  "n": 308,
+  "answer": "NALIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Sličan",
+   "medium": "Kao, poput",
+   "hard": "Po izgledu kao"
+  },
+  "problems": []
+ },
+ {
+  "n": 309,
+  "answer": "RANJENIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Povrijeđeni u ratu",
+   "medium": "Vojnik s povredom",
+   "hard": "Pacijent s fronta"
+  },
+  "problems": []
+ },
+ {
+  "n": 310,
+  "answer": "VIŠEMJESEČNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji traje pola godine",
+   "medium": "Dugotrajan",
+   "hard": "Polugodišnji, npr."
+  },
+  "problems": []
+ },
+ {
+  "n": 311,
+  "answer": "LITURGIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Bogosluženje",
+   "medium": "Crkveni obred",
+   "hard": "Misa (pravoslavna)"
+  },
+  "problems": []
+ },
+ {
+  "n": 312,
+  "answer": "OTKUCAJ",
+  "status": "ok",
+  "clues": {
+   "easy": "Udarac srca",
+   "medium": "Puls",
+   "hard": "Tik sata"
+  },
+  "problems": []
+ },
+ {
+  "n": 313,
+  "answer": "PODMORNICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Brod koji plovi pod vodom",
+   "medium": "Žuta ... (Beatles)",
+   "hard": "U-boot"
+  },
+  "problems": []
+ },
+ {
+  "n": 314,
+  "answer": "MISNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji se tiče mise",
+   "medium": "... vino, ruho",
+   "hard": "Liturgijski (katol.)"
+  },
+  "problems": []
+ },
+ {
+  "n": 315,
+  "answer": "ODOZGO",
+  "status": "ok",
+  "clues": {
+   "easy": "S vrha",
+   "medium": "Iz visine",
+   "hard": "Iz visine, s neba"
+  },
+  "problems": []
+ },
+ {
+  "n": 316,
+  "answer": "MOKRAĆNI",
+  "status": "ok",
+  "clues": {
+   "easy": "... mjehur",
+   "medium": "Urinarni",
+   "hard": "Vezan za bubrege i urin"
+  },
+  "problems": []
+ },
+ {
+  "n": 317,
+  "answer": "ODVJETNIŠTVO",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 318,
+  "answer": "MILICIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Policija u socijalizmu",
+   "medium": "Narodna ... (SFRJ)",
+   "hard": "Plava uniforma iz prošlosti"
+  },
+  "problems": []
+ },
+ {
+  "n": 319,
+  "answer": "POGRANIČAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji je uz granicu",
+   "medium": "Graničan, rubni",
+   "hard": "... prelaz, pojas"
+  },
+  "problems": []
+ },
+ {
+  "n": 320,
+  "answer": "PRIGOVARATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Žaliti se",
+   "medium": "Gunđati",
+   "hard": "Zamjerati"
+  },
+  "problems": []
+ },
+ {
+  "n": 321,
+  "answer": "OPSESIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Opčinjenost",
+   "medium": "Prisilna misao",
+   "hard": "Fiksacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 322,
+  "answer": "ŽUDNJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Snažna želja",
+   "medium": "Čežnja",
+   "hard": "Strast"
+  },
+  "problems": []
+ },
+ {
+  "n": 323,
+  "answer": "ONDAŠNJI",
+  "status": "ok",
+  "clues": {
+   "easy": "Tadašnji",
+   "medium": "Iz onog vremena",
+   "hard": "Nekadašnji"
+  },
+  "problems": []
+ },
+ {
+  "n": 324,
+  "answer": "USREDOTOČITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koncentrisati (se)",
+   "medium": "Fokusirati",
+   "hard": "Usmjeriti pažnju"
+  },
+  "problems": []
+ },
+ {
+  "n": 325,
+  "answer": "ROĐENDANSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... torta, svjećice",
+   "medium": "Slavljenički (jednom godišnje)",
+   "hard": "Kao poklon za godinu više"
+  },
+  "problems": []
+ },
+ {
+  "n": 326,
+  "answer": "STRUKOVNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Profesionalni",
+   "medium": "... škola, zanat",
+   "hard": "Kao sindikat zanatlija"
+  },
+  "problems": []
+ },
+ {
+  "n": 327,
+  "answer": "PROGLAŠEN",
+  "status": "ok",
+  "clues": {
+   "easy": "Objavljen",
+   "medium": "Imenovan",
+   "hard": "Proklamovan"
+  },
+  "problems": []
+ },
+ {
+  "n": 328,
+  "answer": "OBJEDINITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ujediniti",
+   "medium": "Spojiti u cjelinu",
+   "hard": "Integrisati"
+  },
+  "problems": []
+ },
+ {
+  "n": 329,
+  "answer": "PRISILA",
+  "status": "ok",
+  "clues": {
+   "easy": "Prinuda",
+   "medium": "Nasilje",
+   "hard": "Primoravanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 330,
+  "answer": "USKRAĆIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ne davati",
+   "medium": "Ograničavati",
+   "hard": "Zakidati"
+  },
+  "problems": []
+ },
+ {
+  "n": 331,
+  "answer": "NEUSPIO",
+  "status": "ok",
+  "clues": {
+   "easy": "Promašen",
+   "medium": "Bez uspjeha",
+   "hard": "Propao (pokušaj)"
+  },
+  "problems": []
+ },
+ {
+  "n": 332,
+  "answer": "IZVINUTI",
+  "status": "ok",
+  "clues": {
+   "easy": "Uganuti (zglob)",
+   "medium": "Iščašiti",
+   "hard": "Ozlijediti (članak)"
+  },
+  "problems": []
+ },
+ {
+  "n": 333,
+  "answer": "VRTOGLAVICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Kad se sve okreće u glavi",
+   "medium": "Nesvjestica",
+   "hard": "Strah od visine"
+  },
+  "problems": []
+ },
+ {
+  "n": 334,
+  "answer": "UPALNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji izaziva crvenilo i otok",
+   "medium": "... proces u tijelu",
+   "hard": "Inflamatoran"
+  },
+  "problems": []
+ },
+ {
+  "n": 335,
+  "answer": "NEPRIRODAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Vještački",
+   "medium": "Usiljen",
+   "hard": "Afektiran"
+  },
+  "problems": []
+ },
+ {
+  "n": 336,
+  "answer": "PUBLICIST",
+  "status": "ok",
+  "clues": {
+   "easy": "Pisac članaka",
+   "medium": "Esejista",
+   "hard": "Novinar-pisac"
+  },
+  "problems": []
+ },
+ {
+  "n": 337,
+  "answer": "BAKTERIJSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Izazvan mikrobima",
+   "medium": "... infekcija",
+   "hard": "Mikrobni"
+  },
+  "problems": []
+ },
+ {
+  "n": 338,
+  "answer": "ARBITRAŽNI",
+  "status": "ok",
+  "clues": {
+   "easy": "... sud",
+   "medium": "Posrednički (u sporu)",
+   "hard": "Presudan u sporu (pridjev)"
+  },
+  "problems": []
+ },
+ {
+  "n": 339,
+  "answer": "KRUCIJALAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Ključan",
+   "medium": "Presudan",
+   "hard": "Odlučujući"
+  },
+  "problems": []
+ },
+ {
+  "n": 340,
+  "answer": "INOVATIVNOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Kreativnost",
+   "medium": "Novatorstvo",
+   "hard": "Sklonost novinama"
+  },
+  "problems": []
+ },
+ {
+  "n": 341,
+  "answer": "KONGRESNI",
+  "status": "ok",
+  "clues": {
+   "easy": "... dvorana, centar",
+   "medium": "Koji se tiče velikog skupa",
+   "hard": "Kao zgrada Capitola"
+  },
+  "problems": []
+ },
+ {
+  "n": 342,
+  "answer": "ZBLIŽITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Približiti ljude",
+   "medium": "Sprijateljiti",
+   "hard": "Povezati"
+  },
+  "problems": []
+ },
+ {
+  "n": 343,
+  "answer": "SVJETOVAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Nereligijski",
+   "medium": "Laički",
+   "hard": "Sekularan"
+  },
+  "problems": []
+ },
+ {
+  "n": 344,
+  "answer": "ZNATIŽELJAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Radoznao",
+   "medium": "Ljubopitljiv",
+   "hard": "Zainteresovan"
+  },
+  "problems": []
+ },
+ {
+  "n": 345,
+  "answer": "BOMBARDOVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Napadati iz aviona",
+   "medium": "Zasipati (pitanjima)",
+   "hard": "Granatirati"
+  },
+  "problems": []
+ },
+ {
+  "n": 346,
+  "answer": "OVOZEMALJSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Zemaljski, svjetovni",
+   "medium": "Prolazni (život)",
+   "hard": "Suprotno od onostrani"
+  },
+  "problems": []
+ },
+ {
+  "n": 347,
+  "answer": "PLETENICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Kika",
+   "medium": "Kosa u tri pramena",
+   "hard": "Čupava ... (kosa)"
+  },
+  "problems": []
+ },
+ {
+  "n": 348,
+  "answer": "OSVIJESTITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Probuditi iz nesvijesti",
+   "medium": "Vratiti razum",
+   "hard": "Učiniti svjesnim"
+  },
+  "problems": []
+ },
+ {
+  "n": 349,
+  "answer": "NAKARADAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Ružan, iskrivljen",
+   "medium": "Bezobličan",
+   "hard": "Izobličen"
+  },
+  "problems": []
+ },
+ {
+  "n": 350,
+  "answer": "TUĐE",
+  "status": "ok",
+  "clues": {
+   "easy": "Nečije drugo",
+   "medium": "Ono što nije naše",
+   "hard": "Strano"
+  },
+  "problems": []
+ },
+ {
+  "n": 351,
+  "answer": "MODRICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Plavi trag od udarca",
+   "medium": "Hematom",
+   "hard": "Masnica"
+  },
+  "problems": []
+ },
+ {
+  "n": 352,
+  "answer": "MEHANIKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Grana fizike o kretanju",
+   "medium": "Mašinerija",
+   "hard": "Njutnova oblast"
+  },
+  "problems": []
+ },
+ {
+  "n": 353,
+  "answer": "IMENICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Vrsta riječi (kuća, pas)",
+   "medium": "Riječ za predmet",
+   "hard": "Promjenjiva vrsta riječi"
+  },
+  "problems": []
+ },
+ {
+  "n": 354,
+  "answer": "LJEVIČARSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Socijalistički",
+   "medium": "Progresivan (politički)",
+   "hard": "Suprotno od desničarski"
+  },
+  "problems": []
+ },
+ {
+  "n": 355,
+  "answer": "LORD",
+  "status": "ok",
+  "clues": {
+   "easy": "Engleski plemić",
+   "medium": "Gospodar",
+   "hard": "Član gornjeg doma u Londonu"
+  },
+  "problems": []
+ },
+ {
+  "n": 356,
+  "answer": "OPERISATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Izvršiti hirurški zahvat",
+   "medium": "Raditi kao hirurg",
+   "hard": "Izvesti zahvat"
+  },
+  "problems": []
+ },
+ {
+  "n": 357,
+  "answer": "GADAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Ružan, odvratan",
+   "medium": "Neprijatan",
+   "hard": "Opasan (pad)"
+  },
+  "problems": []
+ },
+ {
+  "n": 358,
+  "answer": "ZAPALJIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji lako gori",
+   "medium": "Eksplozivan",
+   "hard": "Vatren (govor)"
+  },
+  "problems": []
+ },
+ {
+  "n": 359,
+  "answer": "SKRAĆIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Rezati na manju dužinu",
+   "medium": "Smanjivati",
+   "hard": "Sažimati tekst"
+  },
+  "problems": []
+ },
+ {
+  "n": 360,
+  "answer": "DVOTREĆINSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji ima 2/3 glasova",
+   "medium": "... većina",
+   "hard": "Kvalifikovan (većina)"
+  },
+  "problems": []
+ },
+ {
+  "n": 361,
+  "answer": "UZGAJIVAČ",
+  "status": "ok",
+  "clues": {
+   "easy": "Onaj koji gaji biljke ili stoku",
+   "medium": "Farmer",
+   "hard": "Odgajivač pasa"
+  },
+  "problems": []
+ },
+ {
+  "n": 362,
+  "answer": "CIJEPLJENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Vakcinacija",
+   "medium": "Davanje vakcine",
+   "hard": "Kalemljenje voćki"
+  },
+  "problems": []
+ },
+ {
+  "n": 363,
+  "answer": "LUTKARSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... pozorište",
+   "medium": "Marionetski",
+   "hard": "Kao teatar marioneta"
+  },
+  "problems": []
+ },
+ {
+  "n": 364,
+  "answer": "PENETRACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Prodiranje",
+   "medium": "Probijanje",
+   "hard": "Prodor na tržište"
+  },
+  "problems": []
+ },
+ {
+  "n": 365,
+  "answer": "DJEVOJAČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "... prezime",
+   "medium": "Kao miraz i prezime prije udaje",
+   "hard": "Neudat (pridjev)"
+  },
+  "problems": []
+ },
+ {
+  "n": 366,
+  "answer": "KUPOVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Šoping",
+   "medium": "Nabavka",
+   "hard": "Trošenje novca"
+  },
+  "problems": []
+ },
+ {
+  "n": 367,
+  "answer": "PREVODILAC",
+  "status": "ok",
+  "clues": {
+   "easy": "Prenosi tekst u drugi jezik",
+   "medium": "Tumač",
+   "hard": "Translator"
+  },
+  "problems": []
+ },
+ {
+  "n": 368,
+  "answer": "IZMJENJIVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Smjenjivati",
+   "medium": "Naizmjenično zamjenjivati",
+   "hard": "Varirati"
+  },
+  "problems": []
+ },
+ {
+  "n": 369,
+  "answer": "SVEVIŠNJI",
+  "status": "ok",
+  "clues": {
+   "easy": "Bog",
+   "medium": "Svemogući",
+   "hard": "Najviše biće"
+  },
+  "problems": []
+ },
+ {
+  "n": 370,
+  "answer": "FABRIČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Tvornički",
+   "medium": "Industrijski",
+   "hard": "Iz proizvodnje"
+  },
+  "problems": []
+ },
+ {
+  "n": 371,
+  "answer": "RODNO",
+  "status": "too_obscure",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 372,
+  "answer": "SUĆUT",
+  "status": "ok",
+  "clues": {
+   "easy": "Saučešće",
+   "medium": "Utjeha ožalošćenima",
+   "hard": "Kondolencija"
+  },
+  "problems": []
+ },
+ {
+  "n": 373,
+  "answer": "OBALNI",
+  "status": "ok",
+  "clues": {
+   "easy": "Uz more",
+   "medium": "Priobalni",
+   "hard": "... straža"
+  },
+  "problems": []
+ },
+ {
+  "n": 374,
+  "answer": "ŽUPAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Starješina okruga (hrv.)",
+   "medium": "Hrvatski upravitelj",
+   "hard": "Srednjovjekovni velikaš"
+  },
+  "problems": []
+ },
+ {
+  "n": 375,
+  "answer": "JALOV",
+  "status": "ok",
+  "clues": {
+   "easy": "Neplodan",
+   "medium": "Uzaludan",
+   "hard": "Beskoristan"
+  },
+  "problems": []
+ },
+ {
+  "n": 376,
+  "answer": "MONUMENTALAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Ogroman",
+   "medium": "Veličanstven",
+   "hard": "Kao spomenik"
+  },
+  "problems": []
+ },
+ {
+  "n": 377,
+  "answer": "ŠETAČ",
+  "status": "ok",
+  "clues": {
+   "easy": "Pješak na korzu",
+   "medium": "Pješak u parku",
+   "hard": "Prolaznik"
+  },
+  "problems": []
+ },
+ {
+  "n": 378,
+  "answer": "ŠTRAJKATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Prestati raditi u znak protesta",
+   "medium": "Protestovati",
+   "hard": "Obustaviti rad"
+  },
+  "problems": []
+ },
+ {
+  "n": 379,
+  "answer": "RONIOC",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 380,
+  "answer": "SUOSJEĆATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Saosjećati",
+   "medium": "Dijeliti tuđu bol",
+   "hard": "Imati empatiju"
+  },
+  "problems": []
+ },
+ {
+  "n": 381,
+  "answer": "MILINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ugodnost",
+   "medium": "Užitak",
+   "hard": "Ljepota, slast"
+  },
+  "problems": []
+ },
+ {
+  "n": 382,
+  "answer": "SKELET",
+  "status": "ok",
+  "clues": {
+   "easy": "Kostur",
+   "medium": "Kosti tijela",
+   "hard": "Okvir konstrukcije"
+  },
+  "problems": []
+ },
+ {
+  "n": 383,
+  "answer": "SJAJITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Blještati",
+   "medium": "Svijetliti",
+   "hard": "Caktiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 384,
+  "answer": "FILE",
+  "status": "ok",
+  "clues": {
+   "easy": "Komad mesa bez kosti",
+   "medium": "Riblji ...",
+   "hard": "Biftek"
+  },
+  "problems": []
+ },
+ {
+  "n": 385,
+  "answer": "KOLON",
+  "status": "too_obscure",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 386,
+  "answer": "ODSPAVATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Prileći malo",
+   "medium": "Odmoriti se u snu",
+   "hard": "Dremnuti"
+  },
+  "problems": []
+ },
+ {
+  "n": 387,
+  "answer": "KAPICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pokrivalo za glavu bebe",
+   "medium": "Beretka",
+   "hard": "Klobučić"
+  },
+  "problems": []
+ },
+ {
+  "n": 388,
+  "answer": "SAMLJETI",
+  "status": "ok",
+  "clues": {
+   "easy": "Usitniti u mlinu",
+   "medium": "Smljeti kahvu",
+   "hard": "Izmrviti"
+  },
+  "problems": []
+ },
+ {
+  "n": 389,
+  "answer": "SLUŠALAC",
+  "status": "ok",
+  "clues": {
+   "easy": "Onaj koji je sav u ušima",
+   "medium": "Publika na radiju",
+   "hard": "Auditor"
+  },
+  "problems": []
+ },
+ {
+  "n": 390,
+  "answer": "TULUM",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 391,
+  "answer": "IZBALANSIRAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Uravnotežen",
+   "medium": "Odmjeren",
+   "hard": "Usklađen"
+  },
+  "problems": []
+ },
+ {
+  "n": 392,
+  "answer": "STJUARDESA",
+  "status": "ok",
+  "clues": {
+   "easy": "Domaćica u avionu",
+   "medium": "Kabinsko osoblje",
+   "hard": "Hostesa"
+  },
+  "problems": []
+ },
+ {
+  "n": 393,
+  "answer": "BRIŽLJIVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Pažljivo",
+   "medium": "S mnogo pažnje",
+   "hard": "Savjesno"
+  },
+  "problems": []
+ },
+ {
+  "n": 394,
+  "answer": "DEVIJACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Odstupanje",
+   "medium": "Skretanje od norme",
+   "hard": "Aberacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 395,
+  "answer": "BAGRA",
+  "status": "ok",
+  "clues": {
+   "easy": "Ološ",
+   "medium": "Fukara",
+   "hard": "Svjetina"
+  },
+  "problems": []
+ },
+ {
+  "n": 396,
+  "answer": "HVALOSPJEV",
+  "status": "ok",
+  "clues": {
+   "easy": "Riječi pune slave i divljenja",
+   "medium": "Oda",
+   "hard": "Panegirik"
+  },
+  "problems": []
+ },
+ {
+  "n": 397,
+  "answer": "SUDIONICA",
+  "status": "not_bosnian",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 398,
+  "answer": "POGLAVICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Vođa plemena",
+   "medium": "Starješina Indijanaca",
+   "hard": "Vrhovnik klana"
+  },
+  "problems": []
+ },
+ {
+  "n": 399,
+  "answer": "BRATIMLJENJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Prijateljstvo gradova",
+   "medium": "Sklapanje veze dvaju gradova",
+   "hard": "Twinning gradova"
+  },
+  "problems": []
+ },
+ {
+  "n": 400,
+  "answer": "MEZARJA",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 401,
+  "answer": "ČITLJIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Jasan (rukopis)",
+   "medium": "Razgovijetan",
+   "hard": "Legibilan"
+  },
+  "problems": []
+ },
+ {
+  "n": 402,
+  "answer": "SADRŽAJNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Bogato, puno smisla",
+   "medium": "Sažeto ali bogato",
+   "hard": "Smisleno"
+  },
+  "problems": []
+ },
+ {
+  "n": 403,
+  "answer": "PRISVAJANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Uzimanje tuđeg",
+   "medium": "Otimanje",
+   "hard": "Aproprijacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 404,
+  "answer": "ZASLADITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dodati šećer",
+   "medium": "Ublažiti (vijest)",
+   "hard": "Zašećeriti"
+  },
+  "problems": []
+ },
+ {
+  "n": 405,
+  "answer": "PRAVOPISNI",
+  "status": "ok",
+  "clues": {
+   "easy": "... greška (zarez, slovo)",
+   "medium": "Ortografski",
+   "hard": "Kao Halilovićev priručnik"
+  },
+  "problems": []
+ },
+ {
+  "n": 406,
+  "answer": "KARNEVALSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kao maske u Riju",
+   "medium": "Maskenbalski",
+   "hard": "Kao povorka u Veneciji"
+  },
+  "problems": []
+ },
+ {
+  "n": 407,
+  "answer": "PROLETERSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Radnički",
+   "medium": "Kao klasa bez kapitala",
+   "hard": "Kao brigade u NOB-u"
+  },
+  "problems": []
+ },
+ {
+  "n": 408,
+  "answer": "RATNIČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Borbeni",
+   "medium": "Kao duh vojnika",
+   "hard": "Militantan"
+  },
+  "problems": []
+ },
+ {
+  "n": 409,
+  "answer": "DOGODOVŠTINA",
+  "status": "ok",
+  "clues": {
+   "easy": "Zgoda",
+   "medium": "Avantura",
+   "hard": "Anegdota iz života"
+  },
+  "problems": []
+ },
+ {
+  "n": 410,
+  "answer": "FRIZ",
+  "status": "ok",
+  "clues": {
+   "easy": "Ukrasna traka na zidu",
+   "medium": "Reljefni pojas na hramu",
+   "hard": "Ornament na Partenonu"
+  },
+  "problems": []
+ },
+ {
+  "n": 411,
+  "answer": "KOTACIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Cijena dionice na berzi",
+   "medium": "Kurs",
+   "hard": "Notiranje"
+  },
+  "problems": []
+ },
+ {
+  "n": 412,
+  "answer": "BARBAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Divljak",
+   "medium": "Necivilizovan čovjek",
+   "hard": "Vandal"
+  },
+  "problems": []
+ },
+ {
+  "n": 413,
+  "answer": "PRIJAM",
+  "status": "ok",
+  "clues": {
+   "easy": "Svečani doček gostiju",
+   "medium": "Koktel-zabava",
+   "hard": "Recepcija"
+  },
+  "problems": []
+ },
+ {
+  "n": 414,
+  "answer": "OMALOVAŽITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Potcijeniti",
+   "medium": "Ne poštovati",
+   "hard": "Bagatelisati"
+  },
+  "problems": []
+ },
+ {
+  "n": 415,
+  "answer": "RATAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Zemljoradnik",
+   "medium": "Onaj koji ore njivu",
+   "hard": "Seljak s plugom"
+  },
+  "problems": []
+ },
+ {
+  "n": 416,
+  "answer": "GNOJNICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Tečno đubrivo",
+   "medium": "Osoka iz štale",
+   "hard": "Đubrivo iz jame"
+  },
+  "problems": []
+ },
+ {
+  "n": 417,
+  "answer": "NEDOREČENOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Nejasnoća",
+   "medium": "Nedovršenost misli",
+   "hard": "Dvosmislenost"
+  },
+  "problems": [
+   {
+    "level": "medium",
+    "severity": "warn",
+    "message": "clue word NEDOVRŠENOST shares the root NEDO"
+   }
+  ]
+ },
+ {
+  "n": 418,
+  "answer": "PALENTA",
+  "status": "ok",
+  "clues": {
+   "easy": "Kačamak",
+   "medium": "Jelo od kukuruznog brašna",
+   "hard": "Pura"
+  },
+  "problems": []
+ },
+ {
+  "n": 419,
+  "answer": "PRELO",
+  "status": "ok",
+  "clues": {
+   "easy": "Večernje sijelo uz predenje",
+   "medium": "Sijelo",
+   "hard": "Narodna zabava na selu"
+  },
+  "problems": []
+ },
+ {
+  "n": 420,
+  "answer": "SKRBNIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Staratelj",
+   "medium": "Zakonski zastupnik djeteta",
+   "hard": "Tutor"
+  },
+  "problems": []
+ },
+ {
+  "n": 421,
+  "answer": "ČAĐA",
+  "status": "ok",
+  "clues": {
+   "easy": "Crni prah iz dimnjaka",
+   "medium": "Gar",
+   "hard": "Talog dima"
+  },
+  "problems": []
+ },
+ {
+  "n": 422,
+  "answer": "SMJELOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Hrabrost",
+   "medium": "Odvažnost",
+   "hard": "Drskost"
+  },
+  "problems": []
+ },
+ {
+  "n": 423,
+  "answer": "PASTIRSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kao frula na planini",
+   "medium": "Čobanski",
+   "hard": "Bukoličan"
+  },
+  "problems": []
+ },
+ {
+  "n": 424,
+  "answer": "RODOLJUBIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Patriotski",
+   "medium": "Koji voli domovinu",
+   "hard": "Domoljuban"
+  },
+  "problems": []
+ },
+ {
+  "n": 425,
+  "answer": "ZAPANJITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iznenaditi",
+   "medium": "Zaprepastiti",
+   "hard": "Ostaviti bez riječi"
+  },
+  "problems": []
+ },
+ {
+  "n": 426,
+  "answer": "ETANOL",
+  "status": "ok",
+  "clues": {
+   "easy": "Alkohol u rakiji",
+   "medium": "Biogorivo iz kukuruza",
+   "hard": "C2H5OH"
+  },
+  "problems": []
+ },
+ {
+  "n": 427,
+  "answer": "OMIŠKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Iz grada na ušću Cetine",
+   "medium": "Kao gusari s Cetine",
+   "hard": "Kao festival klapa u Dalmaciji"
+  },
+  "problems": []
+ },
+ {
+  "n": 428,
+  "answer": "OSJETILAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Čulni",
+   "medium": "Senzorni",
+   "hard": "Koji se tiče čula"
+  },
+  "problems": []
+ },
+ {
+  "n": 429,
+  "answer": "KOLEBANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Neodlučnost",
+   "medium": "Oklijevanje",
+   "hard": "Fluktuacija (cijena)"
+  },
+  "problems": []
+ },
+ {
+  "n": 430,
+  "answer": "JANJIČAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Osmanski vojnik",
+   "medium": "Pripadnik sultanove pješadije",
+   "hard": "Vojnik iz devširme"
+  },
+  "problems": []
+ },
+ {
+  "n": 431,
+  "answer": "OTKOPAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Iskopavanje",
+   "medium": "Raskopavanje",
+   "hard": "Ekshumacija"
+  },
+  "problems": []
+ },
+ {
+  "n": 432,
+  "answer": "BOGUMIL",
+  "status": "ok",
+  "clues": {
+   "easy": "Pripadnik srednjovjekovne sekte",
+   "medium": "Krstjanin (pov.)",
+   "hard": "Patarenski vjernik"
+  },
+  "problems": []
+ },
+ {
+  "n": 433,
+  "answer": "IZRABLJIVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Eksploatacija radnika",
+   "medium": "Iskorištavanje",
+   "hard": "Tlačenje"
+  },
+  "problems": []
+ },
+ {
+  "n": 434,
+  "answer": "BAROK",
+  "status": "ok",
+  "clues": {
+   "easy": "Stil nakon renesanse",
+   "medium": "Raskošni umjetnički stil",
+   "hard": "Doba Bacha i Rubensa"
+  },
+  "problems": []
+ },
+ {
+  "n": 435,
+  "answer": "FENIKS",
+  "status": "ok",
+  "clues": {
+   "easy": "Ptica iz pepela",
+   "medium": "Mitska ptica",
+   "hard": "Simbol ponovnog rođenja"
+  },
+  "problems": []
+ },
+ {
+  "n": 436,
+  "answer": "BEZRAZLOŽAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Neopravdan",
+   "medium": "Bez povoda",
+   "hard": "Neutemeljen"
+  },
+  "problems": []
+ },
+ {
+  "n": 437,
+  "answer": "CIKLIČAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji se ponavlja u krug",
+   "medium": "Periodičan",
+   "hard": "Ponovljiv"
+  },
+  "problems": []
+ },
+ {
+  "n": 438,
+  "answer": "MOČITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kvasiti",
+   "medium": "Namakati u vodi",
+   "hard": "Natapati"
+  },
+  "problems": []
+ },
+ {
+  "n": 439,
+  "answer": "MUŽIĆ",
+  "status": "ok",
+  "clues": {
+   "easy": "Seljačić",
+   "medium": "Mali seljak (pogrdno)",
+   "hard": "Ruski seljak (pej.)"
+  },
+  "problems": []
+ },
+ {
+  "n": 440,
+  "answer": "ŠARAF",
+  "status": "ok",
+  "clues": {
+   "easy": "Vijak",
+   "medium": "Zavrtanj",
+   "hard": "Okreće se odvijačem"
+  },
+  "problems": []
+ },
+ {
+  "n": 441,
+  "answer": "VLASTELA",
+  "status": "ok",
+  "clues": {
+   "easy": "Plemstvo",
+   "medium": "Feudalni gospodari",
+   "hard": "Srednjovjekovni velikaši"
+  },
+  "problems": []
+ },
+ {
+  "n": 442,
+  "answer": "BRUSITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Oštriti nož",
+   "medium": "Glačati kamen",
+   "hard": "Usavršavati (stil)"
+  },
+  "problems": []
+ },
+ {
+  "n": 443,
+  "answer": "SAVREMENOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Današnjica",
+   "medium": "Moderno doba",
+   "hard": "Aktuelnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 444,
+  "answer": "URLIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Glasan krik",
+   "medium": "Zavijanje vuka",
+   "hard": "Vrisak"
+  },
+  "problems": []
+ },
+ {
+  "n": 445,
+  "answer": "KRIŽAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Učesnik pohoda na Jerusalim",
+   "medium": "Vitez s krstom",
+   "hard": "Templar, npr."
+  },
+  "problems": []
+ },
+ {
+  "n": 446,
+  "answer": "MESARA",
+  "status": "ok",
+  "clues": {
+   "easy": "Radnja s mesom",
+   "medium": "Kasapnica",
+   "hard": "Klaonica (fig.)"
+  },
+  "problems": []
+ },
+ {
+  "n": 447,
+  "answer": "POPLOČAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Postavljanje kocke na ulicu",
+   "medium": "Asfaltiranje trga",
+   "hard": "Kaldrmisanje"
+  },
+  "problems": []
+ },
+ {
+  "n": 448,
+  "answer": "PREŠUTAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Nijem, nekazan",
+   "medium": "Tih, implicitan",
+   "hard": "Podrazumijevan"
+  },
+  "problems": []
+ },
+ {
+  "n": 449,
+  "answer": "KOŠTUNJAV",
+  "status": "ok",
+  "clues": {
+   "easy": "Plod s tvrdim jezgrom (pridjev)",
+   "medium": "Kao breskva i trešnja",
+   "hard": "Mesnat s jezgrom"
+  },
+  "problems": []
+ },
+ {
+  "n": 450,
+  "answer": "OSOBITOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Posebnost",
+   "medium": "Karakteristika",
+   "hard": "Specifičnost"
+  },
+  "problems": []
+ },
+ {
+  "n": 451,
+  "answer": "RESPIRATOR",
+  "status": "ok",
+  "clues": {
+   "easy": "Aparat za disanje",
+   "medium": "Uređaj na intenzivnoj",
+   "hard": "Ventilator za pluća"
+  },
+  "problems": []
+ },
+ {
+  "n": 452,
+  "answer": "VLAKNAST",
+  "status": "ok",
+  "clues": {
+   "easy": "Pun niti",
+   "medium": "Kao lan i konoplja",
+   "hard": "Fibrozan"
+  },
+  "problems": []
+ },
+ {
+  "n": 453,
+  "answer": "PARALELIZAM",
+  "status": "ok",
+  "clues": {
+   "easy": "Usporednost",
+   "medium": "Uporedni tok",
+   "hard": "Stilska figura ponavljanja"
+  },
+  "problems": []
+ },
+ {
+  "n": 454,
+  "answer": "CAKA",
+  "status": "ok",
+  "clues": {
+   "easy": "Trik",
+   "medium": "Fora",
+   "hard": "Kvaka"
+  },
+  "problems": []
+ },
+ {
+  "n": 455,
+  "answer": "PACIFIST",
+  "status": "ok",
+  "clues": {
+   "easy": "Protivnik rata",
+   "medium": "Mirotvorac",
+   "hard": "Gandhijev sljedbenik"
+  },
+  "problems": []
+ },
+ {
+  "n": 456,
+  "answer": "PRECIJENITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Dati preveliku vrijednost",
+   "medium": "Pridati preveliku važnost",
+   "hard": "Prenaglasiti"
+  },
+  "problems": []
+ },
+ {
+  "n": 457,
+  "answer": "NEUMJESNO",
+  "status": "ok",
+  "clues": {
+   "easy": "Nepristojno",
+   "medium": "Neprikladno",
+   "hard": "Netaktično"
+  },
+  "problems": []
+ },
+ {
+  "n": 458,
+  "answer": "KAPAR",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 459,
+  "answer": "DERIŠTE",
+  "status": "ok",
+  "clues": {
+   "easy": "Nevaljalo dijete",
+   "medium": "Balavac",
+   "hard": "Mangupče"
+  },
+  "problems": []
+ },
+ {
+  "n": 460,
+  "answer": "POKAPATI",
+  "status": "ok",
+  "clues": {
+   "easy": "Sahranjivati",
+   "medium": "Ukopavati",
+   "hard": "Zakopavati mrtve"
+  },
+  "problems": []
+ },
+ {
+  "n": 461,
+  "answer": "PROTUUSLUGA",
+  "status": "ok",
+  "clues": {
+   "easy": "Vraćanje dobrog djela",
+   "medium": "Reciprocitet",
+   "hard": "Quid pro quo"
+  },
+  "problems": []
+ },
+ {
+  "n": 462,
+  "answer": "KAPETANSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Kao čin na brodu",
+   "medium": "Komandantski",
+   "hard": "Kao traka predvodnika tima"
+  },
+  "problems": []
+ },
+ {
+  "n": 463,
+  "answer": "OBGRLITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Uzeti u naručje",
+   "medium": "Obuhvatiti rukama",
+   "hard": "Privinuti uz sebe"
+  },
+  "problems": []
+ },
+ {
+  "n": 464,
+  "answer": "KUMIR",
+  "status": "too_obscure",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 465,
+  "answer": "STATIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Tronožac za kameru",
+   "medium": "Postolje",
+   "hard": "Stalak za fotoaparat"
+  },
+  "problems": []
+ },
+ {
+  "n": 466,
+  "answer": "ISPUPČEN",
+  "status": "ok",
+  "clues": {
+   "easy": "Konveksan",
+   "medium": "Izbočen",
+   "hard": "Nabubren"
+  },
+  "problems": []
+ },
+ {
+  "n": 467,
+  "answer": "GARDIST",
+  "status": "ok",
+  "clues": {
+   "easy": "Vojnik počasne straže",
+   "medium": "Stražar pred palatom",
+   "hard": "Pretorijanac"
+  },
+  "problems": []
+ },
+ {
+  "n": 468,
+  "answer": "PREUREĐEN",
+  "status": "ok",
+  "clues": {
+   "easy": "Renoviran",
+   "medium": "Adaptiran",
+   "hard": "Prepravljen"
+  },
+  "problems": []
+ },
+ {
+  "n": 469,
+  "answer": "KABINETSKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ministarski",
+   "medium": "... sjednica vlade",
+   "hard": "Teorijski, nepraktičan"
+  },
+  "problems": []
+ },
+ {
+  "n": 470,
+  "answer": "ENDOSKOPIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Pregled kamerom iznutra",
+   "medium": "Gastroskopija, npr.",
+   "hard": "Medicinski uvid u organe"
+  },
+  "problems": []
+ },
+ {
+  "n": 471,
+  "answer": "NEOTVOREN",
+  "status": "ok",
+  "clues": {
+   "easy": "Zatvoren (paket)",
+   "medium": "Netaknut",
+   "hard": "Neraspakovan"
+  },
+  "problems": []
+ },
+ {
+  "n": 472,
+  "answer": "SMJERAN",
+  "status": "too_obscure",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 473,
+  "answer": "PREPAMETAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Previše mudar",
+   "medium": "Mudrijaš",
+   "hard": "Sveznalica (pridjev)"
+  },
+  "problems": []
+ },
+ {
+  "n": 474,
+  "answer": "GEOGRAF",
+  "status": "ok",
+  "clues": {
+   "easy": "Stručnjak za zemlje i karte",
+   "medium": "Opisivač Zemlje",
+   "hard": "Naučnik poput Humboldta"
+  },
+  "problems": []
+ },
+ {
+  "n": 475,
+  "answer": "BLIZNAKINJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Rođena isti dan kao sestra",
+   "medium": "Ženski dvojnik",
+   "hard": "Gemini (žensko)"
+  },
+  "problems": []
+ },
+ {
+  "n": 476,
+  "answer": "BEZGLAV",
+  "status": "ok",
+  "clues": {
+   "easy": "Paničan, neorganizovan",
+   "medium": "Bez vođe",
+   "hard": "Haotičan (bijeg)"
+  },
+  "problems": []
+ },
+ {
+  "n": 477,
+  "answer": "VARIRANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Mijenjanje",
+   "medium": "Odstupanje",
+   "hard": "Kolebanje vrijednosti"
+  },
+  "problems": []
+ },
+ {
+  "n": 478,
+  "answer": "KIKLOP",
+  "status": "ok",
+  "clues": {
+   "easy": "Div s jednim okom",
+   "medium": "Mitski jednooki div",
+   "hard": "Polifem, npr."
+  },
+  "problems": []
+ },
+ {
+  "n": 479,
+  "answer": "RARITETAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Rijedak",
+   "medium": "Neobičan, vrijedan",
+   "hard": "Kolekcionarski"
+  },
+  "problems": []
+ },
+ {
+  "n": 480,
+  "answer": "KUCKANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Lagano lupkanje",
+   "medium": "Tapkanje",
+   "hard": "Zvuk djetlića"
+  },
+  "problems": []
+ },
+ {
+  "n": 481,
+  "answer": "SUBVERZIJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Rušenje iznutra",
+   "medium": "Diverzija",
+   "hard": "Podrivanje vlasti"
+  },
+  "problems": []
+ },
+ {
+  "n": 482,
+  "answer": "NAČAS",
+  "status": "ok",
+  "clues": {
+   "easy": "Na trenutak",
+   "medium": "Nakratko",
+   "hard": "Za tren"
+  },
+  "problems": []
+ },
+ {
+  "n": 483,
+  "answer": "SOTONISTIČKI",
+  "status": "sensitive",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 484,
+  "answer": "NOVINSTVO",
+  "status": "ok",
+  "clues": {
+   "easy": "Žurnalizam",
+   "medium": "Medijska profesija",
+   "hard": "Sedma sila"
+  },
+  "problems": []
+ },
+ {
+  "n": 485,
+  "answer": "ŠVAPSKI",
+  "status": "sensitive",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 486,
+  "answer": "MRZOVOLJA",
+  "status": "ok",
+  "clues": {
+   "easy": "Loše raspoloženje",
+   "medium": "Zlovolja",
+   "hard": "Namrgođenost"
+  },
+  "problems": []
+ },
+ {
+  "n": 487,
+  "answer": "KIVAN",
+  "status": "ok",
+  "clues": {
+   "easy": "Ljut na nekoga",
+   "medium": "Ozlojeđen",
+   "hard": "Koji zamjera"
+  },
+  "problems": []
+ },
+ {
+  "n": 488,
+  "answer": "UVRIJEŽITI",
+  "status": "ok",
+  "clues": {
+   "easy": "Ustaliti (se)",
+   "medium": "Ukorijeniti (se)",
+   "hard": "Postati običaj (se)"
+  },
+  "problems": []
+ },
+ {
+  "n": 489,
+  "answer": "SEDEF",
+  "status": "ok",
+  "clues": {
+   "easy": "Biserni sjaj školjke",
+   "medium": "Bjelkasti ukras iz mora",
+   "hard": "Intarzija na kutijama"
+  },
+  "problems": []
+ },
+ {
+  "n": 490,
+  "answer": "POTKUPLJIV",
+  "status": "ok",
+  "clues": {
+   "easy": "Koji prima mito",
+   "medium": "Korumpiran",
+   "hard": "Podmitljiv"
+  },
+  "problems": []
+ },
+ {
+  "n": 491,
+  "answer": "ZAVJERENIČKI",
+  "status": "ok",
+  "clues": {
+   "easy": "Urotnički",
+   "medium": "Tajni, konspirativan",
+   "hard": "Kao teorija o masonima"
+  },
+  "problems": []
+ },
+ {
+  "n": 492,
+  "answer": "TALENTOVANA",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 493,
+  "answer": "ŠOPATI",
+  "status": "too_obscure",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 494,
+  "answer": "ŠUŠTANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Zvuk lišća",
+   "medium": "Šum papira",
+   "hard": "Šapat svilene haljine"
+  },
+  "problems": []
+ },
+ {
+  "n": 495,
+  "answer": "KREATORA",
+  "status": "bad_lemma",
+  "clues": {},
+  "problems": []
+ },
+ {
+  "n": 496,
+  "answer": "PJESMARICA",
+  "status": "ok",
+  "clues": {
+   "easy": "Knjižica s tekstovima uz gitaru",
+   "medium": "Antologija stihova",
+   "hard": "Kantual"
+  },
+  "problems": []
+ },
+ {
+  "n": 497,
+  "answer": "ZVONAR",
+  "status": "ok",
+  "clues": {
+   "easy": "Čovjek na crkvenom tornju",
+   "medium": "Kvazimodo, npr.",
+   "hard": "Kampanist"
+  },
+  "problems": []
+ },
+ {
+  "n": 498,
+  "answer": "SKEPTIČNOST",
+  "status": "ok",
+  "clues": {
+   "easy": "Sumnjičavost",
+   "medium": "Nepovjerenje",
+   "hard": "Rezerviranost"
+  },
+  "problems": []
+ },
+ {
+  "n": 499,
+  "answer": "NEOLITIK",
+  "status": "ok",
+  "clues": {
+   "easy": "Mlađe kameno doba",
+   "medium": "Doba Butmirske kulture",
+   "hard": "Period glačanog kamena"
+  },
+  "problems": []
+ },
+ {
+  "n": 500,
+  "answer": "ZADAVANJE",
+  "status": "ok",
+  "clues": {
+   "easy": "Postavljanje problema učenicima",
+   "medium": "Nametanje obaveze",
+   "hard": "Nanošenje (bola)"
+  },
+  "problems": []
+ }
+]

@@ -1,0 +1,101 @@
+# n;ANSWER;status;easy;medium;hard   (status: ok | not_bosnian | bad_lemma | sensitive | too_obscure)
+1;HTJETI;ok;Željeti, imati volju;Imati namjeru;Glagol za građenje futura
+2;PITANJE;ok;Rečenica s upitnikom;Ono na što se odgovara;Sporna stvar, problem
+3;NEKOLIKO;ok;Par, malo njih;Više od dva, ne mnogo;Ni malo ni mnogo (broj)
+4;REZULTAT;ok;Ishod utakmice;Ishod, učinak;Plod truda
+5;ODLUKA;ok;Ono što donosimo kad biramo;Zaključak, rješenje;Presuda, rezolucija
+6;JAVAN;ok;Suprotno od privatan;Dostupan svima;Koji nije tajan
+7;AKTIVNOST;ok;Djelatnost, rad;Bavljenje nečim;Suprotno od pasivnosti
+8;ZAŠTITA;ok;Odbrana od napada;Čuvanje od opasnosti;Sigurnosna mjera
+9;DJELO;ok;Rad, učinak;Umjetničko ostvarenje;Krivično ... (prekršaj)
+10;TRŽIŠTE;ok;Mjesto kupovine i prodaje;Ponuda i potražnja na okupu;Ekonomski prostor razmjene
+11;OKVIR;ok;Ram za sliku;Granice, oblast;Konstrukcija prozora
+12;ISTO;ok;Jednako;Bez razlike;Identično
+13;PRATITI;ok;Ići za nekim;Gledati redovno (seriju);Biti uz nekoga, eskortirati
+14;POGLED;ok;Ono što bacimo očima;Vidik s planine;Stav, mišljenje
+15;IZJAVA;ok;Ono što neko kaže novinarima;Saopćenje;Iskaz svjedoka
+16;POTVRDITI;ok;Reći da je tačno;Odobriti, ovjeriti;Dokazati ispravnost
+17;OPŠTINA;ok;Lokalna uprava;Općina;Jedinica lokalne samouprave
+18;UPOZNATI;ok;Sresti nekoga prvi put;Ispitati, istražiti;Predstaviti jedno drugom
+19;NJEMAČKI;ok;Jezik u Berlinu;Jezik Goethea;Jezik iz Beča i Berna
+20;PRIPADNIK;ok;Član grupe;Član, sljedbenik;Vojnik neke jedinice
+21;SEKTOR;ok;Dio područja;Oblast djelatnosti;Isječak kruga
+22;POSLATI;ok;Otpremiti pismo;Uputiti nekome;Proslijediti (mail)
+23;OSTAJATI;ok;Ne odlaziti;Zadržavati se;Biti i dalje na mjestu
+24;DESITI;ok;Dogoditi (se);Zbiti (se);Odigrati (se)
+25;PRIVATAN;ok;Koji nije javni;Lični, osobni;Nedržavni (škola, klinika)
+26;KORIŠTENJE;ok;Upotreba;Primjena;Eksploatacija
+27;STANDARD;ok;Norma, mjerilo;Uobičajena razina;Životni ... (nivo)
+28;ŠEF;ok;Nadređeni na poslu;Rukovodilac;Glavni u kuhinji
+29;ISKORISTITI;ok;Upotrijebiti;Ne propustiti priliku;Eksploatisati
+30;PROČITATI;ok;Pregledati tekst;Odgonetnuti napisano;Saznati iz knjige
+31;SUKOB;ok;Svađa, konflikt;Okršaj;Neslaganje strana
+32;VRŠITI;ok;Obavljati;Provoditi (dužnost);... nuždu
+33;KREDIT;ok;Pozajmica od banke;Zajam;Povjerenje, ugled
+34;RAZUMJETI;ok;Shvatiti;Pojmiti;Uvidjeti smisao
+35;IZRADA;ok;Pravljenje;Proizvodnja;Izvođenje (projekta)
+36;ODRŽAVATI;ok;Čuvati u redu;Servisirati;Organizovati (sastanak)
+37;POSTOJEĆI;ok;Sadašnji, aktuelni;Koji već jeste;Raspoloživ, prisutan
+38;LOKACIJA;ok;Mjesto;Položaj;Adresa, koordinate
+39;TELEVIZIJA;ok;Mali ekran;Medij sa slikom i tonom;Program, kanali, daljinski
+40;TUŽILAŠTVO;ok;Ured koji goni počinioce;Zastupa državu na sudu;Krivično gonjenje (ustanova)
+41;OPASNOST;ok;Prijetnja;Rizik;Ugroženost
+42;DIJELITI;ok;Računska operacija (:);Davati drugima;Razlikovati
+43;GOSPODIN;ok;Uljudno obraćanje muškarcu;Mister;Džentlmen
+44;BRIGA;ok;Strah za nekoga;Nespokoj;Staranje
+45;NOGOMETNI;ok;Fudbalski;Vezan za loptu i gol;... savez
+46;ČEST;ok;Koji se ponavlja;Mnogobrojan;Nerijedak
+47;ODBITI;ok;Reći ne;Odbaciti ponudu;Oduzeti od iznosa
+48;POGODAK;ok;Gol;Tačan hitac;Dobitak na lotu
+49;SPECIJALAN;ok;Poseban;Naročit;Namjenski
+50;PROCJENA;ok;Približna vrijednost;Ekspertiza;Mišljenje stručnjaka
+51;SVAKODNEVAN;ok;Uobičajen, redovan;Rutinski;Običan, prozaičan
+52;OBJAŠNJAVATI;ok;Tumačiti;Predavati, podučavati;Davati razloge
+53;PROTIVNIK;ok;Neprijatelj;Suparnik;Oponent
+54;TRENUTAN;ok;Momentalan;Sadašnji;Kratkotrajan
+55;DIZAJN;ok;Oblikovanje;Izgled proizvoda;Industrijsko oblikovanje
+56;KOMPLETAN;ok;Potpun;Cijeli;Sav, bez ostatka
+57;VJEŽBA;ok;Trening;Zadatak za ponavljanje;Sklek ili čučanj
+58;GODIŠNJE;ok;Jednom u 12 mjeseci;Svakog ljeta i svake zime;Per annum
+59;STAMBENI;ok;... blok, zgrada;Za stanovanje;Rezidencijalni
+60;KLUPA;ok;Sjedalo u parku;Đačko sjedalo;Rezervni igrači sjede na njoj
+61;REDOVNO;ok;Uvijek na vrijeme;Stalno;Bez izostanka
+62;SPASITI;ok;Izbaviti iz opasnosti;Sačuvati;Osloboditi nevolje
+63;UBRZO;ok;Za kratko vrijeme;Uskoro;Nakon malo vremena
+64;NAFTA;ok;Crno zlato;Sirovina za benzin;Fosilno gorivo
+65;VALJATI;ok;Biti dobar;Kotrljati;Vrijediti
+66;BESPLATAN;ok;Koji ništa ne košta;Gratis;Džaba
+67;ŽALITI;ok;Kajati se;Tugovati;Oplakivati
+68;PREŽIVJETI;ok;Ne stradati u nesreći;Spasiti se;Proći kroz nevolju
+69;TRETMAN;ok;Liječenje;Postupak;Odnos prema nekome
+70;PRISUSTVO;ok;Nazočnost;Bivanje na licu mjesta;Prozivka u školi
+71;OBILJEŽAVANJE;ok;Proslava godišnjice;Komemoracija;Markiranje
+72;SIMPTOM;ok;Znak bolesti;Pokazatelj;Kašalj kod gripe, npr.
+73;POGREŠAN;ok;Netačan;Neispravan;Kriv (odgovor)
+74;PRORAČUN;ok;Budžet;Kalkulacija;Plan prihoda i rashoda
+75;OPISATI;ok;Prikazati riječima;Dočarati;Okarakterisati
+76;INCIDENT;ok;Neugodan događaj;Ispad;Nemio slučaj
+77;USPOSTAVITI;ok;Uvesti, zasnovati;Osnovati;Obnoviti (vezu)
+78;PAPA;ok;Poglavar Katoličke crkve;Rimski biskup;Stanuje u Vatikanu
+79;NAJAVA;ok;Obavijest unaprijed;Trejler filma;Reklama za događaj
+80;PRIMIJETITI;ok;Opaziti;Zapaziti;Uočiti
+81;TUĐ;ok;Koji nije moj;Strani;Nepoznat, stran
+82;PERSPEKTIVA;ok;Pogled u budućnost;Izgledi;Gledište
+83;POTROŠITI;ok;Spiskati pare;Iskoristiti do kraja;Proćerdati
+84;ISPLATA;ok;Davanje novca radniku;Novac na šalteru;Penzija na računu
+85;CIVILAN;ok;Nevojni;Građanski;Koji nije u uniformi
+86;OBAVLJANJE;ok;Vršenje;Izvođenje posla;Rad na zadatku
+87;VLADAJUĆI;ok;Koji je na vlasti;Dominantan;... koalicija
+88;PORAST;ok;Povećanje;Uzlet;Skok cijena
+89;USPOSTAVLJANJE;ok;Uvođenje;Osnivanje;Obnavljanje veze
+90;BANJALUČKI;ok;Iz grada na Vrbasu;Krajiški, s Vrbasa;Od grada s Kastelom
+91;OPOZICIJA;ok;Stranke koje nisu na vlasti;Protivnici vlasti;Suprotnost
+92;ROĐENJE;ok;Dolazak na svijet;Početak života;Porod
+93;MOLITVA;ok;Obraćanje Bogu;Dova;Namaz ili misa (dio)
+94;ROĐENDAN;ok;Dan kad se gase svjećice;Lični praznik;Godišnjica dolaska na svijet
+95;RASPORED;ok;Plan časova;Redoslijed;Satnica
+96;PODIZANJE;ok;Povećanje (cijena);Gradnja;Odgajanje djece
+97;SASTATI;ok;Naći (se);Okupiti (se);Susresti (se)
+98;NORMALNO;ok;Obično;Naravno;Uobičajeno
+99;RAJ;ok;Dženet;Mjesto za pravednike;Edenski vrt
+100;LAGATI;ok;Ne govoriti istinu;Izmišljati;Obmanjivati

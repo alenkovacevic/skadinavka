@@ -1,0 +1,143 @@
+# Muzika. ANSWER;clue[;band]
+MUZIKA;Glazba
+GLAZBA;Muzika
+PJESMA;Kompozicija s tekstom
+NOTA;Znak za ton
+TON;Zvuk određene visine
+AKORD;Više tonova zajedno
+RITAM;Takt, puls muzike
+TAKT;Mjera u muzici
+MELODIJA;Napjev
+HARMONIJA;Sklad tonova
+ARIJA;Solo pjesma u operi
+OPERA;Muzičko-scensko djelo
+OPERETA;Lako muzičko-scensko djelo
+BALET;Ples na pozornici
+MJUZIKL;Mačke ili Kosa, npr.
+SIMFONIJA;Djelo za orkestar
+SONATA;Djelo za jedan instrument
+KONCERT;Javni muzički nastup
+HOR;Zbor
+ZBOR;Hor
+SOLO;Nastup samo jednog
+DUET;Pjesma za dvoje
+TRIO;Sastav od troje
+KVARTET;Sastav od četvero
+BEND;Muzička grupa
+ORKESTAR;Veliki muzički sastav
+DIRIGENT;Vodi orkestar
+KLAVIR;Glasovir
+PIJANINO;Uspravni klavir
+ORGULJE;Instrument u crkvi s cijevima
+HARMONIKA;Instrument s mijehom
+VIOLINA;Gudački instrument
+VIOLA;Alt među gudačima
+ČELO;Gudački instrument među koljenima
+BAS;Najdublji glas, i gitara
+GITARA;Žičani instrument
+MANDOLINA;Talijanski žičani instrument
+TAMBURA;Slavonski žičani instrument
+SAZ;Turski žičani instrument
+ŠARGIJA;Bosanski žičani instrument
+FRULA;Pastirska svirala
+FLAUTA;Drveni puhački instrument
+KLARINET;Puhački instrument s jezičkom
+OBOA;Drveni puhač s dvostrukim jezičkom
+FAGOT;Duboki drveni puhački instrument
+SAKSOFON;Džez puhački instrument
+TRUBA;Limeni puhački instrument
+TROMBON;Puhač s povlakom
+TUBA;Najveći limeni puhač
+ROG;Limeni instrument, i na glavi
+BUBANJ;Udaraljka
+DEF;Bubanj s praporcima
+ČINELE;Metalne ploče za udaranje
+HARFA;Instrument s pedalima i žicama
+LIRA;Antički žičani instrument
+CITRA;Žičani instrument na stolu
+GUSLE;Instrument s jednom strunom
+DIPLE;Hercegovačka svirala
+ROK;Rock muzika
+DŽEZ;Jazz muzika
+BLUZ;Sjetna američka muzika
+POP;Popularna muzika
+PANK;Buntovni rok
+FOLK;Narodna muzika
+DISKO;Plesna muzika 70-ih
+TEHNO;Elektronska plesna muzika
+REGE;Muzika s Jamajke
+VALCER;Ples u tri četvrtine
+TANGO;Argentinski ples
+POLKA;Češki ples
+KOLO;Narodni ples u krugu
+SAMBA;Brazilski ples
+RUMBA;Kubanski ples
+SALSA;Latinoamerički ples
+ALT;Dubok ženski glas
+SOPRAN;Najviši ženski glas
+TENOR;Visok muški glas
+BARITON;Srednji muški glas
+DUR;Vesela tonska ljestvica
+MOL;Tužna tonska ljestvica
+OKTAVA;Razmak od osam tonova
+FORTE;Glasno (oznaka)
+PIJANO;Tiho (oznaka)
+ALEGRO;Živahno (oznaka)
+LARGO;Vrlo sporo (oznaka)
+PAUZA;Tišina u notama
+ESTRADA;Zabavna scena
+BINA;Pozornica
+MIKROFON;Pojačava glas pjevača
+ZVUČNIK;Razglas
+PLOČA;Gramofonska ...
+KASETA;Magnetofonska vrpca
+ALBUM;Zbirka pjesama
+SINGL;Pjesma izdata zasebno
+HIT;Uspješnica
+TURNEJA;Niz koncerata
+FESTIVAL;Muzička smotra
+BAH;Kompozitor Johan Sebastijan
+MOCART;Kompozitor Čarobne frule
+BETOVEN;Gluhi kompozitor Ode radosti
+ŠOPEN;Poljski kompozitor nokturna
+VERDI;Kompozitor Aide
+PUČINI;Kompozitor Toske
+VAGNER;Kompozitor Prstena Nibelunga
+LIST;Mađarski pijanist Franc
+HAJDN;Otac simfonije Jozef
+ČAJKOVSKI;Kompozitor Labudovog jezera
+VIVALDI;Kompozitor Četiri godišnja doba
+BIZE;Kompozitor Karmen
+RAVEL;Kompozitor Bolera
+ŠUBERT;Kompozitor Nedovršene simfonije
+BRAMS;Kompozitor Mađarskih plesova
+GRIG;Norveški kompozitor
+MERLIN;Sarajevski bend Dine
+OLIVER;Pjevač Dragojević
+TOŠE;Makedonski pjevač Proeski
+ARSEN;Kantautor Dedić
+KEMAL;Pjevač Monteno
+HALID;Pjevač Bešlić
+ABBA;Švedski pop kvartet
+ELVIS;Kralj rokenrola
+MADONA;Kraljica popa
+PJEVAČ;Izvodi pjesme
+SVIRAČ;Muzičar s instrumentom
+STRUNA;Žica na instrumentu
+GUDALO;Služi za violinu
+TEKST;Riječi pjesme
+REFREN;Ponavljani dio pjesme
+STROFA;Kitica
+KITICA;Strofa pjesme
+HIMNA;Svečana državna pjesma
+UVERTIRA;Uvod u operu
+RAPSODIJA;Slobodna muzička forma
+SERENADA;Pjesma pod prozorom
+NOKTURNO;Noćna kompozicija
+ETIDA;Vježba za instrument
+RONDO;Muzička forma s ponavljanjem
+KANON;Pjevanje u valovima
+DIJEZ;Povisilica
+BEMOL;Snizilica
+KLJUČ;Violinski ... na početku
+DUO;Dvojac

@@ -1,0 +1,556 @@
+# General vocabulary (no topic). ANSWER;clue[;band]
+# --- porodica i ljudi
+MAJKA;Mama, roditeljka
+OTAC;Tata, roditelj
+BRAT;Muško dijete istih roditelja
+SESTRA;Žensko dijete istih roditelja
+SIN;Muški potomak
+KĆI;Ženski potomak
+DJED;Očev ili majčin otac
+NANA;Baka (u Bosni)
+BABA;Stara žena, baka
+UNUK;Sinovljev ili kćerin sin
+UNUKA;Sinovljeva ili kćerina kći
+STRIC;Očev brat
+UJAK;Majčin brat
+TETKA;Majčina ili očeva sestra
+TETA;Odgajateljica u vrtiću
+ŽENA;Supruga
+MUŽ;Suprug
+DIJETE;Malo ljudsko biće
+BEBA;Novorođenče
+MOMAK;Mladić
+DJEVOJKA;Mlada žena
+ČOVJEK;Ljudsko biće
+LJUDI;Više osoba
+NAROD;Puk, nacija
+GOST;Posjetilac u kući
+DRUG;Prijatelj
+KUM;Svjedok na vjenčanju
+KOMŠIJA;Susjed
+SUSJED;Onaj koji živi do nas
+DOMAĆIN;Onaj koji prima goste
+STARAC;Čovjek u poznim godinama
+MLADIĆ;Momak
+JUNAK;Hrabar čovjek, heroj
+HEROJ;Junak
+VOJNIK;Ratnik u uniformi
+KRALJ;Monarh s krunom
+CAR;Imperator
+KNEZ;Plemićka titula
+BAN;Hrvatski vladar, namjesnik
+PAŠA;Turski vojni zapovjednik
+AGA;Turski posjednik, gospodar
+BEG;Turski plemić
+SULTAN;Turski vladar
+VEZIR;Sultanov ministar
+# --- imena
+ANA;Žensko ime (... Karenjina)
+IVA;Žensko ime
+EMA;Žensko ime
+IDA;Žensko ime
+ALMA;Žensko ime
+AIDA;Verdijeva opera i žensko ime
+AMRA;Žensko ime
+ELMA;Žensko ime
+EMINA;Šantićeva pjesma
+LEJLA;Žensko ime (... i Medžnun)
+SELMA;Žensko ime
+NADA;Očekivanje dobrog, uzdanje
+VESNA;Žensko ime (slovenska boginja proljeća)
+MARIJA;Žensko ime
+SARA;Žensko ime
+LANA;Žensko ime
+MAJA;Žensko ime
+DINA;Žensko ime
+AMAR;Muško ime
+EMIR;Muško ime, i vladarska titula
+AMIR;Muško ime
+EDIN;Muško ime (... Džeko)
+ENES;Muško ime
+ESAD;Muško ime
+IVAN;Muško ime
+IVO;Ime nobelovca Andrića
+MEŠA;Ime pisca Selimovića
+MAK;Ime pjesnika Dizdara
+ALEN;Muško ime
+ANTE;Muško ime
+MARKO;Muško ime (... Kraljević)
+MILAN;Muško ime, i grad u Italiji
+ZORAN;Muško ime
+GORAN;Muško ime
+DINO;Ime pjevača Merlina
+TARIK;Muško ime
+ADNAN;Muško ime
+NIKOLA;Ime izumitelja Tesle
+SAMIR;Muško ime
+ADIS;Muško ime
+# --- tijelo
+GLAVA;Dio tijela s mozgom
+OKO;Organ vida
+UHO;Organ sluha
+NOS;Organ mirisa
+USTA;Otvor za jelo i govor
+USNA;Rub usta
+ZUB;Služi za žvakanje
+JEZIK;Organ ukusa
+VRAT;Spaja glavu i trup
+RAME;Gornji dio ruke uz vrat
+RUKA;Gornji ud
+PRST;Dio šake
+NOKAT;Rožnata ploča na prstu
+NOGA;Donji ud
+KOLJENO;Zglob na nozi
+PETA;Stražnji dio stopala
+STOPALO;Donji dio noge
+SRCE;Pumpa krvi
+KOST;Pas je glođe
+KOŽA;Omotač tijela
+KOSA;Dlake na glavi
+BRADA;Dlake na licu
+BRK;Dlake iznad usne
+ČELO;Gornji dio lica
+OBRAZ;Dio lica, i čast
+LICE;Prednji dio glave
+TRBUH;Stomak
+LEĐA;Stražnji dio trupa
+KRV;Crvena tjelesna tečnost
+PLUĆA;Organ za disanje
+JETRA;Najveća žlijezda u tijelu
+MOZAK;Organ mišljenja
+ŽILA;Krvni sud
+MIŠIĆ;Tkivo za pokret
+LAKAT;Zglob na ruci
+DLAN;Unutrašnja strana šake
+ŠAKA;Dio ruke s prstima
+GRLO;Ždrijelo
+KUK;Zglob između noge i trupa
+# --- kuća i stvari
+KUĆA;Dom, zgrada za stanovanje
+DOM;Kuća, ognjište
+SOBA;Prostorija u stanu
+STAN;Apartman u zgradi
+VRATA;Ulaz u prostoriju
+PROZOR;Otvor sa staklom
+ZID;Pregrada od cigle
+KROV;Pokriva kuću
+POD;Donja površina sobe
+STO;Komad namještaja, i broj
+STOLICA;Sjedalica s naslonom
+KREVET;Ležaj za spavanje
+ORMAR;Namještaj za odjeću
+POLICA;Daska za knjige
+LAMPA;Svjetiljka
+TEPIH;Ćilim, prostirka
+ĆILIM;Tkani prostirač
+ČAŠA;Posuda za piće
+TANJIR;Posuda za jelo
+LONAC;Posuda za kuhanje
+TAVA;Posuda za prženje
+NOŽ;Sječivo za rezanje
+VILJUŠKA;Pribor za jelo s zupcima
+KAŠIKA;Žlica
+ŠOLJA;Šalica
+KLJUČ;Otvara bravu
+BRAVA;Zatvarač na vratima
+SAT;Pokazuje vrijeme
+KNJIGA;Ukoričeno djelo
+PERO;Ptičje ili za pisanje
+OLOVKA;Pisaljka s grafitom
+PAPIR;Materijal za pisanje
+PISMO;Poruka u koverti
+SLIKA;Fotografija, portret
+OGLEDALO;Odražava lik
+ČEŠALJ;Pribor za frizuru
+SAPUN;Sredstvo za pranje
+PEŠKIR;Ručnik
+KADA;Posuda za kupanje
+PEĆ;Grijalica na drva
+TORBA;Za nošenje stvari
+KOFER;Putna torba
+KAPA;Pokrivalo za glavu
+ŠAL;Grije vrat
+ČARAPA;Navlaka za stopalo
+CIPELA;Obuća
+ČIZMA;Visoka obuća
+KAPUT;Zimski ogrtač
+JAKNA;Kraći kaput
+HALJINA;Ženski odjevni predmet
+SUKNJA;Donji dio ženske odjeće
+KOŠULJA;Odjevni predmet s kragnom
+KAIŠ;Remen
+PRSTEN;Burma
+OGRLICA;Nakit za vrat
+NAOČALE;Pomagalo za vid
+KIŠOBRAN;Nosimo ga kad pada
+LOPATA;Alat za kopanje
+SJEKIRA;Alat za cijepanje drva
+ČEKIĆ;Alat za zabijanje
+EKSER;Čavao
+KLIJEŠTA;Alat za hvatanje
+PILA;Alat za rezanje drveta
+ALAT;Oruđe za rad
+UŽE;Konopac
+KONAC;Nit za šivanje
+IGLA;Za šivanje
+DUGME;Zakopčava odjeću
+VREĆA;Džak
+KANTA;Posuda za vodu
+LANAC;Spojene karike
+KARIKA;Dio lanca
+TOČAK;Kotač
+KOTAČ;Okrugli dio vozila
+# --- grad, promet, posao
+GRAD;Naselje, i led s neba
+SELO;Mjesto s njivama i štalama
+ULICA;Put u gradu
+TRG;Gradski prostor, pijaca
+MOST;Prelaz preko rijeke
+PUT;Cesta, staza
+CESTA;Put za vozila
+STAZA;Uski put
+AUTO;Kola, vozilo
+VOZ;Kompozicija na šinama
+TRAMVAJ;Gradsko šinsko vozilo
+AVION;Letjelica
+BROD;Plovilo
+ČAMAC;Mali brod
+SPLAV;Plovilo od balvana
+BICIKL;Dvotočkaš
+KOLA;Automobil, i taljige
+TAKSI;Plaćena vožnja
+METRO;Podzemna željeznica
+LUKA;Pristanište za brodove
+STANICA;Mjesto zaustavljanja
+RADIO;Prijemnik zvuka
+TELEFON;Uređaj za razgovor
+NOVINE;Dnevni list
+VIJEST;Novost
+PRIČA;Kazivanje
+BAJKA;Priča s vilama
+IGRA;Zabava
+ŠKOLA;Ustanova za učenje
+UČITELJ;Prosvjetni radnik
+ĐAK;Učenik
+RAZRED;Odjeljenje u školi
+ČAS;Školski sat
+ISPIT;Provjera znanja
+OCJENA;Petica ili dvojka
+ZNANJE;Učenost, obrazovanje
+RAD;Posao, trud
+POSAO;Radno mjesto
+PLATA;Mjesečna zarada
+NOVAC;Pare
+PARE;Novac
+BANKA;Novčana ustanova
+POREZ;Daće državi
+CIJENA;Vrijednost u novcu
+RAČUN;Papir s iznosom za platiti
+PIJACA;Tržnica
+RADNJA;Prodavnica
+KASA;Blagajna
+LIJEK;Tableta ili sirup
+DOKTOR;Ljekar
+LJEKAR;Doktor
+BOLNICA;Ustanova za liječenje
+BOLEST;Narušeno zdravlje
+GRIPA;Zarazna bolest, influenca
+RANA;Povreda kože
+APOTEKA;Ljekarna
+POŠTA;Šalje pisma i pakete
+MARKA;Poštanska ... ili novac
+PAKET;Pošiljka
+SUD;Ustanova pravde
+ZAKON;Pravni propis
+PRAVO;Zakon, ili smjer naprijed
+VLAST;Moć upravljanja
+DRŽAVA;Zemlja s vlašću
+VOJSKA;Oružane snage
+RAT;Oružani sukob
+MIR;Stanje bez rata
+POBJEDA;Uspjeh u borbi
+SLAVA;Glas, čast, i proslava
+ČAST;Poštenje, ugled
+ISTINA;Ono što jeste
+LAŽ;Neistina
+LJUBAV;Najjače osjećanje
+SREĆA;Radost, i sudbina
+TUGA;Žalost
+STRAH;Bojazan
+VJERA;Uvjerenje, religija
+NADA;Očekivanje dobra
+DUŠA;Duh u tijelu
+SAN;Stanje dok spavamo
+MISAO;Ideja
+RIJEČ;Dio rečenice
+IME;Kako se ko zove
+GLAS;Zvuk iz grla
+PJESMA;Stihovi
+PISAC;Autor knjige
+PJESNIK;Piše stihove
+ROMAN;Dugo prozno djelo
+STIH;Red u pjesmi
+SLOVO;Znak abecede
+BROJ;Cifra
+POZORIŠTE;Kazalište
+FILM;Djelo kinematografije
+KINO;Bioskop
+SCENA;Pozornica
+ULOGA;Lik koji glumac igra
+GLUMAC;Igra u filmu
+# --- vrijeme
+DAN;Dio sedmice
+NOĆ;Mrak, suprotno od dana
+JUTRO;Početak dana
+PODNE;Sredina dana
+VEČE;Kraj dana
+SEDMICA;Tjedan
+MJESEC;Dio godine, i Zemljin pratilac
+GODINA;Dvanaest mjeseci
+VIJEK;Sto godina
+ČAS;Trenutak
+TREN;Čas, magnovenje
+JANUAR;Prvi mjesec u godini
+FEBRUAR;Drugi mjesec u godini
+MART;Treći mjesec u godini
+APRIL;Četvrti mjesec u godini
+MAJ;Peti mjesec u godini
+JUNI;Šesti mjesec u godini
+JULI;Sedmi mjesec u godini
+AUGUST;Osmi mjesec u godini
+SEPTEMBAR;Deveti mjesec u godini
+OKTOBAR;Deseti mjesec u godini
+NOVEMBAR;Jedanaesti mjesec u godini
+DECEMBAR;Dvanaesti mjesec u godini
+PONEDJELJAK;Prvi dan sedmice
+UTORAK;Drugi dan sedmice
+SRIJEDA;Treći dan sedmice
+ČETVRTAK;Dan poslije srijede
+PETAK;Peti dan sedmice
+SUBOTA;Šesti dan sedmice
+NEDJELJA;Sedmi dan sedmice
+BAJRAM;Muslimanski praznik
+BOŽIĆ;Kršćanski praznik rođenja
+USKRS;Kršćanski praznik
+RAMAZAN;Mjesec posta
+IFTAR;Večera u ramazanu
+# --- brojevi
+NULA;Ništica
+JEDAN;Broj 1
+DVA;Broj 2
+TRI;Broj 3
+ČETIRI;Broj 4
+PET;Broj 5
+ŠEST;Broj 6
+SEDAM;Broj 7
+OSAM;Broj 8
+DEVET;Broj 9
+DESET;Broj 10
+STO;Broj 100
+HILJADA;Broj 1000
+PAR;Dvoje, i suprotno od nepar
+# --- glagoli
+IĆI;Hodati, kretati se
+DOĆI;Stići
+RADITI;Obavljati posao
+PISATI;Stavljati slova na papir
+ČITATI;Pratiti tekst očima
+PJEVATI;Izvoditi melodiju glasom
+IGRATI;Zabavljati se, plesati
+PLESATI;Igrati uz muziku
+SPAVATI;Biti u snu
+JESTI;Uzimati hranu
+PITI;Uzimati tečnost
+VOLJETI;Osjećati ljubav
+ZNATI;Biti upućen
+IMATI;Posjedovati
+BITI;Postojati
+VIDJETI;Opažati okom
+ČUTI;Opažati uhom
+DATI;Pokloniti, predati
+UZETI;Prihvatiti, zgrabiti
+TRČATI;Brzo se kretati
+PLIVATI;Kretati se kroz vodu
+LETJETI;Kretati se zrakom
+KUPITI;Platiti za robu
+PLATITI;Dati novac
+UČITI;Sticati znanje
+PITATI;Tražiti odgovor
+REĆI;Izgovoriti
+ZVATI;Dozivati
+ORATI;Obrađivati njivu plugom
+SIJATI;Bacati sjeme, i svijetliti
+KOPATI;Raditi lopatom
+ŠITI;Raditi iglom i koncem
+PRATI;Čistiti vodom
+KUHATI;Spremati jelo
+PEĆI;Spremati u rerni
+GRADITI;Zidati
+SJEDITI;Biti na stolici
+STAJATI;Biti na nogama
+LEŽATI;Biti u krevetu
+VOZITI;Upravljati autom
+NOSITI;Prenositi teret
+ČEKATI;Stajati u redu
+TRAŽITI;Tragati
+NAĆI;Otkriti izgubljeno
+ZVONITI;Cilikati (o telefonu)
+PLAKATI;Liti suze
+MISLITI;Umovati
+SANJATI;Maštati noću zatvorenih očiju
+LOVITI;Hvatati divljač
+VIKATI;Galamiti
+SLUŠATI;Pažljivo čuti
+GLEDATI;Posmatrati
+SKOČITI;Odraziti se u zrak
+PASTI;Srušiti se
+SUŠITI;Uklanjati vlagu
+REZATI;Sjeći nožem
+PEĆI;Ispeći kruh
+VEZATI;Spojiti užetom
+ODMOR;Predah, raspust
+# --- pridjevi
+DOBAR;Valjan, čestit
+LOŠ;Rđav, zao
+VELIK;Krupan
+MALEN;Sitan
+NOV;Tek napravljen
+STAR;Ne mlad
+MLAD;Ne star
+LIJEP;Krasan, zgodan
+RUŽAN;Neugledan
+BIJEL;Boje snijega
+CRN;Boje uglja
+CRVEN;Boje krvi
+PLAV;Boje neba
+ZELEN;Boje trave
+ŽUT;Boje limuna
+SIV;Boje pepela
+SMEĐ;Boje kestena
+TOPAO;Ugodno zagrijan
+HLADAN;Studen
+BRZ;Hitar
+SPOR;Polagan
+JAK;Snažan
+SLAB;Nemoćan
+TIH;Bez buke
+GLASAN;Bučan
+DUG;Ne kratak, i obaveza
+KRATAK;Ne dug
+ŠIROK;Prostran
+UZAK;Tijesan
+VISOK;Ne nizak
+NIZAK;Ne visok
+TEŽAK;Ne lak
+LAK;Ne težak, i premaz
+SKUP;Ne jeftin, i okupljanje
+JEFTIN;Ne skup
+BOGAT;Imućan
+SRETAN;Radostan
+TUŽAN;Žalostan
+MUDAR;Pametan, razborit
+LUD;Bezuman
+PAMETAN;Inteligentan
+GLUP;Neinteligentan
+ZDRAV;Ne bolestan
+SLAN;Pun soli
+SLADAK;Kao med
+KISEO;Kao limun
+GORAK;Kao pelin
+LJUT;Kao feferon, i bijesan
+PUN;Ne prazan
+PRAZAN;Ne pun
+SUH;Ne mokar
+MOKAR;Ne suh
+ČIST;Ne prljav
+PRLJAV;Ne čist
+OŠTAR;Ne tup
+TUP;Ne oštar
+MEKAN;Ne tvrd
+TVRD;Ne mekan
+GOL;Nag, i pogodak u mrežu
+BOS;Bez obuće
+SIT;Ne gladan
+GLADAN;Ne sit
+ŽEDAN;Želi piti
+ŽIV;Ne mrtav
+MRTAV;Ne živ
+DRAG;Mio
+MIO;Drag
+ZAO;Opak
+STARI;Ne novi
+ROD;Porodica, i plod
+KRAJ;Završetak
+POČETAK;Start
+SREDINA;Centar
+CENTAR;Središte
+SMJER;Pravac
+STRANA;Bok, i list u knjizi
+OSOBA;Ličnost
+STVAR;Predmet
+DIO;Komad
+KOMAD;Dio
+VRIJEME;Doba, i stanje atmosfere
+MJESTO;Lokacija
+ZEMLJA;Država, tlo, i planeta
+SVIJET;Cijela Zemlja
+NEBO;Plavetnilo iznad nas
+OGANJ;Vatra
+VATRA;Plamen
+DIM;Izlazi iz odžaka
+PEPEO;Ostatak vatre
+ŽAR;Užareni ugljen
+ISKRA;Užarena čestica
+SVJETLO;Suprotno od tame
+TAMA;Mrak
+MRAK;Tama
+SJENA;Hlad, obris
+ZVUK;Ono što čujemo
+BOJA;Crvena ili plava, npr.
+OBLIK;Forma
+VELIČINA;Mjera, dimenzija
+TEŽINA;Masa tijela
+SNAGA;Moć, jačina
+BRZINA;Hitrina
+VJERA;Religija
+BOG;Stvoritelj
+DŽAMIJA;Muslimanski hram
+CRKVA;Kršćanski hram
+MUNARA;Toranj džamije
+TORANJ;Visoka kula
+KULA;Utvrda, toranj
+DVORAC;Zamak
+TVRĐAVA;Utvrda
+ZAMAK;Dvorac
+HAN;Svratište za putnike
+ČARŠIJA;Trgovački dio grada
+SOKAK;Uska ulica
+AVLIJA;Dvorište
+BAŠTA;Vrt
+VRT;Bašta
+OGRADA;Plot
+ČESMA;Javni izvor vode
+BUNAR;Izvor vode u dvorištu
+MLIN;Vodenica
+KOVAČ;Majstor uz vatru i čekić
+STOLAR;Pravi namještaj
+PEKAR;Majstor za hljeb i kifle
+KUHAR;Sprema jela
+FRIZER;Šiša kosu
+VOZAČ;Šofer
+PILOT;Upravlja avionom
+MORNAR;Pomorac
+RIBAR;Ide na more s mrežom i udicom
+LOVAC;Onaj s puškom u šumi
+SELJAK;Zemljoradnik
+PASTIR;Čuva stado
+ČOBAN;Pastir
+KAUBOJ;Američki pastir
+INŽENJER;Diplomirani tehničar
+ADVOKAT;Pravni zastupnik
+SUDIJA;Arbitar
+NOVINAR;Reporter
+SLIKAR;Umjetnik s kistom
+KIPAR;Vajar, i otok
+VAJAR;Kipar
+ARHITEKTA;Projektant zgrada

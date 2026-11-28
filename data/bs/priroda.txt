@@ -1,0 +1,132 @@
+# Priroda. ANSWER;clue[;band]
+DRVO;Stablo
+STABLO;Drvo
+LIST;Zeleni dio grane
+GRANA;Dio krošnje
+KORIJEN;Podzemni dio biljke
+KORA;Omotač debla
+DEBLO;Stablo bez grana
+KROŠNJA;Gornji dio stabla
+CVIJET;Ruža ili lala
+LATICA;Dio cvijeta
+PUPOLJAK;Neotvoreni cvijet
+SJEME;Iz njega niče biljka
+PLOD;Rod biljke
+TRAVA;Zelenilo na livadi
+MAHOVINA;Raste na sjevernoj strani
+PAPRAT;Biljka sa sporama
+GLJIVA;Pečurka
+PEČURKA;Gljiva
+BOR;Crnogorično drvo s iglicama
+JELA;Božićno drvce
+SMREKA;Crnogorica
+HRAST;Drvo žira
+BUKVA;Listopadno drvo glatke kore
+BREZA;Drvo bijele kore
+JASEN;Tvrdo listopadno drvo
+JAVOR;Drvo s kanadske zastave
+LIPA;Drvo za čaj od cvijeta
+TOPOLA;Visoko drvo uz rijeku
+VRBA;Žalosna ... uz vodu
+GRAB;Listopadno drvo
+BRIJEST;Listopadno drvo
+OMORIKA;Pančićeva smreka
+TISA;Otrovno četinarsko drvo
+ČEMPRES;Mediteransko vitko drvo
+PALMA;Tropsko drvo
+KAKTUS;Pustinjska bodljikava biljka
+RUŽA;Cvijet s trnjem
+LJILJAN;Bijeli cvijet, simbol BiH
+TULIPAN;Lala
+LALA;Tulipan
+NARCIS;Sunovrat
+KARANFIL;Cvijet, i začin
+LJUBIČICA;Mali mirisni proljetni cvijet
+MAK;Crveni poljski cvijet
+KAMILICA;Ljekovita biljka za čaj
+LAVANDA;Mirisna biljka s Hvara
+KADULJA;Žalfija
+ŽALFIJA;Kadulja
+IRIS;Perunika
+PERUNIKA;Iris
+ORHIDEJA;Egzotičan cvijet
+VISIBABA;Prvi proljetni cvijet
+JORGOVAN;Mirisni grm
+MASLAČAK;Žuti cvijet s paperjem
+DJETELINA;Četverolisna za sreću
+KOPRIVA;Žari kožu
+TRN;Bodlja
+TRNJE;Bodlje
+BRŠLJAN;Penjačica po zidovima
+LOZA;Vinova biljka
+GRM;Žbun
+ŽBUN;Grm
+LIVADA;Travnata površina
+ŠUMA;Mnogo drveća
+GAJ;Šumarak
+POTOK;Mala tekućica
+KAMEN;Stijena
+STIJENA;Litica
+LITICA;Strma stijena
+PIJESAK;Na plaži
+BLATO;Mokra zemlja
+TLO;Zemlja pod nogama
+GLINA;Materijal za lončare
+SNIJEG;Bijele pahulje
+LED;Smrznuta voda
+KIŠA;Padavina
+ROSA;Jutarnje kapljice na travi
+INJE;Smrznuta rosa
+MAGLA;Oblak pri zemlji
+OBLAK;Na nebu, donosi kišu
+VJETAR;Kretanje zraka
+BURA;Jak sjeverni vjetar
+JUGO;Topao južni vjetar
+MAESTRAL;Ljetni vjetar s mora
+OLUJA;Nevrijeme
+NEVRIJEME;Oluja
+MUNJA;Bljesak na nebu
+GROM;Prasak nakon munje
+DUGA;Šareni luk na nebu
+SUNCE;Zvijezda našeg sistema
+ZORA;Svitanje
+SUMRAK;Prvi mrak
+SVITANJE;Zora
+ZALAZAK;... sunca, kraj dana
+JESEN;Doba opadanja lišća
+ZIMA;Najhladnije doba godine
+PROLJEĆE;Doba buđenja prirode
+LJETO;Najtoplije doba godine
+KLIMA;Prosječno vrijeme područja
+ZRAK;Ono što udišemo
+VODA;Tečnost bez boje
+KAP;Kapljica
+PAHULJA;Snježna zvjezdica
+LAVINA;Snježni odron
+POPLAVA;Izlivanje rijeke
+SUŠA;Dugo bez kiše
+ČETINAR;Drvo s iglicama
+IGLICA;List četinara
+ŽIR;Plod hrasta
+ŠIŠARKA;Plod bora
+LJEKOVITA;... biljka, za čaj
+BILJKA;Raste iz zemlje
+CVIJEĆE;Buket
+BUKET;Svežanj cvijeća
+VRT;Bašta s cvijećem
+NJIVA;Obradiva zemlja
+LIŠĆE;Opada u jesen
+VIS;Brdo, uzvisina
+PARK;Gradska zelena površina
+REZERVAT;Zaštićeno područje
+PRAŠUMA;Iskonska šuma, Perućica
+PERUĆICA;Prašuma u Sutjesci
+EKOLOGIJA;Nauka o okolišu
+OKOLIŠ;Životna sredina
+PRIRODA;Sve što nije čovjek stvorio
+KOPNO;Zemlja, ne more
+NEVEN;Žuti ljekoviti cvijet
+SUNCOKRET;Biljka za ulje i sjemenke
+RUZMARIN;Mirisni začinski grm
+OSAT;Bodljikav korov
+KOROV;Nepoželjna biljka

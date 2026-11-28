@@ -1,0 +1,101 @@
+# n;ANSWER;status;easy;medium;hard
+301;GEOLOŠKI;ok;Koji se tiče stijena i tla;... sloj, era;Kao karta rudnih nalazišta
+302;ODANOST;ok;Vjernost;Lojalnost;Privrženost
+303;OPEKOTINA;ok;Rana od vatre;Povreda od vrele vode;Rana prvog stepena
+304;IZOSTAVITI;ok;Preskočiti;Ne spomenuti;Izbaciti s popisa
+305;IZUČAVATI;ok;Proučavati;Istraživati;Studirati temu
+306;SULUD;ok;Lud, besmislen;Bezuman;Apsurdan
+307;JAVLJANJE;ok;Pozdrav telefonom;Prijavljivanje;Pojava (simptoma)
+308;NALIK;ok;Sličan;Kao, poput;Po izgledu kao
+309;RANJENIK;ok;Povrijeđeni u ratu;Vojnik s povredom;Pacijent s fronta
+310;VIŠEMJESEČNI;ok;Koji traje pola godine;Dugotrajan;Polugodišnji, npr.
+311;LITURGIJA;ok;Bogosluženje;Crkveni obred;Misa (pravoslavna)
+312;OTKUCAJ;ok;Udarac srca;Puls;Tik sata
+313;PODMORNICA;ok;Brod koji plovi pod vodom;Žuta ... (Beatles);U-boot
+314;MISNI;ok;Koji se tiče mise;... vino, ruho;Liturgijski (katol.)
+315;ODOZGO;ok;S vrha;Iz visine;Iz visine, s neba
+316;MOKRAĆNI;ok;... mjehur;Urinarni;Vezan za bubrege i urin
+317;ODVJETNIŠTVO;not_bosnian;-;-;-
+318;MILICIJA;ok;Policija u socijalizmu;Narodna ... (SFRJ);Plava uniforma iz prošlosti
+319;POGRANIČAN;ok;Koji je uz granicu;Graničan, rubni;... prelaz, pojas
+320;PRIGOVARATI;ok;Žaliti se;Gunđati;Zamjerati
+321;OPSESIJA;ok;Opčinjenost;Prisilna misao;Fiksacija
+322;ŽUDNJA;ok;Snažna želja;Čežnja;Strast
+323;ONDAŠNJI;ok;Tadašnji;Iz onog vremena;Nekadašnji
+324;USREDOTOČITI;ok;Koncentrisati (se);Fokusirati;Usmjeriti pažnju
+325;ROĐENDANSKI;ok;... torta, svjećice;Slavljenički (jednom godišnje);Kao poklon za godinu više
+326;STRUKOVNI;ok;Profesionalni;... škola, zanat;Kao sindikat zanatlija
+327;PROGLAŠEN;ok;Objavljen;Imenovan;Proklamovan
+328;OBJEDINITI;ok;Ujediniti;Spojiti u cjelinu;Integrisati
+329;PRISILA;ok;Prinuda;Nasilje;Primoravanje
+330;USKRAĆIVATI;ok;Ne davati;Ograničavati;Zakidati
+331;NEUSPIO;ok;Promašen;Bez uspjeha;Propao (pokušaj)
+332;IZVINUTI;ok;Uganuti (zglob);Iščašiti;Ozlijediti (članak)
+333;VRTOGLAVICA;ok;Kad se sve okreće u glavi;Nesvjestica;Strah od visine
+334;UPALNI;ok;Koji izaziva crvenilo i otok;... proces u tijelu;Inflamatoran
+335;NEPRIRODAN;ok;Vještački;Usiljen;Afektiran
+336;PUBLICIST;ok;Pisac članaka;Esejista;Novinar-pisac
+337;BAKTERIJSKI;ok;Izazvan mikrobima;... infekcija;Mikrobni
+338;ARBITRAŽNI;ok;... sud;Posrednički (u sporu);Presudan u sporu (pridjev)
+339;KRUCIJALAN;ok;Ključan;Presudan;Odlučujući
+340;INOVATIVNOST;ok;Kreativnost;Novatorstvo;Sklonost novinama
+341;KONGRESNI;ok;... dvorana, centar;Koji se tiče velikog skupa;Kao zgrada Capitola
+342;ZBLIŽITI;ok;Približiti ljude;Sprijateljiti;Povezati
+343;SVJETOVAN;ok;Nereligijski;Laički;Sekularan
+344;ZNATIŽELJAN;ok;Radoznao;Ljubopitljiv;Zainteresovan
+345;BOMBARDOVATI;ok;Napadati iz aviona;Zasipati (pitanjima);Granatirati
+346;OVOZEMALJSKI;ok;Zemaljski, svjetovni;Prolazni (život);Suprotno od onostrani
+347;PLETENICA;ok;Kika;Kosa u tri pramena;Čupava ... (kosa)
+348;OSVIJESTITI;ok;Probuditi iz nesvijesti;Vratiti razum;Učiniti svjesnim
+349;NAKARADAN;ok;Ružan, iskrivljen;Bezobličan;Izobličen
+350;TUĐE;ok;Nečije drugo;Ono što nije naše;Strano
+351;MODRICA;ok;Plavi trag od udarca;Hematom;Masnica
+352;MEHANIKA;ok;Grana fizike o kretanju;Mašinerija;Njutnova oblast
+353;IMENICA;ok;Vrsta riječi (kuća, pas);Riječ za predmet;Promjenjiva vrsta riječi
+354;LJEVIČARSKI;ok;Socijalistički;Progresivan (politički);Suprotno od desničarski
+355;LORD;ok;Engleski plemić;Gospodar;Član gornjeg doma u Londonu
+356;OPERISATI;ok;Izvršiti hirurški zahvat;Raditi kao hirurg;Izvesti zahvat
+357;GADAN;ok;Ružan, odvratan;Neprijatan;Opasan (pad)
+358;ZAPALJIV;ok;Koji lako gori;Eksplozivan;Vatren (govor)
+359;SKRAĆIVATI;ok;Rezati na manju dužinu;Smanjivati;Sažimati tekst
+360;DVOTREĆINSKI;ok;Koji ima 2/3 glasova;... većina;Kvalifikovan (većina)
+361;UZGAJIVAČ;ok;Onaj koji gaji biljke ili stoku;Farmer;Odgajivač pasa
+362;CIJEPLJENJE;ok;Vakcinacija;Davanje vakcine;Kalemljenje voćki
+363;LUTKARSKI;ok;... pozorište;Marionetski;Kao teatar marioneta
+364;PENETRACIJA;ok;Prodiranje;Probijanje;Prodor na tržište
+365;DJEVOJAČKI;ok;... prezime;Kao miraz i prezime prije udaje;Neudat (pridjev)
+366;KUPOVANJE;ok;Šoping;Nabavka;Trošenje novca
+367;PREVODILAC;ok;Prenosi tekst u drugi jezik;Tumač;Translator
+368;IZMJENJIVATI;ok;Smjenjivati;Naizmjenično zamjenjivati;Varirati
+369;SVEVIŠNJI;ok;Bog;Svemogući;Najviše biće
+370;FABRIČKI;ok;Tvornički;Industrijski;Iz proizvodnje
+371;RODNO;too_obscure;-;-;-
+372;SUĆUT;ok;Saučešće;Utjeha ožalošćenima;Kondolencija
+373;OBALNI;ok;Uz more;Priobalni;... straža
+374;ŽUPAN;ok;Starješina okruga (hrv.);Hrvatski upravitelj;Srednjovjekovni velikaš
+375;JALOV;ok;Neplodan;Uzaludan;Beskoristan
+376;MONUMENTALAN;ok;Ogroman;Veličanstven;Kao spomenik
+377;ŠETAČ;ok;Pješak na korzu;Pješak u parku;Prolaznik
+378;ŠTRAJKATI;ok;Prestati raditi u znak protesta;Protestovati;Obustaviti rad
+379;RONIOC;bad_lemma;-;-;-
+380;SUOSJEĆATI;ok;Saosjećati;Dijeliti tuđu bol;Imati empatiju
+381;MILINA;ok;Ugodnost;Užitak;Ljepota, slast
+382;SKELET;ok;Kostur;Kosti tijela;Okvir konstrukcije
+383;SJAJITI;ok;Blještati;Svijetliti;Caktiti
+384;FILE;ok;Komad mesa bez kosti;Riblji ...;Biftek
+385;KOLON;too_obscure;-;-;-
+386;ODSPAVATI;ok;Prileći malo;Odmoriti se u snu;Dremnuti
+387;KAPICA;ok;Pokrivalo za glavu bebe;Beretka;Klobučić
+388;SAMLJETI;ok;Usitniti u mlinu;Smljeti kahvu;Izmrviti
+389;SLUŠALAC;ok;Onaj koji je sav u ušima;Publika na radiju;Auditor
+390;TULUM;not_bosnian;-;-;-
+391;IZBALANSIRAN;ok;Uravnotežen;Odmjeren;Usklađen
+392;STJUARDESA;ok;Domaćica u avionu;Kabinsko osoblje;Hostesa
+393;BRIŽLJIVO;ok;Pažljivo;S mnogo pažnje;Savjesno
+394;DEVIJACIJA;ok;Odstupanje;Skretanje od norme;Aberacija
+395;BAGRA;ok;Ološ;Fukara;Svjetina
+396;HVALOSPJEV;ok;Riječi pune slave i divljenja;Oda;Panegirik
+397;SUDIONICA;not_bosnian;-;-;-
+398;POGLAVICA;ok;Vođa plemena;Starješina Indijanaca;Vrhovnik klana
+399;BRATIMLJENJE;ok;Prijateljstvo gradova;Sklapanje veze dvaju gradova;Twinning gradova
+400;MEZARJA;bad_lemma;-;-;-

@@ -1,0 +1,179 @@
+# Hrana i piće. ANSWER;clue[;band]
+HLJEB;Kruh
+KRUH;Hljeb
+SIR;Mliječni proizvod, npr. travnički
+MLIJEKO;Bijelo piće od krave
+JAJE;Kokošiji proizvod
+MED;Pčelinji proizvod
+ŠEĆER;Zaslađivač
+SO;Začin iz mora
+SOL;Kuhinjska so
+PAPAR;Ljuti crni začin
+ULJE;Maslinovo ili suncokretovo
+SIRĆE;Ocat
+OCAT;Sirće
+BRAŠNO;Samljeveno žito
+RIŽA;Zrnasta žitarica iz Azije
+MESO;Hrana od životinja
+PILETINA;Meso peradi
+JUHA;Supa
+ČORBA;Gusta juha
+SUPA;Juha
+PITA;Jelo od jufki
+JUFKA;Tanko tijesto za pitu
+TIJESTO;Mijesi se od brašna
+ZELJANICA;Pita sa špinatom i sirom
+KROMPIRUŠA;Bosanska pita s krumpirom
+SIRNICA;Pita sa sirom
+GULAŠ;Mađarsko jelo s paprikom
+ODREZAK;Šnicla
+ŠNICLA;Odrezak
+PLJESKAVICA;Roštiljski specijalitet od mesa
+RAŽNJIĆI;Meso na štapiću
+ROŠTILJ;Pečenje na žaru
+PEČENJE;Meso iz rerne
+JANJETINA;Pečenje od mlade ovce
+TELETINA;Meso mladog goveda
+SUDŽUK;Suha kobasica
+KOBASICA;Punjeno mljeveno meso
+PRŠUT;Sušena šunka
+ŠUNKA;Suho meso od buta
+SLANINA;Masni dio svinjetine
+SALAMA;Trajna kobasica
+PAŠTETA;Namaz od jetre
+AJVAR;Namaz od paprike
+PEKMEZ;Džem od šljiva
+DŽEM;Marmelada
+KOLAČ;Slatkiš
+TORTA;Slavljenički kolač
+HALVA;Slatkiš od sezama
+LOKUM;Ratluk
+RATLUK;Lokum
+PALAČINKA;Tanki prženi kolač
+KROFNA;Pržena slatka loptica
+KIFLA;Pecivo u obliku polumjeseca
+PECIVO;Kifla ili žemička
+LEPINJA;Okrugli hljeb
+POGAČA;Okrugli domaći hljeb
+JOGURT;Kiselo mlijeko
+KEFIR;Fermentirano mlijeko
+PAVLAKA;Vrhnje
+VRHNJE;Pavlaka
+PUTER;Maslac
+MASLAC;Puter
+ČOKOLADA;Slatkiš od kakaa
+BOMBONA;Slatkiš u omotu
+KEKS;Suho pecivo
+SLADOLED;Ledena poslastica
+PUDING;Kremasti desert
+KREMA;Gusti slatki nadjev
+ŠLAG;Tučeno vrhnje
+KAKAO;Prah od zrna za čokoladu
+KAHVA;Kafa
+KAFA;Kahva
+ČAJ;Topli napitak od listića
+SOK;Napitak od voća
+VINO;Piće od grožđa
+PIVO;Piće od hmelja i ječma
+RAKIJA;Šljivovica, npr.
+LIMUNADA;Kiselkasto ljetno osvježenje
+BOZA;Osvježavajući napitak od kukuruza
+SALEP;Topli zimski napitak
+LUK;Crni ili bijeli
+PARADAJZ;Rajčica
+KRASTAVAC;Zeleno povrće za salatu
+PAPRIKA;Babura ili feferon
+KUPUS;Zelje za sarmu
+MRKVA;Narandžasti korijen
+KROMPIR;Krumpir
+GRAH;Pasulj
+PASULJ;Grah
+GRAŠAK;Zeleno zrnje u mahuni
+BOB;Mahunarka, i saonice
+LEĆA;Mahunarka, i u naočalama
+TIKVA;Bundeva
+BUNDEVA;Tikva
+PATLIDŽAN;Modri, za musaku
+MUSAKA;Jelo od krompira i mesa
+KELJ;Lisnato povrće
+SPANAĆ;Lisnato povrće za Popaja
+BLITVA;Lisnato povrće iz Dalmacije
+ZELJE;Lisnato povrće
+SALATA;Zeleni prilog jelu
+ROTKVA;Ljuti korijen
+CVEKLA;Crvena repa
+JABUKA;Plod koji je pao Njutnu
+KRUŠKA;Voće oblika žarulje
+ŠLJIVA;Plod za pekmez i rakiju
+TREŠNJA;Crveno ljetno voće
+VIŠNJA;Kiselo voće za pitu
+BRESKVA;Sočno voće s baršunastom korom
+KAJSIJA;Marelica
+MARELICA;Kajsija
+GROŽĐE;Plod vinove loze
+LUBENICA;Krupno ljetno voće
+DINJA;Žuta srodnica lubenice
+SMOKVA;Mediteransko voće
+NAR;Šipak
+ŠIPAK;Nar, i divlja ruža
+DUNJA;Mirisno žuto voće
+LIMUN;Kiselo žuto voće
+NARANDŽA;Južno voće
+BANANA;Žuto tropsko voće
+ANANAS;Tropsko voće s krunom
+KIVI;Dlakavo zeleno voće
+MALINA;Crveno bobičasto voće
+JAGODA;Rano crveno voće
+KUPINA;Crno bobičasto voće
+BOROVNICA;Plavo šumsko voće
+ORAH;Plod s tvrdom ljuskom
+LJEŠNJAK;Plod leske
+BADEM;Plod za marcipan
+KESTEN;Pečen se jede zimi
+KIKIRIKI;Prženi plod u ljusci
+MASLINA;Plod za ulje
+URMA;Datula
+DATULA;Urma
+ŽITO;Žitarica
+KUKURUZ;Klip za kokice
+ZOB;Žitarica za konje
+RAŽ;Žitarica za crni hljeb
+JEČAM;Žitarica za pivo
+PŠENICA;Žitarica za hljeb
+PROSO;Sitna žitarica
+HELJDA;Žitarica za kašu
+CIMET;Začin od kore
+VANILIJA;Slatki začin iz mahune
+KARANFILIĆ;Začin za kuhano vino
+ORIGANO;Začin za picu
+BOSILJAK;Začinska biljka za pesto
+PERŠUN;Zelen za supu
+KOPAR;Začin za krastavce
+MENTA;Nana
+NANA;Menta, za čaj
+KIM;Začin za kupus
+ĐUMBIR;Ljuti korijen za čaj
+ŠAFRAN;Najskuplji začin
+SENF;Gorušica
+KEČAP;Umak od paradajza
+UMAK;Sos
+SOS;Umak
+OMLET;Jaja s tave
+KAJGANA;Umućena pržena jaja
+TOST;Prepečeni hljeb
+SENDVIČ;Dvije kriške s nadjevom
+PICA;Talijanska pečena pogača
+LAZANJE;Talijanska tjestenina u slojevima
+ŠPAGETI;Duga tjestenina
+RIŽOTO;Talijansko jelo od riže
+PUREĆA;... prsa, meso
+DORUČAK;Jutarnji obrok
+RUČAK;Podnevni obrok
+VEČERA;Posljednji obrok u danu
+OBROK;Doručak ili ručak
+MENI;Jelovnik
+KONOBAR;Poslužuje u restoranu
+RESTORAN;Gostiona
+KAFANA;Krčma
+KRČMA;Kafana
+TANJIR;Na njemu je hrana

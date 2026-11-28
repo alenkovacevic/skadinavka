@@ -1,0 +1,75 @@
+answer	status	easy	medium	hard	band	topics	note
+GUJA	ok	Otrovna zmija	Živi u tropskim šumama	Nema otrovne kandže	3	zivotinje	
+BRVNO	ok	Obrubljeni komad drveta	Gorivo za kamin	Građa za kuće	3	priroda	
+KARAMELA	rejected				3	hrana	nije bosanska riječ, bosanski: karamel
+KORALJNI	rejected				3	priroda	nije osnovni oblik, bosanski: koraljni
+POLIJETATI	ok	Početi letjeti	Uzletjeti s tla	Početi se kretati zrakom	3	priroda	
+TOPOGRAFIJA	ok	Znanje o reljefu	Karta terena	Grana geografije	3	geografija	
+DOLOMIT	ok	Planinski masiv	Kameni vrhovi	Dolina u Alpama	3	geografija	
+KUHAČA	ok	Posuda za jelo	Kuhinja	Priprema hrane	3	hrana	
+KUMSTVO	ok	Veza s kumom	Porodična veza	Kum i kuma	3	bih	
+PLJUSKA	ok	Kiša	Voda s neba	Padavine	3	priroda	
+GRAMOFONSKI	ok		Stara muzika	Vinil	3	muzika	easy: Povezan s gramofonom [clue word GRAMOFONOM shares the root GRAM]
+HRĐAV	ok	Korozija metala	Crvenkasta boja	Oksidacija	3	priroda	
+JUNETINA	ok		Hrana	Govedina	3	bih	easy: Meso juneta [clue word JUNETA shares the root JUNE; not Bosnian spelling: juneta]
+PUZANJE	ok	Kretanje bez nogu	Spiralno		3	zivotinje	hard: Suzno [not Bosnian spelling: Suzno]
+SRNDAĆ	ok	Šumski životinja		Divljač	3	zivotinje	medium: Parnoglavac [not Bosnian spelling: Parnoglavac]
+ŠUŠKA	ok	Zvuk lišća na vjetru	Kretanje kroz trave	Glas koji ostavlja trag	3	zivotinje	
+PLIVAJUĆI	rejected				3	sport	nije osnovni oblik (glagolski pridjev)
+VODILICA	ok	Predmet za šetnju psa	Osnovni alat za vođenje	Pomoć pri kretanju	3	sport	
+BAKRAČ	ok	Planina u Hercegovini	Vrh iznad Trebinja	Lokalni naziv za brdo	3	bih	
+BITANGA	rejected				3	bih	nije osnovni oblik (kolokvijalizam/slang)
+GRBAVAC	ok	Dio Sarajeva	Ime po crkvi	Lokalna zajednica	3	bih	
+KAMPER	rejected				3	sport	strana riječ (engl.), bosanski: kamp-kolica
+KRVOLOK	ok		Onaj koji jede meso	Opasni predator	3	zivotinje	easy: Grabežljivac u prirodi [not Bosnian spelling: Grabežljivac]
+PLOVEĆI	rejected				3	sport	nije osnovni oblik (glagolski pridjev)
+HERCEG	ok	Plemićki titula u BiH	Vojvoda u srednjem vijeku	Titula vladara	3	bih	
+PURAN	ok	Velika ptica na trpezi	Crna ptica	Jelo za praznike	3	hrana,zivotinje	
+GLAZBENICA	rejected				3	muzika	hrvatska riječ, bosanski: muzičarka
+PONORNICA	ok	Rijeka koja nestaje	Vodeni tok	Kraška pojava	3	priroda,geografija	
+ĆELA	ok	Bosanska zvijezda	Legendarni fudbaler		3	bih	hard: Golgeter [not Bosnian spelling: Golgeter]
+MOMČIĆ	rejected				3	bih	nije osnovni oblik (diminutiv od Momčilo)
+RADIŠAN	rejected				3	bih	nije bosanska riječ (srpska/mađarska etimologija)
+SAZVIJEŽĐE	ok		Nebeski lik		3	priroda	easy: Grupa zvijezda [clue word ZVIJEZDA shares the root ZVIJ] | hard: Orion [not Bosnian spelling: Orion]
+SUSNJEŽICA	ok	Prvi proljetni cvijet	Bijeli cvijet		3	priroda	hard: Zimzelenica [not Bosnian spelling: Zimzelenica]
+TORPEDO	ok	Opasan projektil	Brzi automobil	Fudbalski udarac	3	sport	
+BUKVICA	ok	Ljekovita biljka	Crveni cvijet	Zdravlje	3	priroda	
+MOSTIĆ	ok	Pješački prolaz preko rijeke			3	bih	medium: Mostić u dvorištu [clue contains the answer] | hard: Mostić na rijeci Vrbas [clue contains the answer]
+NIZVODNI	ok	Smjer toka rijeke	Kraj gdje voda završava	Suprotno od izvora	3	priroda	
+SEOCE	ok	Naselje manje od grada		Maleno mjesto	3	bih	medium: Bosansko selo [not Bosnian spelling: Bosansko]
+SJEMENJE	ok	Početak novog biljka	Plodovi za sjetvu	Izvor novog života	3	priroda	
+UVENUTI	ok	Biljka gubi svježinu	Cvijet se suši		3	priroda	hard: Gubitak turgora [not Bosnian spelling: turgora]
+VINKOVAČKI	ok				3	bih	easy: Pridjev iz Vinkovaca [clue word VINKOVACA shares the root VINK] | medium: Vinkovački sajam [clue contains the answer] | hard: Vezano za grad Vinkovce [clue word VINKOVCE shares the root VINK]
+ZEMUNICA	ok	Korijen za čovjeka		Podzemna nastamba	3	bih	medium: Bosanska zemunica [clue contains the answer]
+ŽANDARMERIJA	ok	Starinska policija	Državna sigurnost	Vojska za red i mir	3	bih	
+POPOV	ok		Crkvena kuća		3	bih	easy: Pripada popu [clue word POPU shares the root POP] | hard: Sveštenički dom [not Bosnian spelling: Sveštenički]
+KRANJSKI	ok				3	bih	easy: Pridjev iz Kranjske [clue word KRANJSKE shares the root KRAN] | medium: Kranjska kobasica [clue word KRANJSKA shares the root KRAN] | hard: Vezano za Kranjsku [clue word KRANJSKU shares the root KRAN]
+DRVENAST	ok				3	priroda	easy: Od drveta [clue word DRVETA shares the root DRVE] | medium: Slično drvetu [clue word DRVETU shares the root DRVE] | hard: Tekstura drveta [clue word DRVETA shares the root DRVE]
+ARTIČOKA	ok	Jestivi cvijet			3	hrana	medium: Zeleni povrć [not Bosnian spelling: povrć] | hard: Svijetljičasta biljka [not Bosnian spelling: Svijetljičasta]
+OVČJI	ok	Od ovce	Vuna od ovce	Pripada ovci	3	zivotinje	
+ŽUBOR	ok	Zvuk potoka	Šum vode	Tiho tečenje	3	priroda	
+KONAVOSKI	ok		Dalmatinski kraj		3	bih	easy: Iz Konavala [clue word KONAVALA shares the root KONA] | hard: Pripada Konavlima [clue word KONAVLIMA shares the root KONA]
+KRČENJE	ok	Čišćenje šume	Uklanjanje drveća	Priprema zemlje	3	priroda	
+MIŠJI	ok			Vrsta hrane za mačke	3	zivotinje	easy: Od miša [clue word MIŠA shares the root MIŠ] | medium: Pripada mišu [clue word MIŠU shares the root MIŠ]
+PIVARSKI	ok		Povezan s pivom		3	hrana	easy: Od pivare [clue word PIVARE shares the root PIVA] | hard: Proizvodnja piva [clue word PIVA shares the root PIVA]
+RASPELO	ok	Krst za vješanje	Simbol vjere	Objekt za pogubljenje	3	bih	
+REFORMACIJA	ok	Vjerska promjena		Obnova crkve	3	bih	medium: Luteranov pokret [not Bosnian spelling: Luteranov]
+RESTORANSKI	rejected				3	hrana	nije osnovni oblik (pridevski pridev)
+VJENČAVATI	ok		Obred u crkvi	Svečani čin	3	bih	easy: Gdje se vjenčavaju? [clue word VJENČAVAJU shares the root VJEN]
+KOKOŠJI	ok	Jaje od ovoga	Pileće meso	Perje s ovoga	3	hrana	
+DIKTAFON	rejected				3	muzika	strana riječ, bosanski: magnetofon ili snimač
+ETIOPSKI	ok	Država u Africi	Kafa iz ovoga	Plemstvo iz ovoga	3	bih	
+STANOVIŠTA	rejected				3	bih	nije osnovni oblik (množina)
+BALOTA	ok	Kartica u igri	Igra s tri karte	Klasična kartaška igra	3	sport	
+MIMOZA	ok	Zlatno cvijeće	Simbol 8. marta	Grmolika biljka	3	priroda	
+SNJEŠKO	ok	Bijeli ptica zimi	Ptica u snijegu	Zimska ptica	3	priroda	
+ZVJERKA	ok	Mali zvijer	Domaći ljubimac	Često se koristi za mačku	3	zivotinje	
+DIVLJE	ok	Živi u šumi	Protiv domaće	Neukroćeno stanje	3	zivotinje	
+GALSKI	ok	Povezan s Galima	Izvorište rijeke Seina	Pripada historijskoj regiji	3	geografija	
+KRAMP	ok	Oštar predmet za čavle	Alat za kucanje		3	sport	hard: Čavli se zovu i krampovi [clue word KRAMPOVI shares the root KRA; not Bosnian spelling: krampovi]
+KRUŽOK	ok	Vozi se po stazi	Trkački automobil	Klasik u Monte Carlu	3	sport	
+OSVIT	ok	Početak dana	Zora	Kad sunce tek izlazi	3	priroda	
+FRAPE	ok				3	hrana	easy: Hladno piće od kahve [not Bosnian spelling: kahve] | medium: Grčka kahva [not Bosnian spelling: kahva] | hard: Pjenasto piće [not Bosnian spelling: Pjenasto]
+LOVINA	ok	Plijen lovca	Zarada od lova		3	zivotinje	hard: Ono što se ulovi [clue word ULOVI shares the root LOVI]
+RIT	ok	Muzički uzorak	Takt u pjesmi	Osjećaj za tempo	3	muzika	
+SINGAPURSKI	ok		Grad-država u Aziji	Porez na luksuz	3	geografija	easy: Pripada Singapuru [clue word SINGAPURU shares the root SING]

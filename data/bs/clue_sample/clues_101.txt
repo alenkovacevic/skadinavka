@@ -1,0 +1,101 @@
+# n;ANSWER;status;easy;medium;hard
+101;POVRATNIK;ok;Onaj koji se vratio kući;Izbjeglica koja se vraća;Recidivist (u zatvor)
+102;DVORIŠTE;ok;Avlija;Prostor oko kuće;Školsko ... za odmor
+103;RASPOLAGATI;ok;Imati u posjedu;Upravljati imovinom;Posjedovati, imati
+104;AUSTRIJSKI;ok;Iz zemlje s Bečom;Bečki, salzburški;Kao Mozart po rođenju
+105;NEPOSREDAN;ok;Direktan;Bez posrednika;Spontan, iskren
+106;DIJASPORA;ok;Naši ljudi u svijetu;Iseljeništvo;Zajednica izvan domovine
+107;RELEVANTAN;ok;Bitan, važan;Mjerodavan;Koji je na mjestu (dokaz)
+108;KRŠENJE;ok;Nepoštivanje pravila;Prekršaj;Povreda zakona
+109;ZABRANITI;ok;Ne dozvoliti;Spriječiti propisom;Staviti veto
+110;ČUDITI;ok;(se) Iznenađivati;(se) Diviti nečem neobičnom;(se) Ne vjerovati očima
+111;AKTIVNO;ok;Djelatno;Angažovano;Suprotno od pasivno
+112;JUGOISTOČNI;ok;Između juga i istoka;Smjer kompasa (JI);Smjer Albanije od Sarajeva
+113;ZAŠTITNI;ok;Koji štiti;... kombinezon, kaciga;Preventivni
+114;ZATVOREN;ok;Koji nije otvoren;Povučen, šutljiv;Zaključan
+115;OPSTANAK;ok;Preživljavanje;Borba za ... (Darvin);Trajanje, egzistencija
+116;NASTAVNI;ok;Školski;... plan i program;Didaktički
+117;LOKALITET;ok;Nalazište;Mjesto iskopavanja;Arheološki ...
+118;KOŠARKAŠ;ok;Igrač basketa;Visok sportista s loptom;Član tima pod obručem
+119;PREZIME;ok;Porodično ime;Ono iza imena;Hadžić ili Kovačević
+120;DUGOROČAN;ok;Koji traje godinama;Strateški (plan);Suprotno od kratkoročan
+121;ANALIZIRATI;ok;Pažljivo proučiti;Raščlaniti;Ispitivati u detalje
+122;UKIDANJE;ok;Poništavanje;Prestanak važenja;Abolicija
+123;PREBACITI;ok;Premjestiti;Prenijeti (novac);Prigovoriti nekome
+124;NAREDITI;ok;Zapovjediti;Izdati komandu;Komandovati
+125;MODA;ok;Trend u odijevanju;Pariz, Milano, piste;Hit sezone
+126;USTATI;ok;Dići se iz kreveta;Stati na noge;Pobuniti se
+127;REGISTRACIJA;ok;Tablice na autu;Upis, prijava;Evidentiranje
+128;KAMION;ok;Teretno vozilo;Šleper;Vozilo s prikolicom
+129;PRIPASTI;ok;Postati nečiji;Zapasti (dio);Biti dodijeljen
+130;SKROMAN;ok;Nehvalisav;Jednostavan, umjeren;Nepretenciozan
+131;TRAVANJ;not_bosnian;-;-;-
+132;DOSTIĆI;ok;Postići;Sustići;Doseći (cilj)
+133;VEĆINOM;ok;Uglavnom;Pretežno;Najčešće
+134;AKTIVIST;ok;Borac za neki cilj;Član inicijative;Društveno angažovan čovjek
+135;OBRAČUN;ok;Konačni račun;Sukob, razračunavanje;Mjesečni ... plata
+136;OSUDITI;ok;Izreći presudu;Kritikovati;Kazniti
+137;IZVANREDAN;ok;Odličan;Vanredan;Iznimno dobar
+138;BROJKA;ok;Cifra;Podatak u tabeli;Statistički podatak
+139;TRETIRATI;ok;Postupati s nekim;Liječiti;Smatrati (nečim)
+140;FAVORIT;ok;Glavni kandidat za pobjedu;Miljenik;Prvi izbor kladionica
+141;VJENČANJE;ok;Svadba;Ceremonija uz prstenje;Sklapanje braka
+142;OMOGUĆIVATI;ok;Dozvoljavati;Činiti izvodljivim;Pružati priliku
+143;MAKSIMALNO;ok;Najviše moguće;Do kraja;Punom snagom
+144;GLAD;ok;Želja za jelom;Nestašica hrane;Suprotno od sitosti
+145;TEZA;ok;Tvrdnja;Postavka;Doktorska ... (disertacija)
+146;TEHNOLOŠKI;ok;Inženjerski;... napredak;Kao napredak u industriji
+147;EVIDENCIJA;ok;Spisak, popis;Registar;Vođenje podataka
+148;SIROMAŠTVO;ok;Neimaština;Bijeda;Oskudica
+149;PATNJA;ok;Bol, muka;Stradanje;Agonija
+150;VJEČAN;ok;Koji traje zauvijek;Besmrtan;Neprolazan
+151;VRHOVNI;ok;Najviši;... sud;Glavni (komandant)
+152;ČETNIK;sensitive;-;-;-
+153;NAMETATI;ok;Prisiljavati;Natovariti obavezu;Silom uvoditi
+154;ZLOUPOTREBA;ok;Pogrešna upotreba;Malverzacija;... položaja
+155;MASKA;ok;Krinka na licu;Karnevalski rekvizit;Zaštita za lice
+156;PREGLEDATI;ok;Provjeriti;Pogledati detaljno;Ljekarski ispitati
+157;BATERIJA;ok;Izvor struje u satu;Akumulator;Puni se punjačem
+158;ŠIRINA;ok;Dimenzija s lijeva na desno;Geografska koordinata;Prostranstvo
+159;SABOR;ok;Hrvatski parlament;Skupština;Narodno vijeće
+160;NIJANSA;ok;Ton boje;Sitna razlika;Prelaz, tonalitet
+161;ZAPITATI;ok;Postaviti pitanje;Upitati;(se) Zamisliti
+162;NAPROTIV;ok;Upravo suprotno;Obratno;Baš drugačije
+163;FOKUS;ok;Žarište;Usmjerena pažnja;Oštrina slike
+164;MAST;ok;Salo;Masnoća;Krema za kožu
+165;ARANŽMAN;ok;Turistički paket;Raspored cvijeća;Ugovor o putovanju
+166;TRUDNICA;ok;Buduća majka;Žena u blagoslovenom stanju;Čeka bebu
+167;KRVAV;ok;Pun krvi;Okrutan (rat);Natopljen crvenim
+168;MATERIJA;ok;Tvar;Gradivo;Tema, oblast
+169;PALESTINSKI;ok;Iz Gaze;... narod, Gaza;Iz Ramallaha
+170;POVEZATI;ok;Spojiti;Uvezati;Ujediniti
+171;INSTALACIJA;ok;Ugradnja;Električna mreža u kući;Postavljanje programa
+172;NACIONALIZAM;ok;Pretjerana ljubav prema svom narodu;Šovinizam;Ideologija etničke isključivosti
+173;IZVIJESTITI;ok;Obavijestiti;Javiti;Podnijeti izvještaj
+174;ROMSKI;ok;Ciganski;... jezik, muzika;Etnički (jezik romani)
+175;NOVINSKI;ok;... članak;Iz dnevnih listova;Žurnalistički
+176;PROVINCIJA;ok;Pokrajina;Unutrašnjost zemlje;Daleko od prijestolnice
+177;MORAL;ok;Etika;Čestitost;Pouka basne
+178;OBILAZAK;ok;Tura;Posjeta mjestima;Zaobilazak
+179;SMRTAN;ok;Koji nije vječan;Fatalan;... grijeh
+180;HVALITI;ok;Govoriti lijepo o nekome;Uzdizati do neba;Veličati
+181;PORTPAROL;ok;Glasnogovornik;Predstavnik za medije;Zastupnik za javnost
+182;DOKUMENTARAN;ok;... film;Zasnovan na činjenicama;Nefikcijski
+183;SILOVANJE;sensitive;-;-;-
+184;SMJESTITI;ok;Postaviti na mjesto;Ugostiti, udomiti;Uvrstiti
+185;TRGOVINSKI;ok;... centar;Komercijalan;Koji se tiče razmjene robe
+186;CRIJEVO;ok;Dio probavnog sistema;Gumena cijev za vodu;Šlauf
+187;ŠUMSKI;ok;Iz šume;... put, plodovi;Lugarski
+188;RASPAD;ok;Propadanje;Rastakanje (države);Dezintegracija
+189;HRVATI;ok;Rvati (se);Mjeriti snagu na strunjači;Boriti se hvatima
+190;PROCIJENITI;ok;Odrediti vrijednost;Prosuditi;Odvagnuti
+191;PREDRASUDA;ok;Unaprijed stvoreno mišljenje;Stereotip;Pristrasnost
+192;ARENA;ok;Stadion za borbe;Gladijatorsko borilište;Poprište
+193;SKROZ;ok;Sasvim;Potpuno;Od početka do kraja
+194;POGRIJEŠITI;ok;Napraviti propust;Promašiti;Zabrljati
+195;ODAZVATI;ok;(se) Doći na poziv;(se) Javiti;(se) Reagovati
+196;ISKAZ;ok;Izjava svjedoka;Svjedočenje;Tvrdnja na sudu
+197;BIRAČKI;ok;... spisak, mjesto;Izborni;Vezan za glasanje
+198;KARDINAL;ok;Crkveni velikodostojnik;Bira papu;Crveni šešir u Vatikanu
+199;SJAJNO;ok;Odlično;Briljantno;Fantastično
+200;RUKOMETNI;ok;... klub, golman;Kao sport sa sedam igrača;Kao Borac iz Banje Luke 1976.

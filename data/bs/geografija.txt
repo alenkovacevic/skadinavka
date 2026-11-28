@@ -1,0 +1,337 @@
+# Geografija. ANSWER;clue[;band]
+# --- pojmovi
+RIJEKA;Tekućica koja se ulijeva u more
+JEZERO;Stajaća voda okružena kopnom
+MORE;Slana voda, npr. Jadransko
+OCEAN;Najveća vodena površina
+OTOK;Kopno okruženo morem
+OSTRVO;Otok
+ZALJEV;Uvala, zaton
+UVALA;Mali morski zaljev
+RT;Kopno što ulazi u more
+KANAL;Prokop, plovni put
+PLANINA;Visoko gorje
+BRDO;Manja uzvisina
+VRH;Najviša tačka planine
+KLISURA;Uska dolina rijeke
+KANJON;Duboka rječna dolina
+DOLINA;Udubljenje između brda
+POLJE;Ravna obradiva površina
+RAVNICA;Nizina bez brda
+PUSTINJA;Sahara ili Gobi
+OAZA;Zelenilo u pustinji
+VULKAN;Planina koja izbacuje lavu
+LAVA;Užarena masa iz vulkana
+LEDNJAK;Glečer
+DELTA;Ušće u obliku trokuta
+UŠĆE;Mjesto gdje rijeka utječe
+IZVOR;Vrelo
+VODOPAD;Slap
+SLAP;Vodopad
+PEĆINA;Spilja
+TUNDRA;Hladna ravnica bez drveća
+TAJGA;Sjeverna crnogorična šuma
+STEPA;Travnata ravnica
+SAVANA;Afrička travnata ravnica
+EKVATOR;Polutar
+POL;Sjeverni ili južni kraj Zemlje
+KARTA;Mapa
+MAPA;Karta
+ATLAS;Zbirka karata, i gorje u Africi
+GLOBUS;Model Zemlje
+KOMPAS;Pokazuje sjever
+SJEVER;Strana svijeta (S)
+JUG;Strana svijeta (J)
+ISTOK;Strana svijeta (I)
+ZAPAD;Strana svijeta (Z)
+GRANICA;Međa između država
+KONTINENT;Kopneni dio svijeta
+OBALA;Rub kopna uz more
+PLAŽA;Pješčana obala
+GREBEN;Hrid, koralni ...
+MOČVARA;Baruština
+BARA;Mala močvara
+KRAS;Krečnjački teren
+# --- kontinenti, mora, oceani
+EVROPA;Naš kontinent
+AZIJA;Najveći kontinent
+AFRIKA;Kontinent sa Saharom
+AMERIKA;Kolumbov novi svijet
+AUSTRALIJA;Kontinent s klokanima
+ANTARKTIK;Ledeni kontinent na jugu
+JADRAN;Naše more
+ATLANTIK;Ocean između Evrope i Amerike
+PACIFIK;Tihi ocean
+EGEJ;More između Grčke i Turske
+# --- države
+HRVATSKA;Država sa Zagrebom
+SRBIJA;Država s Beogradom
+SLOVENIJA;Država s Ljubljanom
+MAKEDONIJA;Država sa Skopljem
+ALBANIJA;Država s Tiranom
+GRČKA;Država s Atinom
+TURSKA;Država s Ankarom
+BUGARSKA;Država sa Sofijom
+RUMUNIJA;Država s Bukureštom
+MAĐARSKA;Država s Budimpeštom
+AUSTRIJA;Država s Bečom
+NJEMAČKA;Država s Berlinom
+ŠVICARSKA;Država s Bernom
+ITALIJA;Država s Rimom
+FRANCUSKA;Država s Parizom
+ŠPANIJA;Država s Madridom
+PORTUGAL;Država s Lisabonom
+ENGLESKA;Država s Londonom
+IRSKA;Država s Dublinom
+ISLAND;Otočna država s gejzirima
+NORVEŠKA;Država s Oslom
+ŠVEDSKA;Država sa Stokholmom
+FINSKA;Država s Helsinkijem
+DANSKA;Država s Kopenhagenom
+POLJSKA;Država s Varšavom
+ČEŠKA;Država s Pragom
+SLOVAČKA;Država s Bratislavom
+RUSIJA;Najveća država svijeta
+UKRAJINA;Država s Kijevom
+MALTA;Otočna država u Sredozemlju
+KIPAR;Otočna država s Nikozijom
+EGIPAT;Zemlja piramida
+LIBIJA;Država s Tripolijem
+TUNIS;Afrička država i njen glavni grad
+ALŽIR;Najveća afrička država
+MAROKO;Država s Rabatom
+SUDAN;Država na Nilu s Kartumom
+ČAD;Afrička država i jezero
+MALI;Afrička država s Bamakom
+NIGER;Afrička država i rijeka
+GANA;Država s Akrom
+TOGO;Država s Lomeom
+KENIJA;Država s Nairobijem
+ETIOPIJA;Država s Adis Abebom
+KONGO;Afrička država i rijeka
+ANGOLA;Država s Luandom
+IRAN;Država s Teheranom
+IRAK;Država s Bagdadom
+SIRIJA;Država s Damaskom
+LIBAN;Država s Bejrutom
+JORDAN;Država s Amanom, i rijeka
+JEMEN;Država sa Sanom
+OMAN;Sultanat s Maskatom
+KATAR;Država s Dohom
+INDIJA;Država s New Delhijem
+KINA;Najmnogoljudnija azijska zemlja
+JAPAN;Zemlja izlazećeg sunca
+KOREJA;Poluotok s Pjongjangom i Seulom
+LAOS;Država s Vijentijanom
+NEPAL;Država s Katmanduom
+MONGOLIJA;Država s Ulan Batorom
+PERU;Država s Limom
+ČILE;Država sa Santijagom
+KUBA;Otočna država s Havanom
+MEKSIKO;Država Asteka i Maja
+KANADA;Država s Otavom
+BRAZIL;Država samba i karnevala u Riju
+ARGENTINA;Država s Buenos Airesom
+URUGVAJ;Država s Montevideom
+BOLIVIJA;Država s La Pazom
+EKVADOR;Država s Kitom
+PANAMA;Država s poznatim kanalom
+FIDŽI;Otočna država u Pacifiku
+SAMOA;Otočje u Pacifiku
+TONGA;Kraljevina u Pacifiku
+# --- glavni gradovi
+ZAGREB;Glavni grad Hrvatske
+BEOGRAD;Glavni grad Srbije
+PODGORICA;Glavni grad Crne Gore
+LJUBLJANA;Glavni grad Slovenije
+SKOPLJE;Glavni grad Sjeverne Makedonije
+TIRANA;Glavni grad Albanije
+ATINA;Glavni grad Grčke
+ANKARA;Glavni grad Turske
+SOFIJA;Glavni grad Bugarske
+BUKUREŠT;Glavni grad Rumunije
+BUDIMPEŠTA;Glavni grad Mađarske
+BEČ;Glavni grad Austrije
+BERN;Glavni grad Švicarske
+BERLIN;Glavni grad Njemačke
+RIM;Glavni grad Italije
+PARIZ;Glavni grad Francuske
+MADRID;Glavni grad Španije
+LISABON;Glavni grad Portugala
+LONDON;Glavni grad Engleske
+DUBLIN;Glavni grad Irske
+OSLO;Glavni grad Norveške
+STOKHOLM;Glavni grad Švedske
+HELSINKI;Glavni grad Finske
+KOPENHAGEN;Glavni grad Danske
+VARŠAVA;Glavni grad Poljske
+PRAG;Glavni grad Češke
+BRATISLAVA;Glavni grad Slovačke
+MOSKVA;Glavni grad Rusije
+KIJEV;Glavni grad Ukrajine
+TALIN;Glavni grad Estonije
+RIGA;Glavni grad Letonije
+VALETA;Glavni grad Malte
+NIKOZIJA;Glavni grad Kipra
+KAIRO;Glavni grad Egipta
+RABAT;Glavni grad Maroka
+NAIROBI;Glavni grad Kenije
+TEHERAN;Glavni grad Irana
+BAGDAD;Glavni grad Iraka
+DAMASK;Glavni grad Sirije
+BEJRUT;Glavni grad Libana
+AMAN;Glavni grad Jordana
+DOHA;Glavni grad Katara
+PEKING;Glavni grad Kine
+TOKIO;Glavni grad Japana
+SEUL;Glavni grad Južne Koreje
+HANOJ;Glavni grad Vijetnama
+LIMA;Glavni grad Perua
+HAVANA;Glavni grad Kube
+OTAVA;Glavni grad Kanade
+KARAKAS;Glavni grad Venecuele
+BOGOTA;Glavni grad Kolumbije
+KITO;Glavni grad Ekvadora
+AMSTERDAM;Glavni grad Holandije
+BRISEL;Glavni grad Belgije
+MINSK;Glavni grad Bjelorusije
+BAKU;Glavni grad Azerbejdžana
+TBILISI;Glavni grad Gruzije
+ERIVAN;Glavni grad Armenije
+AKRA;Glavni grad Gane
+DAKAR;Glavni grad Senegala
+ABUDŽA;Glavni grad Nigerije
+# --- veći gradovi
+SPLIT;Grad pod Marjanom
+RIJEKA;Grad na Kvarneru
+OSIJEK;Grad na Dravi
+ZADAR;Grad s morskim orguljama
+PULA;Istarski grad s arenom
+ŠIBENIK;Grad na ušću Krke
+DUBROVNIK;Biser Jadrana
+KARLOVAC;Grad na četiri rijeke
+VARAŽDIN;Barokni grad na Dravi
+VUKOVAR;Grad na Dunavu i Vuki
+KNIN;Grad na Krki, tvrđava
+MAKARSKA;Grad pod Biokovom
+TROGIR;Grad na otočiću kod Splita
+ROVINJ;Istarski gradić
+POREČ;Istarski grad s Eufrazijanom
+OPATIJA;Kvarnersko ljetovalište
+SENJ;Grad uskoka i bure
+NIN;Najstariji hrvatski kraljevski grad
+STON;Grad s dugim zidinama
+NIŠ;Grad na Nišavi
+SUBOTICA;Grad na sjeveru Bačke
+KRALJEVO;Grad na Ibru
+VALJEVO;Grad na Kolubari
+ŠABAC;Grad na Savi u Mačvi
+UŽICE;Grad na Đetinji
+PIROT;Grad ćilima
+SOMBOR;Grad zelenila u Bačkoj
+BUDVA;Crnogorska turistička metropola
+KOTOR;Grad u Boki
+BAR;Crnogorska luka
+ULCINJ;Grad s Velikom plažom
+NIKŠIĆ;Grad u Crnoj Gori, pivo
+CETINJE;Stara crnogorska prijestonica
+TIVAT;Grad u Boki s aerodromom
+MARIBOR;Grad na Dravi u Sloveniji
+KOPER;Slovenska luka
+PIRAN;Slovenski primorski gradić
+BLED;Slovensko jezero s otočićem
+KRANJ;Grad na Savi u Sloveniji
+CELJE;Slovenski grad na Savinji
+MILANO;Grad mode u Italiji
+VENECIJA;Grad na lagunama
+NAPULJ;Grad pod Vezuvom
+TRST;Lučki grad na Jadranu
+MINHEN;Bavarski glavni grad
+HAMBURG;Njemačka lučka metropola
+BEČ;Grad Štrausovih valcera
+ISTANBUL;Grad na Bosforu
+NJUJORK;Grad Kipa slobode
+# --- rijeke
+DUNAV;Druga najduža rijeka Evrope
+SAVA;Rijeka kroz Zagreb i Beograd
+DRAVA;Rijeka kroz Osijek
+MURA;Rijeka kroz Međimurje
+KUPA;Rijeka kroz Karlovac
+KRKA;Rijeka sa slapovima
+CETINA;Rijeka koja utječe kod Omiša
+KORANA;Rijeka iz Plitvica
+TISA;Rijeka kroz Vojvodinu
+MORAVA;Srpska rijeka
+IBAR;Rijeka kroz Kraljevo
+TIMOK;Rijeka na istoku Srbije
+TARA;Rijeka s najdubljim kanjonom
+PIVA;Crnogorska rijeka, i pivo
+MORAČA;Rijeka kroz Podgoricu
+LIM;Rijeka kroz Prijepolje
+VOLGA;Najduža rijeka Evrope
+DON;Ruska rijeka
+RAJNA;Rijeka kroz Köln
+LABA;Rijeka kroz Dresden
+ODRA;Rijeka između Njemačke i Poljske
+VISLA;Rijeka kroz Varšavu
+SENA;Rijeka kroz Pariz
+LOARA;Najduža rijeka Francuske
+RONA;Rijeka kroz Lyon
+TEMZA;Rijeka kroz London
+TIBAR;Rijeka kroz Rim
+PO;Najduža rijeka Italije
+EBRO;Španska rijeka
+NIL;Rijeka kroz Kairo
+AMAZONA;Južnoamerička rijeka
+MISISIPI;Američka rijeka
+GANG;Sveta indijska rijeka
+IND;Rijeka po kojoj je Indija nazvana
+TIGRIS;Rijeka kroz Bagdad
+EUFRAT;Mezopotamska rijeka
+OB;Sibirska rijeka
+LENA;Sibirska rijeka, i žensko ime
+AMUR;Rijeka između Rusije i Kine
+URAL;Planine i rijeka u Rusiji
+# --- planine i otoci
+VELEBIT;Najduža hrvatska planina
+BIOKOVO;Planina iznad Makarske
+DINARA;Najviši vrh Hrvatske
+KOPAONIK;Srpsko skijalište
+ZLATIBOR;Planina kod Užica
+DURMITOR;Crnogorska planina s Bobotovim kukom
+LOVĆEN;Planina s Njegoševim mauzolejom
+TRIGLAV;Najviši vrh Slovenije
+ALPE;Najviše gorje Evrope
+KARPATI;Gorje u srednjoj Evropi
+PIRINEJI;Planine između Francuske i Španije
+ANDE;Južnoameričko gorje
+HIMALAJA;Gorje s Everestom
+EVEREST;Najviši vrh svijeta
+ETNA;Vulkan na Siciliji
+VEZUV;Vulkan kod Napulja
+OLIMP;Planina grčkih bogova
+ARARAT;Planina Nojeve barke
+TATRE;Gorje na granici Poljske
+KAVKAZ;Gorje između Crnog i Kaspijskog mora
+KRK;Najveći jadranski otok
+CRES;Kvarnerski otok
+RAB;Otok s četiri zvonika
+PAG;Otok sira i čipke
+BRAČ;Otok sa Zlatnim ratom
+HVAR;Otok lavande
+VIS;Otok s Komižom
+KORČULA;Otok Marka Pola
+MLJET;Otok s nacionalnim parkom
+LASTOVO;Udaljeni dalmatinski otok
+ŠOLTA;Otok kod Splita
+KRETA;Najveći grčki otok
+RODOS;Grčki otok s kolosom
+KRF;Grčki jonski otok
+SICILIJA;Najveći otok Sredozemlja
+SARDINIJA;Talijanski otok
+KORZIKA;Napoleonov otok
+OHRID;Jezero i grad u Makedoniji
+SKADAR;Jezero između Crne Gore i Albanije
+BALATON;Mađarsko jezero
+BAJKAL;Najdublje jezero svijeta
+PLITVICE;Jezera s nacionalnim parkom

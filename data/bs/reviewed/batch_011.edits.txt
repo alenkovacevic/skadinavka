@@ -1,0 +1,453 @@
+# Review of batch 011 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+ŠARAC|easy|Šareni konj
+ŠARAC|medium|Konj Kraljevića Marka
+ŠARAC|hard|Pjegavi ždrijebac
+BUVLJAK|easy|Pijaca polovne robe
+BUVLJAK|medium|Sajam starudija
+BUVLJAK|hard|Mjesto za jeftinu robu
+DRVOSJEČA|easy|Radnik u šumi sa sjekirom
+DRVOSJEČA|medium|Onaj ko obara stabla
+DRVOSJEČA|hard|Šumski radnik s motornom pilom
+KRILCE|easy|Pileće ... (jelo)
+KRILCE|medium|Dio aviona za upravljanje
+KRILCE|hard|Zakrilac aviona
+OBLIČJE|easy|Izgled, lik
+OBLIČJE|medium|Spoljna forma
+PRESADITI|easy|Prebaciti biljku u drugu saksiju
+PRESADITI|medium|Transplantirati organ
+PRESADITI|hard|Premjestiti s jednog mjesta na drugo
+MAGARE|easy|Mlado tovara
+MAGARE|medium|Glupan (pogrdno)
+MAGARE|hard|Mladunče s dugim ušima
+VELEGRAD|hard|Grad s milionima stanovnika
+ZBORNICA|hard|Mjesto sjednica nastavnika
+BIFTEK|easy|Odrezak od govedine
+BIFTEK|medium|Grilani komad mesa
+BIFTEK|hard|Steak
+MIJEH|easy|Kovački duvalac
+MIJEH|medium|Koža za gajde
+MIJEH|hard|Harmonikin dio koji se rasteže
+NOSNICA|easy|Otvor nosa
+NOSNICA|medium|Rupica za disanje
+NOSNICA|hard|Ulaz za dah
+SLADOKUSAC|easy|Onaj ko cijeni dobru hranu
+SLADOKUSAC|medium|Gurman
+SLEZENA|easy|Organ uz želudac
+SLEZENA|medium|Organ lijevo ispod rebara
+SLEZENA|hard|Filtrira krv (organ)
+PLIVALIŠTE|easy|Mjesto za kupanje
+PLIVALIŠTE|medium|Bazen
+PLIVALIŠTE|hard|Kupalište na rijeci
+PRIKRAJAK|easy|Kutak
+PRIKRAJAK|medium|Zabačeno mjesto
+PRIKRAJAK|hard|Zakutak
+LASTAVICA|medium|Ptica s rašljastim repom
+POPRŽITI|easy|Pržiti na masti
+POPRŽITI|medium|Ispeći u tavi
+POPRŽITI|hard|Učiniti zlatno hrskavim
+SUPARNICA|easy|Protivnica
+SUPARNICA|medium|Rivalka
+SUPARNICA|hard|Konkurentkinja u ljubavi
+ALIJA|drop|personal name
+GAJB|drop|junk
+PERNAT|easy|Kao ptica
+PERNAT|medium|Prekriven perjem
+PERNAT|hard|Lagan kao jastuk
+BAKALAR|easy|Sušena riba za Badnjak
+BAKALAR|medium|Riba iz Norveške
+BAKALAR|hard|Atlantska riba bijelog mesa
+KOVRČA|easy|Uvojak
+KOVRČA|medium|Valovit pramen
+KOVRČA|hard|Lokna
+SKOČNI|easy|... zglob
+SKOČNI|medium|Kao gležanj (pridjev)
+SKOČNI|hard|Za skakanje
+HIPODROM|easy|Trkalište za konje
+HIPODROM|medium|Staza za kasače
+HIPODROM|hard|Mjesto konjskih trka
+HRĐA|drop|Croatian (bs: rđa)
+IKRA|easy|Riblja jaja
+IKRA|medium|Kavijar
+IKRA|hard|Mrijest
+MAGLICA|hard|Zvjezdana ... (svemir)
+PASAT|medium|Vjetar oko ekvatora
+HARMONIKAŠ|easy|Muzičar s frajtonericom
+HARMONIKAŠ|medium|Svirač u narodnom orkestru
+PUŠKARNICA|easy|Otvor u zidu tvrđave
+PUŠKARNICA|medium|Rupa za pucanje
+PUŠKARNICA|hard|Mazgal
+GRKLJAN|easy|Dio grla s glasnicama
+GRKLJAN|medium|Larinks
+GRKLJAN|hard|Adamova jabučica
+SUŠARA|easy|Prostor za sušenje mesa
+SUŠARA|medium|Pušnica
+SUŠARA|hard|Mjesto gdje se suše šljive
+GREJPFRUT|easy|Gorko citrusno voće
+GREJPFRUT|medium|Grejp
+PRAUNUK|easy|Unukov sin
+TAKMAC|medium|Konkurent
+KREKER|easy|Hrskavi slani keks
+KREKER|hard|Suhi slani biskvit
+BRODIĆ|easy|Čamac
+BRODIĆ|hard|Papirni ... (igra)
+LAJANJE|hard|Kev-kev
+VJETROVIT|easy|Kad duva
+VJETROVIT|medium|Kao Senj (pridjev)
+VJETROVIT|hard|Prevrtljiv (fig.)
+ŽERAVICA|easy|Žar od vatre
+ŽERAVICA|medium|Užareni ugljen
+ŽERAVICA|hard|Ono na čemu se peku ćevapi
+ZIMZELEN|hard|Bor ili jela
+DRAMATURŠKI|easy|... obrada
+DRAMATURŠKI|medium|Kao pisanje scenarija (pridjev)
+ISKRICA|easy|Varnica
+ISKRICA|medium|Tračak nade (fig.)
+ISKRICA|hard|Treptaj u oku
+POTKOVAN|easy|Konj kod kovača
+POTKOVAN|medium|Dobro pripremljen (fig.)
+POTKOVAN|hard|Upućen u gradivo
+AVLIJSKI|easy|Dvorišni
+AVLIJSKI|medium|... vrata, česma
+AVLIJSKI|hard|Kao kapija u dvorište
+ČARDAK|hard|Kula na kući (staro)
+KRAJINSKI|easy|... sevdah, Bihać
+KRAJINSKI|medium|Kao Cazin (pridjev)
+BATAK|easy|Pileći ...
+BATAK|medium|Donji dio pileće noge
+BATAK|hard|Mesnati dio ptice
+KOBRA|medium|Indijska zmija s kapuljačom
+KOBRA|hard|Zmija u korpi fakira
+PRITOK|drop|not standard (bs: pritoka)
+SEZAM|easy|Začinsko sjeme
+SEZAM|medium|... otvori se!
+SEZAM|hard|Susam
+ŽIVICA|easy|Ograda od grmlja
+ŽIVICA|hard|Zasađeno za zaštitu
+PRVOPLASIRAN|easy|Na prvom mjestu
+PRVOPLASIRAN|hard|Pobjednik
+KIŠITI|medium|Pljuštati
+PROKULICA|easy|Mali kupus
+PROKULICA|medium|Briselski kupus
+PROKULICA|hard|Zelene kuglice uz ćuretinu
+VUČJI|medium|... čopor
+VUČJI|hard|... jama
+ZELENITI|easy|Listati u proljeće
+CER|easy|Vrsta hrasta
+CER|medium|Planina Cerske bitke
+CER|hard|Hrast s gorkim žirom
+PAKRAČKI|drop|weak
+GIMNASTIČKI|easy|... sprava, dvorana
+GIMNASTIČKI|medium|Kao vježbe na razboju (pridjev)
+PLANINARSTVO|easy|Hodanje po planinama
+HULIGANSKI|easy|Kao nasilnički navijači
+KLINČIĆ|medium|Karanfilić
+KLINČIĆ|hard|Začin za kuhano vino
+EUKALIPTUS|hard|Hrana koala
+KLADA|easy|Debelo deblo
+KLADA|medium|Panj za cijepanje
+KLADA|hard|Spavati kao ... (izreka)
+SINJSKI|easy|... alka
+SINJSKI|medium|Iz grada pod Kamešnicom
+SINJSKI|hard|Kao viteška igra (pridjev)
+PANTERA|drop|not standard (bs: panter)
+SVIJEĆNJAK|easy|Kandelabar
+SVIJEĆNJAK|medium|Menora, npr.
+SVIJEĆNJAK|hard|Držač plamena na stolu
+VIDOVDANSKI|easy|Kao 28. juni (pridjev)
+VIDOVDANSKI|medium|... atentat 1914.
+PODIVLJAO|drop|not a base form
+BODI|drop|junk
+BRADONJA|easy|Čovjek s bradom
+BRADONJA|medium|Bradati starac
+BRADONJA|hard|Djed Mraz, npr.
+JABUČICA|easy|Adamova ...
+JABUČICA|medium|Isturena kost obraza
+JABUČICA|hard|Plod divlje voćke
+ODMRZAVANJE|medium|Topljenje hrane iz frizera
+ODMRZAVANJE|hard|Popuštanje napetosti (fig.)
+PAŠIN|drop|weak
+SMILJE|hard|Cvjeta žuto
+MEGDAN|easy|Dvoboj
+MEGDAN|medium|Junačko odmjeravanje snaga
+MEGDAN|hard|Izaći na ...
+ALPINIZAM|hard|Penjanje na vrhove
+LEŠINA|easy|Strvina
+LEŠINA|medium|Uginula životinja
+LEŠINA|hard|Hrana za lešinare
+MASNICA|easy|Modrica
+MASNICA|medium|Plavilo na koži
+MASNICA|hard|Trag udarca
+MEDICA|medium|Rakija s medom
+ORKESTRALAN|easy|Simfonijski
+MONGOLSKI|easy|Iz Ulan Batora
+MONGOLSKI|medium|Kao Džingis-kan (pridjev)
+CARIGRADSKI|easy|Iz Istanbula (staro)
+CARIGRADSKI|hard|Bizantijski
+INDONEŽANSKI|drop|duplicate of indonezijski
+SLADILO|easy|Vještački zaslađivač
+SLADILO|medium|Aspartam
+SLADILO|hard|Saharin
+TRATINČICA|easy|Bijeli cvjetić na livadi
+TRATINČICA|hard|Bijela rada
+MAGLENKA|drop|junk
+DEGUSTIRATI|medium|Kušati vino
+NAPJEV|easy|Melodija
+NAPJEV|hard|Narodni ... (muzika)
+REPTIL|medium|Gmizavac
+SIMBOLIZAM|medium|Pravac Baudelairea
+SIMBOLIZAM|hard|Pokret u umjetnosti
+VIJUGA|hard|Moždana ...
+VINOGRADSKI|easy|... breg, puž
+VINOGRADSKI|medium|Kao loza (pridjev)
+VINOGRADSKI|hard|... breskva
+KRUŠNI|drop|weak
+HRČAK|medium|Ljubimac s punim obrazima
+HRČAK|hard|Glodar iz stepa
+LOVOR|medium|Lovorika
+TEMPERA|medium|Slikarska tehnika
+TEMPERA|hard|Boje na jajetu
+ULIJEVO|easy|Suprotno od udesno
+ULIJEVO|medium|Kao skretanje na raskrsnici
+ULIJEVO|hard|Prema srcu (strana)
+KAVIJAR|easy|Riblja jaja kao delicija
+KAVIJAR|medium|Ikra jesetre
+KAMPOVANJE|medium|Odmor pod šatorom
+VRBOVSKI|drop|weak
+JASTOG|hard|Skupa morska delicija
+PROSAC|easy|Onaj koji prosi djevojku
+PROSAC|medium|Kandidat za muža
+PROSAC|hard|Prosjak (staro)
+VELIKAŠ|hard|Moćni feudalac
+ŠTETNIK|drop|Croatian (bs: štetočina)
+IZMAGLICA|easy|Sumaglica
+IZMAGLICA|medium|Mutnoća u zraku
+KOŠTANJE|easy|Cijena
+KOŠTANJE|medium|Iznos troška
+KOŠTANJE|hard|Koliko nešto vrijedi
+KRSTAŠ|easy|Učesnik pohoda na Jerusalim
+KRSTAŠ|medium|Templar, npr.
+MIJESITI|hard|Gnječiti tijesto
+GRBAVICA|hard|Naselje uz Miljacku
+UDARALJKA|medium|Bubanj ili činela
+UDARALJKA|hard|Ritam sekcija
+KULEN|easy|Ljuta slavonska kobasica
+KULEN|medium|Suhomesnati specijalitet
+NADREALIZAM|easy|Pravac Salvadora Dalija
+NADREALIZAM|medium|Umjetnost snova
+NADREALIZAM|hard|Bretonov pokret
+MAGLAJSKI|drop|weak
+ALPINISTIČKI|easy|... oprema
+ALPINISTIČKI|medium|Kao uspon na Mont Blanc
+DRAMATIČAR|medium|Pisac pozorišnih komada
+DRVLJE|easy|Cjepanice za vatru
+KARAMEL|medium|Zagorjeli šećer
+MOŠUS|hard|Baza parfema
+RAŠTIKA|easy|Lisnati kupus
+RAŠTIKA|medium|Zelje za varivo
+RAŠTIKA|hard|Dalmatinsko zelje
+MAZGA|easy|Mješanac konja i magarca
+PUSA|drop|weak
+DRAVSKI|drop|weak
+DRLJAČA|easy|Oruđe za ravnanje njive
+DRLJAČA|medium|Dodatak traktoru
+DRLJAČA|hard|Ide iza pluga
+VETERINA|easy|Liječenje životinja
+SULTANA|drop|weak
+LAVOVSKI|drop|weak
+PODUNAVLJE|medium|Kraj uz veliku rijeku
+BADMINTON|easy|Sport s lopticom s perjem
+IZNUTRICA|easy|Jetrica ili srce za jelo
+IZNUTRICA|medium|Delikates u mesnici
+MOREPLOVAC|easy|Kolumbo, npr.
+MOREPLOVAC|medium|Pomorski istraživač
+MOREPLOVAC|hard|Kapetan broda
+NAMETNIK|easy|Parazit
+SELENDRA|drop|junk
+NARIBATI|easy|Isjeći na rende
+NARIBATI|medium|Usitniti sir
+NARIBATI|hard|Pripremiti rendanu mrkvu
+HUMKA|easy|Grobni brežuljak
+HUMKA|medium|Gomila zemlje nad grobom
+HUMKA|hard|Mezar na brijegu
+DOBACIVANJE|easy|Pasovanje lopte
+DOBACIVANJE|medium|Dovikivanje uvreda
+DOBACIVANJE|hard|Upadice iz publike
+PAPAJA|hard|Žuto-narandžasto voće
+CRNJAK|drop|weak
+LJETNIKOVAC|easy|Vila za odmor
+LJETNIKOVAC|medium|Kuća van grada
+LJETNIKOVAC|hard|Dvorac za vrućine
+NADBISKUPSKI|easy|... palata
+NADBISKUPSKI|hard|Kao Vrhbosanska katedrala
+ZDRAVICA|easy|Govor uz čašu
+ZDRAVICA|medium|Nazdravljanje
+ZDRAVICA|hard|Pjesma za stolom (Njegoš)
+ČAJEVAC|drop|weak
+DAGNJA|easy|Školjka mekušac
+DAGNJA|hard|Na buzaru
+HEREZA|hard|Jeres
+GLODAVAC|drop|not standard (bs: glodar)
+SLALOMSKI|easy|... staza
+SLALOMSKI|medium|Skijaški
+SLALOMSKI|hard|Kao zavoji između kapija
+KRAJOBRAZNI|drop|Croatian (bs: pejzažni)
+HRVAČ|easy|Borac na strunjači
+HRVAČ|medium|Takmičar u grčko-rimskom stilu
+OSIPANJE|easy|Crvenilo na koži
+OSIPANJE|medium|Raspadanje, rasipanje
+OSIPANJE|hard|Ispadanje kose
+PARICA|drop|junk
+DIVOKOZA|easy|Planinska koza
+DIVOKOZA|medium|Divlja koza na liticama
+DIVOKOZA|hard|Simbol Prenja
+KANDILO|easy|Uljna lampica
+KANDILO|medium|Svjetiljka pred ikonom
+SPARINA|easy|Zapara
+SPARINA|medium|Teška vrućina
+SPARINA|hard|Vlažna vrućina prije oluje
+SPILJA|drop|Croatian (bs: pećina)
+SVIRALA|medium|Frula
+SVIRALA|hard|Pastirski instrument
+ŠKARICE|drop|Croatian
+INĆUN|easy|Sitna morska riba
+INĆUN|medium|Slana riba na pizzi
+INĆUN|hard|Brgljun
+KOKOŠINJAC|easy|Stan za perad
+PRVOBORAC|easy|Partizan iz 1941.
+PRVOBORAC|medium|Borac od prvog dana
+PRVOBORAC|hard|Nosilac spomenice
+TERIJER|medium|Pas lovac na jazbine
+TERIJER|hard|Jorkširski ...
+BRAV|easy|Ovca ili ovan
+BRAV|medium|Sitna stoka (staro)
+BRAV|hard|Jagnje za kurban
+HORTIKULTURA|hard|Uređenje parkova
+SUNČANICA|easy|Toplotni udar
+SUNČANICA|medium|Glavobolja od sunca
+SUNČANICA|hard|Posljedica šetnje bez šešira
+ŠUMOVIT|easy|Obrastao drvećem
+PLOVIDBEN|drop|weak
+KARTOGRAFSKI|easy|... zavod, projekcija
+KOTLIĆ|easy|Mali kotao
+KOTLIĆ|medium|Lonac za čobanac
+KOTLIĆ|hard|Kazan za grah
+SAČMARICA|hard|Lovačka puška
+VEDRITI|drop|weak
+ZALJULJATI|easy|Pokrenuti ljuljašku
+ZALJULJATI|medium|Zanjihati
+ZALJULJATI|hard|Prodrmati (fig.)
+BORJE|easy|Četinarska šuma
+BORJE|medium|Šuma iglica
+BORJE|hard|Gaj četinara
+KLINČ|drop|junk
+PREVLAKA|medium|Rt na ulazu u Boku
+SVETOSAVLJE|easy|Učenje Svetog Save
+TRSATSKI|drop|weak
+AKROBAT|easy|Cirkuski artista
+ZEMLJOVID|drop|Croatian (bs: karta)
+BABILONSKI|easy|... kula
+BABILONSKI|hard|Kao zbrka jezika
+JARE|medium|Kozlić
+JARE|hard|Jarić
+KLIZAČ|easy|Sportista na ledu
+KLIZAČ|medium|Umjetnički ... (sport)
+KLIZAČ|hard|Sportista u piruetama
+SICILIJANSKI|easy|Iz Palerma
+SICILIJANSKI|medium|Kao Etna (pridjev)
+ZEMLJICA|drop|weak
+CRVENKAPICA|easy|Djevojčica u crvenom
+CRVENKAPICA|hard|Bajka s vukom i bakom
+MAGAREĆI|easy|... uši, tvrdoglavost
+MAGAREĆI|medium|Tvrdoglav
+MAGAREĆI|hard|Kao njakanje (pridjev)
+STAMEN|easy|Čvrst, postojan
+STAMEN|medium|Snažan, stabilan
+STAMEN|hard|Pouzdan karakter
+STRELIŠTE|drop|duplicate (bs: streljana)
+VIOLONČELO|easy|Velika violina
+VIOLONČELO|hard|Instrument Yo-Yo Ma
+ČAKIJA|easy|Džepni nož
+ČAKIJA|medium|Preklopni nož
+ČAKIJA|hard|Nožić za drvo
+GRAŠKA|drop|weak
+HAUBICA|medium|Artiljerijsko oružje
+MOPED|easy|Motocikl s pedalama
+MOPED|hard|Dvotočkaš s malim motorom
+NAOBLAKA|drop|weak
+BRKAT|easy|Kao mačak
+BRKAT|medium|Kao Staljin (pridjev)
+BRKAT|hard|Nije obrijan iznad usne
+KELTSKI|medium|... jezici
+KELTSKI|hard|... čvor
+OVČICA|easy|Janje
+OVČICA|medium|Krotka osoba (fig.)
+OVČICA|hard|Broje se prije spavanja
+UVOJAK|medium|Kovrčica
+UVOJAK|hard|Zavojnica
+GLAGOLJICA|medium|Ćirilova azbuka
+GLAGOLJICA|hard|Pismo Bašćanske ploče
+HIBERNACIJA|easy|Zimski san
+JUNEĆI|easy|Od mladog bika
+JUNEĆI|medium|... gulaš
+JUNEĆI|hard|... odrezak
+KOPAČ|easy|Radnik s lopatom
+KOPAČ|medium|Iskopavač
+KOPAČ|hard|Grobar
+LISTANJE|easy|Prelistavanje knjige
+LISTANJE|medium|Pojava lišća na drvetu
+LISTANJE|hard|Okretanje stranica
+PELIN|medium|Gorka biljka za čaj
+PELIN|hard|Osnova apsinta
+VJETROMETINA|easy|Mjesto gdje stalno duva
+VJETROMETINA|medium|Brisani prostor
+VJETROMETINA|hard|Kao Mostar zimi
+ŠAŠAV|easy|Ćaknut
+ŠAŠAV|medium|Smušen
+ŠAŠAV|hard|Luckast
+TOVLJENIK|easy|Utovljena svinja
+TOVLJENIK|medium|Grlo za klanje
+TOVLJENIK|hard|Debeljko (fig.)
+ARTISTIČKI|drop|weak
+IZVOĐAČKI|drop|weak
+JEDRILIČAR|easy|Sportista na regati
+JEDRILIČAR|medium|Mornar koji lovi vjetar
+JEDRILIČAR|hard|Učesnik regate
+KAMPIRANJE|drop|duplicate of kampovanje
+PEPELNICA|hard|Čista srijeda
+SELEKTORSKI|drop|weak
+SFINGA|hard|Mitološko biće
+VOĆARSKI|drop|weak
+TAMNOZELEN|hard|Boja jele
+DRAČA|medium|Trnovit grm
+GRBAV|easy|Kao Quasimodo
+GRBAV|medium|Kriv, iskrivljen
+GRBAV|hard|Krivih leđa
+# fixes after first apply
+ŠARAC|easy|Pjegav konj
+KRILCE|hard|Upravljačka površina aviona
+POPRŽITI|easy|Ispeći na masti
+GREJPFRUT|medium|Citrus ružičastog mesa
+PRVOPLASIRAN|easy|Pobjednik trke
+PRVOPLASIRAN|hard|Osvajač zlata
+PLANINARSTVO|easy|Hodanje po vrhovima
+BRADONJA|easy|Muškarac s dugom dlakom na licu
+BRADONJA|medium|Djed Mraz, npr.
+BRADONJA|hard|Neobrijan starac
+LEŠINA|hard|Hrana za strvinare
+LOVOR|medium|Zimzeleni začinski grm
+PROSAC|easy|Mladić koji traži ruku djevojke
+PROSAC|hard|Kandidat za ženidbu
+ZDRAVICA|medium|Govor uz podignutu čašu
+ZDRAVICA|easy|Riječi za stolom uz piće
+PRVOBORAC|medium|Borac od samog početka
+ZALJULJATI|easy|Pokrenuti njihaljku
+SVETOSAVLJE|easy|Učenje srpskog sveca
+JARE|hard|Kozle
+CRVENKAPICA|easy|Djevojčica s korpom za baku
+VIOLONČELO|easy|Veliki gudački instrument
+UVOJAK|hard|Kovrčav pramen
+KOPAČ|medium|Radnik na iskopu
+LISTANJE|easy|Okretanje stranica knjige
+LISTANJE|hard|Pregledanje albuma
+TOVLJENIK|easy|Debela svinja za klanje
+KOPAČ|medium|Radnik s budakom

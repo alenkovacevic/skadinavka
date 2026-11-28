@@ -1,0 +1,134 @@
+# Bosna i Hercegovina. ANSWER;clue[;band]
+BOSNA;Rijeka i zemlja s Vrelom
+HERCEGOVINA;Južni dio naše zemlje
+SARAJEVO;Glavni grad BiH
+MOSTAR;Hercegovački grad na Neretvi
+TUZLA;Grad soli i Pannonica
+ZENICA;Grad željezare na Bosni
+BIHAĆ;Grad na Uni
+TRAVNIK;Andrićev rodni grad
+JAJCE;Grad s vodopadom Plive
+KONJIC;Grad na Neretvi s Ćuprijom
+VISOKO;Grad kožara na Bosni
+GORAŽDE;Grad na Drini
+FOČA;Grad na ušću Ćehotine
+TREBINJE;Grad platana u Hercegovini
+DOBOJ;Grad s tvrđavom Gradina
+BRČKO;Distrikt na Savi
+BIJELJINA;Grad u Semberiji
+LIVNO;Grad sira i konja
+ČAPLJINA;Grad na Neretvi, Počitelj blizu
+STOLAC;Grad na Bregavi
+NEUM;Naš jedini izlaz na more
+POČITELJ;Kameni grad na Neretvi
+BLAGAJ;Mjesto s tekijom na Buni
+CAZIN;Grad u Krajini
+MAGLAJ;Grad s tvrđavom na Bosni
+TEŠANJ;Grad s Gradinom
+KAKANJ;Rudarski grad
+BREZA;Rudarski grad, i drvo
+VAREŠ;Grad željezne rude
+OLOVO;Grad i metal
+KLADANJ;Grad na Drinjači
+GRADAČAC;Mjesto Zmaja od Bosne
+BUGOJNO;Grad na Vrbasu
+JABLANICA;Grad s mostom na Neretvi
+PROZOR;Grad na Ramskom jezeru
+KUPRES;Visoravan i skijalište
+GLAMOČ;Grad u zapadnoj Bosni
+DRVAR;Grad u Kantonu 10
+PRIJEDOR;Grad na Sani
+ZVORNIK;Grad na Drini
+VIŠEGRAD;Grad Andrićeve ćuprije
+PALE;Grad kod Jahorine
+ILIDŽA;Banjsko predgrađe Sarajeva
+HADŽIĆI;Općina kod Sarajeva
+KISELJAK;Grad mineralne vode
+KREŠEVO;Franjevački gradić
+FOJNICA;Banjski gradić
+VITEZ;Grad u Lašvanskoj dolini
+ŽIVINICE;Grad kod Tuzle
+LUKAVAC;Grad kod Tuzle s jezerom
+GRUDE;Grad u Zapadnoj Hercegovini
+POSUŠJE;Grad u Hercegovini
+LJUBUŠKI;Grad s Kravicom
+SREBRENIK;Grad s tvrđavom kod Tuzle
+ŽEPČE;Grad na Bosni
+# --- rijeke, planine, jezera
+NERETVA;Rijeka kroz Mostar
+DRINA;Rijeka kroz Višegrad
+UNA;Rijeka kroz Bihać
+VRBAS;Rijeka kroz Banju Luku
+SANA;Rijeka kroz Prijedor
+SPREČA;Rijeka kod Tuzle
+BUNA;Rijeka kod Blagaja
+TREBIŠNJICA;Ponornica u Hercegovini
+UNAC;Pritoka Une
+RAMA;Rijeka i jezero kod Prozora
+PLIVA;Rijeka kroz Jajce
+MILJACKA;Rijeka kroz Sarajevo
+BREGAVA;Rijeka kroz Stolac
+KRAVICA;Vodopad kod Ljubuškog
+VRELO;... Bosne, izvor kod Ilidže
+BJELAŠNICA;Olimpijska planina kod Sarajeva
+IGMAN;Planina kod Ilidže
+JAHORINA;Olimpijsko skijalište
+TREBEVIĆ;Planina iznad Sarajeva
+VLAŠIĆ;Planina iznad Travnika
+PRENJ;Hercegovačke Alpe
+ČVRSNICA;Planina iznad Jablanice
+MAGLIĆ;Najviši vrh BiH
+ZELENGORA;Planina sa Trnovačkim jezerom
+VRANICA;Planina kod Fojnice
+KOZARA;Planina i nacionalni park
+GRMEČ;Planina u Krajini
+ROMANIJA;Planina istočno od Sarajeva
+SUTJESKA;Nacionalni park i rijeka
+BORAČKO;... jezero kod Konjica
+BLIDINJE;Jezero i park prirode
+HUTOVO;... blato, ptičji rezervat
+# --- kultura, ljudi, jela
+BAŠČARŠIJA;Stara sarajevska čaršija
+SEBILJ;Česma na Baščaršiji
+VIJEĆNICA;Sarajevska gradska kuća
+ĆUPRIJA;Most (na Drini)
+STEĆAK;Srednjovjekovni nadgrobni kamen
+TEKIJA;Derviški samostan
+MEJDAN;Mjesto dvoboja
+SEVDALINKA;Bosanska ljubavna pjesma
+SEVDAH;Čežnja u pjesmi
+ĆEVAPI;Komadići mesa sa somunom
+BUREK;Pita s mesom
+SOMUN;Ramazanski hljeb
+BAKLAVA;Kolač s orasima i šerbetom
+TUFAHIJA;Kuhana jabuka s orasima
+KLEPE;Bosanski ravioli s mesom
+BEGOVA;... čorba, sarajevska supa
+ĆUFTE;Okruglice od mljevenog mesa
+DOLMA;Punjena paprika
+SARMA;Mljeveno meso u kupusu
+JANIJA;Jelo od mesa i povrća
+KAJMAK;Masni mliječni namaz
+DŽEZVA;Posuda za kahvu
+FILDŽAN;Šoljica za kahvu
+RAHAT;... lokum, slatkiš uz kahvu
+ANDRIĆ;Nobelovac, Na Drini ćuprija
+SELIMOVIĆ;Pisac romana Derviš i smrt
+DIZDAR;Pjesnik Kamenog spavača
+ŠANTIĆ;Pjesnik iz Mostara
+ĆOPIĆ;Pisac Orlovi rano lete
+KULENOVIĆ;Pjesnik Stojanke majke Knežopoljke
+KULIN;Ban iz povelje 1189.
+TVRTKO;Prvi bosanski kralj
+KOTROMANIĆ;Dinastija bosanskih vladara
+HUSEIN;... kapetan Gradaščević
+DŽEKO;Napadač Edin
+PJANIĆ;Vezni igrač Miralem
+ŽELJO;Sarajevski plavi klub (nadimak)
+VELEŽ;Mostarski fudbalski klub
+BORAC;Klub iz Banje Luke
+ZRINJSKI;Mostarski klub
+SLOBODA;Tuzlanski klub
+KONVERTIBILNA;... marka, naša valuta
+MARKA;Valuta BiH
+KANTON;Administrativna jedinica FBiH

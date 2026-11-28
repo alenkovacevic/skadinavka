@@ -1,0 +1,155 @@
+# Nauka. ANSWER;clue[;band]
+ATOM;Najmanji dio elementa
+ION;Nabijeni atom
+JON;Ion
+ELEKTRON;Negativna čestica
+PROTON;Pozitivna čestica u jezgri
+NEUTRON;Čestica bez naboja u jezgri
+JEZGRA;Središte atoma ili ćelije
+MOLEKULA;Spoj atoma
+ĆELIJA;Osnovna jedinica života
+GEN;Nosilac nasljeđa
+VIRUS;Uzročnik gripe
+BAKTERIJA;Jednoćelijski mikroorganizam
+ENERGIJA;Sposobnost vršenja rada
+SILA;Uzrok promjene kretanja
+MASA;Mjera tromosti tijela
+BRZINA;Put kroz vrijeme
+SVJETLOST;Elektromagnetni val koji vidimo
+TOPLOTA;Oblik energije, grijanje
+ZVUK;Mehanički val koji čujemo
+VAL;Talas
+TALAS;Val
+MAGNET;Privlači željezo
+STRUJA;Tok elektrona
+NAPON;Mjeri se u voltima
+OTPOR;Mjeri se u omima
+VOLT;Jedinica napona
+AMPER;Jedinica jačine struje
+OM;Jedinica otpora
+VAT;Jedinica snage
+DŽUL;Jedinica energije
+NJUTN;Jedinica sile, i fizičar
+KELVIN;Jedinica temperature
+METAR;Jedinica dužine
+LITAR;Jedinica zapremine
+GRAM;Jedinica mase
+TONA;Hiljadu kilograma
+SEKUNDA;Jedinica vremena
+PLIN;Gas
+GAS;Plin
+KISEONIK;Gas koji udišemo
+VODONIK;Najlakši element
+UGLJENIK;Element dijamanta
+AZOT;Dušik
+DUŠIK;Azot
+HELIJ;Plemeniti gas za balone
+NEON;Gas u reklamnim cijevima
+ARGON;Plemeniti gas
+ZLATO;Metal sa simbolom Au
+SREBRO;Metal sa simbolom Ag
+BAKAR;Metal sa simbolom Cu
+OLOVO;Metal sa simbolom Pb
+CINK;Metal sa simbolom Zn
+KALAJ;Kositar
+ŽIVA;Tečni metal
+ŽELJEZO;Metal sa simbolom Fe
+ČELIK;Legura željeza
+NIKAL;Metal sa simbolom Ni
+KOBALT;Metal sa simbolom Co
+TITAN;Lagan i čvrst metal
+URAN;Radioaktivni metal, i planeta
+RADIJ;Element Marije Kiri
+PLATINA;Plemeniti metal
+SUMPOR;Žuti element, S
+FOSFOR;Element šibica
+HLOR;Element za dezinfekciju
+JOD;Element za rane
+BROM;Element, crveno-smeđa tečnost
+FLUOR;Element u pasti za zube
+KISELINA;Ima pH ispod sedam
+BAZA;Lužina
+OKSID;Spoj s kiseonikom
+KRISTAL;Pravilno građena čvrsta tvar
+PRIZMA;Razlaže svjetlost
+LEĆA;Optičko staklo
+MIKROSKOP;Uređaj za sitne stvari
+TELESKOP;Uređaj za posmatranje zvijezda
+LUPA;Povećalo
+VAGA;Mjeri težinu
+TERMOMETAR;Mjeri temperaturu
+BAROMETAR;Mjeri pritisak zraka
+PLANETA;Kruži oko zvijezde
+ZVIJEZDA;Sunce je jedna od njih
+KOMETA;Repatica
+METEOR;Zvijezda padalica
+GALAKSIJA;Mliječni put, npr.
+ORBITA;Putanja oko planete
+SATELIT;Kruži oko planete
+RAKETA;Letjelica za svemir
+SVEMIR;Kosmos
+KOSMOS;Svemir
+MERKUR;Planeta najbliža Suncu
+VENERA;Zvijezda Danica
+MARS;Crvena planeta
+JUPITER;Najveća planeta
+SATURN;Planeta s prstenovima
+NEPTUN;Najudaljenija planeta
+PLUTON;Patuljasta planeta
+MJESEC;Zemljin satelit
+FIZIKA;Nauka o materiji i kretanju
+HEMIJA;Nauka o tvarima
+BIOLOGIJA;Nauka o živim bićima
+MATEMATIKA;Nauka o brojevima
+GEOLOGIJA;Nauka o Zemlji
+ZBIR;Rezultat sabiranja
+RAZLIKA;Rezultat oduzimanja
+PROIZVOD;Rezultat množenja
+TROUGAO;Lik s tri stranice
+KRUG;Okrugli lik
+KVADRAT;Lik s četiri jednake stranice
+KOCKA;Tijelo sa šest kvadrata
+KUGLA;Okruglo tijelo
+VALJAK;Tijelo s dvije kružne baze
+KUPA;Šiljato okruglo tijelo
+PIRAMIDA;Egipatska grobnica, tijelo
+UGAO;Kut
+KUT;Ugao
+LINIJA;Crta
+TAČKA;Točka
+PRAVAC;Ravna crta bez kraja
+OSA;Os simetrije
+PI;Ludolfov broj
+SINUS;Trigonometrijska funkcija
+ALGEBRA;Grana matematike s x i y
+GEOMETRIJA;Grana o likovima i tijelima
+EDISON;Izumitelj sijalice
+TESLA;Izumitelj naizmjenične struje
+AJNŠTAJN;Otac teorije relativnosti
+DARVIN;Otac teorije evolucije
+KOPERNIK;Sunce je u središtu
+GALILEJ;Ipak se kreće
+KEPLER;Zakoni kretanja planeta
+BOR;Danski fizičar Nils, i drvo
+KIRI;Nobelovka Marija
+PASTER;Izumitelj vakcine protiv bjesnila
+MENDEL;Otac genetike
+ARHIMED;Eureka!
+PITAGORA;Teorem o pravouglom trouglu
+EUKLID;Otac geometrije
+TALES;Grčki matematičar iz Mileta
+LABORATORIJA;Mjesto za eksperimente
+EKSPERIMENT;Ogled
+OGLED;Eksperiment
+TEORIJA;Naučna pretpostavka
+FORMULA;Zapis zakona simbolima
+ROBOT;Automat koji radi umjesto ljudi
+RAČUNAR;Kompjuter
+LASER;Snop svjetlosti
+RADAR;Otkriva avione valovima
+SONAR;Podvodni radar
+VAKCINA;Cjepivo
+DNK;Molekula nasljeđa
+PROCENAT;Postotak
+NAUČNIK;Istraživač
+IZUM;Pronalazak

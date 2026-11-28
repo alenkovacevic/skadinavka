@@ -1,0 +1,236 @@
+# Review of batch 005 (Claude, 2026-11-28). ANSWER|level|clue  or  ANSWER|drop|reason
+PJEVAČKI|easy|... hor, glas
+PJEVAČKI|medium|Vokalni
+EVROPSKA|drop|not a base form
+JAHATI|easy|Sjediti na konju u kasu
+JAHATI|medium|Kao kauboj (glagol)
+NAVODNJAVANJE|easy|Zalijevanje polja
+VISORAVAN|easy|Plato
+RAZGRANIČENJE|easy|Povlačenje granice
+NATALITET|easy|Stopa rađanja
+SLIKARSKI|easy|... platno, kist
+SLIKARSKI|medium|Kao štafelaj (pridjev)
+LITI|easy|Sipati tečnost
+LITI|medium|Pljuštati (kiša)
+LITI|hard|Topiti metal u kalup
+PODZEMLJE|hard|Mafija, kriminalni svijet
+ORAŠASTI|easy|... plodovi
+ORAŠASTI|medium|Kao lješnjak i badem
+HAMBURGER|medium|Pljeskavica u zemički
+PLJESAK|medium|Aplauz
+PALJBA|easy|Pucnjava
+PALJBA|medium|Vatra iz topova
+AUDICIJA|medium|Probno slušanje kandidata
+SLUŠATELJ|drop|Croatian (bs: slušalac)
+CAK|drop|junk
+KULINARSKI|easy|... recept, majstor
+KULINARSKI|medium|Kuharski
+LIMUNOV|drop|weak
+OGULITI|medium|Skinuti koru s krompira
+SNAJPER|easy|Puška s nišanom
+SNAJPER|medium|Strijelac iz zasjede
+VUKOVARSKI|drop|weak
+TROKUT|drop|Croatian (bs: trougao)
+KOKICA|easy|Grickalica uz film
+KOKICA|medium|Pucnuto zrno kukuruza
+KLIZITI|drop|weak
+MAŠINERIJA|easy|Skup mašina
+VIRUSNI|drop|weak
+OPSERVATORIJ|easy|Zvjezdarnica
+PJESMICA|easy|Brojalica ili uspavanka
+PJESMICA|medium|Stihovi za djecu
+GUSTOĆA|drop|Croatian (bs: gustina)
+JEDRILICA|easy|Brod na jedra
+ŠUTA|drop|junk
+ATMOSFERSKI|drop|weak
+ŠPORTSKI|drop|Croatian
+BOMBON|medium|Lizalica ili karamela
+GORIV|drop|weak
+ZAGAĐIVAČ|easy|Fabrika koja dimi
+GINEKOLOŠKI|drop|weak
+NABOJ|easy|Električno punjenje
+SMRZNUT|easy|Zaleđen
+SMRZNUT|medium|Ukočen od hladnoće
+TRIJEM|hard|Natkriveni ulaz s kolonama
+ZALEĐE|easy|Kopno iza obale
+ZALEĐE|medium|Pozadina, podrška
+UGRIZ|easy|Trag zuba
+UGRIZ|medium|Ujed
+ZDJELICA|easy|Mala činija
+LUČENJE|easy|Izlučivanje (žlijezde)
+LUČENJE|medium|Sekrecija
+RETROVIZOR|easy|Ogledalo u autu
+RETROVIZOR|medium|Za pogled unazad
+ŠUMARSKI|drop|weak
+GEOMETRIJSKI|drop|weak
+KUBANSKI|drop|weak
+NAVRATITI|easy|Svratiti nakratko
+NAVRATITI|medium|Posjetiti usput
+ŠPORT|drop|Croatian
+FOSILAN|drop|not the usual form
+SINAGOGA|medium|Jevrejski hram
+DERMATOLOG|easy|Doktor za kožu
+MLADENAC|easy|Mladoženja
+KRSNI|drop|weak
+SMOĆI|drop|weak
+LANJSKI|easy|Prošlogodišnji
+LANJSKI|medium|Kao snijeg od prošle zime
+ŠKORPION|easy|Pustinjski otrovni paukolik
+RECIKLAŽA|easy|Ponovna prerada otpada
+RECIKLAŽA|medium|Plastika u plavi kontejner
+SVIRANJE|easy|Muziciranje
+DIN|drop|junk
+PRAVOSLAVLJE|drop|religion, kept out
+LJUSKA|hard|Oklop oraha
+SKIJA|easy|Daska za snijeg
+SKIJA|medium|Kao Elan (proizvod)
+RAČUNANJE|easy|Sabiranje i oduzimanje
+VESTA|easy|Pleteni prsluk
+VESTA|medium|Džemper bez rukava
+HRVATICA|drop|ethnonym, kept out
+EREKCIJA|drop|unsuitable
+FETUS|drop|unsuitable
+NADMORSKI|easy|... visina
+KAMENČIĆ|easy|Šljunak (jedan)
+POTRČATI|easy|Krenuti trkom
+POTRČATI|medium|Dati se u bijeg
+ALGA|easy|Morska trava
+ALGA|medium|Zelena biljka u akvariju
+MAR|drop|junk
+OPTICAJ|easy|Kruženje novca
+OPTICAJ|medium|Biti u ... (u upotrebi)
+LIGAŠKI|medium|... utakmica, bod
+PREPONA|easy|Prepreka u atletici
+OŠTRICA|easy|Sječivo noža
+OŠTRICA|medium|Rub sablje
+KOLIBA|easy|Drvena kućica u šumi
+PROKUHATI|easy|Kuhati dok ne proključa
+KRALJEŽNICA|drop|Croatian (bs: kičma)
+INFEKTIVAN|medium|Kontagiozan
+KATASTARSKI|drop|weak
+KVASAC|easy|Gljivica za dizanje tijesta
+MAKARSKI|drop|weak
+SKANDINAVSKI|easy|Kao Švedska i Norveška
+UDARANJE|drop|weak
+HORMONSKI|drop|weak
+AUSTRIJANAC|medium|Mocart po narodnosti
+VINOV|easy|... loza
+OSMANLIJSKI|drop|weak
+MARGARIN|easy|Biljni namaz umjesto putera
+SVINJETINA|easy|Meso od prasadi
+DORUČKOVATI|easy|Jesti ujutro
+RUČATI|easy|Sjesti za podnevni obrok
+BUBREŽNI|drop|weak
+UGLJENI|drop|weak
+PLANTAŽA|hard|Za kafu ili kakao
+KONJIČKI|drop|weak
+MINARET|hard|Odatle se uči ezan
+KAŠA|easy|Topli obrok od žitarica
+KOŠTAC|drop|junk
+PRIROD|drop|not a word
+VODENJAK|easy|Vodozemac s repom
+VODENJAK|medium|Daždevnjakov rođak
+DOLAC|drop|junk
+SKUTER|easy|Motocikl s niskim sjedištem
+SKUTER|medium|Vespa, npr.
+OKOLIŠNI|drop|weak
+OBRADIV|drop|weak
+MAGNETSKI|drop|weak
+SERUM|easy|Tečni dio krvi
+JARANA|drop|junk
+EKIPNI|drop|weak
+ULOV|easy|Ono što ribar donese
+SAMAC|easy|Neženja
+SAMAC|medium|Usamljenik
+MEMORIJAL|medium|Spomen-obilježje
+ODRON|easy|Klizanje kamenja niz padinu
+MATEMATIČAR|medium|Rješava jednačine
+PERAD|easy|Kokoši, patke i guske
+SOJ|easy|Vrsta, rasa
+SOJ|medium|Virusni ... (varijanta)
+DUDA|drop|wrong meaning
+LEGLO|easy|Grupa mladunaca
+STERILAN|easy|Bez mikroba
+HARDVER|easy|Fizički dio kompjutera
+POLUMJESEC|easy|Simbol na džamiji
+ELASTIČNOST|medium|Rastezljivost
+ZADARSKI|drop|weak
+VEČERATI|easy|Jesti uveče
+KVARTA|drop|junk
+NEPORAŽEN|medium|Bez izgubljene utakmice
+PROGNANIK|easy|Izgnanik
+PROGNANIK|medium|Izbjeglica
+SILIKON|medium|Materijal za implantate
+ZLATAR|easy|Draguljar
+ZLATAR|medium|Kujundžija
+OLUJAN|easy|Vjetrovit i kišovit
+STIMULANS|easy|Podsticaj
+PODSVIJEST|easy|Snovi dolaze iz nje
+PODSVIJEST|medium|Frojdov pojam
+BRUTO|easy|Prije odbitka poreza
+EKVIVALENT|easy|Istovrijedna zamjena
+BODOVANJE|easy|Dodjela poena
+DROGIRATI|drop|unsuitable
+LJEKARNA|drop|Croatian (bs: apoteka)
+SPOLNO|drop|unsuitable
+LIMFNI|drop|weak
+OSJETILO|drop|Croatian (bs: čulo)
+DIŠNI|drop|weak
+TENISICA|easy|Sportska patika
+ČEH|easy|Stanovnik Praga
+ČEH|medium|Kafka po rođenju
+KARNEVAL|easy|Maskenbal na ulicama
+VULKANSKI|easy|... pepeo, krater
+PAŠNJAK|medium|Trava za ispašu
+PERIODIČAN|hard|Kao kometa Halej (pojava)
+BEHAR|hard|Mostarski časopis i cvijet
+PILIĆ|easy|Mlado kokoši
+EPILEPSIJA|easy|Padavica
+KARATI|drop|junk
+ALPSKI|medium|Kao Mon Blan (pridjev)
+AVIJACIJA|medium|Vazduhoplovstvo
+ILIRSKI|medium|Kao Daorson (pridjev)
+BABIN|drop|weak
+DIJAGONALA|medium|Spaja suprotne uglove
+ISTANBULSKI|drop|weak
+KOMET|drop|Croatian form (bs: kometa)
+PJEŠČAN|medium|... plaža, sat
+AUTOGOL|easy|Gol u vlastitu mrežu
+GOVEDO|easy|Krava ili bik
+ANALNI|drop|unsuitable
+AMBROZIJA|easy|Hrana bogova
+PATULJAK|hard|Snjeguljičin pratilac
+UKOPATI|medium|Pokopati mrtvaca
+PUSTINJSKI|easy|... lisica, pijesak
+ŠPILJA|drop|Croatian (bs: pećina)
+DEFANZIVAN|medium|Odbrambeni
+POIGRAVATI|easy|Igrati se s nekim
+HENDIKEP|easy|Prepreka, nedostatak
+HENDIKEP|medium|Teret u utrci konja
+MEMORIJSKI|drop|weak
+RAĐEN|drop|junk
+CELER|easy|Korjenasto povrće za supu
+CELER|medium|Zelen za salatu
+ARTILJERIJA|drop|military
+SILIKONSKI|drop|weak
+SOLANA|easy|Mjesto proizvodnje soli
+SOLANA|medium|Kao ona u Tuzli
+VOJVOĐANSKI|drop|weak
+KAMENOLOM|easy|Mjesto vađenja kamena
+MJESEČEV|easy|... mijene, svjetlost
+RIBATI|drop|junk
+GROBAN|drop|junk
+KONTRANAPAD|medium|Brzi protivudar
+PODBACITI|easy|Ne ispuniti očekivanja
+PODBACITI|medium|Omanuti
+SOLIST|medium|Solo izvođač
+PLANINARENJE|easy|Šetnja po planinama
+BRONCA|drop|Croatian form (bs: bronza)
+JASLICE|medium|Vrtić za bebe
+KUPALIŠTE|easy|Bazen ili plaža na rijeci
+JAL|drop|junk
+ISTARSKI|drop|weak
+RAZGRANIČENJE|easy|Određivanje međe
+AUSTRIJANAC|easy|Stanovnik Salcburga
+POIGRAVATI|easy|Šaliti se, zadirkivati (se)
+KAMENOLOM|easy|Tu se vadi granit
