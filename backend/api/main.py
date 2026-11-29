@@ -1,15 +1,15 @@
 """HTTP API for the skandinavka generator (spec: API v1)."""
 from __future__ import annotations
 
+import hashlib
+import hmac
 import logging
 import os
 import secrets
 import threading
-import time
-from collections import defaultdict, deque
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Deque, Dict, Optional
+from typing import Dict, Optional
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
@@ -20,6 +20,8 @@ from skandi.generator import DIFFICULTIES, SIZES, Options
 from skandi.pack import latest_pack_version, load_pack_version
 from skandi.puzzle import build_puzzle
 
+from .bank import LIVE_WINDOW, bank_key
+from .bank import refill as bank_refill
 from .pool import PuzzlePool
 from .store import open_store
 
@@ -33,7 +35,13 @@ REPORT_HIDE_THRESHOLD = 3
 # Sync mode builds each puzzle inside the request instead of in background worker
 # processes. Serverless functions (Vercel) cannot keep a process pool or job state
 # between requests, so sync mode is the default there.
+# In sync mode requests are served from the puzzle bank in the database (api/bank.py),
+# which a schedule refills (vercel.json -> POST /api/internal/refill).
 SYNC = os.environ.get("SKANDI_SYNC", "1" if ON_VERCEL else "0") == "1"
+BANK_PER_KEY = int(os.environ.get("SKANDI_BANK_PER_KEY", "5"))
+# Seconds one refill call may spend building; the function limit is 300 s and a
+# large grid can take ~17 s in the worst case.
+BANK_BUDGET = float(os.environ.get("SKANDI_BANK_BUDGET", "200"))
 
 logging.basicConfig(level=logging.INFO)
 state: Dict = {}
@@ -87,18 +95,11 @@ class ReportRequest(BaseModel):
 
 # ------------------------------------------------------------ rate limit
 
-_live_hits: Dict[str, Deque[float]] = defaultdict(deque)
-
-
 def _allow_live(ip: str) -> bool:
-    now = time.time()
-    q = _live_hits[ip]
-    while q and q[0] < now - 3600:
-        q.popleft()
-    if len(q) >= LIVE_LIMIT_PER_HOUR:
-        return False
-    q.append(now)
-    return True
+    """Per-client limit on live generation. Counted in the database, so it holds
+    across serverless instances. IPs are stored hashed."""
+    ip_hash = hashlib.sha256(f"skandi|{ip}".encode()).hexdigest()[:16]
+    return S()["store"].hit_live(ip_hash, LIVE_LIMIT_PER_HOUR, LIVE_WINDOW)
 
 
 # --------------------------------------------------------------- routes
@@ -131,25 +132,41 @@ def create_puzzle(req: PuzzleRequest, request: Request):
     except ValueError as e:
         raise HTTPException(400, str(e))
     pool: Optional[PuzzlePool] = S()["pool"]
-    if pool:
-        code = pool.take(opts)
-        if code:
-            return {"status": "ready", "code": code}
+    store = S()["store"]
+    code = pool.take(opts) if pool else store.take_ready(pack.version, bank_key(opts))
+    if code:
+        return {"status": "ready", "code": code}
     if not _allow_live(_client_ip(request)):
         raise HTTPException(429, "Previše novih skandinavki u kratkom vremenu. Pokušajte malo kasnije.")
     if pool:
         return {"status": "pending", "jobId": pool.start_job(opts)}
     # sync mode: build it now (about 2 s for a medium grid) and return the code
     puzzle = build_puzzle(pack, opts, secrets.randbelow(2**31))
-    S()["store"].save_puzzle(puzzle)
+    store.save_puzzle(puzzle)
     return {"status": "ready", "code": puzzle["code"]}
 
 
 def _client_ip(request: Request) -> str:
-    fwd = request.headers.get("x-forwarded-for")
-    if fwd:
-        return fwd.split(",")[0].strip()
+    # Vercel overwrites X-Forwarded-For with the real client IP, so it can be trusted
+    # there. Anywhere else a client can set it, so use the socket address.
+    if ON_VERCEL:
+        fwd = request.headers.get("x-forwarded-for")
+        if fwd:
+            return fwd.split(",")[0].strip()
     return request.client.host if request.client else "unknown"
+
+
+@app.post("/api/internal/refill")
+def refill_bank(request: Request):
+    """Called by the `refill-bank` schedule (vercel.json). Vercel sends
+    `Authorization: Bearer $CRON_SECRET`; without CRON_SECRET the route is off."""
+    secret = os.environ.get("CRON_SECRET")
+    if not secret:
+        raise HTTPException(404, "not found")
+    if not hmac.compare_digest(request.headers.get("authorization", ""), f"Bearer {secret}"):
+        raise HTTPException(401, "unauthorized")
+    st = S()
+    return bank_refill(st["store"], st["pack"], BANK_PER_KEY, BANK_BUDGET)
 
 
 @app.get("/api/jobs/{job_id}")
@@ -186,8 +203,12 @@ def report(req: ReportRequest):
 @app.get("/api/health")
 def health():
     st = S()
+    bank = None
+    if SYNC:
+        counts = st["store"].ready_counts(st["pack"].version)
+        bank = {"ready": sum(counts.values()), "keys": len(counts)}
     return {"ok": True, "pack": st["pack"].version, "mode": "sync" if SYNC else "pool",
-            "pool": st["pool"].stats() if st["pool"] else None}
+            "pool": st["pool"].stats() if st["pool"] else None, "bank": bank}
 
 
 # ------------------------------------------------------- built frontend

@@ -1,7 +1,13 @@
 """Storage for puzzles and clue reports.
 
 Postgres when DATABASE_URL (or POSTGRES_URL) is set, as on Vercel with Neon;
-otherwise a local SQLite file. Both use the same two tables.
+otherwise a local SQLite file. Both use the same tables:
+
+* puzzle        every puzzle ever served (share links read it)
+* report        clue reports
+* ready_puzzle  the bank: generated puzzles nobody has been given yet, per
+                pack and options key. A request takes (deletes) one row.
+* live_hit      live generations per client (hashed IP), for the rate limit
 """
 from __future__ import annotations
 
@@ -32,6 +38,18 @@ CREATE TABLE IF NOT EXISTS report (
     handled     INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS report_clue ON report (clue_key);
+CREATE TABLE IF NOT EXISTS ready_puzzle (
+    code        TEXT PRIMARY KEY,
+    pack        TEXT NOT NULL,
+    key         TEXT NOT NULL,
+    created_at  REAL NOT NULL
+);
+CREATE INDEX IF NOT EXISTS ready_key ON ready_puzzle (pack, key, created_at);
+CREATE TABLE IF NOT EXISTS live_hit (
+    ip          TEXT NOT NULL,
+    created_at  REAL NOT NULL
+);
+CREATE INDEX IF NOT EXISTS live_hit_ip ON live_hit (ip, created_at);
 """
 
 POSTGRES_SCHEMA = [
@@ -53,6 +71,18 @@ POSTGRES_SCHEMA = [
         handled     INTEGER NOT NULL DEFAULT 0
     )""",
     "CREATE INDEX IF NOT EXISTS report_clue ON report (clue_key)",
+    """CREATE TABLE IF NOT EXISTS ready_puzzle (
+        code        TEXT PRIMARY KEY,
+        pack        TEXT NOT NULL,
+        key         TEXT NOT NULL,
+        created_at  DOUBLE PRECISION NOT NULL
+    )""",
+    "CREATE INDEX IF NOT EXISTS ready_key ON ready_puzzle (pack, key, created_at)",
+    """CREATE TABLE IF NOT EXISTS live_hit (
+        ip          TEXT NOT NULL,
+        created_at  DOUBLE PRECISION NOT NULL
+    )""",
+    "CREATE INDEX IF NOT EXISTS live_hit_ip ON live_hit (ip, created_at)",
 ]
 
 
@@ -72,13 +102,60 @@ class Store:
             self._db.executescript(SQLITE_SCHEMA)
             self._db.commit()
 
-    def save_puzzle(self, puzzle: Dict) -> None:
+    def save_puzzle(self, puzzle: Dict, ready_key: Optional[str] = None) -> None:
+        """Save a puzzle; with `ready_key`, also put it in the bank for that key."""
+        now = time.time()
         with self._lock:
             self._db.execute(
                 "INSERT OR IGNORE INTO puzzle (code, pack, seed, options, grid, created_at) VALUES (?,?,?,?,?,?)",
                 (puzzle["code"], puzzle["pack"], puzzle["seed"], json.dumps(puzzle["options"]),
-                 json.dumps(puzzle, ensure_ascii=False), time.time()),
+                 json.dumps(puzzle, ensure_ascii=False), now),
             )
+            if ready_key is not None:
+                self._db.execute(
+                    "INSERT OR IGNORE INTO ready_puzzle (code, pack, key, created_at) VALUES (?,?,?,?)",
+                    (puzzle["code"], puzzle["pack"], ready_key, now),
+                )
+            self._db.commit()
+
+    def take_ready(self, pack: str, key: str) -> Optional[str]:
+        """Remove the oldest banked puzzle for (pack, key) and return its code."""
+        with self._lock:
+            row = self._db.execute(
+                "SELECT code FROM ready_puzzle WHERE pack = ? AND key = ? ORDER BY created_at LIMIT 1",
+                (pack, key),
+            ).fetchone()
+            if row is None:
+                return None
+            self._db.execute("DELETE FROM ready_puzzle WHERE code = ?", (row["code"],))
+            self._db.commit()
+        return row["code"]
+
+    def ready_counts(self, pack: str) -> Dict[str, int]:
+        with self._lock:
+            rows = self._db.execute(
+                "SELECT key, COUNT(*) AS n FROM ready_puzzle WHERE pack = ? GROUP BY key", (pack,)
+            ).fetchall()
+        return {r["key"]: int(r["n"]) for r in rows}
+
+    def hit_live(self, ip: str, limit: int, window: float) -> bool:
+        """Record a live generation for `ip` unless it already has `limit` in the last `window` seconds."""
+        now = time.time()
+        with self._lock:
+            row = self._db.execute(
+                "SELECT COUNT(*) AS n FROM live_hit WHERE ip = ? AND created_at > ?", (ip, now - window)
+            ).fetchone()
+            if int(row["n"]) >= limit:
+                return False
+            self._db.execute("INSERT INTO live_hit (ip, created_at) VALUES (?,?)", (ip, now))
+            self._db.commit()
+        return True
+
+    def prune(self, pack: str, live_before: float) -> None:
+        """Drop banked puzzles of other packs and old rate-limit rows."""
+        with self._lock:
+            self._db.execute("DELETE FROM ready_puzzle WHERE pack <> ?", (pack,))
+            self._db.execute("DELETE FROM live_hit WHERE created_at < ?", (live_before,))
             self._db.commit()
 
     def get_puzzle(self, code: str) -> Optional[Dict]:
@@ -122,14 +199,61 @@ class PostgresStore:
     def _connect(self):
         return self._psycopg.connect(self._url, autocommit=True, connect_timeout=10)
 
-    def save_puzzle(self, puzzle: Dict) -> None:
+    def save_puzzle(self, puzzle: Dict, ready_key: Optional[str] = None) -> None:
+        """Save a puzzle; with `ready_key`, also put it in the bank for that key."""
+        now = time.time()
         with self._connect() as conn:
             conn.execute(
                 "INSERT INTO puzzle (code, pack, seed, options, grid, created_at) VALUES (%s,%s,%s,%s,%s,%s) "
                 "ON CONFLICT (code) DO NOTHING",
                 (puzzle["code"], puzzle["pack"], puzzle["seed"], json.dumps(puzzle["options"]),
-                 json.dumps(puzzle, ensure_ascii=False), time.time()),
+                 json.dumps(puzzle, ensure_ascii=False), now),
             )
+            if ready_key is not None:
+                conn.execute(
+                    "INSERT INTO ready_puzzle (code, pack, key, created_at) VALUES (%s,%s,%s,%s) "
+                    "ON CONFLICT (code) DO NOTHING",
+                    (puzzle["code"], puzzle["pack"], ready_key, now),
+                )
+
+    def take_ready(self, pack: str, key: str) -> Optional[str]:
+        """Remove the oldest banked puzzle for (pack, key) and return its code.
+        SKIP LOCKED: two concurrent requests never get the same puzzle."""
+        with self._connect() as conn:
+            row = conn.execute(
+                "DELETE FROM ready_puzzle WHERE code = ("
+                "  SELECT code FROM ready_puzzle WHERE pack = %s AND key = %s"
+                "  ORDER BY created_at LIMIT 1 FOR UPDATE SKIP LOCKED"
+                ") RETURNING code",
+                (pack, key),
+            ).fetchone()
+        return row[0] if row else None
+
+    def ready_counts(self, pack: str) -> Dict[str, int]:
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT key, COUNT(*) FROM ready_puzzle WHERE pack = %s GROUP BY key", (pack,)
+            ).fetchall()
+        return {r[0]: int(r[1]) for r in rows}
+
+    def hit_live(self, ip: str, limit: int, window: float) -> bool:
+        """Record a live generation for `ip` unless it already has `limit` in the last `window` seconds.
+        Not atomic: two simultaneous requests can both pass at the limit, which is fine here."""
+        now = time.time()
+        with self._connect() as conn:
+            n = conn.execute(
+                "SELECT COUNT(*) FROM live_hit WHERE ip = %s AND created_at > %s", (ip, now - window)
+            ).fetchone()[0]
+            if int(n) >= limit:
+                return False
+            conn.execute("INSERT INTO live_hit (ip, created_at) VALUES (%s,%s)", (ip, now))
+        return True
+
+    def prune(self, pack: str, live_before: float) -> None:
+        """Drop banked puzzles of other packs and old rate-limit rows."""
+        with self._connect() as conn:
+            conn.execute("DELETE FROM ready_puzzle WHERE pack <> %s", (pack,))
+            conn.execute("DELETE FROM live_hit WHERE created_at < %s", (live_before,))
 
     def get_puzzle(self, code: str) -> Optional[Dict]:
         with self._connect() as conn:

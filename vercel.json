@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["fra1"],
   "services": {
     "backend": {
       "root": "backend",
@@ -17,5 +18,12 @@
   "rewrites": [
     { "source": "/api/(.*)", "destination": { "service": "backend" } },
     { "source": "/(.*)", "destination": { "service": "web" } }
-  ]
+  ],
+  "schedules": {
+    "refill-bank": {
+      "schedule": "0 * * * *",
+      "path": "/api/internal/refill",
+      "requestMethod": "POST"
+    }
+  }
 }
