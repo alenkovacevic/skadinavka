@@ -4,7 +4,7 @@
 
 *Bosanska skandinavka po vašem izboru: nova mreža svaki put, u pregledniku ili na papiru.*
 
-[![Play](https://img.shields.io/badge/play-skadinavka.vercel.app-2b59c3)](https://skadinavka.vercel.app)
+[![Play](https://img.shields.io/badge/play-skandinavka.com-2b59c3)](https://skandinavka.com)
 [![Code: GPL-2.0](https://img.shields.io/badge/code-GPL--2.0-blue)](LICENSE)
 [![Data: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)](data/LICENSE.md)
 
@@ -128,7 +128,7 @@ spec/              product spec
 
 ## Status and roadmap
 
-This is a working first version, live at [skadinavka.vercel.app](https://skadinavka.vercel.app). The [product spec](spec/Skandinavka%20generator%20%E2%80%94%20product%20spec.md) sets the targets.
+This is a working first version, live at [skandinavka.com](https://skandinavka.com). The [product spec](spec/Skandinavka%20generator%20%E2%80%94%20product%20spec.md) sets the targets.
 
 | Target from the spec | Now (pack `bs-5`, banked puzzles, median of 8 per topic) |
 | --- | --- |
