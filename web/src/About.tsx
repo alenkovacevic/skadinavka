@@ -169,6 +169,17 @@ export function About() {
           ograničio broj novih mreža po osobi, najduže dva sata čuvamo skraćeni otisak (hash) vaše IP adrese,
           a ne samu adresu.
         </p>
+        <p>
+          Za osnovnu statistiku posjeta koristimo Vercel Web Analytics, koji ne koristi kolačiće. Bilježi se
+          koja je stranica otvorena, odakle ste došli, zemlja te vrsta preglednika, operativnog sistema i
+          uređaja. IP adresa se ne čuva, a posjete se razlikuju samo po anonimnom otisku koji se briše nakon
+          24 sata, pa vas ne možemo pratiti iz dana u dan.
+        </p>
+        <p>
+          Vercel Speed Insights, također bez kolačića, mjeri koliko brzo se stranice učitavaju i reaguju. Uz
+          te mjere šalje se adresa stranice, vrsta uređaja, preglednika i veze te zemlja, bez ikakvog
+          podatka po kojem bi se mogli prepoznati.
+        </p>
       </section>
     </article>
   )
