@@ -214,7 +214,8 @@ main { flex: 1 0 auto; width: 100%; }
 .title-meta { font: 500 11.5px Inter, sans-serif; fill: #c9ccd3; }
 .grid-border { fill: none; stroke: var(--g-line); stroke-width: 2.4; pointer-events: none; }
 
-.sol-boxes { display: flex; gap: 6px; flex-wrap: wrap; }
+.sol-boxes { display: flex; gap: 6px 18px; flex-wrap: wrap; }
+.sol-word { display: flex; gap: 6px; flex-wrap: wrap; }
 .sol-box {
   position: relative; width: 40px; height: 40px; background: #ffffff; color: #16181d; border: 1.5px solid #16181d;
   display: grid; place-items: center; font-weight: 600; font-size: 20px;
@@ -329,7 +330,9 @@ main { flex: 1 0 auto; width: 100%; }
   .print-bottom-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2.5mm; }
   .print-label { font: 600 8.5pt Inter, sans-serif; color: #5a5f69; }
   .print-sol { display: flex; align-items: center; gap: 3mm; }
-  .print-sol-boxes { display: flex; gap: 1.2mm; }
+  .print-sol { flex-wrap: wrap; }
+  .print-sol-boxes { display: flex; gap: 1.2mm 4mm; flex-wrap: wrap; }
+  .print-sol-word { display: flex; gap: 1.2mm; }
   .print-sol-box { position: relative; width: 7.5mm; height: 8.5mm; background: #fff; border: .35mm solid #2447d6; }
   .print-sol-box small { position: absolute; top: .6mm; left: .9mm; font: 700 6.5pt/1 Inter, sans-serif; color: #2447d6; }
   .print-howto { flex: 1; background: #f3f3ef; border-radius: 2mm; padding: 2.5mm 3.5mm; font: 400 8.5pt/1.4 Inter, sans-serif; color: #3a3e46; }

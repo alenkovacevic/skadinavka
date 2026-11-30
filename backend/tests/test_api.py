@@ -107,3 +107,16 @@ def test_hidden_topic_is_neither_listed_nor_requestable(client):
     slugs = {t["slug"] for t in client.get("/api/topics?lang=bs").json()["topics"]}
     assert "knjizevnost" not in slugs and "bih" in slugs
     assert client.post("/api/puzzles", json={"topic": "knjizevnost", "size": "small"}).status_code == 400
+
+
+def test_special_edition_keeps_its_clues(client):
+    from api import main
+    from skandi.generator import Options
+    from skandi.puzzle import build_puzzle
+    p = build_puzzle(main.S()["pack"], Options(size="small"), 7)
+    p["code"] = "edtest1"
+    p["edition"] = {"code": "edtest1", "kicker": "POSEBNO IZDANJE", "subtitle": "Test"}
+    main.S()["store"].save_puzzle(p)
+    seen = ",".join(c["clueKey"] for c in p["clues"])
+    got = client.get("/api/puzzles/edtest1", params={"seen": seen}).json()
+    assert [c["text"] for c in got["clues"]] == [c["text"] for c in p["clues"]]

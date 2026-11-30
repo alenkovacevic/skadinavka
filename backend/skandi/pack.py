@@ -69,6 +69,9 @@ class Pack:
     topics: List[Topic]
     words: List[Word]
     by_cells: Dict[Tuple[str, ...], Word] = field(default_factory=dict)
+    # word id -> weight factor; special editions use it to favour letters their
+    # fixed solution needs (F, H). Empty for published packs.
+    boost: Dict[int, float] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         self.by_cells = {w.cells: w for w in self.words}
@@ -187,7 +190,7 @@ def word_weights(pack: Pack, topic: Optional[str], difficulty: str,
             wt *= FILLER_WEIGHT
         if topic and topic in w.topics:
             wt *= topic_boost
-        out[w.id] = wt
+        out[w.id] = wt * pack.boost.get(w.id, 1.0)
     return out
 
 

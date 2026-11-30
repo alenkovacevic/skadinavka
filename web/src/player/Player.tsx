@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { reportClue } from '../api'
 import type { Dir, Puzzle } from '../types'
-import { LETTERS } from '../types'
+import { LETTERS, solutionWords } from '../types'
 import { Confetti } from './Confetti'
 import { Grid } from './Grid'
 import { Keyboard } from './Keyboard'
@@ -297,7 +297,9 @@ export function Player({ puzzle, onNew, creating }: Props) {
   }
   const wordList = word !== undefined ? m.wordCells[word] : []
 
-  const solutionWord = puzzle.solution?.cells.map(([r, c]) => m.answers[r * m.W + c]).join('') ?? ''
+  const solWords = solutionWords(puzzle.solution)
+  const solLetters = puzzle.solution?.cells.map(([r, c]) => m.answers[r * m.W + c]) ?? []
+  const solutionWord = solWords.map((w) => w.map((k) => solLetters[k]).join('')).join(' ')
   const solutionTyped = puzzle.solution?.cells.map(([r, c]) => entries[r * m.W + c] || '') ?? []
 
   const share = async () => {
@@ -332,6 +334,7 @@ export function Player({ puzzle, onNew, creating }: Props) {
         <div>
           <h1 className="puzzle-title">{puzzle.title}</h1>
           <p className="puzzle-meta">
+            {puzzle.edition && `${puzzle.edition.subtitle} · `}
             {sizeName} · {m.W} × {m.H} · {diffName} · br. {puzzle.code.toUpperCase()}
           </p>
         </div>
@@ -411,8 +414,10 @@ export function Player({ puzzle, onNew, creating }: Props) {
                 <span className="muted">{puzzle.solution.length} slova</span>
               </div>
               <div className="sol-boxes" aria-label={`Skriveno rješenje: ${solutionTyped.map((t) => t || 'prazno').join(', ')}`}>
-                {solutionTyped.map((t, k) => (
-                  <span className="sol-box" key={k}><small>{k + 1}</small>{t}</span>
+                {solWords.map((w, j) => (
+                  <span className="sol-word" key={j}>
+                    {w.map((k) => <span className="sol-box" key={k}><small>{k + 1}</small>{solutionTyped[k]}</span>)}
+                  </span>
                 ))}
               </div>
               <p className="hint">Slova iz polja s brojem, poredana od 1 do {puzzle.solution.length}, daju rješenje.</p>
@@ -487,7 +492,7 @@ export function Player({ puzzle, onNew, creating }: Props) {
               </>
             )}
             <div className="modal-list">
-              <button type="button" className="btn btn-primary" onClick={() => { setShowDone(false); onNew() }}>Nova skandinavka na ovu temu</button>
+              <button type="button" className="btn btn-primary" onClick={() => { setShowDone(false); onNew() }}>{puzzle.edition ? 'Nova skandinavka' : 'Nova skandinavka na ovu temu'}</button>
               <button type="button" className="btn" onClick={() => window.print()}>Štampaj</button>
             </div>
           </div>

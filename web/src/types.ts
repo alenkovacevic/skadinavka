@@ -37,8 +37,23 @@ export interface Puzzle {
   cells: CellKind[]
   clues: Clue[]
   answers: string
-  solution: { length: number; cells: [number, number][] } | null
+  /** `words`: lengths of the solution's words when it has several ("HACK THE FUTURE") */
+  solution: { length: number; cells: [number, number][]; words?: number[] } | null
   stats: Record<string, number | boolean>
+  /** special edition for an event: labels for the title area and print */
+  edition?: { code: string; kicker: string; subtitle: string }
+}
+
+/** Indexes into solution.cells, one array per solution word. */
+export function solutionWords(sol: Puzzle['solution']): number[][] {
+  if (!sol) return []
+  const out: number[][] = []
+  let k = 0
+  for (const len of sol.words ?? [sol.length]) {
+    out.push(Array.from({ length: len }, (_, j) => k + j))
+    k += len
+  }
+  return out
 }
 
 export type Size = 'small' | 'medium' | 'large'

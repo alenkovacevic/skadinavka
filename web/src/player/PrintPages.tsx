@@ -4,6 +4,7 @@ import { LogoMark, SITE_HOST } from '../Logo'
 import { qrEncode } from '../qr'
 import { Grid } from './Grid'
 import type { Model } from './model'
+import { solutionWords } from '../types'
 
 const DIFF_NAME = { easy: 'Lako', medium: 'Srednje teško', hard: 'Teško' } as const
 const NO_ENTRIES: string[] = []
@@ -52,11 +53,14 @@ function PrintPagesImpl({ m, solutionWord }: { m: Model; solutionWord: string })
   const code = puzzle.code.toUpperCase()
   const link = `https://${SITE_HOST}/p/${puzzle.code}`
   const solLen = puzzle.solution?.length ?? 0
+  const solWords = solutionWords(puzzle.solution)
   return (
     <div className="print-only print-pages">
       <section className="print-page">
         <Band />
         <div className="print-tags">
+          {puzzle.edition && <span className="print-tag is-topic">{puzzle.edition.kicker}</span>}
+          {puzzle.edition && <span className="print-tag">{puzzle.edition.subtitle}</span>}
           <span className="print-tag is-topic">{puzzle.title}</span>
           <span className="print-tag">{W} × {H}</span>
           <span className="print-tag">{DIFF_NAME[puzzle.options.difficulty]}</span>
@@ -72,7 +76,11 @@ function PrintPagesImpl({ m, solutionWord }: { m: Model; solutionWord: string })
               <div className="print-sol">
                 <span className="print-label">Skriveno rješenje</span>
                 <span className="print-sol-boxes">
-                  {Array.from({ length: solLen }, (_, k) => <span className="print-sol-box" key={k}><small>{k + 1}</small></span>)}
+                  {solWords.map((w, j) => (
+                    <span className="print-sol-word" key={j}>
+                      {w.map((k) => <span className="print-sol-box" key={k}><small>{k + 1}</small></span>)}
+                    </span>
+                  ))}
                 </span>
               </div>
             )}

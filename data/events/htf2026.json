@@ -1,0 +1,431 @@
+{
+  "code": "htf2026",
+  "topic": "htf",
+  "title": "Hack The Future",
+  "kicker": "POSEBNO IZDANJE",
+  "subtitle": "Cazin · 11. 12. 2026.",
+  "solution": "HACK THE FUTURE",
+  "size": "large",
+  "difficulty": "medium",
+  "source": "https://www.hackthefuture.ba/ (read 2026-12-01)",
+  "include_topics": [
+    "nauka"
+  ],
+  "topic_boost": 8,
+  "letter_boost": {
+    "F": 6,
+    "H": 6,
+    "C": 4,
+    "U": 1.5
+  },
+  "words": [
+    {
+      "answer": "CAZIN",
+      "clues": [
+        "Grad domaćin Hack The Future"
+      ]
+    },
+    {
+      "answer": "UNA",
+      "clues": [
+        "Rijeka koja teče kroz Bihać"
+      ]
+    },
+    {
+      "answer": "BIHAĆ",
+      "clues": [
+        "Grad na Uni, susjed Cazina"
+      ]
+    },
+    {
+      "answer": "KRAJINA",
+      "clues": [
+        "Regija Cazina i Bihaća"
+      ]
+    },
+    {
+      "answer": "OSTROŽAC",
+      "clues": [
+        "Dvorac nadomak Cazina"
+      ]
+    },
+    {
+      "answer": "USK",
+      "clues": [
+        "FabLab ..., organizator"
+      ]
+    },
+    {
+      "answer": "LAB",
+      "clues": [
+        "Fab... USK, organizator"
+      ]
+    },
+    {
+      "answer": "NAUKA",
+      "clues": [
+        "Dan ... (povod konferencije)"
+      ]
+    },
+    {
+      "answer": "DAN",
+      "clues": [
+        "... nauke, povod konferencije"
+      ]
+    },
+    {
+      "answer": "ČOVJEK",
+      "clues": [
+        "Budućnost je ... (slogan)"
+      ]
+    },
+    {
+      "answer": "BUDUĆNOST",
+      "clues": [
+        "Zajedno je gradimo (slogan)"
+      ]
+    },
+    {
+      "answer": "ZNANJE",
+      "clues": [
+        "..., saradnja, inovacije (slogan)"
+      ]
+    },
+    {
+      "answer": "SARADNJA",
+      "clues": [
+        "Znanje, ..., inovacije (slogan)"
+      ]
+    },
+    {
+      "answer": "INOVACIJA",
+      "clues": [
+        "Nova ideja koja mijenja svijet"
+      ]
+    },
+    {
+      "answer": "IDEJA",
+      "clues": [
+        "Početak svakog izuma"
+      ]
+    },
+    {
+      "answer": "DIJALOG",
+      "clues": [
+        "Otvoren ... (slogan Dana nauke)"
+      ]
+    },
+    {
+      "answer": "TEHNOLOGIJA",
+      "clues": [
+        "Nauka, ..., ljudi (slogan)"
+      ]
+    },
+    {
+      "answer": "PANEL",
+      "clues": [
+        "Budućnost, da li smo spremni?"
+      ]
+    },
+    {
+      "answer": "GOVORNIK",
+      "clues": [
+        "Učesnik konferencije za mikrofonom"
+      ]
+    },
+    {
+      "answer": "TIM",
+      "clues": [
+        "Potreban za kibernetičke incidente?"
+      ]
+    },
+    {
+      "answer": "INCIDENT",
+      "clues": [
+        "Kibernetički ..., posao za tim"
+      ]
+    },
+    {
+      "answer": "NEPRIJATELJ",
+      "clues": [
+        "Nevidljivi ... (B. Ohranović)"
+      ]
+    },
+    {
+      "answer": "IZAZOV",
+      "clues": [
+        "Problem ili ... (T. Milun)"
+      ]
+    },
+    {
+      "answer": "KREATOR",
+      "clues": [
+        "Od korisnika do ... (E. Klapija)"
+      ]
+    },
+    {
+      "answer": "KORISNIK",
+      "clues": [
+        "Od ... do kreatora (E. Klapija)"
+      ]
+    },
+    {
+      "answer": "SIGURNOST",
+      "clues": [
+        "Kibernetička ..., tema konferencije"
+      ]
+    },
+    {
+      "answer": "ZAŠTITA",
+      "clues": [
+        "Odbrana sistema od upada"
+      ]
+    },
+    {
+      "answer": "HAKER",
+      "clues": [
+        "Upada u tuđe računare"
+      ]
+    },
+    {
+      "answer": "NAPAD",
+      "clues": [
+        "Hakerski ... na server"
+      ]
+    },
+    {
+      "answer": "VIRUS",
+      "clues": [
+        "Zlonamjerni program na računaru"
+      ]
+    },
+    {
+      "answer": "LOZINKA",
+      "clues": [
+        "Štiti nalog, ne dijeli se"
+      ]
+    },
+    {
+      "answer": "ŠIFRA",
+      "clues": [
+        "Tajna kombinacija za pristup"
+      ]
+    },
+    {
+      "answer": "SERVER",
+      "clues": [
+        "Računar koji poslužuje mrežu"
+      ]
+    },
+    {
+      "answer": "MREŽA",
+      "clues": [
+        "Internet je globalna ..."
+      ]
+    },
+    {
+      "answer": "PODACI",
+      "clues": [
+        "Gorivo umjetne inteligencije"
+      ]
+    },
+    {
+      "answer": "ROBOT",
+      "clues": [
+        "Pametna mašina budućnosti"
+      ]
+    },
+    {
+      "answer": "ALGORITAM",
+      "clues": [
+        "Recept za računar"
+      ]
+    },
+    {
+      "answer": "PROGRAM",
+      "clues": [
+        "Niz naredbi za računar"
+      ]
+    },
+    {
+      "answer": "KOD",
+      "clues": [
+        "Programer ga piše"
+      ]
+    },
+    {
+      "answer": "ČIP",
+      "clues": [
+        "Mozak pametnog uređaja"
+      ]
+    },
+    {
+      "answer": "EKRAN",
+      "clues": [
+        "Zaslon računara ili telefona"
+      ]
+    },
+    {
+      "answer": "MIŠ",
+      "clues": [
+        "Glodar uz tastaturu"
+      ]
+    },
+    {
+      "answer": "ETIKA",
+      "clues": [
+        "Moralno pitanje umjetne inteligencije"
+      ]
+    },
+    {
+      "answer": "AB",
+      "clues": [
+        "Almir Badnjević"
+      ],
+      "person": true
+    },
+    {
+      "answer": "JA",
+      "clues": [
+        "Jasmin Azemović"
+      ],
+      "person": true
+    },
+    {
+      "answer": "BO",
+      "clues": [
+        "Belma Ohranović"
+      ],
+      "person": true
+    },
+    {
+      "answer": "BI",
+      "clues": [
+        "Bernadin Ibrahimpašić"
+      ],
+      "person": true
+    },
+    {
+      "answer": "TM",
+      "clues": [
+        "Toni Milun"
+      ],
+      "person": true
+    },
+    {
+      "answer": "EM",
+      "clues": [
+        "Edin Mehić"
+      ],
+      "person": true
+    },
+    {
+      "answer": "EK",
+      "clues": [
+        "Emil Klapija"
+      ],
+      "person": true
+    },
+    {
+      "answer": "NK",
+      "clues": [
+        "Nermin Nino Kasupović"
+      ],
+      "person": true
+    },
+    {
+      "answer": "MH",
+      "clues": [
+        "Muhamed Hadžić"
+      ],
+      "person": true
+    },
+    {
+      "answer": "FIZIKA",
+      "clues": [
+        "Nauka o materiji, tema Dana nauke"
+      ]
+    },
+    {
+      "answer": "HEMIJA",
+      "clues": [
+        "Nauka o tvarima i reakcijama"
+      ]
+    },
+    {
+      "answer": "TEHNIKA",
+      "clues": [
+        "Primjena nauke u praksi"
+      ]
+    },
+    {
+      "answer": "INFORMATIKA",
+      "clues": [
+        "Nauka o obradi podataka"
+      ]
+    },
+    {
+      "answer": "SOFTVER",
+      "clues": [
+        "Programi na računaru"
+      ]
+    },
+    {
+      "answer": "HARDVER",
+      "clues": [
+        "Fizički dio računara"
+      ]
+    },
+    {
+      "answer": "TELEFON",
+      "clues": [
+        "Pametni uređaj u džepu"
+      ]
+    },
+    {
+      "answer": "FAKULTET",
+      "clues": [
+        "Dio Univerziteta u Bihaću"
+      ]
+    },
+    {
+      "answer": "CENTAR",
+      "clues": [
+        "... za kulturu i turizam Cazin"
+      ]
+    },
+    {
+      "answer": "KULTURA",
+      "clues": [
+        "Centar za ... i turizam Cazin"
+      ]
+    },
+    {
+      "answer": "GRAD",
+      "clues": [
+        "... Cazin, pokrovitelj"
+      ]
+    },
+    {
+      "answer": "RAČUNAR",
+      "clues": [
+        "Kompjuter"
+      ]
+    },
+    {
+      "answer": "SENZOR",
+      "clues": [
+        "Oko pametnog uređaja"
+      ]
+    }
+  ],
+  "overrides": {
+    "UČITI": "Šta mašina radi iz podataka",
+    "PAMETAN": "Inteligentan, kao 'smart' uređaj",
+    "ATAK": "Hakerski napad, drugim imenom",
+    "OPAK": "Kakav je zlonamjerni softver",
+    "OKO": "Kamera je ... računara",
+    "PUN": "Kakav je disk bez mjesta",
+    "EKG": "Snimak rada srca"
+  }
+}

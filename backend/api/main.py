@@ -192,7 +192,8 @@ def get_puzzle(code: str, seen: str = ""):
         raise HTTPException(404, "puzzle not found")
     hidden = set(S()["store"].reported_clue_keys(REPORT_HIDE_THRESHOLD))
     keys = {k for k in seen.split(",")[:SEEN_MAX] if SEEN_KEY.match(k)}
-    if keys:
+    # special editions (tools/special_edition.py) keep their hand-picked clues
+    if keys and not puzzle.get("edition"):
         puzzle = swap_seen_clues(puzzle, S()["pack"], keys, frozenset(hidden))
     if hidden:
         for clue in puzzle["clues"]:

@@ -65,6 +65,22 @@ def test_solution_word_uses_letter_cells(pack):
     assert q["solution"] is None
 
 
+def test_fixed_multiword_solution(pack):
+    p = build_puzzle(pack, Options(size="large"), 16, solution_text="Hack the future")
+    sol = p["solution"]
+    assert sol["words"] == [4, 3, 6] and sol["length"] == 13 == len(sol["cells"])
+    assert check_puzzle(p, pack) == []
+    W = p["width"]
+    letters = decode_answers(p["answers"], p["code"])
+    assert "".join(letters[r * W + c] for r, c in sol["cells"]) == "HACKTHEFUTURE"
+
+
+def test_fixed_solution_needs_its_letters(pack):
+    from skandi.generator import GenerationError
+    with pytest.raises(GenerationError):
+        build_puzzle(pack, Options(size="small"), 3, solution_text="ŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ")
+
+
 def test_clues_respect_length_limit(pack):
     assert all(len(c) <= 40 for w in pack.words for c in w.clues)
 

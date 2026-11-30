@@ -114,7 +114,8 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
   const taW = ta ? ta.cols * S : 0
   const taH = ta ? ta.rows * S : 0
   const titleSize = Math.min(30, ((taW - 2 * pad) / Math.max(6, puzzle.title.length)) * 1.8)
-  const meta = `${SIZE_NAME[puzzle.options.size]} · ${W} × ${H}`
+  const meta = puzzle.edition?.subtitle ?? `${SIZE_NAME[puzzle.options.size]} · ${W} × ${H}`
+  const kicker = puzzle.edition?.kicker ?? (printMode ? 'TEMA' : 'SKANDINAVKA')
   return (
     <svg className="grid-svg" viewBox={`-2 -2 ${W * S + 4} ${H * S + 4}`} role="img"
          preserveAspectRatio={printMode ? 'xMidYMin meet' : undefined}
@@ -122,7 +123,7 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
       {ta && (
         <g className="title-area">
           <rect x={0} y={0} width={taW} height={taH} />
-          <text x={pad} y={taH - pad - 18 - titleSize - 6} className="title-kicker">{printMode ? 'TEMA' : 'SKANDINAVKA'}</text>
+          <text x={pad} y={taH - pad - 18 - titleSize - 6} className="title-kicker">{kicker}</text>
           <text x={pad} y={taH - pad - 18} className="title-main" fontSize={titleSize}>{puzzle.title}</text>
           <text x={pad} y={taH - pad} className="title-meta">{meta}</text>
         </g>

@@ -9,7 +9,8 @@ import time
 from dataclasses import asdict
 from typing import Dict, FrozenSet, List, Optional, Set, Tuple
 
-from .generator import Fill, Options, fill
+from .cells import to_cells
+from .generator import Fill, GenerationError, Options, fill
 from .pack import Pack, clue_fits
 
 FORMAT_VERSION = 1
@@ -93,11 +94,7 @@ def swap_seen_clues(puzzle: Dict, pack: Pack, seen: Set[str],
 def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Optional[Dict]:
     """A topic word (else a common word) that can be spelled with letters already in the grid."""
     used = {p.word_id for p in f.placements}
-    by_token: Dict[str, List[Tuple[int, int]]] = {}
-    for r, row in enumerate(f.grid):
-        for c, v in enumerate(row):
-            if v not in ("#", ".", "*"):
-                by_token.setdefault(v, []).append((r, c))
+    by_token = _letter_cells(f)
     max_len = 9 if max(f.width, f.height) >= 13 else 7
 
     def ok(w) -> bool:
@@ -124,7 +121,39 @@ def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Op
     return None
 
 
-def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = None) -> Dict:
+def _letter_cells(f: Fill) -> Dict[str, List[Tuple[int, int]]]:
+    by_token: Dict[str, List[Tuple[int, int]]] = {}
+    for r, row in enumerate(f.grid):
+        for c, v in enumerate(row):
+            if v not in ("#", ".", "*"):
+                by_token.setdefault(v, []).append((r, c))
+    return by_token
+
+
+def fixed_solution(f: Fill, text: str, rng: random.Random) -> Optional[Dict]:
+    """A given solution, one or more words ("HACK THE FUTURE"), spelled with letters
+    already in the grid. `words` holds each word's length so the player can show the
+    gaps. None when the grid lacks some letter."""
+    words = [to_cells(w) for w in text.split()]
+    by_token = _letter_cells(f)
+    need: Dict[str, int] = {}
+    for t in (t for w in words for t in w):
+        need[t] = need.get(t, 0) + 1
+    if any(len(by_token.get(t, ())) < n for t, n in need.items()):
+        return None
+    taken: Set[Tuple[int, int]] = set()
+    cells = []
+    for t in (t for w in words for t in w):
+        rc = rng.choice([rc for rc in by_token[t] if rc not in taken])
+        taken.add(rc)
+        cells.append(list(rc))
+    return {"length": len(cells), "cells": cells, "words": [len(w) for w in words]}
+
+
+def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = None,
+                 solution_text: Optional[str] = None) -> Dict:
+    """`solution_text` fixes the hidden solution (special editions) instead of picking
+    a word from the pack; GenerationError if the grid cannot spell it."""
     t0 = time.perf_counter()
     f = fill(pack, opts, seed, fills)
     gen_ms = (time.perf_counter() - t0) * 1000
@@ -158,9 +187,14 @@ def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = No
             tokens.append(v if kind == "L" else "")
 
     topic = pack.topic(opts.topic) if opts.topic else None
-    solution = _pick_solution(pack, f, opts, rng) if opts.solution else None
-    if solution:
-        solution.pop("wordId")
+    if solution_text:
+        solution = fixed_solution(f, solution_text, rng)
+        if solution is None:
+            raise GenerationError(f"grid cannot spell the solution {solution_text!r}")
+    else:
+        solution = _pick_solution(pack, f, opts, rng) if opts.solution else None
+        if solution:
+            solution.pop("wordId")
 
     return {
         "format": FORMAT_VERSION,
