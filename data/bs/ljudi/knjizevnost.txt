@@ -1,0 +1,95 @@
+# Književnost (skrivena kategorija): svjetski i regionalni pisci. Pojavljuju se u BiH i općim skandinavkama.
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
+LT;Inic. pisca Tolstoja;1;Lav Tolstoj
+LAV;Ime pisca Tolstoja;1;Lav Tolstoj
+TOLSTOJ;Pisac Rata i mira;1;Lav Tolstoj
+FD;Inic. pisca Dostojevskog;1;Fjodor Dostojevski
+FJODOR;Ime pisca Dostojevskog;1;Fjodor Dostojevski
+AČ;Inic. pisca Čehova;1;Anton Čehov
+ČEHOV;Pisac Galeba i Ujka Vanje;1;Anton Čehov
+AP;Inic. pjesnika Puškina;1;Aleksandar Puškin
+PUŠKIN;Pjesnik Evgenija Onjegina;1;Aleksandar Puškin
+NG;Inic. pisca Gogolja;2;Nikolaj Gogolj
+GOGOLJ;Pisac Mrtvih duša;2;Nikolaj Gogolj
+DA;Inic. pjesnika Božanstvene komedije;1;Dante Alighieri
+DANTE;Pjesnik Božanstvene komedije;1;Dante Alighieri
+GB;Inic. pisca Dekamerona;2;Giovanni Boccaccio
+MC;Inic. pisca Don Kihota;1;Miguel de Cervantes
+VH;Inic. pisca Jadnika;1;Victor Hugo
+HUGO;Pisac Jadnika, Victor ...;1;Victor Hugo
+HB;Inic. pisca Balzaca;2;Honoré de Balzac
+BALZAC;Pisac Ljudske komedije;2;Honoré de Balzac
+ZOLA;Pisac Germinala, Emile ...;2;Émile Zola
+GF;Inic. pisca Gospođe Bovari;2;Gustave Flaubert
+AD;Inic. pisca Tri musketara;1;Alexandre Dumas (otac)
+DUMAS;Pisac Tri musketara;1;Alexandre Dumas (otac)
+JG;Inic. pjesnika Fausta;1;Johann Wolfgang von Goethe
+GOETHE;Pjesnik Fausta;1;Johann Wolfgang von Goethe
+FS;Inic. pjesnika Schillera;2;Friedrich Schiller
+FK;Inic. pisca Preobražaja;1;Franz Kafka
+KAFKA;Pisac Procesa;1;Franz Kafka
+TM;Inic. pisca Čarobnog brijega;2;Thomas Mann
+MANN;Pisac Budenbrokovih, Thomas ...;2;Thomas Mann
+HH;Inic. pisca Siddharthe;2;Hermann Hesse
+HESSE;Pisac Stepskog vuka;2;Hermann Hesse
+EH;Inic. pisca Starca i mora;1;Ernest Hemingway
+ERNEST;Ime pisca Hemingwaya;1;Ernest Hemingway
+MT;Inic. pisca Toma Sojera;1;Mark Twain
+CD;Inic. pisca Olivera Tvista;1;Charles Dickens
+DICKENS;Pisac Olivera Tvista;1;Charles Dickens
+JA;Inic. spisateljice Ponosa i predrasude;2;Jane Austen
+AUSTEN;Spisateljica Ponosa i predrasude;2;Jane Austen
+AC;Inic. spisateljice krimića Christie;1;Agatha Christie
+AGATHA;Ime spisateljice Christie;1;Agatha Christie
+AD;Inic. tvorca Sherlocka Holmesa;1;Arthur Conan Doyle
+EP;Inic. pisca Gavrana;2;Edgar Allan Poe
+POE;Pisac Gavrana, Edgar Allan ...;2;Edgar Allan Poe
+HOMER;Pjesnik Ilijade i Odiseje;1;Homer
+JB;Inic. pisca Borgesa;2;Jorge Luis Borges
+BORGES;Argentinski pisac Jorge Luis ...;2;Jorge Luis Borges
+PN;Inic. pjesnika Nerude;2;Pablo Neruda
+NERUDA;Čileanski pjesnik Pablo ...;2;Pablo Neruda
+FL;Inic. pjesnika Lorce;2;Federico García Lorca
+LORCA;Španski pjesnik Federico Garcia ...;2;Federico García Lorca
+UE;Inic. pisca Imena ruže;2;Umberto Eco
+ECO;Pisac Imena ruže, Umberto ...;2;Umberto Eco
+IC;Inic. pisca Calvina;3;Italo Calvino
+AC;Inic. pisca Stranca;2;Albert Camus
+CAMUS;Pisac Stranca, Albert ...;2;Albert Camus
+JS;Inic. filozofa Sartrea;2;Jean-Paul Sartre
+SARTRE;Pisac Mučnine;2;Jean-Paul Sartre
+GO;Inic. pisca romana 1984;1;George Orwell
+CB;Inic. pjesnika Cvijeća zla;2;Charles Baudelaire
+AR;Inic. pjesnika Rimbauda;3;Arthur Rimbaud
+RT;Inic. nobelovca Tagorea;3;Rabindranath Tagore
+MK;Inic. pisca Krleže;1;Miroslav Krleža
+KRLEŽA;Pisac Gospode Glembajevih;1;Miroslav Krleža
+DK;Inic. pisca Kiša;2;Danilo Kiš
+KIŠ;Pisac Bašte, pepela, Danilo ...;2;Danilo Kiš
+BN;Inic. komediografa Nušića;1;Branislav Nušić
+NUŠIĆ;Pisac Gospođe ministarke;1;Branislav Nušić
+JZ;Inic. pjesnika Zmaja;2;Jovan Jovanović Zmaj
+DM;Inic. pjesnikinje Maksimović;2;Desanka Maksimović
+DESANKA;Ime pjesnikinje Maksimović;2;Desanka Maksimović
+VP;Inic. pjesnika Pope;3;Vasko Popa
+AM;Inic. pjesnika Matoša;2;Antun Gustav Matoš
+MATOŠ;Pjesnik Antun Gustav ...;2;Antun Gustav Matoš
+TU;Inic. pjesnika Ujevića;2;Tin Ujević
+TIN;Ime pjesnika Ujevića;2;Tin Ujević
+UJEVIĆ;Pjesnik Tin ...;2;Tin Ujević
+AŠ;Inic. pisca Šenoe;2;August Šenoa
+ŠENOA;Pisac Zlatarova zlata;2;August Šenoa
+MD;Inic. komediografa Držića;2;Marin Držić
+DRŽIĆ;Pisac Dunda Maroja;2;Marin Držić
+MM;Inic. pjesnika Marulića;3;Marko Marulić
+IG;Inic. pjesnika Gundulića;3;Ivan Gundulić
+VN;Inic. pjesnika Nazora;3;Vladimir Nazor
+NAZOR;Pjesnik Vladimir ...;3;Vladimir Nazor
+FP;Inic. pjesnika Prešerna;2;France Prešeren
+IC;Inic. pisca Cankara;3;Ivan Cankar
+CANKAR;Slovenski pisac Ivan ...;3;Ivan Cankar
+BP;Inic. pisca Pekića;3;Borislav Pekić
+MP;Inic. pisca Pavića;2;Milorad Pavić
+PAVIĆ;Srpski pisac Milorad ...;2;Milorad Pavić
+LK;Inic. pjesnika Kostića;3;Laza Kostić
+RM;Inic. pisca Marinkovića;3;Ranko Marinković

@@ -1,0 +1,267 @@
+# batch 015 — reviewed by Claude
+DRAČ|easy|Trnovito grmlje
+DRAČ|hard|
+KOČA|drop|not Bosnian
+KLEN|medium|Vrsta javora
+KLEN|hard|
+KALO|drop|obscure
+VUGA|drop|not a word
+PLAM|drop|poetic
+DAŽD|medium|Kiša (pjesnički)
+DAŽD|hard|
+ARIŠ|easy|Četinar koji zimi odbacuje iglice
+ARIŠ|hard|
+OSIN|drop|not a word
+ŽILJE|drop|not a word
+STRN|drop|obscure
+JOVA|easy|Drvo uz vodu (joha)
+JOVA|medium|Listopadno drvo uz potoke
+JOVA|hard|
+KALEŽ|drop|Qwen meaning wrong
+BAZGA|easy|Grm bijelih cvjetova
+KORAL|drop|Bosnian koralj
+BRZAC|easy|Dio rijeke s bijelom pjenom
+FIKUS|medium|Gumijevac, sobna biljka
+GOMOLJ|medium|Zadebljali podzemni dio
+KAĆUN|easy|Divlja orhideja
+KAĆUN|medium|Livadska orhideja
+KAĆUN|hard|
+KORALJ|medium|Kamen od polipa u moru
+AGAVA|medium|Biljka od koje je tekila
+BOŽUR|medium|Veliki ružičasti proljetni cvijet
+SPRUD|easy|Pješčana plićina
+SPRUD|medium|Nanos pijeska u rijeci
+SPRUD|hard|
+KAPLJA|easy|Sitan dio tekućine
+KAPLJA|medium|Pada s oluka
+KAPLJA|hard|
+GOLET|medium|Neplodno kamenito tlo
+VRULJA|easy|Podmorski izvor slatke vode
+VRULJA|medium|Izvor u moru
+VRULJA|hard|
+PLJEVA|easy|Ovojnica žitnog zrna
+PLUTA|easy|Kora hrasta plutnjaka
+ZALAZ|easy|Smiraj sunca
+JELOV|drop|adjective
+ORADA|easy|Morska riba (komarča)
+ORADA|medium|Skupa jadranska riba
+ORADA|hard|
+LOPOČ|drop|Croatian (lokvanj)
+LIŠCE|drop|Qwen meaning wrong
+OSICA|drop|Qwen meaning wrong
+ŽAGOR|drop|Qwen meaning wrong
+ZATON|medium|Mali morski zaliv
+BILJNO|drop|adverb
+OGREB|drop|obscure
+CEROV|drop|adjective
+KLEKA|easy|Smreka s bobicama za rakiju
+KLEKA|hard|
+HRUŠT|drop|Qwen meaning wrong
+SNENO|drop|adverb
+VRBIK|drop|obscure
+MRMOR|drop|obscure
+VIŽLA|drop|not a word
+BREĐA|drop|not a word
+VOLJKA|drop|not a word
+GNJITI|drop|verb
+ROMON|drop|obscure
+VRBIN|drop|possessive
+MUNJIN|drop|possessive
+BILJNI|drop|adjective
+KIŠNI|drop|adjective
+BULKA|easy|Divlji crveni mak
+BULKA|medium|Crveni cvijet u žitu
+BULKA|hard|
+LJESKA|easy|Grm koji daje lješnjak
+LJESKA|medium|Lijeska
+LJESKA|hard|
+LEDENO|drop|adverb
+CVATNJA|drop|Croatian (cvjetanje)
+ŽETVEN|drop|adjective
+PARKIĆ|drop|diminutive
+SAĐENJE|drop|verbal noun
+GRLICA|easy|Golubica s crnim ovratnikom
+GRLICA|medium|Divlja golubica
+GRLICA|hard|
+KALJUŽA|easy|Bara blatne vode
+ZVONCE|drop|diminutive
+ZUMBUL|easy|Proljetni mirisni cvijet
+KRASTA|drop|Qwen meaning wrong
+PLODNO|drop|adverb
+ŠUMICA|drop|diminutive
+KREMEN|easy|Kamen za kresanje vatre
+BRNJICA|drop|not a word
+RUDINA|drop|Qwen meaning wrong
+PRUTIĆ|drop|diminutive
+BUKVIK|easy|Bukova šuma
+BUKVIK|medium|Listopadna šuma u planini
+BUKVIK|hard|
+KALOTA|drop|Qwen meaning wrong
+KIŠICA|drop|diminutive
+JANTAR|easy|Fosilna smola
+SJENIK|drop|Qwen meaning wrong
+CRNICA|drop|Qwen meaning wrong
+GEJZIR|hard|
+GRABOV|drop|adjective
+BUNIKA|drop|Qwen meaning wrong
+VITICA|easy|Uvijeni izdanak loze
+VITICA|medium|Kojom se biljka penje
+VITICA|hard|
+BULJINA|hard|
+DRVENO|drop|adverb
+GUSTIŠ|easy|Neprohodno šipražje
+LUŽINA|drop|Qwen meaning wrong
+KLASJE|easy|Zrelo žito na stabljikama
+JAGLAC|easy|Žuti proljetni cvijet
+JAGLAC|medium|Rani cvijet, jagorčevina
+LIJEHA|easy|Gredica u bašti
+LIJEHA|medium|Uska leja za povrće
+LIJEHA|hard|
+NJIVICA|drop|diminutive
+MRLJICA|drop|diminutive
+MONSUN|easy|Kišni vjetar
+TRESET|easy|Tlo od trulih biljaka
+TRESET|medium|Gorivo iz močvara
+TRESET|hard|
+POLJICA|drop|diminutive
+OROŠEN|drop|adjective
+OSINJAK|easy|Gnijezdo osa
+OSINJAK|medium|Kuća osa
+OSINJAK|hard|
+REPINA|drop|Qwen meaning wrong
+PUPATI|drop|verb
+LJUTIKA|drop|Qwen meaning wrong
+VLAŽNO|drop|adverb
+RUMENA|drop|adjective
+PAT|easy|Neriješen kraj u šahu
+PAT|medium|Kralj bez poteza, a nije mat
+PAT|hard|
+KEC|easy|Najjača karta
+LOB|medium|Prebacivanje golmana
+KACA|drop|not a base form (kaciga)
+RVAČ|easy|Takmičar u rvanju
+ŠLEP|drop|not sport
+TANK|drop|not sport
+HALF|drop|not Bosnian
+SMEČ|medium|Završni udarac u odbojci
+PION|medium|Najslabija šahovska figura
+TREF|medium|Crna karta s listom djeteline
+KRILO|medium|Bočni napadač
+ORLIĆ|drop|diminutive
+PUCAČ|drop|obscure
+FIŠEK|easy|Metak (tur.)
+FIŠEK|medium|Papirna kesa, kornet
+FIŠEK|hard|
+BILJAR|easy|Igra s kijem i kuglama
+SANJKE|medium|Saonice za djecu
+KEGLA|drop|Croatian (čunj)
+TRČKA|drop|obscure
+ŠARŽA|drop|Qwen meaning wrong
+KOTVA|drop|not Bosnian (sidro)
+RONAC|drop|Bosnian ronilac
+IGLUN|drop|not a word
+TAROK|easy|Kartaška igra
+TAROK|medium|Igra s tarot kartama
+TAROK|hard|
+VESLAČ|easy|Takmičar u čamcu
+VESLAČ|medium|Član osmerca
+VESLAČ|hard|
+ŠARANJE|drop|obscure
+BOĆANJE|drop|verbal noun
+CILJANJE|drop|verbal noun
+KUGLAŠ|drop|obscure
+UDARAČ|drop|obscure
+KAPANJE|drop|Qwen meaning wrong
+NUDIST|drop|not sport
+KROKET|hard|
+DOSKOK|easy|Dodir tla poslije leta
+DOSKOK|medium|Spuštanje gimnastičara na strunjaču
+DOSKOK|hard|
+ODSKOK|medium|Odraz od zemlje
+ODSKOK|hard|
+ATLETA|easy|Takmičar u trčanju i skokovima
+LOVEĆI|drop|verbal adverb
+PENJAČA|drop|not a base form
+DOSUDA|drop|obscure
+SANJKAŠ|easy|Takmičar u bobu ili na saonicama
+SANJKAŠ|medium|Olimpijac na ledenoj stazi
+SANJKAŠ|hard|
+BOĆATI|drop|verb
+DŽUMBUS|drop|Qwen meaning wrong
+GAMAŠE|drop|plural
+SAONIK|drop|not a word
+KULJANJE|drop|not a word
+POSTOLJE|easy|Pobjedničko podnožje
+POSTOLJE|medium|Mjesto za medalje
+POSTOLJE|hard|
+BALONER|drop|not a word
+JEDRITI|drop|verb
+DRESURA|hard|Konjički sport
+KARABIN|hard|Kratka puška
+SIDRENJE|drop|verbal noun
+SAONICE|easy|Sanke
+SAONICE|hard|
+TROSKOK|easy|Skok u tri faze
+BODRENJE|drop|verbal noun
+TRICIKL|easy|Dječije vozilo na pedale
+TRICIKL|medium|Dječija igračka
+TRICIKL|hard|
+UDARNIK|drop|Qwen meaning wrong
+PRESKOK|easy|Gimnastička sprava (konj)
+PRESKOK|medium|Gimnastička disciplina
+PRESKOK|hard|
+ŠPORTAŠ|drop|Croatian (sportista)
+GLAČANJE|drop|verbal noun
+DAMPING|drop|not sport
+KOPNJETI|drop|not a word
+KARTANJE|drop|verbal noun
+VRTEŠKA|easy|Ringišpil
+VRTEŠKA|medium|Igračka koja se okreće
+VRTEŠKA|hard|
+BRANIOC|easy|Igrač odbrane
+PLUTANJE|drop|verbal noun
+SANJKANJE|drop|verbal noun
+USKOČKI|drop|adjective
+PUCAČKI|drop|adjective
+SANJKATI|drop|verb
+KUGLATI|drop|verb
+KLIŽENJE|drop|not a word
+STRELJAČ|easy|Takmičar u gađanju
+SAČMA|easy|Sitne olovne kuglice
+VAŠ|easy|Parazit u kosi
+VAŠ|medium|Insekt bez krila na tijelu
+VAŠ|hard|
+SOB|easy|Sjeverni jelen
+SOB|medium|Irvas
+SOB|hard|Vuče Djedove saonice
+PUH|easy|Glodar koji spava cijelu zimu
+PUH|medium|Mali šumski glodar
+PUH|hard|
+KRT|drop|Bosnian krtica
+GMAZ|easy|Reptil
+GMAZ|medium|Hladnokrvna životinja s krljuštima
+GMAZ|hard|
+ULJAR|drop|Qwen meaning wrong
+TVOR|easy|Smrdljiva zvjerka
+TVOR|medium|Kunolika životinja
+PUDL|medium|Francuska rasa pasa
+PUDL|hard|
+OBAD|easy|Muha koja grize stoku
+OBAD|medium|Insekt koji muči konje
+OBAD|hard|
+TRUT|medium|Lijeni mužjak u košnici
+TRUT|hard|
+RUNO|medium|Ovčja dlaka u komadu
+RUNO|hard|Zlatno ... (mit)
+PLIŠ|drop|Qwen meaning wrong
+PUCE|drop|not a word
+GLEĐ|drop|Qwen meaning wrong
+MJED|drop|Qwen meaning wrong
+PLUTA|easy|Lagana kora za čepove
+RVAČ|easy|Borac na strunjači
+TAROK|medium|Stara igra s 54 karte
+BRANIOC|easy|Igrač u zadnjoj liniji
+GEJZIR|medium|Vrući izvor na Islandu
+PUDL|easy|Pas kovrčave dlake
+TAROK|medium|Igra s 54 karte
+JANTAR|hard|Od njega se pravi nakit

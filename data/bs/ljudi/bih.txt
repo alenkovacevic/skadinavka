@@ -1,0 +1,139 @@
+# Ljudi Bosne i Hercegovine: pisci, pjesnici, slikari, glumci, reditelji, naučnici, historijske ličnosti.
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
+# Bez aktivnih političara i bez političkih ili vojnih vođa rata 1992-95.
+
+# --- pisci i pjesnici
+MS;Inic. pisca Selimovića;1;Meša Selimović
+MEŠA;Ime pisca Selimovića;1;Meša Selimović
+IA;Inic. nobelovca Andrića;1;Ivo Andrić
+IVO;Ime nobelovca Andrića;1;Ivo Andrić
+ANDRIĆ;Prezime nobelovca Ive;1;Ivo Andrić
+MD;Inic. pjesnika Dizdara;1;Mak Dizdar
+MAK;Ime pjesnika Dizdara;1;Mak Dizdar
+DIZDAR;Prezime pjesnika Maka;1;Mak Dizdar
+AŠ;Inic. pjesnika Šantića;1;Aleksa Šantić
+ALEKSA;Ime pjesnika Šantića;1;Aleksa Šantić
+ŠANTIĆ;Prezime pjesnika Alekse;1;Aleksa Šantić
+BĆ;Inic. pisca Ćopića;1;Branko Ćopić
+BRANKO;Ime pisca Ćopića;1;Branko Ćopić
+ĆOPIĆ;Prezime pisca Branka;1;Branko Ćopić
+PK;Inic. pisca Kočića;1;Petar Kočić
+KOČIĆ;Prezime pisca Petra;1;Petar Kočić
+SK;Inic. pjesnika Kulenovića;1;Skender Kulenović
+SKENDER;Ime pjesnika Kulenovića;1;Skender Kulenović
+MĆ;Inic. pjesnika Ćatića;2;Musa Ćazim Ćatić
+MUSA;Ime pjesnika Ćatića;2;Musa Ćazim Ćatić
+HH;Inic. pisca Hume;2;Hamza Humo
+HAMZA;Ime pisca Hume;2;Hamza Humo
+HUMO;Prezime pisca Hamze;2;Hamza Humo
+DS;Inic. pisca Sušića;2;Derviš Sušić
+DERVIŠ;Ime pisca Sušića;2;Derviš Sušić
+AS;Inic. pjesnika Sidrana;1;Abdulah Sidran
+SIDRAN;Prezime pjesnika Abdulaha;1;Abdulah Sidran
+IS;Inic. pjesnika Sarajlića;2;Izet Sarajlić
+IZET;Ime pjesnika Sarajlića;2;Izet Sarajlić
+ZDŽ;Inic. putopisca Džumhura;2;Zuko Džumhur
+ZUKO;Ime putopisca Džumhura;2;Zuko Džumhur
+DŽUMHUR;Prezime putopisca Zuke;2;Zuko Džumhur
+NI;Inic. pisca Ibrišimovića;2;Nedžad Ibrišimović
+SB;Inic. pjesnika Bašagića;2;Safvet-beg Bašagić
+SAFVET;Ime pjesnika Bašagića;2;Safvet-beg Bašagić
+HK;Inic. pisca Kikića;2;Hasan Kikić
+KIKIĆ;Prezime pisca Hasana;2;Hasan Kikić
+IS;Inic. pisca Samokovlije;2;Isak Samokovlija
+ISAK;Ime pisca Samokovlije;2;Isak Samokovlija
+JD;Inic. pjesnika Dučića;2;Jovan Dučić
+DUČIĆ;Prezime pjesnika Jovana;2;Jovan Dučić
+SĆ;Inic. pisca Ćorovića;3;Svetozar Ćorović
+AI;Inic. pisca Isakovića;2;Alija Isaković
+ĆS;Inic. pisca Sijarića;2;Ćamil Sijarić
+ĆAMIL;Ime pisca Sijarića;2;Ćamil Sijarić
+MJ;Inic. pisca Jergovića;2;Miljenko Jergović
+AH;Inic. pisca Hemona;2;Aleksandar Hemon
+HEMON;Prezime pisca Aleksandra;2;Aleksandar Hemon
+DŽK;Inic. pisca Karahasana;2;Dževad Karahasan
+DŽEVAD;Ime pisca Karahasana;2;Dževad Karahasan
+NŠ;Inic. pjesnika Šopa;3;Nikola Šop
+ŠOP;Prezime pjesnika Nikole;3;Nikola Šop
+SM;Inic. pisca Mehmedinovića;3;Semezdin Mehmedinović
+FD;Inic. pjesnikinje Duraković;3;Ferida Duraković
+BA;Inic. pjesnikinje Alikadić;3;Bisera Alikadić
+BISERA;Ime pjesnikinje Alikadić;3;Bisera Alikadić
+AN;Inic. pisca Nametka;3;Alija Nametak
+EM;Inic. pisca Mulabdića;3;Edhem Mulabdić
+OĐ;Inic. pjesnika Đikića;3;Osman Đikić
+EK;Inic. pjesnika Kiševića;3;Enes Kišević
+NH;Inic. pjesnikinje Kapidžić-Hadžić;3;Nasiha Kapidžić-Hadžić
+NASIHA;Ime pjesnikinje Kapidžić-Hadžić;3;Nasiha Kapidžić-Hadžić
+DT;Inic. pjesnika Trifunovića;2;Duško Trifunović
+
+# --- slikari i arhitekti
+GJ;Inic. slikara Jurkića;2;Gabrijel Jurkić
+MB;Inic. slikara Berbera;2;Mersad Berber
+MERSAD;Ime slikara Berbera;2;Mersad Berber
+SZ;Inic. slikara Zeca;2;Safet Zec
+IM;Inic. slikara Mujezinovića;2;Ismet Mujezinović
+VD;Inic. slikara Dimitrijevića;3;Vojo Dimitrijević
+RP;Inic. slikara Petrovića;3;Roman Petrović
+LD;Inic. slikara Drljače;3;Lazar Drljača
+OM;Inic. slikara Mujadžića;3;Omer Mujadžić
+MT;Inic. slikarice Todorović;3;Mica Todorović
+EN;Inic. slikara Numankadića;3;Edin Numankadić
+ZU;Inic. arhitekte Ugljena;3;Zlatko Ugljen
+JN;Inic. arhitekte Neidhardta;3;Juraj Neidhardt
+JV;Inic. arhitekte Vancaša;3;Josip Vancaš
+
+# --- glumci i reditelji
+EH;Inic. glumca Hadžihafizbegovića;1;Emir Hadžihafizbegović
+MN;Inic. glumca Nadarevića;2;Mustafa Nadarević
+ZS;Inic. glumca Sokolovića;2;Zijah Sokolović
+ZIJAH;Ime glumca Sokolovića;2;Zijah Sokolović
+JP;Inic. glumca Pejakovića;2;Josip Pejaković
+EB;Inic. glumca Brave;2;Ermin Bravo
+ERMIN;Ime glumca Brave;2;Ermin Bravo
+IF;Inic. glumice Fančović;3;Ines Fančović
+ZM;Inic. glumca Muzaferije;3;Zaim Muzaferija
+BS;Inic. glumca Stjepanovića;3;Boro Stjepanović
+BĐ;Inic. glumca Đurića;2;Branko Đurić
+DT;Inic. reditelja Tanovića;1;Danis Tanović
+DANIS;Ime reditelja Tanovića;1;Danis Tanović
+TANOVIĆ;Prezime reditelja Danisa;1;Danis Tanović
+JŽ;Inic. rediteljice Žbanić;2;Jasmila Žbanić
+JASMILA;Ime rediteljice Žbanić;2;Jasmila Žbanić
+AK;Inic. reditelja Kenovića;2;Ademir Kenović
+AB;Inic. rediteljice Begić;2;Aida Begić
+AIDA;Ime rediteljice Begić;2;Aida Begić
+PŽ;Inic. reditelja Žalice;2;Pjer Žalica
+PJER;Ime reditelja Žalice;2;Pjer Žalica
+HK;Inic. reditelja Krvavca;2;Hajrudin Krvavac
+BČ;Inic. reditelja Čengića;3;Bato Čengić
+HP;Inic. reditelja Pašovića;2;Haris Pašović
+
+# --- naučnici i historičari
+VP;Inic. nobelovca Preloga;2;Vladimir Prelog
+ĆT;Inic. arheologa Truhelke;2;Ćiro Truhelka
+ĆIRO;Ime arheologa Truhelke;2;Ćiro Truhelka
+HK;Inic. historičara Kreševljakovića;3;Hamdija Kreševljaković
+GM;Inic. fra Martića;2;Grgo Martić
+GRGO;Ime fra Martića;2;Grgo Martić
+IJ;Inic. fra Jukića;3;Ivan Franjo Jukić
+
+# --- historijske ličnosti
+KULIN;Bosanski ban iz povelje 1189.;1;Ban Kulin
+TVRTKO;Prvi bosanski kralj;1;Tvrtko I. Kotromanić
+KK;Inic. posljednje bosanske kraljice;2;Katarina Kosača-Kotromanić
+KATARINA;Ime posljednje bosanske kraljice;2;Katarina Kosača-Kotromanić
+HUSREV;Gazi ...-beg, sarajevski vakif;1;Gazi Husrev-beg
+ISA;Osnivač Sarajeva, ...-beg Ishaković;1;Isa-beg Ishaković
+HG;Inic. Zmaja od Bosne;2;Husein-kapetan Gradaščević
+HUSEIN;Ime Zmaja od Bosne;2;Husein-kapetan Gradaščević
+MS;Inic. velikog vezira Sokolovića;2;Mehmed-paša Sokolović
+MEHMED;...-paša Sokolović, veliki vezir;2;Mehmed-paša Sokolović
+
+# --- još
+ZT;Inic. pisca Topčića;3;Zlatko Topčić
+FH;Inic. pisca i reditelja Hadžića;3;Fadil Hadžić
+JB;Inic. slikara Bijelića;3;Jovan Bijelić
+DD;Inic. glumca Dujmovića;2;Davor Dujmović
+AG;Inic. glumca Glamočaka;2;Admir Glamočak
+NT;Inic. glumca Tulića;3;Nermin Tulić

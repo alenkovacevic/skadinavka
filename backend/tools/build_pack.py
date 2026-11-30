@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "backend"))
 
 from skandi.cells import CellError, display, normalise, to_cells  # noqa: E402
+from verify_people import person_problems, read_lines  # noqa: E402
 
 MAX_CELLS = 15
 MAX_CLUE = 40
@@ -80,6 +81,36 @@ def clue_problems(answer: str, clue: str) -> list:
     return out
 
 
+def _add_clue(e: dict, clue: str, bind: Optional[str]) -> bool:
+    """Add a clue with its topic binding (None: usable in any puzzle). The same clue
+    given unbound anywhere stays unbound. False if it is bound to two different topics."""
+    if clue in e["clues"]:
+        i = e["clues"].index(clue)
+        old = e["clue_topics"][i]
+        if old is None or bind is None or old == bind:
+            e["clue_topics"][i] = None if (old is None or bind is None) else old
+            return True
+        return False
+    e["clues"].append(clue)
+    e["clue_topics"].append(bind)
+    return True
+
+
+def apply_topic_tags(entries: dict, tags: list, topic_slugs: set) -> list:
+    """Add topics to words already in the pack (topic_tags.tsv: answer, topic) when an
+    existing clue fits the topic. Returns error messages."""
+    by_answer = {e["answer"]: e for e in entries.values()}
+    errors = []
+    for answer, topic in tags:
+        if topic not in topic_slugs:
+            errors.append(f"topic_tags.tsv: {answer} — no topic '{topic}' in topics.json")
+        elif answer not in by_answer:
+            errors.append(f"topic_tags.tsv: {answer} is not in the pack")
+        else:
+            by_answer[answer]["topics"].add(topic)
+    return errors
+
+
 def build(lang: str, version: Optional[int], strict: bool) -> Path:
     src = ROOT / "data" / lang
     meta = json.loads((src / "topics.json").read_text(encoding="utf-8"))
@@ -112,6 +143,13 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
                 continue
             raw, clue = parts[0], parts[1]
             band = int(parts[2]) if len(parts) > 2 and parts[2] else 1
+            bind = parts[3] if len(parts) > 3 and parts[3] else None
+            if bind and not filler:
+                errors.append(f"{where}: a topic field is only allowed in fileri.txt")
+                continue
+            if bind and bind not in topic_slugs:
+                errors.append(f"{where}: no topic '{bind}' in topics.json")
+                continue
             try:
                 cells = to_cells(raw)
             except CellError as e:
@@ -129,13 +167,42 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
                 continue
             key = tuple(cells)
             e = entries.setdefault(key, {"answer": answer, "cells": cells, "topics": set(),
-                                         "band": band, "clues": [], "filler": True})
-            if topic:
-                e["topics"].add(topic)
+                                         "band": band, "clues": [], "clue_topics": [], "filler": True})
+            for t in (topic, bind):
+                if t:
+                    e["topics"].add(t)
             e["filler"] = e["filler"] and filler
             e["band"] = min(e["band"], band)
-            if clue not in e["clues"]:
-                e["clues"].append(clue)
+            if not _add_clue(e, clue, bind):
+                errors.append(f"{where}: {answer} — the same clue is bound to two topics")
+
+    # People per topic (ljudi/<topic>.txt): initials and names, every clue bound to the topic.
+    for row in read_lines(root=src / "ljudi"):
+        where, slug = row["where"], row["topic"]
+        if slug not in topic_slugs:
+            errors.append(f"ljudi/{where}: no topic '{slug}' in topics.json")
+            continue
+        try:
+            cells = to_cells(row["answer"])
+        except CellError as e:
+            errors.append(f"ljudi/{where}: {e}")
+            continue
+        answer, clue = display(row["answer"]), row["clue"]
+        problems = [("error", m) for m in person_problems(cells, clue, row["title"])]
+        problems += clue_problems(answer, clue) if clue else [("error", "no clue")]
+        for level, msg in problems:
+            (errors if level == "error" else warnings).append(f"ljudi/{where}: {answer} — {msg}")
+        if any(level == "error" for level, _ in problems):
+            continue
+        band = int(row["band"]) if row["band"] else 1
+        e = entries.setdefault(tuple(cells), {"answer": answer, "cells": cells, "topics": set(),
+                                              "band": band, "clues": [], "clue_topics": [],
+                                              "filler": False})
+        e["topics"].add(slug)
+        e["filler"] = False
+        e["band"] = min(e["band"], band)
+        if not _add_clue(e, clue, slug):
+            errors.append(f"ljudi/{where}: {answer} — the same clue is bound to two topics")
 
     # Lexicon words with one clue per difficulty (answer, easy, medium, hard, band[, topics]):
     # the AI sample (lexicon_clues.tsv) and the reviewed batches (reviewed/batch_NNN.tsv).
@@ -172,7 +239,8 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             if not good:
                 continue
             e = entries.setdefault(tuple(cells), {"answer": answer, "cells": cells, "topics": set(),
-                                                   "band": band, "clues": [], "filler": False})
+                                                   "band": band, "clues": [], "clue_topics": [],
+                                                   "filler": False})
             e["filler"] = False
             e["band"] = min(e["band"], band)
             if len(parts) > 5:
@@ -182,8 +250,14 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
                 levels.setdefault(level, [])
                 if clue not in levels[level]:
                     levels[level].append(clue)
-                if clue not in e["clues"]:
-                    e["clues"].append(clue)
+                _add_clue(e, clue, None)
+
+    tags_path = src / "topic_tags.tsv"
+    if tags_path.exists():
+        rows = [ln.split("\t") for ln in tags_path.read_text(encoding="utf-8").splitlines()
+                if ln.strip() and not ln.startswith("#") and not ln.startswith("answer\t")]
+        errors += apply_topic_tags(entries, [(r[0].strip(), r[1].strip()) for r in rows if len(r) > 1],
+                                   topic_slugs)
 
     for msg in warnings:
         print("warn ", msg)
@@ -208,6 +282,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             "band": e["band"],
             "clues": e["clues"],
             "filler": e["filler"],
+            **({"clue_topics": e["clue_topics"]} if any(e["clue_topics"]) else {}),
             **({"clues_by_level": e["levels"]} if e.get("levels") else {}),
         })
 

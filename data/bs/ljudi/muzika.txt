@@ -1,0 +1,150 @@
+# Muzičari: bh. i regionalni pjevači, kompozitori i svjetski poznati muzičari.
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
+
+# --- Bosna i Hercegovina
+DM;Inic. pjevača Merlina;1;Dino Merlin
+DINO;Ime pjevača Merlina;1;Dino Merlin
+MERLIN;Pjevač Dino ...;1;Dino Merlin
+ZČ;Inic. pjevača Čolića;1;Zdravko Čolić
+ZDRAVKO;Ime pjevača Čolića;1;Zdravko Čolić
+ČOLIĆ;Prezime pjevača Zdravka;1;Zdravko Čolić
+KM;Inic. kantautora Montena;1;Kemal Monteno
+KEMAL;Ime kantautora Montena;1;Kemal Monteno
+MONTENO;Prezime kantautora Kemala;1;Kemal Monteno
+SI;Inic. pjevača sevdalinki Isovića;1;Safet Isović
+SAFET;Ime pjevača sevdalinki Isovića;1;Safet Isović
+HP;Inic. pjevača sevdalinki Polovine;2;Himzo Polovina
+HIMZO;Ime pjevača Polovine;2;Himzo Polovina
+ZI;Inic. pjevača sevdalinki Imamovića;2;Zaim Imamović
+SA;Inic. pjevačice Armenulić;1;Silvana Armenulić
+SILVANA;Ime pjevačice Armenulić;1;Silvana Armenulić
+HP;Inic. pjevačice Paldum;1;Hanka Paldum
+HANKA;Ime pjevačice Paldum;1;Hanka Paldum
+PALDUM;Prezime pjevačice Hanke;1;Hanka Paldum
+HB;Inic. pjevača Bešlića;1;Halid Bešlić
+HALID;Ime pjevača Bešlića;1;Halid Bešlić
+BEŠLIĆ;Prezime pjevača Halida;1;Halid Bešlić
+HM;Inic. pjevača Muslimovića;2;Halid Muslimović
+GB;Inic. kompozitora Bregovića;1;Goran Bregović
+GORAN;Ime kompozitora Bregovića;1;Goran Bregović
+ŽB;Inic. pjevača Bebeka;1;Željko Bebek
+BEBEK;Prezime pjevača Željka;1;Željko Bebek
+MV;Inic. pjevača Vojičića Tife;2;Mladen Vojičić
+AI;Inic. pjevača Islamovića;2;Alen Islamović
+DP;Inic. pjevača Indexa Popovića;2;Davorin Popović
+DAVORIN;Ime pjevača Popovića;2;Davorin Popović
+JS;Inic. pjevačice Stojaković;2;Jadranka Stojaković
+JADRANKA;Ime pjevačice Stojaković;2;Jadranka Stojaković
+HDŽ;Inic. pjevača Džinovića;2;Haris Džinović
+HV;Inic. pjevača Varešanovića;2;Hajrudin Varešanović
+EM;Inic. repera Maajke;2;Edo Maajka
+DI;Inic. pjevača sevdaha Imamovića;2;Damir Imamović
+BV;Inic. pjevača sevdaha Vreće;2;Božo Vrećo
+AM;Inic. pjevačice Medunjanin;2;Amira Medunjanin
+AMIRA;Ime pjevačice Medunjanin;2;Amira Medunjanin
+SM;Inic. pjevača Memića Vajte;2;Seid Memić
+NM;Inic. pjevačice Mamule;2;Nada Mamula
+BS;Inic. pjevačice Selimović;2;Beba Selimović
+ZD;Inic. pjevačice Deović;2;Zehra Deović
+ZEHRA;Ime pjevačice Deović;2;Zehra Deović
+EZ;Inic. pjevačice Zečaj;2;Emina Zečaj
+MP;Inic. pjevača Puzića;2;Meho Puzić
+NG;Inic. pjevača Gljive;3;Nazif Gljiva
+LB;Inic. pjevačice Lepe Brene;1;Lepa Brena
+BRENA;Pjevačica Lepa ...;1;Lepa Brena
+NU;Inic. pjevačice Ukraden;2;Neda Ukraden
+ĐN;Inic. kompozitora Novkovića;3;Đorđe Novković
+
+# --- regija
+OD;Inic. pjevača Dragojevića;1;Oliver Dragojević
+OLIVER;Ime pjevača Dragojevića;1;Oliver Dragojević
+ĐB;Inic. kantautora Balaševića;1;Đorđe Balašević
+AD;Inic. kantautora Dedića;1;Arsen Dedić
+ARSEN;Ime kantautora Dedića;1;Arsen Dedić
+GN;Inic. pjevačice Novak;2;Gabi Novak
+TZ;Inic. pjevača Zdravkovića;2;Toma Zdravković
+VZ;Inic. pjevačice Zmijanac;2;Vesna Zmijanac
+MB;Inic. rokera Bajagića;2;Momčilo Bajagić
+BŠ;Inic. rokera Štulića;2;Branimir Štulić
+TK;Inic. pjevačice Kesovije;2;Tereza Kesovija
+TEREZA;Ime pjevačice Kesovije;2;Tereza Kesovija
+JL;Inic. pjevačice Lisac;2;Josipa Lisac
+JOSIPA;Ime pjevačice Lisac;2;Josipa Lisac
+IJ;Inic. kantautora Jusića;2;Ibrica Jusić
+SS;Inic. pjevača Sakića;2;Sinan Sakić
+ŠŠ;Inic. pjevača Šaulića;2;Šaban Šaulić
+ŠABAN;Ime pjevača Šaulića;2;Šaban Šaulić
+MI;Inic. pjevača Ilića;2;Miroslav Ilić
+DT;Inic. pjevača Topića;2;Dado Topić
+IR;Inic. pjevača Robića;3;Ivo Robić
+VV;Inic. pjevača Vukova;3;Vice Vukov
+
+# --- kompozitori
+MOZART;Kompozitor Wolfgang Amadeus ...;1;Wolfgang Amadeus Mozart
+BACH;Kompozitor Johann Sebastian ...;1;Johann Sebastian Bach
+JB;Inic. kompozitora Bacha;2;Johann Sebastian Bach
+BEETHOVEN;Kompozitor Ludwig van ...;1;Ludwig van Beethoven
+CHOPIN;Poljski kompozitor Frederic ...;1;Frédéric Chopin
+GV;Inic. kompozitora Verdija;2;Giuseppe Verdi
+VERDI;Kompozitor opere Aida;1;Giuseppe Verdi
+GP;Inic. kompozitora Puccinija;2;Giacomo Puccini
+PUCCINI;Kompozitor opere Tosca;1;Giacomo Puccini
+AV;Inic. kompozitora Vivaldija;2;Antonio Vivaldi
+VIVALDI;Kompozitor Četiri godišnja doba;1;Antonio Vivaldi
+FL;Inic. kompozitora Liszta;2;Franz Liszt
+LISZT;Mađarski kompozitor Franz ...;2;Franz Liszt
+MR;Inic. kompozitora Ravela;2;Maurice Ravel
+RAVEL;Kompozitor Bolera;2;Maurice Ravel
+GB;Inic. kompozitora Bizeta;2;Georges Bizet
+BIZET;Kompozitor opere Carmen;2;Georges Bizet
+GR;Inic. kompozitora Rossinija;2;Gioachino Rossini
+ROSSINI;Kompozitor Seviljskog brijača;2;Gioachino Rossini
+FS;Inic. kompozitora Schuberta;2;Franz Schubert
+SCHUBERT;Austrijski kompozitor Franz ...;2;Franz Schubert
+JS;Inic. kompozitora valcera Straussa;2;Johann Strauss mlađi
+STRAUSS;Kralj valcera Johann ...;1;Johann Strauss mlađi
+JB;Inic. kompozitora Brahmsa;2;Johannes Brahms
+BRAHMS;Njemački kompozitor Johannes ...;2;Johannes Brahms
+
+# --- svjetski muzičari
+EP;Inic. pjevača Presleyja;1;Elvis Presley
+ELVIS;Kralj rokenrola ... Presley;1;Elvis Presley
+JL;Inic. Beatlesa Lennona;1;John Lennon
+LENNON;Beatles John ...;1;John Lennon
+FREDDIE;Pjevač Queena ... Mercury;1;Freddie Mercury
+FM;Inic. pjevača Queena;1;Freddie Mercury
+BM;Inic. regge pjevača Marleyja;1;Bob Marley
+BOB;Regge pjevač ... Marley;1;Bob Marley
+MJ;Inic. kralja popa Jacksona;1;Michael Jackson
+JACKSON;Kralj popa Michael ...;1;Michael Jackson
+MJ;Inic. pjevača Rolling Stonesa;2;Mick Jagger
+JAGGER;Pjevač Rolling Stonesa Mick ...;2;Mick Jagger
+LA;Inic. trubača Armstronga;2;Louis Armstrong
+LOUIS;Trubač ... Armstrong;2;Louis Armstrong
+FS;Inic. pjevača Sinatre;1;Frank Sinatra
+SINATRA;Pjevač Frank ...;1;Frank Sinatra
+EC;Inic. gitariste Claptona;2;Eric Clapton
+ERIC;Gitarista ... Clapton;2;Eric Clapton
+CLAPTON;Gitarista Eric ...;2;Eric Clapton
+JH;Inic. gitariste Hendrixa;2;Jimi Hendrix
+JIMI;Gitarista ... Hendrix;2;Jimi Hendrix
+DB;Inic. pjevača Bowieja;2;David Bowie
+TT;Inic. pjevačice Turner;2;Tina Turner
+TINA;Pjevačica ... Turner;2;Tina Turner
+TURNER;Pjevačica Tina ...;2;Tina Turner
+EP;Inic. šansonjerke Piaf;2;Edith Piaf
+PIAF;Šansonjerka Edith ...;2;Edith Piaf
+LP;Inic. tenora Pavarottija;1;Luciano Pavarotti
+PAVAROTTI;Tenor Luciano ...;1;Luciano Pavarotti
+MC;Inic. sopranistice Callas;2;Maria Callas
+CALLAS;Sopranistica Maria ...;2;Maria Callas
+AB;Inic. tenora Bocellija;2;Andrea Bocelli
+BOCELLI;Tenor Andrea ...;2;Andrea Bocelli
+CS;Inic. gitariste Santane;2;Carlos Santana
+SANTANA;Gitarista Carlos ...;2;Carlos Santana
+KC;Inic. pjevača Nirvane;2;Kurt Cobain
+KURT;Pjevač Nirvane ... Cobain;2;Kurt Cobain
+COBAIN;Pjevač Nirvane Kurt ...;2;Kurt Cobain
+EM;Inic. kompozitora Morriconea;2;Ennio Morricone
+ENNIO;Filmski kompozitor ... Morricone;2;Ennio Morricone
+MORRICONE;Filmski kompozitor Ennio ...;2;Ennio Morricone

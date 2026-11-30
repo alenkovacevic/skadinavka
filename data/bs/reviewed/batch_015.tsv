@@ -1,0 +1,119 @@
+# reviewed batch 015: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+DRAČ	Trnovito grmlje	Šumski grm sa bodljama		3	priroda
+KLEN	Slatkovodna riba	Vrsta javora		3	priroda,zivotinje
+IVER	Komad drveta	Ostatak nakon piljenja		3	priroda
+DAŽD	Voda s neba	Kiša (pjesnički)		3	priroda
+ARIŠ	Četinar koji zimi odbacuje iglice	Stablo s iglicama		3	priroda
+DREN	Crveno voće	Grm s kiselim plodom	Ljekovito stablo	3	priroda
+JOVA	Drvo uz vodu (joha)	Listopadno drvo uz potoke		3	priroda
+IMELA	Parazitska biljka na granama	Plodovi su otrovni	Česta u šumama	3	priroda
+VRLET	Visoka stijena	Oštar vrh planine	Krajolik s liticama	3	priroda
+PALEŽ	Ostatak nakon požara	Crni trag vatre	Štetno za šumu	3	priroda
+BAZGA	Grm bijelih cvjetova	Plodovi za sirup	Ljekovita biljka	3	priroda
+LIŠAJ	Simbioza alge i gljive	Raste na kamenju	Otporan na sušu	3	priroda
+BRZAC	Dio rijeke s bijelom pjenom	Opasan za kupanje	Potok u planini	3	priroda
+FIKUS	Kućno drvo s listovima	Gumijevac, sobna biljka	Čest u uredima	3	priroda
+GOMOLJ	Podzemni dio biljke	Zadebljali podzemni dio	Tvrda struktura ispod zemlje	3	priroda
+KAĆUN	Divlja orhideja	Livadska orhideja		3	priroda
+KORALJ	Morem stvoren kamen	Kamen od polipa u moru	Sastoji se od polipa	3	zivotinje,priroda
+AGAVA	Tropska biljka	Biljka od koje je tekila	Listovi za vlakna	3	priroda
+BOŽUR	Cvijet s puno latica	Veliki ružičasti proljetni cvijet	Veliki cvijet u vrtu	3	priroda
+SPRUD	Pješčana plićina	Nanos pijeska u rijeci		3	priroda
+KAPLJA	Sitan dio tekućine	Pada s oluka		3	priroda
+GOLET	Brdo bez šume	Neplodno kamenito tlo		3	priroda
+VRULJA	Podmorski izvor slatke vode	Izvor u moru		3	priroda
+PLJEVA	Ovojnica žitnog zrna	Omotač	Otpada pri mljevenju	3	priroda
+ORKAN	Jak vjetar	Vremenski fenomen	Snažna oluja	3	priroda
+PLUTA	Lagana kora za čepove	Plivajući materijal	Kora drveta	3	priroda
+KOŠNJA	Rezanje trave	Poljoprivredni rad	Berba sijena	3	priroda
+ZALAZ	Smiraj sunca	Kraj dana	Sumrak	3	priroda
+ČOKOT	Grmlje loze	Stablo loze	Korijen loze	3	priroda
+ORADA	Morska riba (komarča)	Skupa jadranska riba		3	zivotinje,hrana
+ROGOZ	Vodena biljka sa šiljatim listovima	Pleteni podloga od trstike	Biljka koja raste u močvarama	3	priroda
+ZATON	Zavoj rijeke	Mali morski zaliv	Krivina toka	3	priroda
+KLEKA	Smreka s bobicama za rakiju	Žbun s plodovima		3	priroda
+KAMIŠ	Visoka trstika	Močvarna biljka	Trstika uz vodu	3	priroda
+BULKA	Divlji crveni mak	Crveni cvijet u žitu		3	priroda
+LJESKA	Grm koji daje lješnjak	Lijeska		3	priroda
+POLEN	Prašina s cvijeta	Oprašivanje	Žuti prah	3	priroda
+LJETINA	Žetva	Hrana	Polje	3	priroda
+GRLICA	Golubica s crnim ovratnikom	Divlja golubica		3	zivotinje,priroda
+KALJUŽA	Bara blatne vode	Opasnost za cipele	Voda na asfaltu	3	priroda
+UGARAK	Preostali dio vatre	Topao i crven	Kraj vatre	3	priroda
+ZUMBUL	Proljetni mirisni cvijet	Ljubičasta ili bijela	Mirisan u bašti	3	priroda
+PROLOM	Uska klisura	Kanal za vodu		3	priroda
+KREMEN	Kamen za kresanje vatre	Mineral za izradu alata		3	priroda
+BUKVIK	Bukova šuma	Listopadna šuma u planini		3	priroda
+JARUGA	Suha dolina	Kanal za kišnicu	Uska dolina	3	priroda
+JANTAR	Fosilna smola	Žuti dragulj	Od njega se pravi nakit	3	priroda
+GEJZIR	Vrući izvor koji izbacuje vodu	Vrući izvor na Islandu		3	priroda
+VITICA	Uvijeni izdanak loze	Kojom se biljka penje		3	priroda
+BULJINA	Noćna ptica	Sova sa velikim očima		3	zivotinje,priroda
+GUSTIŠ	Neprohodno šipražje	Tamo gdje je drveće blizu	Prirodno sklonište	3	priroda
+KLASJE	Zrelo žito na stabljikama	Zlatna polja	Žetveni kraj	3	priroda
+JAGLAC	Žuti proljetni cvijet	Rani cvijet, jagorčevina		3	priroda
+LIJEHA	Gredica u bašti	Uska leja za povrće		3	priroda
+MONSUN	Kišni vjetar	Sezonski vjetar		3	priroda
+TRESET	Tlo od trulih biljaka	Gorivo iz močvara		3	priroda
+OSINJAK	Gnijezdo osa	Kuća osa		3	zivotinje
+PRISOJ	Sunčano mjesto na dvorištu		Toplo i sunčano područje	3	priroda
+PAT	Neriješen kraj u šahu	Kralj bez poteza, a nije mat		3	sport
+KEC	Najjača karta	As u kartama		3	sport
+LOB	Visok udarac u tenisu	Prebacivanje golmana	Udarac iznad glave	3	sport
+ZGIB	Vježba za ruke na šipci	Gimnastički element	Vješanje na preči	3	sport
+RVAČ	Borac na strunjači	Borac u ringu	Onaj ko se bori rukama	3	sport
+SMEČ	Oštar udarac u odbojci	Završni udarac u odbojci	Napadački udarac iz zraka	3	sport
+DRIL	Vježbanje pokreta	Stalno ponavljanje	Priprema za takmičenje	3	sport
+PION	Najmanja figura	Najslabija šahovska figura	Pješak u šahu	3	sport
+TREF	Simbol karata	Crna karta s listom djeteline	Jedno od četiri boja	3	sport
+KRILO	Pozicija na terenu	Bočni napadač	Lijevi ili desni bočni igrač	1	sport
+VOLEJ	Udarac bez odbijanja	Teniski udarac	Odbijeni udarac u odbojci	3	sport
+SAČMA	Sitne olovne kuglice	Streljački metak	Punjenje za streljaštvo	3	sport
+GALOP	Brzi hod konja	Korak u jahanju	Brzi korak životinje	3	sport
+FIŠEK	Metak (tur.)	Papirna kesa, kornet		3	
+DŽOKEJ	Jahač na konju	Konjički trkač		3	sport
+BILJAR	Igra s kijem i kuglama	Stolni sport	Igra na zelenom stolu	3	sport
+SANJKE	Zimska vozila za klizanje	Saonice za djecu	Vozilo na snijegu	3	sport
+KASAČ	Konj koji trči velikim korakom	Trkački konj	Korak konja	3	sport,zivotinje
+TAROK	Kartaška igra	Igra s 54 karte		3	sport
+ŠTOPER	Igrač u odbrani	Zaustavlja napadača	Brani gol	3	sport
+VESLAČ	Takmičar u čamcu	Član osmerca		3	sport
+PRAĆKA	Oruđe za bacanje	Stari način oružja	Bacaju kamenje	3	sport
+FLIPER	Automat za igru	Sprava za bodovanje	Video igra u kutiji	3	
+PONTON	Plutajuća platforma	Most preko rijeke	Plovilo za prelazak	3	
+MAMUZA	Oštrica na čizmama	Pomoć jahaču	Metalni nastavak	3	sport
+KROKET	Igra s kuglama i palicama	Športska igra na travi		3	sport
+DOSKOK	Dodir tla poslije leta	Spuštanje gimnastičara na strunjaču		3	sport
+ODSKOK	Povratak lopte na teren	Odraz od zemlje		3	sport
+ATLETA	Takmičar u trčanju i skokovima	Trkač ili bacač	Osoba koja trenira sport	3	sport
+HARPUN	Oružje za ribolov	Dugačka viljuška	Stari način lova na ribe	3	sport
+KURŠUM	Zrna iz vatrenog oružja	Metak	Streljačka oprema	3	
+FLORET	Mač za mačevanje	Lagani mač		3	sport
+SANJKAŠ	Takmičar u bobu ili na saonicama	Olimpijac na ledenoj stazi		3	sport
+GAMBIT	Šahovski početak	Otvor u partiji	Žrtvovanje figure	3	sport
+POVRAZ	Konop za penjanje	Uže za spašavanje	Sigurnosna oprema	3	sport
+POSTOLJE	Pobjedničko podnožje	Mjesto za medalje		2	sport
+DRESURA	Vježbanje konja	Kroćenje životinja	Konjički sport	3	sport
+KARABIN	Kuka za vezivanje užeta	Sigurnosna kuka	Kratka puška	3	sport
+SAONICE	Sanke	Zimska igračka		3	sport
+TROSKOK	Skok u tri faze	Atletski disciplini	Zlatna medalja na Olimpijadi	3	sport
+TRICIKL	Dječije vozilo na pedale	Dječija igračka		3	sport
+PRESKOK	Gimnastička sprava (konj)	Gimnastička disciplina		3	sport
+PIRUETA	Krug u zraku	Plesni pokret	Rotacija u baletu	3	sport
+VRTEŠKA	Ringišpil	Igračka koja se okreće		3	sport
+BRANIOC	Igrač u zadnjoj liniji	Zaštitnik teritorije		3	sport
+ROMOBIL		Električni skuter	Gradski prijevoz	3	sport
+STRELJAČ	Takmičar u gađanju		Čovjek s puškom	3	sport
+VAŠ	Parazit u kosi	Insekt bez krila na tijelu		2	zivotinje
+SOB	Sjeverni jelen	Irvas	Vuče Djedove saonice	3	zivotinje
+PUH	Glodar koji spava cijelu zimu	Mali šumski glodar		3	zivotinje
+ŠUGA	Kožna bolest životinja	Parazit na dlaci	Zahtijeva liječenje	3	zivotinje
+GMAZ	Reptil	Hladnokrvna životinja s krljuštima		3	zivotinje
+PONI	Mali konj za djecu	Jahački konj	Manji od konja	3	zivotinje
+UJED	Ozljeda od zuba	Krvavi trag	Opasnost od zaraze	3	zivotinje
+TVOR	Smrdljiva zvjerka	Kunolika životinja	Tamna dlaka, bijele mrlje	3	zivotinje
+PUDL	Pas kovrčave dlake	Francuska rasa pasa		3	zivotinje
+OBAD	Muha koja grize stoku	Insekt koji muči konje		3	zivotinje
+TRUT	Mužjak pčele	Lijeni mužjak u košnici		3	zivotinje
+RUNO	Vuna sa ovce	Ovčja dlaka u komadu	Zlatno ... (mit)	3	zivotinje

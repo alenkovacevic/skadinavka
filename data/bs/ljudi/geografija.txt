@@ -1,0 +1,60 @@
+# Moreplovci, istraživači i putnici.
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
+
+MP;Inic. putopisca Pola;1;Marko Polo
+MARKO;Ime putopisca Pola;1;Marko Polo
+POLO;Putopisac Marko ...;1;Marko Polo
+KK;Inic. moreplovca Kolumba;1;Kristofor Kolumbo
+KOLUMBO;Moreplovac Kristofor ...;1;Kristofor Kolumbo
+FM;Inic. moreplovca Magellana;2;Ferdinand Magellan
+MAGELLAN;Moreplovac Ferdinand ...;2;Ferdinand Magellan
+VG;Inic. moreplovca da Game;2;Vasco da Gama
+VASCO;Ime moreplovca da Game;2;Vasco da Gama
+GAMA;Moreplovac Vasco da ...;2;Vasco da Gama
+AV;Inic. moreplovca Vespuccija;2;Amerigo Vespucci
+AMERIGO;Moreplovac ... Vespucci;2;Amerigo Vespucci
+VESPUCCI;Moreplovac Amerigo ...;2;Amerigo Vespucci
+JC;Inic. moreplovca Cooka;2;James Cook
+COOK;Moreplovac James ...;2;James Cook
+RA;Inic. istraživača Amundsena;2;Roald Amundsen
+ROALD;Ime istraživača Amundsena;2;Roald Amundsen
+AMUNDSEN;Istraživač Južnog pola Roald ...;2;Roald Amundsen
+RS;Inic. istraživača Scotta;2;Robert Falcon Scott
+SCOTT;Istraživač Robert Falcon ...;2;Robert Falcon Scott
+IB;Inic. putopisca Battute;3;Ibn Battuta
+ES;Inic. istraživača Shackletona;3;Ernest Shackleton
+EDMUND;Alpinista ... Hillary;2;Edmund Hillary
+JG;Inic. kosmonauta Gagarina;1;Jurij Gagarin
+JURIJ;Ime kosmonauta Gagarina;1;Jurij Gagarin
+GAGARIN;Kosmonaut Jurij ...;1;Jurij Gagarin
+NA;Inic. astronauta Armstronga;1;Neil Armstrong
+NEIL;Ime astronauta Armstronga;1;Neil Armstrong
+FN;Inic. istraživača Nansena;3;Fridtjof Nansen
+NANSEN;Polarni istraživač Fridtjof ...;3;Fridtjof Nansen
+DL;Inic. istraživača Livingstonea;2;David Livingstone
+BD;Inic. moreplovca Diasa;3;Bartolomeu Dias
+DIAS;Moreplovac Bartolomeu ...;3;Bartolomeu Dias
+FD;Inic. moreplovca Drakea;2;Francis Drake
+DRAKE;Moreplovac Francis ...;2;Francis Drake
+AT;Inic. moreplovca Tasmana;3;Abel Tasman
+TASMAN;Moreplovac Abel ...;3;Abel Tasman
+VB;Inic. moreplovca Beringa;3;Vitus Bering
+BERING;Moreplovac Vitus ...;3;Vitus Bering
+JC;Inic. istraživača Cousteaua;2;Jacques Cousteau
+COUSTEAU;Istraživač mora Jacques ...;2;Jacques Cousteau
+JC;Inic. geografa Cvijića;2;Jovan Cvijić
+CVIJIĆ;Geograf Jovan ...;2;Jovan Cvijić
+
+# --- još
+HS;Inic. istraživača Stanleyja;3;Henry Morton Stanley
+HC;Inic. konkvistadora Cortésa;2;Hernán Cortés
+FP;Inic. konkvistadora Pizarra;2;Francisco Pizarro
+LE;Inic. vikinga Eriksona;3;Leif Erikson
+LEIF;Viking ... Erikson;3;Leif Erikson
+VT;Inic. kosmonautkinje Tereškove;2;Valentina Tereškova
+BA;Inic. astronauta Aldrina;2;Buzz Aldrin
+EH;Inic. alpiniste Hillaryja;2;Edmund Hillary
+TN;Inic. šerpe Norgaya;3;Tenzing Norgay
+RM;Inic. alpiniste Messnera;2;Reinhold Messner
+MESSNER;Alpinista Reinhold ...;2;Reinhold Messner
+AH;Inic. prirodoslovca Humboldta;3;Alexander von Humboldt

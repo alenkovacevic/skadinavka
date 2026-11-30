@@ -1,0 +1,50 @@
+# Književnost (hidden category): literary terms with clues by Claude (2026-11-30)
+answer	easy	medium	hard	band	topics
+NOVELA	Kratka proza o jednom događaju	Pripovijetka, kraća od romana	Dekameron ih ima stotinu	2	knjizevnost
+BASNA	Priča u kojoj govore životinje	Ezopova kratka priča s poukom		1	knjizevnost
+EPIKA	Književni rod pripovijedanja	Rod kojem pripada ep		3	knjizevnost
+DRAMA	Djelo za pozornicu	Tragedija ili komedija	Napeta, uzbudljiva situacija	1	knjizevnost
+METAFORA	Prenesena slika u jeziku	Poređenje bez riječi kao		2	knjizevnost
+PROZA	Tekst koji nije u stihu	Roman i pripovijetka		2	knjizevnost
+ESEJ	Kratka rasprava o temi	Montaigneova književna vrsta		2	knjizevnost
+SATIRA	Djelo koje ismijava mane	Podrugljiva književna vrsta		2	knjizevnost
+TRAGEDIJA	Drama s nesretnim krajem	Hamlet ili Antigona	Velika nesreća	1	knjizevnost
+EPIGRAM	Kratka duhovita pjesma	Oštar stih s poentom		3	knjizevnost
+AFORIZAM	Kratka mudra izreka	Misao u jednoj rečenici		2	knjizevnost
+LEGENDA	Predanje o čudesnom događaju	Natpis s objašnjenjem znakova na karti		1	knjizevnost
+MIT	Priča o bogovima i junacima	Predaja, izmišljotina		1	knjizevnost
+EPOS	Junačka pjesma velikog obima	Epska poema		2	knjizevnost
+SAGA	Islandska priča o porodici	Duga porodična priča		2	knjizevnost
+PARODIJA	Šaljivo oponašanje djela	Ruganje stilu nekog djela		2	knjizevnost
+ALEGORIJA	Priča sa skrivenim značenjem	Slikovito iskazana apstraktna misao		3	knjizevnost
+HIPERBOLA	Stilsko pretjerivanje	Kriva s dvije grane		3	knjizevnost
+ASONANCA	Ponavljanje samoglasnika	Glasovna figura u stihu		3	knjizevnost
+KATREN	Strofa od četiri stiha	Četverostih		3	knjizevnost
+TERCINA	Strofa od tri stiha	Danteov oblik strofe		3	knjizevnost
+DISTIH	Dvostih	Najkraća strofa		3	knjizevnost
+STIL	Način pisanja	Moda, maniri		1	knjizevnost
+ROMANSIJER	Autor dugih proznih djela	Pisac koji piše debele knjige		2	knjizevnost
+PJESNIKINJA	Žena koja piše stihove	Desanka Maksimović, npr.		2	knjizevnost
+STOPA	Ritmička jedinica stiha	Otisak noge		2	knjizevnost
+LIK	Osoba u romanu	Geometrijska figura	Izgled lica	1	knjizevnost
+FABULA	Redoslijed događaja u djelu	Osnovna priča romana		2	knjizevnost
+ZAPLET	Dio radnje prije vrhunca	Komplikacija u drami		2	knjizevnost
+EPILOG	Završni dio djela	Pogovor		2	knjizevnost
+PROLOG	Uvodni dio djela	Predgovor drami		2	knjizevnost
+POGLAVLJE	Dio knjige	Glava u romanu		1	knjizevnost
+TOM	Knjiga iz višedijelnog izdanja	Ime junaka Sojera		2	knjizevnost
+BIBLIOTEKA	Zbirka knjiga	Mjesto za posudbu knjiga		1	knjizevnost
+ČITANKA	Školska knjiga s pjesmama i pričama	Udžbenik književnosti za đake		1	knjizevnost
+ANTOLOGIJA	Izbor najboljih djela	Zbornik odabranih pjesama		2	knjizevnost
+ZBIRKA	Kolekcija	Knjiga pjesama jednog autora		1	knjizevnost
+RUKOPIS	Tekst prije štampanja	Djelo predano izdavaču		2	knjizevnost
+AUTOR	Pisac djela	Tvorac		1	knjizevnost
+NOVELIST	Pisac kratke proze	Autor pripovijedaka		3	knjizevnost
+FELJTON	Novinski tekst u nastavcima	Lakši članak u novinama		2	knjizevnost
+KOLUMNA	Stalni autorski tekst u novinama	Stub, stupac		2	knjizevnost
+REPORTAŽA	Novinarski opis s lica mjesta	Priča novinara s terena		2	knjizevnost
+PUTOPIS	Džumhurova omiljena vrsta	Književni zapis o dalekim krajevima		2	knjizevnost
+DNEVNIK	Svakodnevne bilješke	Anne Frank ga je pisala	Večernje vijesti na televiziji	1	knjizevnost
+BIOGRAFIJA	Životopis	Knjiga o nečijem životu		2	knjizevnost
+KRITIKA	Ocjena djela	Prigovor		1	knjizevnost
+TINTA	Mastilo	Hobotnica je izbacuje		1	knjizevnost

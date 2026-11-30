@@ -1,0 +1,177 @@
+# reviewed batch 014: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+HARINGA	Riba iz Sjevernog mora	Riba koja se marinira		3	hrana,zivotinje
+MAŽURAN	Začinska biljka	Mirodija srodna origanu		3	hrana,priroda
+MEDENJAK	Kolač s đumbirom	Božićni specijalitet		3	hrana
+PANCETA	Italijanska slanina	Sušena svinjska potrbušina		3	hrana
+KOŠČICA	Tvrdo sjeme u šljivi	Sjemenka u trešnji	Jezgro ploda	3	hrana
+MUŠMULA	Voćka koja se jede prezrela	Plod sličan malim jabukama		3	hrana
+SURUTKA	Tekućina zaostala od sira	Napitak nakon pravljenja sira		3	hrana
+KULINAR	Čovjek u kuhinji	Stručnjak za hranu	Onaj ko kuha	3	hrana
+RIZLING	Vrsta bijelog vina	Grožđe za vino	Sorta bijelog grožđa	3	hrana
+KOROMAČ	Začin iz sjemenki	Biljka za čaj	Mirodija s okusom anisa	3	hrana,priroda
+TAPIOKA	Škrob iz manioke	Griz za puding	Glavni sastojak	3	hrana
+TOKAJAC	Mađarsko vino	Desertno vino iz Mađarske		3	hrana
+MANIOKA	Tropska biljka	Kasava	Izvor škroba	3	hrana
+BROKOLI	Zeleno povrće	Srodno kupusu	Povrće za kuhanje	3	hrana
+KAČAMAK	Jelo od kukuruznog brašna	Kukuruzna pura	Kukuruzna kaša	3	hrana
+PIRINAČ	Riža	Žitarica za pilav		3	hrana
+RIBIZLA	Kiselo voće	Crna ili bijela bobica	Voće za džem	3	hrana
+TIKVICA	Duguljasto zeleno povrće	Zeleno povrće za punjenje		3	hrana
+BIS	Dodatni nastup	Ponovljena izvedba na traženje publike	Ponovljeni dio	3	muzika
+FANK	Muzički žanr Jamesa Browna	Plesna crnačka muzika		3	muzika
+KODA	Završni dio pjesme	Posljednji stih	Kraj melodije	3	muzika
+SOUL	Crnački muzički žanr	Emocionalni crnački pop		3	muzika
+PROBA	Vježba prije koncerta	Priprema za nastup		2	muzika
+DOBOŠ	Bubanj	Instrument s kožom		3	muzika
+OKTET	Osmero izvođača	Sastav od osam muzičara		3	muzika
+BENDŽO	Američki žičani instrument	Instrument s pet žica		3	muzika
+MOTET	Višeglasna crkvena kompozicija	Crkvena kompozicija		3	muzika
+ADAĐO	Spor tempo	Muzička oznaka za sporo		3	muzika
+LAUTA	Žičani instrument dugog vrata	Instrument trubadura		3	muzika
+ZURLA	Narodni duvački instrument	Pištavi instrument uz tapan		3	muzika
+TRILER	Muzički ukras, brza izmjena tonova	Film napete radnje		3	muzika
+BOLERO	Španski ples u 3/4 taktu	Ravelovo poznato djelo		3	muzika
+ŠLAGER	Popularna pjesma	Hit na radiju		3	muzika
+KORNET	Limena truba sa širim zvukom	Instrument sličan trubi		3	muzika
+ČELIST	Muzičar s velikim instrumentom	Svirač violončela		3	muzika
+CIMBAL	Udaraljka s žicama	Mađarski instrument s čekićima		3	muzika
+DŽUBOKS	Automat za muziku	Muzički automat	Muzički automat u kafani	3	muzika
+TIMPAN	Bubanj u orkestru	Udaraljka s membranom	Orkestarski bubanj	3	muzika
+SUFLER	Onaj koji podsjeća tekst	Pomoćnik na sceni	Čita uloge iz kutije	3	
+CEZURA	Kratka pauza u muzici	Tišina u notnom zapisu	Prekid ritma	3	muzika
+FALSET	Visoki muški glas iz glave	Pjevanje iznad prirodnog registra		3	muzika
+KADRIL	Ples u paru	Plesni par	Ples iz 19. vijeka	3	muzika
+MENUET	Stari ples	Ples u paru	Ples iz 18. vijeka	3	muzika
+TROHEJ	Metrički stop	Pjesnički ritam		3	
+KUPLET	Strofa u pjesmi	Dio pjesme	Tekst u pjesmi	3	muzika
+KVINTA	Muzički interval od pet tonova	Peti ton skale		3	muzika
+PRESTO	Vrlo brzi tempo	Suprotno od adađa		3	muzika
+KVINTET	Pet muzičara koji sviraju zajedno	Gudački sastav od pet članova	Muzički ansambl	3	muzika
+ELEGIJA	Tužna pjesma ili poema	Žalopojka		3	muzika
+ŠANSONA	Francuska pjesma	Lirska pjesma s tekstom	Muzički žanr iz Pariza	3	muzika
+BRAVURA	Virtuoznost u izvođenju	Vještina sviranja	Impresivan tehnički pokaz	3	muzika
+ČEMBALO	Stari klavir s žicama	Barokni klavirski instrument		3	muzika
+LIBRETO	Tekst za operu ili operetu	Tekst opere	Riječi za kantatu	3	muzika
+BALETAN	Plesni umjetnik		Onaj ko pleše na sceni	3	muzika
+ROMANCA	Lirska pjesma	Nježna lirska pjesma	Klasična vokalna kompozicija	3	muzika
+FANFARA	Svečani zvuk truba		Često se svira na svečanostima	3	muzika
+ORGULJAŠ	Muzičar u katedrali	Svira u crkvi		3	muzika
+PSALTIR	Knjiga Davidovih pjesama	Knjiga himni		3	muzika
+KANTATA	Vokalno-instrumentalno djelo	Velika muzička forma	Bachova vokalna kompozicija	3	muzika
+VERIZAM	Realistički smjer	Realizam u operi		3	muzika
+OKARINA	Glinena frula	Vrsta frule		3	muzika
+SEKSTET	Šesteročlana grupa	Koncertni sastav	Šest glasova ili instrumenata	3	muzika
+HARFIST	Svirač na žicama u orkestru	Muzičar sa žicama		3	muzika
+POLUTON	Upola tona	Najmanji interval	Mali sekundni interval	3	muzika
+ANSAMBL	Kamerni sastav	Koncertna grupa	Muzički sastav	3	muzika
+ANDANTE	Umjeren tempo	Srednja brzina	Muzička oznaka tempa	3	muzika
+UKULELE	Havajski instrument	Mala gitara s četiri žice	Mali gitarski instrument	3	muzika
+EKG	Zapis srčanog ritma	Elektrokardiogram		3	nauka
+SPOJ	Hemijska veza	Hemijsko jedinjenje		2	nauka
+OPNA	Zaštitni sloj	Membrana		3	nauka
+OKER	Prirodni pigment	Žuta boja zemlje	Mineralna boja	3	nauka
+HROM	Sjajni metal	Metal za prevlake (Cr)		3	nauka
+NERV	Živac	Prijenosnik signala	Živčani završetak	3	nauka
+ROMB	Četverokut	Kosi kvadrat	Paralelogram	3	nauka
+HOMO	Rod ljudi	Ljudski rod	Ljudska vrsta	3	nauka
+ETAN	Gas iz zemnog gasa	Ugljovodonik s dva atoma ugljenika		3	nauka
+MAZUT	Teško gorivo	Ostatak nafte	Gorivo za brodove	3	nauka
+ODLJEV	Oblik nastao u kalupu	Metalni predmet iz kalupa	Rezultat lijevanja metala	3	nauka
+GALON	Jedinica za zapreminu	Američka mjera tečnosti		3	nauka
+REUMA	Bolest zglobova	Bol u zglobovima		3	nauka
+BACIL	Patogeni mikroorganizam	Štetna bakterija	Uzročnik bolesti	3	nauka
+RELEJ	Električni prekidač	Automatski sklopka	Uređaj za kontrolu struje	3	nauka
+MAGMA	Rastopljena stijena	Podzemna lava	Rastaljena stijena u Zemlji	3	nauka
+LIMFA	Bistra tjelesna tečnost	Prozirna tečnost		3	nauka
+ULKUS	Čir na želucu	Oštećenje sluznice	Duboka rana na tkivu	3	nauka
+LUMEN	Svjetlosni tok	Jedinica za svjetlost	Mjera jačine svjetlosnog toka	3	nauka
+AKRIL	Plastični materijal	Sintetička smola		3	nauka
+LITIJ	Najlakši metal	Metal u baterijama mobitela		3	nauka
+SIFON	Boca za gaziranu vodu	Cijev u obliku slova U		3	nauka
+FENOL	Antiseptički miris	Sastojak plastike		3	nauka
+UZGON	Sila koja tijelo gura nagore	Arhimedova sila		3	nauka
+ENDEM	Vrsta samo na jednom mjestu	Vrsta samo jednog kraja	Specifičan za određenu regiju	3	nauka
+KVARC	Mineral u stijenama	Sastojak stakla		3	nauka
+OKTAN	Broj u nazivu benzina	Ugljovodonik u benzinu	Hemijski spoj u gorivu	3	nauka
+ANODA	Pozitivan pol u ćeliji	Ulaz za struju u elektrolizi	Elektroda u bateriji	3	nauka
+NAZEB	Bolest od hladnoće	Prehlada		3	nauka
+EMAJL	Sloj na keramici	Zaštitni premaz na metalu	Staklasti sloj	3	nauka
+AREAL	Područje rasprostranjenosti	Stanište vrste	Zona djelovanja	3	nauka
+FONEM	Najmanja jedinica govora	Zvuk u lingvistici		3	nauka
+LIMES	Granica carstva	Pojam u historiji	Rimski utvrđeni pojas	3	
+KVANT	Najmanja jedinica	Osnova fizike	Diskretna količina	3	nauka
+KININ	Lijek za malariju	Alkaloid iz kore drveta	Biljni lijek	3	nauka
+PIRIT	Mineral zlatne boje	Željezni sulfid	Mačje zlato	3	nauka
+TOPAZ	Dragi kamen žute boje	Silikat aluminija		3	nauka
+ESTER	Derivat kiseline i alkohola	Organski spoj	Miris voća	3	nauka
+FOTON	Čestica svjetlosti	Kvant svjetlosti	Nema masu mirovanja	3	nauka
+KVARK	Osnovna čestica materije	Gradivni dio protona	Nosilac jakog djelovanja	3	nauka
+STEPEN	Mjera ugla ili temperature	Eksponent u matematici		1	nauka
+JEZGRO	Središnji dio atoma	Nukleus	Središte ćelije	2	nauka
+NITRAT	So azotne kiseline	Gnojivo u poljoprivredi		3	nauka
+MANIJA	Pretjerana opsjednutost	Bolesna strast		3	
+TRAPEZ	Četverougao s dvije paralelne stranice	Geometrijski lik	Akrobatska ljuljačka	3	nauka
+BALAST	Teret koji smanjuje nosivost	Otpadni materijal	Teret na brodu	3	nauka
+FOSFAT	So u vještačkom đubrivu	Gnojivo za biljke	Hemijski spoj	3	nauka
+RETINA	Dio oka osjetljiv na svjetlost	Unutrašnja opna oka	Omogućava vid	3	nauka
+MIKRON	Jedinica za vrlo male dužine	Hiljaditi dio milimetra	Koristi se za bakterije	3	nauka
+IZOTOP	Varijanta hemijskog elementa	Atom s drugačijim brojem neutrona	Primjenjuje se u medicini	3	nauka
+MUTANT	Organizam s promijenjenim nasljeđem	Plod genetske promjene	Čest u naučnoj fantastici	3	nauka
+EPITEL	Pokrovno tkivo	Vanjski sloj stanica	Štiti unutrašnje organe	3	nauka
+TEOREM	Matematička tvrdnja dokazana	Logički izvedena istina	Temelj geometrije i algebre	3	nauka
+VEKTOR	Veličina sa smjerom i intenzitetom	Strelica u fizici	Koristi se u fizici i matematici	3	nauka
+ACETON	Rastvarač za lak za nokte	Najjednostavniji keton		3	nauka
+LIGNIT	Smeđi ugljen	Jeftino gorivo	Mrki ugalj	3	nauka
+IŠIJAS	Upala živca	Bol u nozi	Bol duž zadnjice i noge	3	nauka
+SULFAT	So sumporne kiseline	Spoj sumpora i kiseonika	Hemijski spoj	3	nauka
+AZBEST	Vatrootporni mineral	Opasan za pluća	Zabranjeni izolacioni materijal	3	nauka
+BENZEN	Aromatski ugljovodonik	Sirovina za plastiku		3	nauka
+RELIKT	Ostatak iz davne prošlosti	Preživjeli vrsta	Arheološki nalaz	3	nauka
+ELIPSA	Zatvorena krivulja	Putanja planete oko Sunca	Geometrijska figura	3	nauka
+KLATNO	Dio zidnog sata koji se njiše	Teg koji se njiše na niti		3	nauka
+FIBULA	Drevna kopča za odjeću	Broš	Arheološki predmet	3	
+KAZEIN	Mliječni protein	Sirovina za sir	Bijeli prah	3	nauka
+RASTER	Mreža piksela	Digitalna slika	Ponavljajući uzorak	3	nauka
+GVOŽĐE	Metal koji rđa	Simbol Fe	Čvrsto i sivo	3	nauka
+ALBINO	Osoba bez pigmenta	Bijela kosa i oči		3	nauka
+KORONA	Sunčev omotač	Vijenac oko Sunca		3	nauka
+ŠESTAR	Instrument za geometriju	Alat za kružnice		3	nauka
+STATOR	Nepokretni dio motora	Kućište električnog motora	Stoji na mjestu	3	nauka
+OSMOZA	Prolazak kroz membranu	Fizički proces difuzije	Kretanje molekula vode	3	nauka
+KOZMOS	Svemir u cjelini	Prostor iza zvijezda		3	nauka
+SULFID	Spoj sumpora	Mineralni sastojak		3	nauka
+TITRAJ	Kolebanje oscilatora	Valna pojava	Jedna oscilacija	3	nauka
+KAUČUK	Elastična supstanca	Sirovina za gume	Prirodni polimer	3	nauka
+BUSOLA	Kompas za orijentaciju	Plovidbeni instrument	Magnetna igla	3	nauka
+ZOOLOG	Stručnjak za životinje	Biolog specijalista	Istraživač faune	3	nauka,zivotinje
+ETILEN	Gas za dozrijevanje voća	Najjednostavniji alken		3	nauka
+LAKMUS	Indikator kiselosti	Prirodni pigment	Papir za ispitivanje kiselosti	3	nauka
+PROPAN	Gas za grijanje	Ugljovodonik iz nafte		3	nauka
+MESING	Legura bakra i cinka	Žuti metal	Legura od koje su trube	3	nauka
+OKULAR	Dio mikroskopa uz oko	Sočivo dvogleda		3	nauka
+OVARIJ	Ženski spolni organ	Jajnik	Organ za jajne stanice	3	nauka
+CELZIJ	Švedski astronom	Stepen temperature	Jedinica za temperaturu	3	nauka
+BENZOL		Aromatski ugljovodonik iz katrana	Sastojak goriva	3	nauka
+KVADAR	Tjelesna geometrijska figura	Kutija	Pravougli paralelepiped	3	nauka
+FISIJA	Cijepanje atomske jezgre	Nuklearna reakcija	Proces u atomskoj elektrani	3	nauka
+KAMFOR	Bijeli kristalni prah	Mirisna supstanca		3	nauka
+ACETAT	So sirćetne kiseline	Vlakno za tkanine	Materijal starih filmskih traka	3	nauka
+AZIMUT	Smjer na kompasu	Geodetski ugao	Ugao prema sjeveru	3	nauka
+KODEIN	Lijek za kašalj		Sastojak sirupa	3	nauka
+LIBELA	Vaser vaga	Alat za mjerenje horizontalnosti	Geodetski pribor	3	nauka
+OPAŽAJ	Utisak čula	Empirijski podatak		3	nauka
+MORFEM	Najmanja jezična jedinica	Gramatički atom	Konstrukcija riječi	3	
+KARBID	Za acetilenske lampe	Spoj ugljenika s metalom		3	nauka
+SKALAR	Veličina bez smjera	Fizički intenzitet	Matematički broj	3	nauka
+PIPETA	Laboratorijska cijev	Instrument za tečnost	Stakleni alat za mjerenje	3	nauka
+ŠAŠ	Vodena biljka	Trstika	Sirovina za košare	3	priroda
+RUJ	Grm što u jesen pocrveni	Biljka za štavljenje kože		3	priroda
+ČAĐ	Crni talog	Ostatak dima	Crnilo na zidu	3	priroda
+TUF	Vulkanska stijena	Lagani kamen		3	priroda
+KLAS	Vrh stabljike žita	Žitni cvat sa zrnima		2	priroda
+HMELJ	Biljka za pivo		Pivski dodatak	3	priroda
+JUTA	Vlakno za vreće	Prirodni materijal	Konopac	3	priroda
+PRUT	Tanka grana	Šiba		3	priroda
+STOG	Skladište sijena	Plast sijena		3	priroda
+UDAH	Ulazak zraka u pluća	Zrak koji unosimo		3	priroda

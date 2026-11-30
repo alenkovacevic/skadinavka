@@ -1,0 +1,306 @@
+# batch 014 — reviewed by Claude
+POMIDOR|drop|Croatian (paradajz)
+PASTRVA|drop|Croatian (pastrmka)
+HARINGA|easy|Riba iz Sjevernog mora
+HARINGA|medium|Riba koja se marinira
+UKUHATI|drop|verb
+MAŽURAN|easy|Začinska biljka
+MAŽURAN|medium|Mirodija srodna origanu
+MAŽURAN|hard|
+PEČENJAR|drop|not a word
+OPRŽITI|drop|verb
+MEDENJAK|easy|Kolač s đumbirom
+PANCETA|easy|Italijanska slanina
+PANCETA|medium|Sušena svinjska potrbušina
+PANCETA|hard|
+KOŠČICA|easy|Tvrdo sjeme u šljivi
+KOŠČICA|medium|Sjemenka u trešnji
+MUŠMULA|easy|Voćka koja se jede prezrela
+MUŠMULA|medium|Plod sličan malim jabukama
+MUŠMULA|hard|
+SURUTKA|easy|Tekućina zaostala od sira
+SURUTKA|medium|Napitak nakon pravljenja sira
+SURUTKA|hard|
+KRUPICA|drop|Croatian (griz)
+MANDULA|drop|Croatian (badem)
+FRIGATI|drop|verb
+SLANOST|drop|abstract noun
+PRAŠČIĆ|drop|not Bosnian (prasić)
+PERADAR|drop|obscure
+NEPEČEN|drop|adjective
+RIZLING|hard|Sorta bijelog grožđa
+KOROMAČ|hard|Mirodija s okusom anisa
+MAJONEZ|drop|Bosnian majoneza
+PRIPEKA|drop|obscure
+TAPIOKA|easy|Škrob iz manioke
+NESLANO|drop|adverb
+TOKAJAC|easy|Mađarsko vino
+TOKAJAC|medium|Desertno vino iz Mađarske
+TOKAJAC|hard|
+DRAŽEST|drop|Qwen meaning wrong
+CIMETOV|drop|possessive
+MANIOKA|medium|Kasava
+NESOLJEN|drop|adjective
+PEKAROV|drop|possessive
+USOLJENO|drop|adverb
+PAPRENJE|drop|verbal noun
+UKUHANO|drop|adverb
+PRERANO|drop|adverb
+SJEMENO|drop|adjective
+KAČAMAK|medium|Kukuruzna pura
+PIRINAČ|easy|Riža
+PIRINAČ|medium|Žitarica za pilav
+PIRINAČ|hard|
+TIKVICA|easy|Mala tikva (povrće)
+TIKVICA|medium|Zeleno povrće za punjenje
+TIKVICA|hard|
+BIS|medium|Ponovljena izvedba na traženje publike
+JOTA|drop|obscure
+FANK|easy|Muzički žanr Jamesa Browna
+FANK|medium|Plesna crnačka muzika
+FANK|hard|
+SOUL|easy|Crnački muzički žanr
+SOUL|medium|Emocionalni crnački pop
+SOUL|hard|
+DOBOŠ|easy|Bubanj
+DOBOŠ|hard|
+NOTES|drop|Qwen rejected
+LUTNJA|drop|Croatian (lauta)
+LIRIK|drop|Qwen meaning wrong
+NOTNI|drop|adjective
+BUBNI|drop|adjective
+OKTET|medium|Sastav od osam muzičara
+OKTET|hard|
+MOTET|easy|Višeglasna crkvena kompozicija
+OKTAV|drop|not Bosnian (oktava)
+NOTNO|drop|adverb
+LIJER|drop|not a word
+ADAĐO|easy|Spor tempo
+ADAĐO|medium|Muzička oznaka za sporo
+ADAĐO|hard|
+LAUTA|easy|Žičani instrument dugog vrata
+LAUTA|medium|Instrument trubadura
+LAUTA|hard|
+ZURLA|easy|Narodni duvački instrument
+ZURLA|medium|Pištavi instrument uz tapan
+ZURLA|hard|
+TRILER|easy|Muzički ukras, brza izmjena tonova
+TRILER|medium|Film napete radnje
+TRILER|hard|
+BOLERO|easy|Španski ples u 3/4 taktu
+BOLERO|medium|Ravelovo poznato djelo
+BOLERO|hard|
+BUBNJIĆ|drop|diminutive
+PUHALO|drop|obscure
+PUNKER|drop|slang
+GOTIKA|drop|Qwen meaning wrong
+GAJTAN|drop|Qwen meaning wrong
+ČELIST|medium|Svirač violončela
+ČELIST|hard|
+PRIMKA|drop|not a word
+CIMBAL|medium|Mađarski instrument s čekićima
+CIMBAL|hard|
+DŽUBOKS|hard|Muzički automat u kafani
+CEZURA|easy|Kratka pauza u muzici
+FALSET|easy|Visoki muški glas iz glave
+FALSET|medium|Pjevanje iznad prirodnog registra
+FALSET|hard|
+PJESAN|drop|poetic form
+TAPANJE|drop|verbal noun
+KVINTA|medium|Peti ton ljestvice
+KVINTA|hard|
+PRESTO|easy|Vrlo brzi tempo
+PRESTO|medium|Suprotno od adađa
+PRESTO|hard|
+EKSPOZE|drop|Bosnian ekspozicija
+ŠANSONA|easy|Francuska pjesma
+LIBRETO|medium|Tekst opere
+KUBIZAM|drop|wrong topic, Qwen meaning wrong
+GUSLATI|drop|verb
+BUBNJATI|drop|verb
+ROMANCA|medium|Nježna lirska pjesma
+FANFARA|easy|Svečani zvuk truba
+ORGULJAŠ|easy|Muzičar u katedrali
+ORGULJAŠ|medium|Svira u crkvi
+ORGULJAŠ|hard|
+PSALTIR|easy|Knjiga Davidovih pjesama
+RITMIKA|drop|abstract noun
+GUSLANJE|drop|verbal noun
+SONETNI|drop|adjective
+KANTATA|easy|Vokalno-instrumentalno djelo
+KANTATA|hard|Bachova vokalna kompozicija
+VERIZAM|medium|Realizam u operi
+VERIZAM|hard|
+SONORAN|drop|adjective
+OKARINA|easy|Glinena frula
+OKARINA|hard|
+HARFIST|easy|Svirač na žicama u orkestru
+TONIČAN|drop|adjective
+POLUTON|hard|Mali sekundni interval
+DVOPJEV|drop|obscure
+ANSAMBL|easy|Kamerni sastav
+BAROKNI|drop|adjective
+UKULELE|easy|Havajski instrument
+UKULELE|medium|Mala gitara s četiri žice
+MRS|drop|acronym
+KUB|drop|acronym
+HPV|drop|acronym
+LEM|drop|acronym
+MUF|drop|acronym
+EKG|hard|
+AMD|drop|acronym
+SPOJ|medium|Hemijsko jedinjenje
+SPOJ|hard|
+OPNA|hard|
+KROM|drop|Croatian (hrom)
+KLOR|drop|Croatian (hlor)
+HROM|easy|Sjajni metal
+HROM|medium|Metal za prevlake (Cr)
+HROM|hard|
+OBOL|drop|Qwen meaning wrong
+NERV|easy|Živac
+ROMB|medium|Kosi kvadrat
+ETAN|easy|Plin iz zemnog plina
+ETAN|medium|Ugljikovodik s dva atoma ugljika
+ETAN|hard|
+FLOR|drop|not Bosnian (flora)
+GALON|hard|
+REUMA|medium|Bol u zglobovima
+REUMA|hard|
+MAGMA|easy|Rastopljena stijena
+LIMFA|easy|Bistra tjelesna tečnost
+LIMFA|hard|
+LITIJ|medium|Metal u baterijama mobitela
+SIFON|easy|Boca za gaziranu vodu
+SIFON|medium|Cijev u obliku slova U
+SIFON|hard|
+UZGON|easy|Sila koja tijelo gura nagore
+UZGON|medium|Arhimedova sila
+UZGON|hard|
+FAZNI|drop|adjective
+KOLOR|drop|obscure
+VAPNO|drop|Croatian (kreč)
+ŽARNI|drop|Qwen rejected
+ENDEM|medium|Vrsta samo jednog kraja
+OKTAN|medium|Ugljikovodik u benzinu
+PLUTO|drop|Bosnian Pluton
+NAZEB|hard|
+MINER|drop|Qwen meaning wrong
+LIBRA|drop|Qwen meaning wrong
+KININ|medium|Alkaloid iz kore drveta
+PIRIT|hard|Mačje zlato
+TOPAZ|hard|
+LIZOL|drop|obscure
+JODOV|drop|possessive
+FOTON|medium|Kvant svjetlosti
+KVARK|medium|Gradivni dio protona
+STEPEN|medium|Eksponent u matematici
+STEPEN|hard|
+JEZGRO|hard|Središte ćelije
+NITRAT|easy|So azotne kiseline
+NITRAT|hard|
+DJELJIV|drop|adjective
+MANIJA|easy|Pretjerana opsjednutost
+MANIJA|medium|Bolesna strast
+MANIJA|hard|
+TRAPEZ|easy|Četverougao s dvije paralelne stranice
+TRAPEZ|hard|Akrobatska ljuljačka
+EMBRIJ|drop|Bosnian embrion
+OSPICE|drop|Croatian (male boginje)
+FOSFAT|easy|So fosforne kiseline
+MIKRON|medium|Hiljaditi dio milimetra
+IZOTOP|medium|Atom s drugačijim brojem neutrona
+MUTANT|medium|Plod genetske promjene
+KOVANJE|drop|verbal noun
+MIŠICA|drop|Croatian (mišić)
+EPITEL|easy|Pokrovno tkivo
+VEKTOR|medium|Strelica u fizici
+ACETON|easy|Rastvarač za lak za nokte
+ACETON|medium|Najjednostavniji keton
+ACETON|hard|
+KOVINA|drop|Croatian (metal)
+SEKUND|drop|Bosnian sekunda
+LIGNIT|hard|Mrki ugalj
+TOPLJIV|drop|adjective
+UTERUS|drop|Latin
+IŠIJAS|hard|Bol duž zadnjice i noge
+SULFAT|easy|So sumporne kiseline
+SULFAT|medium|Spoj sumpora i kiseonika
+AZBEST|easy|Vatrootporni mineral
+AZBEST|hard|Zabranjeni izolacioni materijal
+BENZEN|easy|Aromatski ugljikovodik
+BENZEN|hard|
+MORFIJ|drop|Bosnian morfijum
+KLORID|drop|Croatian (hlorid)
+ELIPSA|medium|Putanja planete oko Sunca
+ŽARENJE|drop|verbal noun
+KLATNO|easy|Dio zidnog sata koji se njiše
+KLATNO|medium|Teg koji se njiše na niti
+KLATNO|hard|
+SPOJIV|drop|adjective
+REGULA|drop|Qwen meaning wrong
+RASTER|easy|Mreža piksela
+GVOŽĐE|easy|Metal koji rđa
+ALBINO|hard|
+KORONA|medium|Vijenac oko Sunca
+KORONA|hard|
+ŠESTAR|hard|
+TVARAN|drop|adjective
+STOŽAC|drop|Croatian (kupa)
+PRAGMA|drop|Qwen meaning wrong
+RAZREZ|drop|obscure
+SULFID|hard|
+TITRAJ|hard|Jedna oscilacija
+KALJENJE|drop|verbal noun
+LAKMUS|hard|Papir za ispitivanje kiselosti
+MESING|hard|Legura od koje su trube
+OKULAR|easy|Dio mikroskopa uz oko
+OKULAR|medium|Sočivo dvogleda
+OKULAR|hard|
+CELZIJ|easy|Švedski astronom
+CELZIJ|medium|Stepen temperature
+BENZOL|medium|Aromatski ugljikovodik
+KVADAR|hard|Pravougli paralelepiped
+CINKOV|drop|possessive
+ACETAT|easy|So sirćetne kiseline
+ACETAT|medium|Vlakno za tkanine
+ACETAT|hard|Materijal starih filmskih traka
+AZIMUT|hard|Ugao prema sjeveru
+ANODNI|drop|adjective
+LIBELA|easy|Vaser vaga
+KARBID|easy|Za acetilenske lampe
+KARBID|medium|Spoj ugljenika s metalom
+KARBID|hard|
+TITRAV|drop|adjective
+RUJ|easy|Grm što u jesen pocrveni
+RUJ|medium|Biljka za štavljenje kože
+RUJ|hard|
+SRH|drop|not a word
+ZOR|drop|not a word
+KLAS|easy|Vrh stabljike žita
+KLAS|medium|Žitni cvat sa zrnima
+KLAS|hard|
+PRUT|easy|Tanka grana
+PRUT|medium|Šiba
+PRUT|hard|
+STOG|medium|Plast sijena
+STOG|hard|
+UDAH|easy|Ulazak zraka u pluća
+UDAH|hard|
+TIKVICA|easy|Duguljasto zeleno povrće
+FOSFAT|easy|So u vještačkom đubrivu
+PROBA|easy|Vježba prije koncerta
+KVINTA|medium|Peti ton skale
+PSALTIR|hard|
+ANDANTE|hard|Muzička oznaka tempa
+ETAN|easy|Gas iz zemnog gasa
+ETAN|medium|Ugljovodonik s dva atoma ugljenika
+ETILEN|easy|Gas za dozrijevanje voća
+ETILEN|medium|Najjednostavniji alken
+PROPAN|easy|Gas za grijanje
+PROPAN|medium|Ugljovodonik iz nafte
+KAMFOR|medium|Mirisna supstanca
+BENZEN|easy|Aromatski ugljovodonik
+BENZOL|medium|Aromatski ugljovodonik iz katrana
+OKTAN|medium|Ugljovodonik u benzinu
+BENZOL|easy|Benzen, drugim imenom

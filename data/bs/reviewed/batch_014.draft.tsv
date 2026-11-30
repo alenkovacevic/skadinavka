@@ -1,0 +1,301 @@
+answer	status	easy	medium	hard	band	topics	note
+POMIDOR	ok	Crveno voće	Voće iz Amerike	Sastojak za sos	3	hrana	
+PASTRVA	ok	Rijeka riba	Lov na ribu	Jela iz planinskih potoka	3	hrana,zivotinje	
+HARINGA	ok		Konzervirana hrana		3	hrana,zivotinje	easy: Slađena riba [not Bosnian spelling: Slađena] | hard: Jelo sa krompirom [not Bosnian spelling: krompirom]
+UKUHATI	ok		Priprema jela	Gotovina za jelo	3	hrana	easy: Skuvati u vodi [not Bosnian spelling: Skuvati]
+MAŽURAN	ok		Kuhinjski dodatak	Čaj od lišća	3	hrana,priroda	easy: Začinsko bilje [not Bosnian spelling: Začinsko]
+PEČENJAR	ok		Kuhinjski pribor		3	hrana	easy: Posuda za pečenje [clue word PEČENJE shares the root PEČE] | hard: Pečenje u rerni [clue word PEČENJE shares the root PEČE]
+OPRŽITI	ok		Priprema osnove		3	hrana	easy: Zapržiti na masti [clue word ZAPRŽITI shares the root PRŽI; not Bosnian spelling: Zapržiti] | hard: Kuvanje na tiganju [not Bosnian spelling: Kuvanje, tiganju]
+MEDENJAK	ok		Božićni specijalitet		3	hrana	easy: Medeni kolač [clue word MEDENI shares the root MEDE] | hard: Kruh sa medom [not Bosnian spelling: Kruh]
+PANCETA	ok	Slanina bez kostiju		Jelo sa jajima	3	hrana	medium: Italijanski pršut [not Bosnian spelling: Italijanski]
+KOŠČICA	ok	Kamenica u voću	Ostatak jabuke	Jezgro ploda	3	hrana	
+MUŠMULA	ok	Voćka žute boje	Voće iz Azije	Jestivi plod	3	hrana	
+SURUTKA	ok	Tečnost od jogurta	Ostanak od sira	Prozirna tečnost	3	hrana	
+KRUPICA	ok	Vrsta griza			3	hrana	medium: Osнова za kašu [clue has characters outside the BCS Latin alphabet; not Bosnian spelling: Cyrillic letter] | hard: Sjeckani pšenični zrn [not Bosnian spelling: zrn]
+MANDULA	ok	Kamenica oraha	Čvrsti omotač	Ljuska oraha	3	hrana	
+FRIGATI	ok	Pržiti u ulju			3	hrana	medium: Kuvati u masnoći [not Bosnian spelling: Kuvati] | hard: Pripremati na tiganju [not Bosnian spelling: tiganju]
+SLANOST	ok	Okus soli	Karakteristika hrane	Soli u jelu	3	hrana	
+KULINAR	ok	Čovjek u kuhinji	Stručnjak za hranu	Onaj ko kuha	3	hrana	
+PRAŠČIĆ	ok	Mlado svinje	Svinjski odrezak	Životinja iz svinjca	3	hrana,zivotinje	
+PERADAR	ok		Farmer ptica	Onaj ko uzgaja ptice	3	hrana	easy: Gazda peradi [clue word PERADI shares the root PERA]
+NEPEČEN	ok	Sirovo tijesto	Nije u rerni		3	hrana	hard: Nekuhano [not Bosnian spelling: Nekuhano]
+RIZLING	ok	Vrsta bijelog vina	Grožđe za vino	Njemački vinograd	3	hrana	
+KOROMAČ	ok	Začin iz sjemenki	Biljka za čaj		3	hrana,priroda	hard: Anisasta biljka [not Bosnian spelling: Anisasta]
+JESTIVO	rejected				3	hrana	nije imenica, traže se imenice
+MAJONEZ	ok	Bijeli umak od jaja	Emulzija ulja i jaja	Umak za salate	3	hrana	
+PRIPEKA	ok	Kora hljeba na dnu	Zapečeni dio hljeba	Kora u loncu	3	hrana	
+ZASOLJEN	rejected				3	hrana	nije imenica, traže se imenice
+TAPIOKA	ok		Griz za puding	Glavni sastojak	3	hrana	easy: Skrob iz kasave [not Bosnian spelling: Skrob, kasave]
+FILDŽANA	rejected				3	hrana	nije osnovni oblik (genitiv), bosanski: fildžan
+NEKUHAN	rejected				3	hrana	nije imenica, traže se imenice
+ČORBAST	rejected				3	hrana	nije imenica, traže se imenice
+NESLANO	ok	Bez soli u jelu	Okus bez soli	Suprotno od slano	3	hrana	
+TOKAJAC	ok			Vrsta vinograda	3	hrana	easy: Mađarsko vino [not Bosnian spelling: Mađarsko] | medium: Slatko vino iz Tokaja [clue word TOKAJA shares the root TOKA]
+DRAŽEST	ok	Slatkiš u čokoladi	Maleni slatkiš	Bombon	3	hrana	
+CIMETOV	ok			Začinjen miris	3	hrana	easy: Mirisi na cimet [clue word CIMET shares the root CIME] | medium: Pripada cimetu [clue word CIMETU shares the root CIME]
+MANIOKA	ok	Tropska biljka		Izvor škroba	3	hrana	medium: Kasava [not Bosnian spelling: Kasava]
+NESOLJEN	ok	Bez dodane soli		Suprotno od soljen	3	hrana	medium: Nesoljen okus [clue contains the answer]
+PEKAROV	ok				3	hrana	easy: Pripada pekari [clue word PEKARI shares the root PEKA] | medium: Pekarski radnik [clue word PEKARSKI shares the root PEKA] | hard: Za kruh i peciva [not Bosnian spelling: kruh]
+USOLJENO	ok	Sa soli u sebi		Metoda čuvanja hrane	3	hrana	medium: Začinjeno solju [clue word SOLJU shares the root SOLJ]
+PAPRENJE	ok		Mljeveni papar		3	hrana	easy: Začin od papra [clue word PAPRA shares the root PAPR] | hard: Kiseli kupus s paprom [clue word PAPROM shares the root PAPR]
+UKUHANO	ok			Način pripreme	3	hrana	easy: U kuhanom stanju [clue word KUHANOM shares the root KUHA] | medium: Pripremljeno kuhanjem [clue word KUHANJEM shares the root KUHA]
+PRERANO	ok	Prije ugovorenog vremena	Preuranjeno		3	hrana	hard: Rano [clue word RANO shares the root RAN]
+VEČERIN	rejected				3	hrana	nije osnovni oblik (večernji)
+SJEMENO	ok		Početak biljke	Za sijanje	3	hrana,priroda	easy: Izdanak iz sjemena [clue word SJEMENA shares the root SJEM]
+BROKOLI	ok	Zeleno povrće	Srodno kupusu	Povrće za kuhanje	3	hrana	
+KAČAMAK	ok	Jelo od kukuruznog brašna	Gulaš od kukuruza	Kukuruzna kaša	3	hrana	
+PIRINAČ	ok	Zrno za rižu		Namirnica za pilav	3	hrana	medium: Rižino zrno [not Bosnian spelling: Rižino]
+RIBIZLA	ok	Kiselo voće	Crna ili bijela bobica	Voće za džem	3	hrana	
+TIKVICA	ok		Kukuruzna kaša	Jelo od žitarica	3	hrana	easy: Jelo od tikava [not Bosnian spelling: tikava]
+BIS	ok	Dodatni nastup		Ponovljeni dio	3	muzika	medium: Encore [not Bosnian spelling: Encore]
+JOTA	ok		Folklor	Ples iz Španije	3	muzika	easy: Španska plesna pjesma [not Bosnian spelling: Španska]
+FANK	ok	Obožavatelj grupe			3	muzika	medium: Ljubitelj bendova [not Bosnian spelling: bendova] | hard: Fanovi čekaju na autogram [clue word FANOVI shares the root FAN]
+KODA	ok	Završni dio pjesme	Posljednji stih	Kraj melodije	3	muzika	
+SOUL	ok	Duša u glazbi	Emocionalni izraz	Srce pjesme	3	muzika	
+PROBA	ok		Priprema za nastup		2	muzika	easy: Vježba benda [not Bosnian spelling: benda] | hard: Probni rad glazbenika [clue word PROBNI shares the root PRO]
+DOBOŠ	ok		Instrument s kožom		3	muzika	easy: Pozornički bubanj [not Bosnian spelling: Pozornički] | hard: Bubnjarski alat [not Bosnian spelling: Bubnjarski]
+NOTES	rejected				3	muzika	nije bosanska riječ, bosanski: note
+SPJEV	rejected				3	muzika	tema nije muzika, već književnost
+MELOS	rejected				3	muzika	riječ je grčkog porijekla, bosanski: melodija
+SATIR	rejected				3	muzika	tema nije muzika, već mitologija
+LUTNJA	ok	Žičani instrument	Povijesna lira		3	muzika	hard: Gitarasti predak [not Bosnian spelling: Gitarasti]
+LIRIK	ok	Pjevač s dubokim glasom	Autor pjesama		3	muzika	hard: Član horovskog zbora [not Bosnian spelling: horovskog]
+NOTNI	ok	Povezan s zapisom zvuka	Papir za zapis	Vezan za ključ	3	muzika	
+BUBNI	ok		Instrument koji se udara	Povezan s ritmom	3	muzika	easy: Povezan s bubnjem [clue word BUBNJEM shares the root BUB]
+OKTET	ok	Osmero izvođača	Gudački sastav	Kameri sastav	3	muzika	
+BENDŽO	ok	Američki žičani instrument	Instrument s pet žica		3	muzika	hard: Folkloristički alat [not Bosnian spelling: Folkloristički]
+MOTET	ok		Crkvena kompozicija		3	muzika	easy: Vokalno djelo bez pratnje [not Bosnian spelling: Vokalno] | hard: Polifoni sastav [not Bosnian spelling: Polifoni]
+OKTAV	ok		Interval od osam tonova	Visoki registar	3	muzika	easy: Osma nota u ljestvici [not Bosnian spelling: nota]
+NOTNO	ok	Način zapisivanja zvuka	Na papiru	Na ekranu	3	muzika	
+LIJER	ok	Tradicionalni bosanski instrument	Žičani instrument	Srednjovjekovni alat	3	muzika	
+ADAĐO	ok		Glazbena oznaka	Tempo koji usporava	3	muzika	easy: Spori tempo u muzici [not Bosnian spelling: muzici]
+LAUTA	ok	Tradicionalni ženski instrument	Žičani instrument sa tri žice	Instrument sa dugim vratom	3	muzika	
+ZURLA	ok	Vjetrenjača sa duplim jezikom		Instrument sa rogovima	3	muzika	medium: Orašani puhački instrument [not Bosnian spelling: Orašani]
+TRILER	ok	Film sa napetim radnjama		Napon i strah u filmu	3	muzika	medium: Žanr sa mnogo triler efekata [clue contains the answer]
+BOLERO	ok			Ples koji je komponovao Ravel	3	muzika	easy: Španski ples u 3/4 taktu [not Bosnian spelling: Španski] | medium: Ples sa španjolkom u rukama [not Bosnian spelling: španjolkom]
+ŠLAGER	ok	Popularna pjesma	Hit na radiju		3	muzika	hard: Laka i pamtljiva melodija [not Bosnian spelling: pamtljiva]
+BUBNJIĆ	ok	Mali bubanj za orkestar	Instrument sa kožom na vrhu		3	muzika	hard: Član udaraljki u bendu [not Bosnian spelling: bendu]
+PUHALO	ok	Instrument koji se puše	Drveni ili limeni instrument		3	muzika	hard: Zvuk nastaje vazduhom [not Bosnian spelling: vazduhom]
+KORNET	ok	Limena truba sa širim zvukom	Instrument sličan trubi		3	muzika	hard: Puhački instrument u bendu [not Bosnian spelling: bendu]
+PUNKER	ok				3	muzika	easy: Pristalica punk muzike [clue word PUNK shares the root PUNK; not Bosnian spelling: punk] | medium: Čovjek sa špicastom kosom [not Bosnian spelling: špicastom] | hard: Subkultura sa agresivnim zvukom [not Bosnian spelling: Subkultura]
+GOTIKA	ok				3	muzika	easy: Mračni stil u muzici [not Bosnian spelling: muzici] | medium: Subkultura sa crnom odjećom [not Bosnian spelling: Subkultura] | hard: Zvuk inspirisan horor filmovima [not Bosnian spelling: inspirisan, horor]
+GAJTAN	ok	Muzičar na harmonici		Vrsta narodnog instrumenta	3	muzika	medium: Igrač na gajdama [not Bosnian spelling: gajdama]
+ČELIST	ok	Muzičar s velikim instrumentom			3	muzika	medium: Svirac violončela [not Bosnian spelling: Svirac] | hard: Član gudačkog kvarteta [not Bosnian spelling: gudačkog]
+PRIMKA	ok	Prva pjevačica u operi	Glavna ženska uloga	Prva dama scene	3	muzika	
+CIMBAL	ok	Udaraljka s žicama	Mađarski klavir	Instrument s čekićima	3	muzika	
+DŽUBOKS	ok	Automat za muziku	Muzički automat	Pločnik za pjesme	3	muzika	
+TIMPAN	ok	Bubanj u orkestru	Udaraljka s membranom	Orkestarski bubanj	3	muzika	
+LIRSKO	rejected				3	muzika	nije imenica, već prilog
+SUFLER	ok	Onaj koji podsjeća tekst	Pomoćnik na sceni	Čita uloge iz kutije	3		
+CEZURA	ok	Muzička pauza	Tišina u notnom zapisu	Prekid ritma	3	muzika	
+FALSET	ok	Visoki ženski glas		Pjevanje na visini	3	muzika	medium: Falset [clue contains the answer]
+ZBORNO	rejected				3	muzika	nije osnovni oblik (prilog, traži se pridjev ili imenica)
+KADRIL	ok	Ples u paru	Plesni par	Ples iz 19. vijeka	3	muzika	
+PJESAN	ok		Književni stih		3	muzika	easy: Stihovi u pjesmi [clue word PJESMI shares the root PJES] | hard: Pjesnički stih [clue word PJESNIČKI shares the root PJES]
+MENUET	ok	Stari ples	Ples u paru	Ples iz 18. vijeka	3	muzika	
+TROHEJ	ok	Metrički stop	Pjesnički ritam		3		hard: Metrika [not Bosnian spelling: Metrika]
+KUPLET	ok	Strofa u pjesmi	Dio pjesme	Tekst u pjesmi	3	muzika	
+TONSKO	rejected				3	muzika	nije osnovni oblik (pridjev, traži se imenica)
+TAPANJE	ok	Udarac bubnjem	Bubnjanje	Udarac	3	muzika	
+PLESOV	rejected				3	muzika	nije osnovni oblik (pridjev, traži se imenica)
+KVINTA	ok	Muzički interval od pet tonova		Zajednički naziv za petorke	3	muzika	medium: Peta nota u ljestvici [not Bosnian spelling: nota]
+PRESTO	ok			Suprotnost od Adagia	3	muzika	easy: Brzi tempo u muzici [not Bosnian spelling: muzici] | medium: Italijanska riječ za žur [not Bosnian spelling: Italijanska, žur]
+EKSPOZE	ok		Uvod u glavnu temu	Prvi stavak sonate	3	muzika	easy: Početni dio muzičkog djela [not Bosnian spelling: muzičkog]
+KVINTET	ok	Pet muzičara koji sviraju zajedno	Gudački sastav od pet članova	Muzički ansambl	3	muzika	
+ELEGIJA	ok	Tužna pjesma ili poema	Žalopojka		3	muzika	hard: Lirski spjev o smrti [not Bosnian spelling: spjev]
+ŠANSONA	ok	Francuska autorica pjesma	Lirska pjesma s tekstom	Muzički žanr iz Pariza	3	muzika	
+BRAVURA	ok	Virtuoznost u izvođenju	Vještina sviranja	Impresivan tehnički pokaz	3	muzika	
+ČEMBALO	ok	Stari klavir s žicama	Barokni klavirski instrument		3	muzika	hard: Klavir prije fortepiana [not Bosnian spelling: fortepiana]
+LIBRETO	ok	Tekst za operu ili operetu	Književni tekst u glazbi	Riječi za kantatu	3	muzika	
+BUBNUTI	rejected				3	muzika	nije pridjev, već glagol
+PUHAČKI	rejected				3	muzika	nije osnovni oblik (pridjev)
+KUBIZAM	ok				3	muzika	easy: Stil u muzici s kvadratnim oblicima [not Bosnian spelling: muzici] | medium: Pablo Picasso u zvuku [not Bosnian spelling: Pablo] | hard: Afrički utjecaj na jazz [not Bosnian spelling: utjecaj, jazz]
+BALETAN	ok	Plesni umjetnik		Onaj ko pleše na sceni	3	muzika	medium: Izvođač baleta [clue word BALETA shares the root BALE; not Bosnian spelling: baleta]
+GUSLATI	ok				3	muzika	easy: Svirati gusle [clue word GUSLE shares the root GUSL] | medium: Pridruživati se glasovima [not Bosnian spelling: Pridruživati] | hard: Izvodi se uz gusle [clue word GUSLE shares the root GUSL]
+BUBNJATI	ok		Stvarati ritam udarcima		3	muzika	easy: Svirati bubnjeve [clue word BUBNJEVE shares the root BUBN] | hard: Pridruživati se u bendu [not Bosnian spelling: Pridruživati, bendu]
+ROMANCA	ok	Lirska pjesma		Klasična vokalna kompozicija	3	muzika	medium: Romantična balada [clue word ROMANTIČNA shares the root ROMA]
+FANFARA	ok	Povijesni glazbeni instrument		Često se svira na svečanostima	3	muzika	medium: Simbolizira početak [not Bosnian spelling: Simbolizira]
+ORGULJAŠ	ok		Glazbenik s velikim instrumentom	Često u crkvenoj glazbi	3	muzika	easy: Sviratelj orgulja [clue word ORGULJA shares the root ORGU; not Bosnian spelling: Sviratelj]
+PSALTIR	ok		Knjiga himni	Drevni glazbeni tekst	3	muzika	easy: Zbirka psalama [clue word PSALAMA shares the root PSAL]
+RITMIKA	ok			Struktura vremena u glazbi	3	muzika	easy: Grana glazbe o ritmu [clue word RITMU shares the root RITM] | medium: Učenje ritma [clue word RITMA shares the root RITM]
+GUSLANJE	ok			Izvođački žanr	3	muzika	easy: Pjevanje uz gusle [clue word GUSLE shares the root GUSL] | medium: Epsko pjevanje [not Bosnian spelling: Epsko]
+SONETNI	ok		Vrsta pjesme		3	muzika	easy: Pripada sonetu [clue word SONETU shares the root SONE] | hard: Sonetni stih [clue contains the answer]
+KANTATA	ok		Velika muzička forma	Oratorij	3	muzika	easy: Vokalno-instrumentalno djelo [not Bosnian spelling: Vokalno, instrumentalno]
+HEPIEND	rejected				3	muzika	nije bosanska riječ, bosanski: završetak
+MAESTRA	rejected				3	muzika	nije osnovni oblik, bosanski: maestro
+VERIZAM	ok	Realistički smjer	Pravda u umjetnosti	Prirodni stil	3	muzika	
+SONORAN	ok		Zvučan	Glasan	3	muzika	easy: Zvukovno bogat [not Bosnian spelling: Zvukovno]
+OKARINA	ok	Glazbalo od keramike	Vrsta frule	Duhovno glazbalo	3	muzika	
+KAPRICE	rejected				3	muzika	nije osnovni oblik, bosanski: kaprič
+ANAFORA	rejected				3	muzika	nije tema muzika, tema: književnost/retorika
+SEKSTET	ok	Šesteročlana grupa	Koncertni sastav	Šest glasova ili instrumenata	3	muzika	
+HARFIST	ok		Muzičar sa žicama		3	muzika	easy: Igrač na harfi [clue word HARFI shares the root HARF] | hard: Onaj ko svira harfu [clue word HARFU shares the root HARF]
+TONIČAN	ok		Osnovni akord	U tonalitetu središnji	3	muzika	easy: Odnosi se na toniku [clue word TONIKU shares the root TONI]
+SIRENIN	rejected				3	muzika	nije bosanska riječ, bosanski: sirenski
+POLUTON	ok	Upola tona	Najmanji interval	Pola tona	3	muzika	
+DVOPJEV	ok	Dva glasa istovremeno	Kontrapunkt		3	muzika	hard: Dvoglasje [not Bosnian spelling: Dvoglasje]
+ANSAMBL	ok		Koncertna grupa	Muzički sastav	3	muzika	easy: Kamaristički sastav [not Bosnian spelling: Kamaristički]
+BAROKNI	ok	Stil iz 17. vijeka			3	muzika	medium: Ornamentisan [not Bosnian spelling: Ornamentisan] | hard: Iz epohe baroka [clue word BAROKA shares the root BARO]
+ANDANTE	ok	Umjeren tempo	Srednja brzina	Glazbena oznaka	3	muzika	
+UKULELE	ok		Četiri žice	Mali gitarski instrument	3	muzika	easy: Havajski instrument [not Bosnian spelling: Havajski]
+MRS	ok		Nuklearna magnetna rezonancija	Akronim za metodu	3	nauka	easy: Spectroskopska metoda [not Bosnian spelling: Spectroskopska]
+KUB	ok	Abdominalni pregled	Ultrazvuk trbuha	Akronim za ultrazvuk	3	nauka	
+HPV	ok	Virus bradavica		Akronim za virus	3	nauka	medium: Ljudski papiloma virus [not Bosnian spelling: papiloma]
+LEM	ok	Lijek za epilepsiju		Akronim za lijek	3	nauka	medium: Antikonvulziv [not Bosnian spelling: Antikonvulziv]
+MUF	ok	Udarna sila	Akronim za silu	Akronim za mehaniku	3	nauka	
+EKG	ok	Zapis srčanog ritma	Elektrokardiogram	Akronim za zapis	3	nauka	
+AMD	ok	Oštećenje očiju	Akronim za bolest	Akronim za mrežnicu	3	nauka	
+SPOJ	ok	Hemijska veza		Akronim za vezu	2	nauka	medium: Kemijski spoj [clue contains the answer; not Bosnian spelling: Kemijski]
+OPNA	ok	Zaštitni sloj	Membrana	Akronim za sloj	3	nauka	
+KROM	ok	Hemijski element		Akronim za metal	3	nauka	medium: Krom [clue contains the answer]
+KLOR	ok		Žuto-zeleni gas	Otrovan za disanje	3	nauka	easy: Plinast element [not Bosnian spelling: Plinast]
+OKER	ok	Prirodni pigment	Žuta boja zemlje	Mineralna boja	3	nauka	
+HROM	ok	Sjajni metal		Sjajna prevlaka	3	nauka	medium: Prekriva čelik [not Bosnian spelling: Prekriva]
+OBOL	ok	Bolest	Teška bolest	Zarazna bolest	3	nauka	
+NERV	ok		Prijenosnik signala	Živčani završetak	3	nauka	easy: Dio živčanog sustava [not Bosnian spelling: sustava]
+ROMB	ok	Četverokut		Paralelogram	3	nauka	medium: Oblik rombe [clue word ROMBE shares the root ROM]
+HOMO	ok	Rod ljudi	Ljudski rod	Ljudska vrsta	3	nauka	
+ETAN	ok	Alkohol	Tekućina za gorivo	Alkoholno piće	3	nauka	
+FLOR	ok	Biljni svijet		Biljke regije	3	nauka	medium: Flora jednog kraja [clue word FLORA shares the root FLO]
+MAZUT	ok	Teško gorivo	Ostatak nafte	Gorivo za brodove	3	nauka	
+ODLJEV	ok	Oblik nastao u kalupu	Metalni predmet iz kalupa	Rezultat lijevanja metala	3	nauka	
+GALON	ok	Jedinica za zapreminu	Američka mjera tečnosti		3	nauka	hard: Četvrtina američkog galona [clue word GALONA shares the root GAL]
+REUMA	ok	Bolest zglobova			3	nauka	medium: Reumatska oboljenja [clue word REUMATSKA shares the root REU] | hard: Hronično oboljenje zglobova [not Bosnian spelling: Hronično]
+BACIL	ok	Patogeni mikroorganizam	Štetna bakterija	Uzročnik bolesti	3	nauka	
+RELEJ	ok	Električni prekidač	Automatski sklopka	Uređaj za kontrolu struje	3	nauka	
+MAGMA	ok		Podzemna lava	Rastaljena stijena u Zemlji	3	nauka	easy: Vruća stijenska masa [not Bosnian spelling: stijenska]
+LIMFA	ok	Tečnost u krvotoku	Prozirna tečnost		3	nauka	hard: Sok tkiva u limfnim sudovima [clue word LIMFNIM shares the root LIM; not Bosnian spelling: limfnim]
+ULKUS	ok	Čir na želucu	Oštećenje sluznice	Duboka rana na tkivu	3	nauka	
+LUMEN	ok	Svjetlosni tok	Jedinica za svjetlost	Mjera jačine svjetlosnog toka	3	nauka	
+AKRIL	ok	Plastični materijal	Sintetička smola		3	nauka	hard: Staklo od polimetilmetakrilata [not Bosnian spelling: polimetilmetakrilata]
+FAZNI	ok	Stanje materije		Teorijski koncept	3	nauka	medium: Promjena agregatnog stanja [not Bosnian spelling: agregatnog]
+LITIJ	ok	Najlakši metal	Baterije za mobitele		3	nauka	hard: Alkalni metal iz prve grupe [not Bosnian spelling: Alkalni]
+SIFON	ok	Pijesak za čišćenje bazena			3	nauka	medium: Filter u bazenskom krugu [not Bosnian spelling: Filter] | hard: Aparat za gaziranu vodu [not Bosnian spelling: gaziranu]
+FENOL	ok	Antiseptički miris	Sastojak plastike		3	nauka	hard: Hidroksibenzol [not Bosnian spelling: Hidroksibenzol]
+UZGON	ok	Silu koja gura brod gore			3	nauka	medium: Arhimedov zakon [not Bosnian spelling: Arhimedov] | hard: Protusila težini tijela [not Bosnian spelling: Protusila]
+KOLOR	ok	Boja u crtežu	Tinta za štampu		3	nauka	hard: Kolorit na slici [clue word KOLORIT shares the root KOL]
+ŽARNI	rejected				3	nauka	nije osnovni oblik, pridjev je
+VAPNO	ok	Bijeli prah za zidove	Gasi se u vodi	Kalcijev oksid	3	nauka	
+ENDEM	ok	Vrsta samo na jednom mjestu		Specifičan za određenu regiju	3	nauka	medium: Endemska flora [clue word ENDEMSKA shares the root END]
+PRESA	rejected				3	nauka	nije osnovni oblik (pres, presa, presu); bosanski: štampa ili novine
+KVARC	ok	Mineral u stijenama	Sastojak stakla		3	nauka	hard: Kristal silicijevog dioksida [not Bosnian spelling: silicijevog]
+OKTAN	ok	Broj u nazivu benzina		Hemijski spoj u gorivu	3	nauka	medium: Jedinica za oktan broj [clue contains the answer]
+PLUTO	ok	Planeta u našem sistemu	Najmanja planeta	Kugla u svemiru	3	nauka	
+ANODA	ok	Pozitivan pol u ćeliji	Ulaz za struju u elektrolizi	Elektroda u bateriji	3	nauka	
+NAZEB	ok	Bolest od hladnoće	Prehlada	Gripa	3	nauka	
+EMAJL	ok	Sloj na keramici	Zaštitni premaz na metalu	Staklasti sloj	3	nauka	
+AREAL	ok	Područje rasprostranjenosti	Stanište vrste	Zona djelovanja	3	nauka	
+FONEM	ok	Najmanja jedinica govora	Zvuk u lingvistici		3	nauka	hard: Abstraktni jezični entitet [not Bosnian spelling: Abstraktni]
+MINER	ok	Radnik u rudniku	Onaj koji koplja	Rudar	3	nauka	
+LIBRA	ok	Značenje: vaga	Znak horoskopa	Jedinica za silu	3	nauka	
+LIMES	ok	Granica carstva	Pojam u historiji	Rimski utvrđeni pojas	3		
+KVANT	ok	Najmanja jedinica	Osnova fizike	Diskretna količina	3	nauka	
+OPTOK	rejected				3	nauka	nije bosanska riječ, bosanski: optika
+PASIV	rejected				3	nauka	nije bosanska riječ, bosanski: pasiv
+MOSNI	rejected				3	nauka	nije osnovni oblik, bosanski: MOS
+GASNA	rejected				3	nauka	nije osnovni oblik, bosanski: gas
+METILJ	rejected				3	nauka	nije bosanska riječ, bosanski: metil
+KININ	ok	Lijek za malariju		Biljni lijek	3	nauka	medium: Alkaloid iz kore [not Bosnian spelling: Alkaloid]
+TERMO	rejected				3	nauka	nije bosanska riječ, bosanski: termički ili toplotni
+PIRIT	ok	Mineral zlatne boje	Željezni sulfid	Kiseli kamen	3	nauka	
+TOPAZ	ok	Dragi kamen žute boje	Silikat aluminija	Najtvrđi plemeniti kamen	3	nauka	
+LIZOL	ok				3	nauka	easy: Dizolvent za boje [not Bosnian spelling: Dizolvent] | medium: Hlorirani naftni derivat [not Bosnian spelling: Hlorirani] | hard: Stari dezinficijens [not Bosnian spelling: dezinficijens]
+JODOV	ok		Pridjev vezan za halogen		3	nauka	easy: Sadrži jod [clue word JOD shares the root JOD] | hard: Boji skrob plavo [not Bosnian spelling: skrob]
+ESTER	ok	Derivat kiseline i alkohola	Organski spoj	Miris voća	3	nauka	
+FOTON	ok	Čestica svjetlosti		Nema masu mirovanja	3	nauka	medium: Kvant elektromagnetizma [not Bosnian spelling: elektromagnetizma]
+KVARK	ok	Osnovna čestica materije		Nosilac jakog djelovanja	3	nauka	medium: Sastavni dio hadrona [not Bosnian spelling: hadrona]
+STEPEN	ok	Mjera ugla ili temperature	Jedinica za ocjenu	Građevinski element	1	nauka	
+JEZGRO	ok	Središnji dio atoma	Nukleus		2	nauka	hard: Sadrži protone i neutrone [not Bosnian spelling: protone, neutrone]
+NITRAT	ok		Gnojivo u poljoprivredi		3	nauka	easy: So nitratne kiseline [clue word NITRATNE shares the root NITR; not Bosnian spelling: So, nitratne] | hard: Oksidans u barutu [not Bosnian spelling: Oksidans]
+DJELJIV	ok	Broj koji se dijeli bez ostatka	Matematički pojam	Dijeli se sa dva	3	nauka	
+PIRITI	rejected				3	nauka	nije bosanska riječ, bosanski: pirita
+MANIJA	ok	Poluga za otvaranje vrata	Pokretač stroja	Ručka na vratima	3		
+TRAPEZ	ok		Geometrijski lik		3	nauka	easy: Četverougao sa paralelnim stranicama [not Bosnian spelling: Četverougao] | hard: Trapezoidni oblik [clue word TRAPEZOIDNI shares the root TRAP]
+BALAST	ok	Teret koji smanjuje nosivost	Otpadni materijal	Teret na brodu	3	nauka	
+EMBRIJ	ok	Rani stadij razvoja organizma	Početak života	Razmnožena ćelija	3	nauka	
+OSPICE	ok	Zarazna bolest sa osipom	Virusna infekcija		3	nauka	hard: Dječija bolest [not Bosnian spelling: Dječija]
+NAFTAŠ	rejected				3	nauka	nije osnovni oblik, bosanski: naftaš ili naftni inženjer
+KISELO	rejected				3	nauka	nije osnovni oblik, bosanski: kiselo ili kiselina
+FOSFAT	ok		Gnojivo za biljke	Hemijski spoj	3	nauka	easy: Sol fosforne kiseline [clue word FOSFORNE shares the root FOSF]
+RETINA	ok	Dio oka osjetljiv na svjetlost	Unutrašnja opna oka	Omogućava vid	3	nauka	
+MIKRON	ok	Jedinica za vrlo male dužine	Milijunti dio milimetra	Koristi se za bakterije	3	nauka	
+IZOTOP	ok	Varijanta hemijskog elementa		Primjenjuje se u medicini	3	nauka	medium: Isti broj protona, različit neutron [not Bosnian spelling: protona]
+MUTANT	ok	Organizam s promijenjenim nasljeđem		Čest u naučnoj fantastici	3	nauka	medium: Rezultat genetske mutacije [clue word MUTACIJE shares the root MUTA]
+KOVANJE	ok	Oblikovanje metala udarcima	Toplotna obrada metala	Tradicionalni zanatski postupak	3	nauka	
+MIŠICA	ok	Tjelesno tkivo za pokret	Organa za kontrakciju	Sastavljena od vlakana	3	nauka	
+EPITEL	ok		Vanjski sloj stanica	Štiti unutrašnje organe	3	nauka	easy: Tkivo koje prekriva tijelo [not Bosnian spelling: prekriva]
+TEOREM	ok	Matematička tvrdnja dokazana	Logički izvedena istina	Temelj geometrije i algebre	3	nauka	
+VEKTOR	ok	Veličina sa smjerom i intenzitetom		Koristi se u fizici i matematici	3	nauka	medium: Strijelica u grafikonu [not Bosnian spelling: Strijelica]
+ACETON	ok				3	nauka	easy: Rastvarač za lakove za nokte [not Bosnian spelling: Rastvarač] | medium: Najjednostavniji keton [not Bosnian spelling: keton] | hard: Ispirica za boju [not Bosnian spelling: Ispirica]
+KOVINA	ok	Metal ili mineral	Sirovina za čelik	Težak materijal	3	nauka	
+SEKUND	ok	Jedinica vremena	Šesta minuta	Brzi trenutak	3	nauka	
+LIGNIT	ok	Smeđi ugljen	Jeftino gorivo		3	nauka	hard: Međufaza uglja [not Bosnian spelling: uglja]
+TOPLJIV	ok	Ono što se topi		Suprotno od hladnog	3	nauka	medium: Lako se zagrijava [not Bosnian spelling: zagrijava]
+UTERUS	ok		Maternica	Sjedište trudnoće	3	nauka	easy: Ženski polni organ [not Bosnian spelling: polni]
+IŠIJAS	ok	Upala živca	Bol u nozi		3	nauka	hard: Sciatica [not Bosnian spelling: Sciatica]
+SULFAT	ok		Mineral	Hemijski spoj	3	nauka	easy: So sumporne kiseline [not Bosnian spelling: So]
+AZBEST	ok		Opasan za pluća		3	nauka	easy: Vatrootporni mineral [not Bosnian spelling: Vatrootporni] | hard: Staro izolaciono sredstvo [not Bosnian spelling: izolaciono]
+BENZEN	ok		Sirovina za plastiku		3	nauka	easy: Organsko jedinjenje [not Bosnian spelling: jedinjenje] | hard: Aromatični ugljikovodnik [not Bosnian spelling: ugljikovodnik]
+MORFIJ	ok	Jak lijek protiv bolova		Narkotik	3	nauka	medium: Opijat [not Bosnian spelling: Opijat]
+RELIKT	ok	Ostatak iz davne prošlosti	Preživjeli vrsta	Arheološki nalaz	3	nauka	
+KLORID	ok				3	nauka	easy: Hemijski spoj hlora [not Bosnian spelling: hlora] | medium: So u hrani [not Bosnian spelling: So] | hard: Ion hlora u soli [not Bosnian spelling: hlora]
+ELIPSA	ok	Zatvorena krivulja	Oblik planete	Geometrijska figura	3	nauka	
+ŽARENJE	ok	Toplinska obrada metala	Ukidanje naprezanja	Kaljenje čelika	3	nauka	
+KLATNO	ok		Sat koji otkucava		3	nauka	easy: Oscilatorni uređaj [not Bosnian spelling: Oscilatorni] | hard: Newtonov zakoni [not Bosnian spelling: Newtonov]
+SPOJIV	ok	Može se povezati	Kompatibilan sistem	Hemijska reakcija	3	nauka	
+FIBULA	ok	Drevna kopča za odjeću	Broš	Arheološki predmet	3		
+KAZEIN	ok	Mliječni protein	Sirovina za sir	Bijeli prah	3	nauka	
+REGULA	ok	Pravilo ili šibica	Mjerilo	Geometrijski alat	3	nauka	
+RASTER	ok		Digitalna slika	Ponavljajući uzorak	3	nauka	easy: Mreža piksela [not Bosnian spelling: piksela]
+GVOŽĐE	ok	Metal koji hrđa	Simbol Fe	Čvrsto i sivo	3	nauka	
+ALBINO	ok	Osoba bez pigmenta	Bijela kosa i oči		3	nauka	hard: Bolest melanina [not Bosnian spelling: melanina]
+KORONA	ok	Sunčev omotač	Kruna oko Mjeseca		3	nauka	hard: Izvor solarne energije [not Bosnian spelling: solarne]
+ŠESTAR	ok	Instrument za geometriju	Alat za kružnice	Crtač pravih linija	3	nauka	
+STATOR	ok	Nepokretni dio motora	Kućište električnog motora	Stoji na mjestu	3	nauka	
+OSMOZA	ok	Prolazak kroz membranu	Fizički proces difuzije	Kretanje molekula vode	3	nauka	
+TVARAN	ok	Sve što ima masu	Suprotno od energije	Građa svemira	3	nauka	
+STOŽAC	ok	Geometrijsko tijelo		Vrši se rotacijom	3	nauka	medium: Kruna pizze [not Bosnian spelling: pizze]
+PRAGMA	ok	Logička greška		Pretjerano pojednostavljenje	3	nauka	medium: Argumentaciona zamka [not Bosnian spelling: Argumentaciona]
+KOZMOS	ok	Svemir u cjelini	Prostor iza zvijezda		3	nauka	hard: Suprotno od haosa [not Bosnian spelling: haosa]
+RAZREZ	ok	Rez na materijalu	Karakteristika reza	Postupak rezanja	3	nauka	
+SULFID	ok	Spoj sumpora	Mineralni sastojak	Hemijska jedinica	3	nauka	
+TITRAJ	ok	Kolebanje oscilatora	Valna pojava		3	nauka	hard: Mehanizam titranja [clue word TITRANJA shares the root TITR]
+KALJENJE	ok		Toplotna obrada	Postupak hlađenja	3	nauka	easy: Otvrđivanje čelika [not Bosnian spelling: Otvrđivanje]
+KAUČUK	ok	Elastična supstanca	Sirovina za gume	Prirodni polimer	3	nauka	
+BUSOLA	ok	Kompas za orijentaciju	Plovidbeni instrument	Magnetna igla	3	nauka	
+ZOOLOG	ok	Stručnjak za životinje	Biolog specijalista	Istraživač faune	3	nauka,zivotinje	
+ETILEN	ok	Plin za sazrijevanje	Osnovni ugljikovodik		3	nauka	hard: Hemijski gradivni blok [not Bosnian spelling: gradivni]
+LAKMUS	ok	Indikator kiselosti	Prirodni pigment		3	nauka	hard: Test za pH vrijednost [not Bosnian spelling: pH]
+PROPAN	ok	Plin za grijanje	Ugljikovodik iz nafte		3	nauka	hard: Gorivo za plinske bojlerе [clue has characters outside the BCS Latin alphabet; not Bosnian spelling: Cyrillic letter]
+MESING	ok	Legura bakra i cinka	Žuti metal	Povijesno korišten za novčiće	3	nauka	
+OKULAR	ok		Dio mikroskopa	Staklo za oči	3	nauka	easy: Sočivo na daljogledu [not Bosnian spelling: daljogledu]
+OVARIJ	ok	Ženski spolni organ	Jajnik	Organ za jajne stanice	3	nauka	
+CELZIJ	ok		Vodeni termometar	Jedinica za temperaturu	3	nauka	easy: Ime skandinavskog astronoma [not Bosnian spelling: astronoma]
+BENZOL	ok	Aromatski ugljikovodik		Sastojak goriva	3	nauka	medium: Opasan kemikalija [not Bosnian spelling: kemikalija]
+KVADAR	ok	Tjelesna geometrijska figura	Kutija	Pravokutni paralelepiped	3	nauka	
+FISIJA	ok	Cijepanje atomske jezgre	Nuklearna reakcija	Proces u atomskoj elektrani	3	nauka	
+KAMFOR	ok	Bijeli kristalni prah	Mirisna tvar		3	nauka	hard: Dobiva se iz kamforovca [clue word KAMFOROVCA shares the root KAMF; not Bosnian spelling: kamforovca]
+CINKOV	ok			Sastojak mesinga	3	nauka	easy: Pridjev za metal cink [clue word CINK shares the root CINK] | medium: Galvanizirani [not Bosnian spelling: Galvanizirani]
+ACETAT	ok	Sol octene kiseline		Sastojak celofana	3	nauka	medium: Kemijski ion [not Bosnian spelling: Kemijski]
+AZIMUT	ok	Smjer na kompasu	Geodetski ugao	Kut prema sjeveru	3	nauka	
+KODEIN	ok	Lijek za kašalj		Sastojak sirupa	3	nauka	medium: Opijat iz makova [not Bosnian spelling: Opijat]
+ANODNI	ok	Pozitivan pol		Pol u galvanskom članku	3	nauka	medium: Elektrohemijski termin [not Bosnian spelling: Elektrohemijski]
+LIBELA	ok		Alat za mjerenje horizontalnosti	Geodetski pribor	3	nauka	easy: Vodoumjerni instrument [not Bosnian spelling: Vodoumjerni]
+OPAŽAJ	ok	Utisak čula	Empirijski podatak		3	nauka	hard: Preliminarno zapažanje [clue word ZAPAŽANJE shares the root PAŽ]
+MORFEM	ok	Najmanja jezična jedinica	Gramatički atom	Konstrukcija riječi	3		
+KARBID	ok		Sastojak čelika		3	nauka	easy: Hemijsko jedinjenje [not Bosnian spelling: jedinjenje] | hard: Kalcijumov spoj [not Bosnian spelling: Kalcijumov]
+SKALAR	ok	Veličina bez smjera	Fizički intenzitet	Matematički broj	3	nauka	
+PIPETA	ok	Laboratorijska cijev	Instrument za tečnost	Stakleni alat za mjerenje	3	nauka	
+TITRAV	ok	Promjenjiv smjer			3	nauka	medium: Naizmenična struja [not Bosnian spelling: Naizmenična] | hard: Oscilatorno kretanje [not Bosnian spelling: Oscilatorno]
+ŠAŠ	ok	Vodena biljka	Trstika	Sirovina za košare	3	priroda	
+RUJ	ok	Deveti mjesec	Jesenji mjesec		3	priroda	hard: Kad se beru grozdovi [not Bosnian spelling: beru]
+SRH	ok	Crvena boja	Rijetka boja	Boja krvi	3	priroda	
+ČAĐ	ok	Crni talog	Ostatak dima	Crnilo na zidu	3	priroda	
+TUF	ok	Vulkanska stijena	Lagani kamen		3	priroda	hard: Porekta masa [not Bosnian spelling: Porekta]
+ZOR	ok	Početak dana	Zora	Rano jutro	3	priroda	
+KLAS	ok	Plod žitarica	Žito	Pšenica	2	priroda	
+HMELJ	ok	Biljka za pivo		Pivski dodatak	3	priroda	medium: Gorkasti plod [not Bosnian spelling: Gorkasti]
+JUTA	ok	Vlakno za vreće	Prirodni materijal	Konopac	3	priroda	
+PRUT	ok	Tanak grana	Šibica	Štap za šetnju	3	priroda	
+STOG	ok	Skladište sijena	Visok hrast sijena	Žuta piramida na polju	3	priroda	
+UDAH	ok	Kratko disanje	Zrak koji unosimo	Prvi korak ka životu	3	priroda	

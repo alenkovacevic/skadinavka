@@ -1,0 +1,159 @@
+# batch 016 — reviewed by Claude
+UDAV|medium|Zmija koja davi plijen
+UDAV|hard|
+BOBI|drop|not a word
+ŽUKA|drop|not a word
+MULE|drop|plural
+LAME|drop|plural
+STRV|easy|Mrtva životinja
+STRV|hard|
+ŽUNA|easy|Zeleni djetlić
+ŽUNA|medium|Ptica koja kljuca drveće
+ŽUNA|hard|
+GNJUS|drop|not a word
+MAČE|easy|Mladunče koje mjauče
+MAČE|medium|Malo od mace
+ŠARKA|easy|Otrovna zmija
+ŠARKA|medium|Poskokova rođaka
+ŠARKA|hard|
+KRMAK|drop|obscure
+MACAN|drop|dialect
+BRLOG|hard|
+RAČIĆ|drop|diminutive
+KOSAC|drop|Qwen meaning wrong
+ŽABAR|drop|not a word
+ROGAT|drop|adjective
+ZEČJI|drop|adjective
+HIDRA|easy|Slatkovodni polip
+HIDRA|medium|Mitska višeglava zmija
+HIDRA|hard|
+GNJIDA|easy|Jaje uši
+GNJIDA|medium|Vašino jaje u kosi
+GNJIDA|hard|
+LAJAV|drop|adjective
+VJEĐA|drop|wrong topic
+KLJUSE|easy|Slab, mršav konj
+KLJUSE|medium|Iznemogli konj
+KLJUSE|hard|
+PAČIĆ|drop|diminutive
+RIBIČ|drop|unsure meaning
+ZEČIĆ|drop|diminutive
+ORLOV|drop|possessive
+KOKOT|drop|regional (pijetao)
+NOJEV|drop|possessive
+PRIŠT|drop|wrong topic
+MIŠKA|drop|not a word
+GUSAK|easy|Siktava domaća ptica, mužjak
+GUSAK|medium|Gakavac u dvorištu
+GUSAK|hard|
+RAKUN|medium|Maskirani sjevernoamerički sisar
+RAKUN|hard|
+CRVIĆ|drop|diminutive
+SIVAC|drop|Qwen meaning wrong
+ŽALAC|easy|Pčelino oružje
+ŽALAC|medium|Otrovni bodež ose
+ŽALAC|hard|
+URICA|drop|not a word
+TULJAC|drop|Croatian (foka)
+SIPAK|drop|not a word
+KOŽUH|medium|Zimski ogrtač od krzna
+MURVA|drop|Croatian (dud)
+ĆURAK|drop|Qwen meaning wrong
+BIKOV|drop|possessive
+GRGEČ|drop|Qwen meaning wrong
+LASTI|drop|not a base form
+ŠOJKA|easy|Šarena šumska ptica
+ŠOJKA|medium|Kreštava ptica iz porodice vrana
+ŠOJKA|hard|
+DORAT|easy|Konj crvenkastosmeđe boje
+DORAT|medium|Riđi konj
+DORAT|hard|
+PODLA|drop|adjective
+PIPAC|drop|not a word
+ZEBNJE|drop|not a word
+DROZD|hard|
+ŠLJUKA|easy|Šumska ptica dugog kljuna
+ŠLJUKA|medium|Lovna ptica močvara
+ŠLJUKA|hard|
+ŽIVAD|easy|Perad
+ŽIVAD|medium|Kokoši, patke i guske
+ŽIVAD|hard|
+MUNGO|medium|Ubica kobri
+MUNGO|hard|
+KOZLE|easy|Jare
+KOZLE|medium|Mladunče koje meči
+KOZLE|hard|
+DIVOV|drop|possessive
+OVČJE|drop|adjective
+HRTOV|drop|possessive
+ŽABLJE|drop|adjective
+MIŠJE|drop|adjective
+VUČNO|drop|adjective
+PSEĆE|drop|adjective
+ZEČJE|drop|adjective
+KOPOV|drop|not a word
+PAČJE|drop|adjective
+GEKON|easy|Gušter koji hoda po zidu
+GEKON|medium|Mali tropski gušter
+GEKON|hard|
+JAGNJE|easy|Mladunče ovce
+JAGNJE|medium|Janje
+ĆURAN|easy|Božićna ptica Amerikanaca
+ĆURAN|medium|Velika domaća ptica
+ĆURAN|hard|
+ČIOPA|easy|Brza ptica nalik lasti
+ČIOPA|medium|Ptica koja skoro ne slijeće
+ČIOPA|hard|
+ČIŽAK|easy|Mala zeleno-žuta ptica
+ČIŽAK|medium|Ptica pjevica iz šume
+ČIŽAK|hard|
+MEDUZA|medium|Pliva i žari
+VLASAC|drop|Qwen meaning wrong
+KOPITO|easy|Rožnati vrh konjske noge
+KOPITO|medium|Potkiva se kod konja
+KOPITO|hard|
+KLOKAN|drop|Croatian (kengur)
+ČISTAC|drop|Qwen meaning wrong
+MRAVAC|drop|not a word
+LASICA|easy|Mala vitka zvijer
+LASICA|medium|Lovac na miševe i kokoši
+LASICA|hard|
+ROJITI|drop|verb
+MRAVLJI|drop|adjective
+RALICA|drop|Qwen meaning wrong
+SRNEĆI|drop|adjective
+BULDOG|medium|Pas iz Engleske
+NILSKI|drop|adjective
+SVINJAC|easy|Staja za svinje
+SVINJAC|medium|Kuća za prasad
+SVINJAC|hard|
+KONDOR|easy|Najveća leteća ptica Anda
+KONDOR|hard|Crni lešinar
+KUJICA|easy|Ženka psa
+KUJICA|medium|Pseća majka
+KUJICA|hard|
+TIGROV|drop|possessive
+KROTAK|drop|adjective
+MLADAC|drop|Qwen meaning wrong
+KRMIVO|medium|Sijeno i zob za stoku
+VUČJAK|easy|Njemački ovčar
+VUČJAK|medium|Pas sličan vuku
+VUČJAK|hard|
+ZAGRIZ|drop|obscure
+PAUKOV|drop|possessive
+GOVEČE|easy|Grlo krupne stoke
+GOVEČE|medium|Krava ili vol
+GOVEČE|hard|
+KVOČKA|easy|Kokoš koja sjedi na jajima
+KVOČKA|medium|Kokoš s pilićima
+LABUĐI|drop|adjective
+ŠAPICA|drop|diminutive
+CRNIKA|drop|Qwen meaning wrong
+PASTUH|easy|Mužjak konja
+PASTUH|medium|Rasni konj za priplod
+PASTUH|hard|
+KURJAK|easy|Vuk (narodski)
+KURJAK|medium|Sivi šumski grabežljivac
+KURJAK|hard|
+LISJAK|drop|Croatian (lisac)
+SVINJAC|easy|Obor za prasad

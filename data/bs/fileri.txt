@@ -1,122 +1,122 @@
 # Fillers: short answers that make the grid fillable. Capped per puzzle.
-# ANSWER;clue[;band]
+# ANSWER;clue[;band[;topic]]   topic: the clue is bound to that topic (the word stays out of other topics)
 # --- hemijski simboli
-AG;Simbol za srebro
-AL;Simbol za aluminij
-AR;Simbol za argon
-AU;Simbol za zlato
-BA;Simbol za barij
-BE;Simbol za berilij
-BI;Simbol za bizmut
-BR;Simbol za brom
-CA;Simbol za kalcij
-CD;Simbol za kadmij
-CE;Simbol za cerij
-CL;Simbol za hlor
-CO;Simbol za kobalt
-CR;Simbol za hrom
-CU;Simbol za bakar
-ER;Simbol za erbij
-EU;Simbol za europij
-FE;Simbol za željezo
-GA;Simbol za galij
-GE;Simbol za germanij
-HE;Simbol za helij
-HG;Simbol za živu
-IR;Simbol za iridij
-KR;Simbol za kripton
-LI;Simbol za litij
-MG;Simbol za magnezij
-MN;Simbol za mangan
-MO;Simbol za molibden
-NA;Simbol za natrij
-NE;Simbol za neon
-NI;Simbol za nikal
-OS;Simbol za osmij
-PB;Simbol za olovo
-PD;Simbol za paladij
-PT;Simbol za platinu
-RA;Simbol za radij
-RN;Simbol za radon
-SB;Simbol za antimon
-SE;Simbol za selen
-SI;Simbol za silicij
-SN;Simbol za kalaj
-SR;Simbol za stroncij
-TA;Simbol za tantal
-TE;Simbol za telur
-TI;Simbol za titan
-ZN;Simbol za cink
-ZR;Simbol za cirkonij
+AG;Simbol za srebro;;nauka
+AL;Simbol za aluminij;;nauka
+AR;Simbol za argon;;nauka
+AU;Simbol za zlato;;nauka
+BA;Simbol za barij;;nauka
+BE;Simbol za berilij;;nauka
+BI;Simbol za bizmut;;nauka
+BR;Simbol za brom;;nauka
+CA;Simbol za kalcij;;nauka
+CD;Simbol za kadmij;;nauka
+CE;Simbol za cerij;;nauka
+CL;Simbol za hlor;;nauka
+CO;Simbol za kobalt;;nauka
+CR;Simbol za hrom;;nauka
+CU;Simbol za bakar;;nauka
+ER;Simbol za erbij;;nauka
+EU;Simbol za europij;;nauka
+FE;Simbol za željezo;;nauka
+GA;Simbol za galij;;nauka
+GE;Simbol za germanij;;nauka
+HE;Simbol za helij;;nauka
+HG;Simbol za živu;;nauka
+IR;Simbol za iridij;;nauka
+KR;Simbol za kripton;;nauka
+LI;Simbol za litij;;nauka
+MG;Simbol za magnezij;;nauka
+MN;Simbol za mangan;;nauka
+MO;Simbol za molibden;;nauka
+NA;Simbol za natrij;;nauka
+NE;Simbol za neon;;nauka
+NI;Simbol za nikal;;nauka
+OS;Simbol za osmij;;nauka
+PB;Simbol za olovo;;nauka
+PD;Simbol za paladij;;nauka
+PT;Simbol za platinu;;nauka
+RA;Simbol za radij;;nauka
+RN;Simbol za radon;;nauka
+SB;Simbol za antimon;;nauka
+SE;Simbol za selen;;nauka
+SI;Simbol za silicij;;nauka
+SN;Simbol za kalaj;;nauka
+SR;Simbol za stroncij;;nauka
+TA;Simbol za tantal;;nauka
+TE;Simbol za telur;;nauka
+TI;Simbol za titan;;nauka
+ZN;Simbol za cink;;nauka
+ZR;Simbol za cirkonij;;nauka
 # --- registarske oznake i domene
-ZG;Registarska oznaka Zagreba
-ST;Registarska oznaka Splita
-RI;Registarska oznaka Rijeke
-ZD;Registarska oznaka Zadra
-PU;Registarska oznaka Pule
-DU;Registarska oznaka Dubrovnika
-KA;Registarska oznaka Karlovca
-ŠI;Registarska oznaka Šibenika
-VU;Registarska oznaka Vukovara
-VK;Registarska oznaka Vinkovaca
-SK;Registarska oznaka Siska
-KR;Registarska oznaka Krapine
-BG;Registarska oznaka Beograda
-NS;Registarska oznaka Novog Sada
-KG;Registarska oznaka Kragujevca
-SU;Registarska oznaka Subotice
-ČA;Registarska oznaka Čačka
-VA;Registarska oznaka Valjeva
-UE;Registarska oznaka Užica
-PG;Registarska oznaka Podgorice
-AT;Internetska domena Austrije
-DE;Internetska domena Njemačke
-IT;Internetska domena Italije
-FR;Internetska domena Francuske
-ES;Internetska domena Španije
-NL;Internetska domena Holandije
-PL;Internetska domena Poljske
-RO;Internetska domena Rumunije
-RS;Internetska domena Srbije
-ME;Internetska domena Crne Gore
-HR;Internetska domena Hrvatske
-TR;Internetska domena Turske
-UA;Internetska domena Ukrajine
-EE;Internetska domena Estonije
-LT;Internetska domena Litve
-LV;Internetska domena Letonije
-DK;Internetska domena Danske
-NO;Internetska domena Norveške
-SE;Internetska domena Švedske
-FI;Internetska domena Finske
-IE;Internetska domena Irske
-PT;Internetska domena Portugala
-GR;Internetska domena Grčke
-CZ;Internetska domena Češke
-SK;Internetska domena Slovačke
-HU;Internetska domena Mađarske
-JP;Internetska domena Japana
-CN;Internetska domena Kine
-IN;Internetska domena Indije
-EG;Internetska domena Egipta
+ZG;Registarska oznaka Zagreba;;geografija
+ST;Registarska oznaka Splita;;geografija
+RI;Registarska oznaka Rijeke;;geografija
+ZD;Registarska oznaka Zadra;;geografija
+PU;Registarska oznaka Pule;;geografija
+DU;Registarska oznaka Dubrovnika;;geografija
+KA;Registarska oznaka Karlovca;;geografija
+ŠI;Registarska oznaka Šibenika;;geografija
+VU;Registarska oznaka Vukovara;;geografija
+VK;Registarska oznaka Vinkovaca;;geografija
+SK;Registarska oznaka Siska;;geografija
+KR;Registarska oznaka Krapine;;geografija
+BG;Registarska oznaka Beograda;;geografija
+NS;Registarska oznaka Novog Sada;;geografija
+KG;Registarska oznaka Kragujevca;;geografija
+SU;Registarska oznaka Subotice;;geografija
+ČA;Registarska oznaka Čačka;;geografija
+VA;Registarska oznaka Valjeva;;geografija
+UE;Registarska oznaka Užica;;geografija
+PG;Registarska oznaka Podgorice;;geografija
+AT;Internetska domena Austrije;;geografija
+DE;Internetska domena Njemačke;;geografija
+IT;Internetska domena Italije;;geografija
+FR;Internetska domena Francuske;;geografija
+ES;Internetska domena Španije;;geografija
+NL;Internetska domena Holandije;;geografija
+PL;Internetska domena Poljske;;geografija
+RO;Internetska domena Rumunije;;geografija
+RS;Internetska domena Srbije;;geografija
+ME;Internetska domena Crne Gore;;geografija
+HR;Internetska domena Hrvatske;;geografija
+TR;Internetska domena Turske;;geografija
+UA;Internetska domena Ukrajine;;geografija
+EE;Internetska domena Estonije;;geografija
+LT;Internetska domena Litve;;geografija
+LV;Internetska domena Letonije;;geografija
+DK;Internetska domena Danske;;geografija
+NO;Internetska domena Norveške;;geografija
+SE;Internetska domena Švedske;;geografija
+FI;Internetska domena Finske;;geografija
+IE;Internetska domena Irske;;geografija
+PT;Internetska domena Portugala;;geografija
+GR;Internetska domena Grčke;;geografija
+CZ;Internetska domena Češke;;geografija
+SK;Internetska domena Slovačke;;geografija
+HU;Internetska domena Mađarske;;geografija
+JP;Internetska domena Japana;;geografija
+CN;Internetska domena Kine;;geografija
+IN;Internetska domena Indije;;geografija
+EG;Internetska domena Egipta;;geografija
 # --- mjere
-KM;Kilometar, skraćeno
-CM;Centimetar, skraćeno
-MM;Milimetar, skraćeno
-KG;Kilogram, skraćeno
-DL;Decilitar, skraćeno
-ML;Mililitar, skraćeno
-HA;Hektar, skraćeno
-DAG;Dekagram, skraćeno
-KS;Konjska snaga, skraćeno
+KM;Kilometar, skraćeno;;nauka
+CM;Centimetar, skraćeno;;nauka
+MM;Milimetar, skraćeno;;nauka
+KG;Kilogram, skraćeno;;nauka
+DL;Decilitar, skraćeno;;nauka
+ML;Mililitar, skraćeno;;nauka
+HA;Hektar, skraćeno;;nauka
+DAG;Dekagram, skraćeno;;nauka
+KS;Konjska snaga, skraćeno;;nauka
 # --- solmizacija
-DO;Prvi ton solmizacije
-RE;Drugi ton solmizacije
-MI;Treći ton solmizacije
-FA;Četvrti ton solmizacije
-SOL;Peti ton solmizacije
-LA;Šesti ton solmizacije
-SI;Sedmi ton solmizacije
+DO;Prvi ton solmizacije;;muzika
+RE;Drugi ton solmizacije;;muzika
+MI;Treći ton solmizacije;;muzika
+FA;Četvrti ton solmizacije;;muzika
+SOL;Peti ton solmizacije;;muzika
+LA;Šesti ton solmizacije;;muzika
+SI;Sedmi ton solmizacije;;muzika
 # --- zamjenice
 JA;Prvo lice jednine
 TI;Drugo lice jednine
@@ -214,3 +214,91 @@ HAJ;Uzvik poticaja
 AJME;Uzvik jada
 JAO;Uzvik boli
 BRE;Uzvik u govoru (narodski)
+# --- dodatni tragovi za česte kratke odgovore (da se isti trag ne ponavlja)
+AS;Karta jača od kralja
+AS;Vrhunski majstor svog posla
+NA;Prijedlog (... vrhu)
+NA;Prijedlog (... vrijeme)
+KA;Prijedlog (... cilju)
+KA;Prijedlog (... jugu)
+PA;Veznik (... zato)
+PA;Veznik (... ipak)
+ANA;Žensko ime
+ANA;Ime teniserke Ivanović
+ANA;Ime Karenjine
+PO;Prijedlog (... danu)
+KO;Upitna zamjenica (... je to?)
+KO;Nokaut, skraćeno
+SA;Prijedlog (... ocem)
+SA;Prijedlog (... brda)
+OSA;Insekt sa žalcem
+RT;Kopneni špic u moru
+RT;Kamenjar što strši u more
+ON;Lična zamjenica, muški rod
+ON;Zamjenica (... i ona)
+AKO;Veznik uslova
+AKO;Veznik (... bude vremena)
+ARA;Šareni papagaj Amerike
+ARA;Papagaj dugog repa
+PI;Grčko slovo
+PI;Broj 3,14...
+DA;Riječ pristanka
+DA;Odgovor potvrdan
+TA;Pokazna zamjenica (... žena)
+TA;Zamjenica (... kuća)
+OB;Rijeka u Sibiru
+OB;Rijeka Zapadnog Sibira
+OD;Prijedlog (... drveta)
+OD;Prijedlog (... srca)
+IZ;Prijedlog (... kuće)
+IZ;Prijedlog (... vode)
+PAR;Dva iste vrste
+PAR;Supružnici zajedno
+NE;Riječ odbijanja
+NE;Niječna riječca
+PRI;Prijedlog (... kraju)
+PRI;Prijedlog (... ruci)
+OM;Mjerna jedinica za otpor
+OM;Sveti slog u hinduizmu
+MI;Lična zamjenica, množina
+MI;Zamjenica (... i vi)
+JA;Lična zamjenica, jednina
+JA;Zamjenica (... i ti)
+SE;Zamjenica (smije ...)
+NI;Veznik (... riječi)
+TI;Zamjenica (... i ja)
+TI;Lična zamjenica za sagovornika
+AH;Uzvik uzdaha
+AH;Uzvik oduševljenja
+ONA;Zamjenica (... i on)
+ONA;Lična zamjenica, ženski rod
+TRI;Broj poslije dva
+TRI;Broj stranica trougla
+VI;Zamjenica (... i mi)
+VI;Lična zamjenica, 2. lice množine
+TO;Zamjenica (... dijete)
+EMA;Ime glumice Thompson
+EMA;Žensko ime (... Bovari)
+ROD;Rodbina
+ROD;Gramatička kategorija (muški ...)
+OJ;Uzvik u narodnoj pjesmi
+OJ;Uzvik (... djevojko)
+AUT;Lopta preko linije
+AUT;Nogometni izraz za loptu van
+NAD;Prijedlog (... morem)
+NAD;Prijedlog (... stolom)
+UZ;Prijedlog (... brdo)
+UZ;Prijedlog (... pjesmu)
+KAP;Kapljica vode
+KAP;Mala količina tekućine
+ETO;Rječca (... ti ga)
+DO;Prijedlog (... vrha)
+DO;Prijedlog (... kraja)
+DAN;Suprotno od noći
+DAN;Dvadeset četiri sata
+REP;Kraj kolone
+REP;Muzički žanr (hip-hop)
+POP;Pravoslavni sveštenik
+POP;Muzički žanr
+IDA;Žensko ime
+IDA;Planina na Kritu

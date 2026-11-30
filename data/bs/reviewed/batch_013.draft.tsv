@@ -1,0 +1,301 @@
+answer	status	easy	medium	hard	band	topics	note
+MUP	ok	Ministarstvo unutrašnjih poslova	Sigurnosna služba države	Državni organ za red	3	bih	
+FAH	ok	Ministarstvo vanjskih poslova	Diplomatski resor	Odgovoran za inostranstvo	3	bih	
+ČOJ	ok	Centralna banka BiH	Emisija novca	Nadzire finansijski sistem	3	bih	
+SPC	ok	Srpska pravoslavna crkva	Religijska zajednica	Najveća vjerska institucija na istoku	3	bih	
+SAČ	ok		Tradicionalno jelo	Priprema se od mesa i začina	3	bih,hrana	easy: Kuvano meso sa začinima [not Bosnian spelling: Kuvano]
+ODŽAK	ok	Krovna konstrukcija zgrade	Visoka građevina	Prostor za dimnjake i dim	2	bih	
+BANJE	ok	Liječenje termalnim vodama	Zdravstveni turizam	Toplice i mineralne vode	3	bih	
+ŠTOK	ok	Narječje bosanskog jezika	Govorni izraz	Osnovni govor u srednjoj Bosni	3		
+HAJD	ok	Vrlo dobro ili mnogo	Vremenski prilog	Izraz za veliki broj ili kvalitet	3	bih	
+BUŠA	ok		Brza hrana	Jelo od piletine u krušnim mrvicama	3	bih,zivotinje	easy: Pohovana piletina [not Bosnian spelling: Pohovana]
+OPAT	ok	Vjerski poglavar	Predstojnik samostana		3	bih	hard: Abbot [not Bosnian spelling: Abbot]
+RAŽA	ok	Vrsta ribe	Slana riba	Šaran	3	zivotinje	
+VLAH	ok	Stari naziv za Rumune	Pastirski narod		3	bih	hard: Vlach [clue word VLACH shares the root VLA; not Bosnian spelling: Vlach]
+RAGA	ok	Indijska glazbala	Žičani instrument		3	muzika	hard: Veena [not Bosnian spelling: Veena]
+RADŽA	ok	Indijski vladar	Kralj	Raja	3		
+ČOHA	ok	Duga ženska haljina	Orijentalna nošnja		3	bih	hard: Džubon [not Bosnian spelling: Džubon]
+URES	ok	Dekoracija na odjeći	Ornament	Dekoracija	3	bih	
+DUŽD	ok	Vladar Mletačke republike			3		medium: Poglar [not Bosnian spelling: Poglar] | hard: Dux [not Bosnian spelling: Dux]
+ZIĐE	ok	Temelj zgrade	Osnova	Temelj	3	bih	
+UŠKA	ok	Mali dio uha	Slušni organ	Uho	3	bih	
+BAJC	ok	Vrsta lovnog psa	Pas čuvar	Pas lovac	3	bih	
+BEGA	ok	Vojni zapovjednik u BiH	Osmanlijski vojskovođa	Plemićki titula	3	bih	
+RAJI	ok	Podanici u Osmanlijskom carstvu		Poljoprivrednici pod vlašću	3	bih	medium: Neplemići [not Bosnian spelling: Neplemići]
+RILO	ok	Voda koja izvire iz zemlje	Izvor	Potok	3	zivotinje	
+LJUBA	ok			Kafa	3	bih,hrana	easy: Dimenzija kave [not Bosnian spelling: kave] | medium: Šolja kave [not Bosnian spelling: kave]
+FENI	ok	Vjetar na istoku	Vjetar iz pravca istoka		3	bih	hard: Otočni vjetar [not Bosnian spelling: Otočni]
+BESA	ok		Ljutnja		3	bih	easy: Gnjjev [not Bosnian spelling: Gnjjev] | hard: Bes [clue word BES shares the root BES; not Bosnian spelling: Bes]
+HERC	ok	Grčki junak	Sin Zeusa		3	nauka	hard: Herkul [clue word HERKUL shares the root HER; not Bosnian spelling: Herkul]
+LEUT	ok	Muzički instrument	Gudački instrument	Svirala	3	bih,muzika	
+ČAUŠ	ok		Glasonoša	Vojni čin	3	bih	easy: Vijestonoša u vojsci [not Bosnian spelling: Vijestonoša]
+TITA	ok		Partizanski vođa	Josip Broz	3	bih	easy: Bivši predsjednik SFRJ [not Bosnian spelling: SFRJ]
+KRAŠ	ok	Grad u Hrvatskoj	Proizvođač čokolade		3	bih	hard: Ime brenda [not Bosnian spelling: brenda]
+SLAK	ok	Suha koža		Kora na usnama	3	bih	medium: Osušeno voće [not Bosnian spelling: Osušeno]
+BUŽIM	ok	Grad u BiH	Sjedište tvrđave		2	bih	hard: Bosansko-podrinjski kanton [not Bosnian spelling: Bosansko, podrinjski]
+OZREN	ok	Planina u BiH	Planina kod Tuzle	Bosanski planinski lanac	3	bih	
+KONAK	ok	Noćenje u hotelu	Privremeni boravak		3	bih	hard: Smištanje za noć [not Bosnian spelling: Smištanje]
+HAMAM	ok		Stara javna kupka	Toplinska voda za pranje	3	bih	easy: Bosansko kupatilo [not Bosnian spelling: Bosansko]
+SOFRA	ok	Trpeza za jelo		Trpeza u bosanskoj tradiciji	3	bih	medium: Plesnava za goste [not Bosnian spelling: Plesnava]
+ŠEHER	ok	Stari grad	Bosanski naziv za grad	Urbana sredina	3	bih	
+JANJAC	ok		Meso mladog ovna	Tradicionalno meso	3	bih,hrana	easy: Jagnjetina [not Bosnian spelling: Jagnjetina]
+IBRIK	ok			Metalni džezva	3	bih	easy: Posuda za kahvu [not Bosnian spelling: kahvu] | medium: Kuvano piće [not Bosnian spelling: Kuvano]
+KRSTA	rejected				3	bih	nije osnovni oblik (imenica: krst)
+PASKA	rejected				3	bih	nije osnovni oblik (imenica: paskal ili pasja trava, ali Paska je žensko ime ili skraćenica)
+VEPAR	ok		Trgovac	Onaj ko prodaje	3	zivotinje	easy: Prodavac na pijaci [not Bosnian spelling: Prodavac]
+KIBLA	ok	Smjer ka Meki	Pravac molitve	Kvadrant na kompasu	3	bih	
+ROGAČ	ok	Voće sa Bliskog istoka	Hrana za životinje		3	hrana,priroda	hard: Biljka iz porodice mahunarki [not Bosnian spelling: mahunarki]
+UNIĆI	rejected				3	bih	nije osnovni oblik (glagol: ući)
+BADANJ	ok	Uskršnji obred	Voda za blagoslov		3	bih	hard: Hrišćanski praznik [not Bosnian spelling: Hrišćanski]
+MEĐAŠ	ok		Zemljišna crta		3	bih	easy: Granica između parcela [clue word IZMEĐU shares the root MEĐ] | hard: Susjed koji čuva međe [clue word MEĐE shares the root MEĐ]
+BANOV	rejected				3	bih	nije osnovni oblik (pridjev: banovinski ili banov)
+POLJAK	ok			Državljanin susjedne zemlje	3	geografija	easy: Stanovnik Poljske [clue word POLJSKE shares the root POLJ] | medium: Ime za stranca iz Poljske [clue word POLJSKE shares the root POLJ]
+VINCE	ok		Voćna rakija od šljiva	Ime muškog djeteta	3	bih,hrana	easy: Ime svetog Vincenta [clue word VINCENTA shares the root VIN]
+USHIT	ok	Vrsta žitarice	Hrana za ptice	Zrno ječma	3	bih	
+PILAV	ok				3	bih,hrana	easy: Jelo od pirinča i mesa [not Bosnian spelling: pirinča] | medium: Tradicionalno bosansko jelo [not Bosnian spelling: bosansko] | hard: Kuhano žito s povrćem [not Bosnian spelling: Kuhano]
+KRUPA	ok	Sjeckani pšenični zrnca	Namirnica za čorbu	Griz od žitarica	3	bih	
+KUMIN	rejected				3	bih,hrana	nije pridjev, već imenica (začin)
+TURBE	ok	Grobnica na Balkanu	Spomenik velikana	Ograda nad grobom	3	bih	
+VIZIR	ok	Visoki državni službenik	Ministar u Osmanskom carstvu	Pomoćnik sultana	3	bih	
+MUSAV	rejected				3	bih	nije osnovni oblik (treba: Musa ili Musavić), ili neprikladno
+TABAK	ok	Paketić duhana	Stari naziv za duhan	Roba za pušače	3		
+HEPEK	ok	Pekara u Sarajevu	Tradicionalna pekara	Poznata pekara na Baščaršiji	3	bih	
+BRČIĆ	ok	Grad u Bosni			3	bih	medium: Općina u Zeničko-dobojskom kantonu [not Bosnian spelling: Općina] | hard: Rodno mjesto poznatih sportista [not Bosnian spelling: sportista]
+PUŽEV	rejected				3	bih	nije osnovni oblik pridjeva (pridevski oblik od puž)
+MARAN	ok	Biblijski lik	Otac Isusov	Patrijarh iz Starog zavjeta	3	bih	
+HODŽIN	rejected				3	bih	nije osnovni oblik pridjeva (pridevski oblik od hodža)
+ALKAR	ok	Pomorski ratnik	Borac protiv gusara	Plovilo ili ratnik na moru	3	bih	
+TIMAR	ok	Osmanski posjed	Zemljišni posjed u BiH	Porezna jedinica u Osmanskom carstvu	3	bih	
+BAŠKA	ok	Voda iz bunara	Izvor vode	Vodeni izvor u dvorištu	3	bih	
+GOLAĆ	ok	Brdo kod Sarajeva		Planina iznad Sarajeva	3	bih	medium: Naselje u općini Ilidža [not Bosnian spelling: općini]
+ŠOGOR	ok	Muž bratove supruge	Brat supruge	Muškarac u srodstvu sa suprugom	3	bih	
+SALAŠ	ok		Stara kuća sa gospodarskim objektima	Sjedište vojne jedinice na istoku	3	bih	easy: Poljoprivredno imanje na Panonskoj niziji [clue is 41 chars (max 40); not Bosnian spelling: niziji]
+HUSAR	ok	Vitez na konju iz 16. vijeka			3		medium: Konjanik u kornjačastom oklopu [not Bosnian spelling: kornjačastom] | hard: Član lakog konjičarstva [not Bosnian spelling: konjičarstva]
+KUMČE	ok		Vjenčani parovi biraju ga	Simbol srodstva u porodici	3	bih	easy: Dijete kuma i kume [clue word KUMA shares the root KUM]
+ČIBUK	ok	Dugačka lula za pušenje	Drveni pribor za duhan	Stari način pušenja duhana	3	bih	
+KALIF	ok	Vjerski i politički vođa muslimana	Nasljednik Poslanika	Vladar Osmanskog carstva	3	bih	
+BOLJAR	ok	Plemić u srednjovjekovnoj Bosni	Visoki državni činovnik	Vlasnik velikih posjeda	3		
+PAŠKI	ok			Dalmatinska destinacija	3	bih	easy: Pripada ostrvu Pašman [clue word PAŠMAN shares the root PAŠ] | medium: Adrijatski arhipelag [not Bosnian spelling: Adrijatski]
+GUMNO	ok	Mjesto za žito na dvorištu		Poljoprivredna površina	3	bih	medium: Ravn prostor za mljećenje [not Bosnian spelling: Ravn, mljećenje]
+JODNI	ok	Pjevanje u visokom registru	Gorski glasovi	Tradicijski vokali	3	bih,muzika	
+ĆUŠKA	ok		Jelo od kukuruza	Tradicionalni bosanski hljeb	3	bih,hrana	easy: Kruh od kukuruznog brašna [not Bosnian spelling: Kruh]
+KOBAC	ok	Stoka koja pase na livadi	Bijeli ili crni domaći govedo	Životinja iz porodice goveda	3	zivotinje	
+JAGMA	ok	Vrsta žene u narodnim pjesmama	Ljepotica u baladama	Žensko ime u tradiciji	3	bih	
+PORAT	ok	Povijesni sukob između naroda	Oružani sukob ili rat	Konflikt koji dijeli zajednice	3	bih	
+FEDER	ok	Državna zajednica u BiH	Sastavni dio Bosne i Hercegovine		3	bih	hard: Politička cjina na Balkanu [not Bosnian spelling: cjina]
+KRMELJ	ok	Korijen biljke u zemlji	Osnovni dio stabla ili cvijeta	Podloga na kojoj raste biljka	3	bih	
+VRŠKA	ok	Vrh nečega, najviše mjesto	Vrhunac ili kraj nekog reda	Gornji dio predmeta	3	bih	
+TERCA	ok	Vrsta narodne pjesme		Balada iz bosanske tradicije	3	muzika	medium: Kratka pjesma u trostihu [not Bosnian spelling: trostihu]
+ĆUMEZ	ok	Slatkiš od oraha i šećera	Tradicionalni bosanski desert	Poslastica s orasima	3	zivotinje	
+TATAR	ok	Jelo od sirovog mesa	Hladno jelo s lukom i začinima	Specijalitet iz bosanske kuhinje	3	hrana	
+DUDUK	ok	Tradicionalni puhački instrument	Drveni glasovir na Balkanu	Muzički instrument s dva kanala	3	muzika	
+KUMOV	rejected				3	bih	nije osnovni oblik (pridjevski oblik)
+MAKAC	ok	Igra s kockama	Sretni potez	Karta u rukama	3	bih	
+BEĆAR	ok	Pjevač narodne muzike		Muž koji pjeva	3		medium: Izvođač sevdalinki [not Bosnian spelling: sevdalinki]
+MUŽAR	ok		Vjenčani čovjek	Novopečeni suprug	3	bih	easy: Muž koji se ženi [clue word MUŽ shares the root MUŽ]
+KRIŽA	ok	Simbol vjere	Oznaka na mapi	Znak na dlanu	3	bih	
+PARIĆ	ok	Dio novčanice	Kovanica sitne vrijednosti		3	bih	hard: Parni novac [clue word PARNI shares the root PAR]
+TELAL	ok		Glasnik	Prodavač na pijaci	3	bih	easy: Vijestonoša na tržnici [not Bosnian spelling: Vijestonoša]
+ŽEMLJA	ok		Pekarski proizvod	Okrugli hljeb	3	hrana	easy: Kruh u obliku prstena [not Bosnian spelling: Kruh]
+SELCE	rejected				3	bih	nije bosanska riječ (hrvatska: selo)
+EMIRA	ok	Žensko ime		Imena za djevojčice	3	bih	medium: Ime iz arapskog porijekla [not Bosnian spelling: arapskog]
+CARIĆ	ok	Prezime u BiH	Muško ime	Vlasnik imanja	3	bih	
+TROJA	ok	Antički grad	Grad u BiH		3	geografija	hard: Pogansko božanstvo [not Bosnian spelling: Pogansko]
+ĆITAB	ok	Dječja igračka	Igra na dvorištu	Klupa za sjedenje	3	bih	
+ĐAČIĆ	ok	Prezime u BiH	Muško ime	Učenik osnovne škole	3	bih	
+RIĐAN	ok	Prezime u BiH	Muško ime	Osoba s crvenom kosom	3	bih	
+RUDNO	rejected				3	bih	nije imenica, već prilog ili pridev
+DJEDO	ok		Stariji muškarac		3	bih	easy: Baka i djed [clue word DJED shares the root DJE] | hard: Prijatelj djece [clue word DJECE shares the root DJE]
+LAGUM	ok	Podzemni prolaz	Tunel u Sarajevu	Skrovište u ratu	3	bih	
+LJUTIĆ	ok	Prezime u BiH	Muško ime		3	bih	hard: Osoba s ljutitim karakterom [clue word LJUTITIM shares the root LJUT]
+VUČJE	rejected				3	bih	nije prilog, već imenica (ženski rod)
+GOJAN	rejected				3	bih	nije bosanska riječ, vjerovatno hrvatska ili srpska varijanta
+KULUK	ok	Obavezni rad za vlastelina		Primitivni oblik rada	3	bih	medium: Kmetovski posao [not Bosnian spelling: Kmetovski]
+ČEKRK	ok		Ljekoviti korijen	Korijen biljke	3		easy: Koren biljke [not Bosnian spelling: Koren]
+PRELJA	ok	Polje za sjetvu		Poljoprivredno zemljište	3		medium: Orano zemljište [not Bosnian spelling: Orano]
+UMNIK	rejected				3	bih	nije bosanska riječ, vjerovatno hrvatska
+ZATOR	ok	Mjesto gdje se voda zaustavlja	Prepreka u toku		3	bih	hard: Zatvoreno vodeno tijelo [clue word ZATVORENO shares the root ZAT]
+LETOV	rejected				3	bih	nije bosanska riječ, vjerovatno hrvatska
+SOMIĆ	ok	Prezime iz BiH	Porodično ime	Ime iz bosanske tradicije	3	bih	
+KANDA	ok	Korijen biljke	Podzemni dio biljke	Korijen	3	bih	
+INOČA	rejected				3	bih	nije bosanska riječ, vjerovatno hrvatska
+ROVKA	ok			Stanište uz potoke i bare	3	bih	easy: Kopna zmija otrovnica [clue word OTROVNICA shares the root ROV] | medium: Vodeni gmaz iz porodice šarenki [not Bosnian spelling: šarenki]
+TETIN	ok				3	bih	easy: Pripada teti [clue word TETI shares the root TET] | medium: Srodnički odnos prema teti [clue word TETI shares the root TET] | hard: Nadimak za nešto što pripada teti [clue word TETI shares the root TET]
+LOZIN	ok		Srodnički odnos prema stricu	Nadimak za nešto što pripada stricu	3	bih	easy: Pripada lozi [clue word LOZI shares the root LOZ]
+KRSNO	ok	Vjerski blagdan	Praznik u crkvenom kalendaru	Obilježavanje svetkovine	3	bih	
+VOĐIN	ok				3	bih	easy: Pripada vođi [clue word VOĐI shares the root VOĐ] | medium: Srodnički odnos prema vođi [clue word VOĐI shares the root VOĐ] | hard: Nadimak za nešto što pripada vođi [clue word VOĐI shares the root VOĐ]
+TRIPE	ok		Trbušna hrana		3	bih,hrana	easy: Tri svinjska crijeva [clue word TRI shares the root TRI] | hard: Jelo od svinjskog crijeva [not Bosnian spelling: svinjskog]
+TINJAC	ok	Mlada riba	Riblji mladunče	Mala riba u akvariju	3	bih	
+BADNJE	ok		Praznik pred Božić	Blagdan uoči Božića	3	bih	easy: Badnji dan [clue word BADNJI shares the root BADN]
+RAČJE	ok	Jelo od rakova	Hrana od rakova	Jelo od rakova	3	bih	
+GACKO	ok	Grad u Hercegovini	Lokalna zajednica	Grad u jugozapadnoj Bosni	3	bih	
+LAŠVA	ok	Rijeka u BiH	Pritoka Vrbasa	Kod Sarajeva teče	3	bih	
+OTOKA	ok	Rijeka u BiH		Blizu Sarajeva izvire	3	bih	medium: Pritoka Vrbasa [clue word PRITOKA shares the root TOK]
+ĐUGUM	ok	Vrsta čarapa	Pleteni nakit	Topla obuća za noge	3	bih	
+ŠAMAC	ok	Grad u BiH	Na Savi leži	Kod Brčkog se nalazi	3	bih	
+TESLIĆ	ok	Grad u BiH	Poznati po kamenu	Blizu Banje Luke leži	2	bih	
+ILIJAŠ	ok	Grad u BiH	Blizu Sarajeva je	Na putu za Maglaj	2	bih	
+TRNOVO	ok	Grad u BiH	Poznato po šumi	Blizu Sarajeva leži	3	bih	
+ZLURAD	ok	Zrela i slatka	Plod koji se bere	Kada je žut i miriše	3	bih	
+RAŽNJIĆ	ok		Čelični štap	Kod roštilja se koristi	3	hrana,bih	easy: Grickalica za meso [not Bosnian spelling: Grickalica]
+MAJDAN	ok	Otvoreni prostor	Trg ili ravnica	Gdje se skupljaju ljudi	3	bih	
+ŠUBARA	ok	Zimski šešir od vune		Gusarski ili hajdučki šešir	3	bih	medium: Tradicionalni pokrival za glavu [not Bosnian spelling: pokrival]
+ŽUPSKI	ok	Veza sa župom	Vlastelinski ili crkveni titula	Pripada župniku	3	bih	
+ČVORIĆ	ok			Gdje se niti prepliću	3	bih	easy: Mjesto gdje se nešto čvorí [clue word ČVOR shares the root ČVOR; clue has characters outside the BCS Latin alphabet] | medium: Kraće od čvor [clue word ČVOR shares the root ČVOR]
+ZDENAC	ok	Izvor vode u gradu		Tradicionalno mjesto za vodu	3	bih	medium: Kamenasti okrugli izvor [not Bosnian spelling: Kamenasti]
+ILOČKI	rejected				3	bih	pridjev vezan za specifično mjesto (Ilok), nije univerzalni bosanski standard
+DJEDOV	ok		Porodični predak	Muški roditelj roditelja	3	bih	easy: Pripada djedu [clue word DJEDU shares the root DJED]
+LUČICA	ok	Svjetiljka na moru	Vatrogasni simbol	Svjetlo u tami	3	bih	
+PUŠČAN	ok			Lokalni identitet	3	bih	easy: Onaj iz Pušča [clue word PUŠČA shares the root PUŠČ] | medium: Stanovnik Pušče [clue word PUŠČE shares the root PUŠČ]
+SELSKI	ok	Veza sa selom	Poljoprivredni život	Prost i jednostavan	3	bih	
+KOTLET	ok	Komad mesa za roštilj	Mesna poslastica	Prženi odrezak	3	hrana	
+PAD	ok	Padavine na planini			1	geografija	medium: Pad visine rijeke [clue contains the answer] | hard: Pad tla na obronku [clue contains the answer]
+GAT	ok	Sjedište za ribolov	Dok za čamce	Luka za vezanje brodova	3	geografija	
+UTOK	ok	Gdje se rijeka ulijeva	Ušće rijeke u more	Sastav dviju voda	3	geografija,priroda	
+LITVA	ok		Glavni grad Vilnius	Zemlja jezera	2	geografija	easy: Balticka država [not Bosnian spelling: Balticka]
+KABUL	ok	Glavni grad Avganistana			3	geografija	medium: Grad na rijeci Kabulu [clue word KABULU shares the root KAB] | hard: Prijestonica Avganistana [not Bosnian spelling: Prijestonica]
+RIJAD	ok	Glavni grad Saudijske Arabije	Veliki grad na pustinjskoj visoravni	Centar kraljevstva	3	geografija	
+LAHOR	ok	Grad u Pakistanu	Povijesno kulturno središte	Grad u Pendžabu	3	geografija	
+PUTIĆ	ok	Uska staza kroz šumu		Pješačka staza	3	geografija	medium: Mali put između kuća [clue word PUT shares the root PUT]
+FJORD	ok	Duboki zaljev u Norveškoj	Udubina u obali		3	geografija	hard: Ledničko dolinsko jezero [not Bosnian spelling: Ledničko, dolinsko]
+BUTAN	ok	Država u Himalaji		Kraljevstvo u Aziji	3	geografija	medium: Zemlja zmajevog groma [not Bosnian spelling: zmajevog]
+JUŽNI	ok	Smješten na jugu	Suprotno od sjevernog		3	geografija	hard: Karta južne hemisfere [clue word JUŽNE shares the root JUŽ]
+BENIN	ok	Država u Africi	Glavni grad Porto Novo	Bivša francuska kolonija	3	geografija	
+DELHI	ok	Glavni grad Indije	Metropola na Gangu	Bivši glavni grad Britanske Indije	3	geografija	
+INDUS	ok	Rijeka u Pakistanu	Izvire u Tibetu		3	geografija	hard: Povijest doline Indusa [clue word INDUSA shares the root IND]
+ZALIV	ok	Uvala u kopnu	More udiše u kopno		3	geografija	hard: Perzijski zaljev [clue word ZALJEV shares the root ZAL]
+IZRAEL	ok	Država na Bliskom istoku		Sjedište vjerskih svetinja	1	geografija	medium: Tel Aviv je glavni grad [not Bosnian spelling: Tel]
+KUVAJT	ok	Država u Aziji		Velike rezerve nafte	2	geografija	medium: Glavni grad Kuvajt [clue contains the answer]
+AMAZON	ok	Rijeka u Južnoj Americi	Najveći sliv na svijetu	Prolazi kroz Brazil	3	geografija	
+AZIJAT	rejected				3	geografija	nije bosanska riječ, bosanski: Azijat
+MOREUZ	ok	Uski morski prolaz	Povezuje dva mora		3	geografija	hard: Gibraltarski moreuz [clue contains the answer; not Bosnian spelling: moreuz]
+SLIVNI	ok	Voda teče u njega	Relativni pridjev		3	geografija,priroda	hard: Pripada slivu [clue word SLIVU shares the root SLIV]
+PREDEO	ok	Geografska cjelina	Lokalni pejzaž	Prostor u prirodi	3	geografija	
+BRENTA	ok	Rijeka u Italiji	Pritok Pada	Venecijanska voda	3	geografija	
+SAHARA	ok	Najveća pustinja	Afrička vrućina	Pješčani raj	3	geografija	
+BRZICA	ok		Prirodna prepreka	Vodopad u malom	3	geografija,priroda	easy: Brzi tok rijeke [clue word BRZI shares the root BRZI]
+PLOVNO	ok	Moguće za brodove	Nepoznata riječ	Relativni prilog	3	geografija	
+OBALNO	ok	Blizu mora	Relativni prilog		3	geografija	hard: Pripada obali [clue word OBALI shares the root OBAL]
+ALUVIJ	ok	Naslage rijeke	Prirodni talog	Tlo riječnih dolina	3	geografija,priroda	
+IONSKO	ok	More u Grčkoj	Relativni prilog	Pripada Jonskom moru	3	geografija	
+BALTIK	ok	More u Evropi	Relativni prilog		3	geografija	hard: Pripada Baltiku [clue word BALTIKU shares the root BALT]
+DNJEPAR	ok	Velika ukrajinska rijeka	Plovni tok u Evropi	Sjeverni tok koji se ulijeva u Crno more	3	geografija	
+ELBRUS	ok	Najviši vrh Evrope			3	geografija	medium: Stratovulkan u Kavkazu [not Bosnian spelling: Stratovulkan] | hard: Lednički krov Evrope [not Bosnian spelling: Lednički]
+JANGCE	ok	Najduža rijeka Azije	Kineska rijeka	Treća najduža na svijetu	3	geografija	
+MANILA	ok	Glavni grad Filipina	Luka na ušću rijeke		3	geografija	hard: Pazifikovana metropola [not Bosnian spelling: Pazifikovana]
+MASKAT	ok	Glavni grad Omana	Luka na Arapskom moru	Grad poznat po tamjanu	3	geografija	
+PARANA	ok	Rijeka u Južnoj Americi			3	geografija	medium: Pritok rijeke Paragvaj [clue word PARAGVAJ shares the root PARA] | hard: Veliki hidroenergetski potencijal [not Bosnian spelling: hidroenergetski]
+TROPIK	ok	Vrući pojas Zemlje	Područje između povratnika	Klimatski pojas sa puno sunca	3	geografija	
+ŠKOTSKA	ok	Dio Ujedinjenog Kraljevstva		Zemlja jezera i visokih planina	2	geografija	medium: Kelti i visoravni [not Bosnian spelling: Kelti]
+TAJLAND	ok	Kraljevstvo u Jugoistočnoj Aziji	Zemlja osmijeha	Tropska klima i hramovi	2	geografija	
+BANKINA	ok		Obala koja zadržava vodu	Suha obala tokom suše	3	geografija	easy: Rub riječnog korita [not Bosnian spelling: riječnog]
+OSTRVCE	ok		Geografska tvorevina		3	geografija,priroda	easy: Maleno ostrvo u moru [clue word OSTRVO shares the root OSTR] | hard: Okruženo vodom sa svih strana [not Bosnian spelling: Okruženo]
+RAZMEĐE	ok	Mjesto gdje se vode razilaze	Prirodna granica	Lokacija na krovu svijeta	3	geografija,priroda	
+ZARAVAN	ok		Planinska visoravan		3	geografija	easy: Visoka ravnica [clue word RAVNICA shares the root RAV] | hard: Geografski pojam za ravni teren [clue word RAVNI shares the root RAV]
+ARABIJA	ok	Poluotok na Bliskom istoku		Regija u Aziji	3	geografija	medium: Kopno pustinjskog pejzaža [not Bosnian spelling: pustinjskog]
+OZALJSKI	rejected				3	geografija	nije osnovni oblik (pridjev u dativu/mjestu)
+HVARSKI	rejected				3	geografija	nije osnovni oblik (pridjev u dativu/mjestu)
+UDOLINA	ok	Nizina između brda	Kotlina	Prirodni depresivni teren	3	geografija	
+ANTIPOD	ok	Suprotna tačka na Zemlji	Lokacija na drugoj strani planeta	Geografski pojam	3	geografija,nauka	
+MEANDAR	ok	Zakrivljeni tok rijeke	Obrt rijeke	Prirodna erozija	3	geografija,priroda	
+FENIČKI	rejected				3	geografija	nije osnovni oblik (pridjev u dativu/mjestu)
+URALSKI	ok	Planinski lanac u Rusiji	Granica Evrope i Azije	Krajnji sjeverni planinski sistem	3	geografija	
+BERNSKI	ok		Glavni grad Švicarske	Grad na rijeci Aare	3	geografija	easy: Pridjev vezan za Bern [clue word BERN shares the root BERN]
+KRETSKI	ok		Najveće grčko ostrvo	Korijen riječi za labirint	3	geografija	easy: Pridjev vezan za Kretu [clue word KRETU shares the root KRET]
+KOPNENO	ok		Suprotno od pomorski	Na suhom dijelu Zemlje	3	geografija	easy: Na kopnu [clue word KOPNU shares the root KOPN]
+UGARSKO	rejected				3	geografija	nije bosanska riječ, bosanski: mađarski
+PASATNI	ok	Vjetar stalnog smjera	Tropski vjetrovi	Pojas vjetrova na Zemlji	3	geografija	
+PLOVEĆE	rejected				3	geografija	nije osnovni oblik, bosanski: ploviti
+BANGKOK	ok	Glavni grad Tajlanda	Grad na rijeci Čao Praya		3	geografija	hard: Siam prije 1949. [not Bosnian spelling: Siam]
+JENISEJ	ok	Rijeka u Sibiru	Duga rijeka u Rusiji		3	geografija	hard: Uliva se u Karako more [not Bosnian spelling: Uliva]
+KANBERA	ok	Glavni grad Australije	Planirano glavno gradsko područje	Smještena između Sidneja i Melburna	3	geografija	
+ORINOKO	ok	Velika rijeka u Južnoj Americi	Tok vode kroz Venecuelu	Plovni put u kišnim šumama	3	geografija	
+VILNIUS	ok	Glavni grad Litvanije		Povijesna prijestolnica	3	geografija	medium: Grad na rijeci Vilni [clue word VILNI shares the root VILN]
+ZAMBEZI	ok	Rijeka u Africi			3	geografija	medium: Viktorijini vodopadi [not Bosnian spelling: Viktorijini] | hard: Tok vode kroz Zambiju [clue word ZAMBIJU shares the root ZAMB]
+ZAMBIJA	ok	Afrička država	Zemlja vodopada	Država na jugu kontinenta	3	geografija	
+COL	rejected				3	hrana	strana riječ, bosanski: kola ili gazirano piće
+SIĆA	rejected				3	hrana	nije osnovni oblik, bosanski: sirova ili siroče
+ARAK	ok			Tradicionalna rakija	3	hrana	easy: Anisovo rakija na Bliskom istoku [not Bosnian spelling: Anisovo] | medium: Opijajuće piće [not Bosnian spelling: Opijajuće]
+SMUĐ	ok	Slatkovodna riba		Mesnata riba	3	hrana,zivotinje	medium: Lovljena u jezerima [not Bosnian spelling: Lovljena]
+NJOKI	rejected				3	hrana	strana riječ, bosanski: knedle od krumpira
+ŠTUK	ok	Slatkovodna riba			3	hrana,zivotinje	medium: Grabežljivac u rijekama [not Bosnian spelling: Grabežljivac] | hard: Lovljena u jezerima [not Bosnian spelling: Lovljena]
+PUNČ	ok	Voćni napitak sa začinima	Napitak za novogodišnju noć		3	hrana	hard: Topli napitak sa ruminom [not Bosnian spelling: ruminom]
+MOŠT	ok		Tekućina prije vrenja	Slatki sok iz vinograda	3	hrana	easy: Svježe cijeđeni sok od grožđa [not Bosnian spelling: cijeđeni]
+COLA	rejected				3	hrana	nije bosanska riječ, stranica je
+KVAS	ok			Pomoć pri peku hljeba	3	hrana	easy: Gljivica za dizanje tijesta [not Bosnian spelling: Gljivica] | medium: Kvasac u prahu ili svjež [clue word KVASAC shares the root KVA]
+CMOK	ok		Prženi kolač od krumpira		3	hrana	easy: Krompiruša iz Makedonije [not Bosnian spelling: Krompiruša] | hard: Jelo od naribanog krumpira [not Bosnian spelling: naribanog]
+GROG	ok	Piće sa rumom i limunom	Alkoholni napitak za more	Piće mornara sa začinima	3	hrana	
+PIĆI	rejected				3	hrana	nije osnovni oblik glagola
+GOJI	ok	Crveno voće iz Azije	Voćka za zdravlje i sok		3	hrana	hard: Bobičasto voće sa biljke [not Bosnian spelling: Bobičasto]
+MEDAN	ok				3	hrana	easy: Medeni kolač ili pita [clue word MEDENI shares the root MED] | medium: Slatko jelo sa medom [clue word MEDOM shares the root MED] | hard: Tradicionalni desert sa medom [clue word MEDOM shares the root MED]
+BOKAL	ok	Posuda za piće od stakla	Velika čaša za pivo	Posuda za hladno piće	3	hrana	
+PINTA	ok	Stara mjerna jedinica za tekućinu	Boca vina u nekim krajevima	Jedan kvart mlijeka	3	hrana	
+PRUĆE	ok			Hrana iz vrta	3	hrana	easy: Zeleno povrće na tanjiru [not Bosnian spelling: tanjiru] | medium: Kupus i spanać zajedno [not Bosnian spelling: spanać]
+PRHUT	ok		Ostaci od peciva	Suhi komad hljeba	3	hrana	easy: Hrskavi komadić hljeba [not Bosnian spelling: Hrskavi]
+RAŽEN	ok	Tamni hljeb od žitarice		Pridjev za tamno brašno	3	hrana	medium: Boja hljeba od raži [clue word RAŽI shares the root RAŽ]
+PEREC	ok		Slatki ili slani prsten	Pekarski proizvod u krugu	3	hrana	easy: Kruh u obliku prstena [not Bosnian spelling: Kruh]
+VIŠNJE	rejected				3	hrana,priroda	nije prilog, već imenica (voće)
+PINJOL	ok	Jestivo sjeme bora	Orah iz šumskog stabla	Sjeme borovine za jelo	3	hrana	
+RASOL	ok	Tekućina od kiselog kupusa	Ostaci od fermentacije	Kiseli sok od povrća	3	hrana	
+SMRČA	ok	Jestiva gljiva u šumi	Gljiva s naboranom kapom		3	hrana,priroda	hard: Ljetna delicija iz šume [not Bosnian spelling: delicija]
+KNEDL	rejected				3	hrana	nije bosanska riječ, bosanski: knedla
+RIBIZ	ok	Crveno ili crno voće	Voćka za džem	Jagodičasto voće	3	hrana,priroda	
+TUČAK	ok	Alat za drobljenje	Dio miksera	Kamen za mljevenje	3	hrana	
+ULJARA	ok			Postrojenje za ulje	3	hrana	easy: Mjesto za prešanje ulja [clue word ULJA shares the root ULJA] | medium: Proizvođač ulja [clue word ULJA shares the root ULJA]
+MUĆAK	ok	Brzi obrok	Zalogaj		3	hrana	hard: Grickalica [not Bosnian spelling: Grickalica]
+NAPIT	ok		Kiselo		3	hrana	easy: Kiselkastog ukusa [not Bosnian spelling: Kiselkastog] | hard: Kiselkasto [not Bosnian spelling: Kiselkasto]
+SIRAK	ok	Žitarica za kašu			3	hrana	medium: Afrički pirinač [not Bosnian spelling: pirinač] | hard: Zrno za kruh [not Bosnian spelling: kruh]
+ŠKURE	ok	Ljuske od ribe	Omotač sjemenki		3	hrana	hard: Kora od orašastog ploda [not Bosnian spelling: orašastog]
+TRPKO	ok		Kiselo		3	hrana	easy: Kiselkast okus [not Bosnian spelling: Kiselkast] | hard: Kiselkasto [not Bosnian spelling: Kiselkasto]
+TELIĆ	ok			Mlado stado	3	hrana	easy: Mlado govede [not Bosnian spelling: govede] | medium: Govede za meso [not Bosnian spelling: Govede]
+ČAJNO	ok		Za piće		3	hrana	easy: Povezano s napitkom [not Bosnian spelling: Povezano] | hard: Za čaj [clue word ČAJ shares the root ČAJ]
+MALIN	ok	Voće za džem	Crvena boja	Jagoda iz šume	3	hrana	
+ULJENO	ok		Pripremljeno na masti		3	hrana	easy: Namazano masnoćom [not Bosnian spelling: Namazano] | hard: Kuvano u ulju [not Bosnian spelling: Kuvano]
+JAJNO	ok		Boja žumanjka		3	hrana	easy: Sastojak od jaja [clue word JAJA shares the root JAJ] | hard: Pripremljeno s jajima [clue word JAJIMA shares the root JAJ]
+MANGO	ok	Tropsko voće	Žuta kora	Voće iz Indije	3	hrana	
+PROJA	ok	Hljeb od kukuruza		Jednostavan hljeb	3	hrana	medium: Kruh od ječma [not Bosnian spelling: Kruh]
+ĐUVEČ	ok	Lonac za jelo	Posuda za čorbu		3	hrana	hard: Kotao za kuvanje [not Bosnian spelling: kuvanje]
+KRMAČA	ok	Svinja za klanje	Ženka domaća svinja	Grlo za meso	3	hrana,zivotinje	
+SRDELA	ok	Srednja riba	Ribica za konzerve	Jadranska riba	3	hrana,zivotinje	
+KUHALO	ok	Posuda za vodu		Sud za tečnost	3	hrana	medium: Lonac za kuhano [clue word KUHANO shares the root KUHA; not Bosnian spelling: kuhano]
+BAMIJA	ok	Povrće za čorbu		Zeleno povrće	3	hrana	medium: Okra [not Bosnian spelling: Okra]
+GULJENJE	ok	Priprema krumpira		Jelo od krumpira	3	hrana	medium: Kuhano povrće [not Bosnian spelling: Kuhano]
+KAŠAST	ok	Tekstura juhe	Gusta tekućina	Slično kaši	3	hrana	
+KRIGLA	ok	Posuda za pivo	Velika šolja	Pijesak u posudi	3	hrana	
+SIRANA	ok	Mjesto za sir			3	hrana	medium: Sirarnica [clue word SIRARNICA shares the root SIRA; not Bosnian spelling: Sirarnica] | hard: Proizvodnja sira [clue word SIRA shares the root SIRA]
+ŠLJIVIK	ok		Voćna rakija		3	priroda,hrana	easy: Rakija od šljiva [clue word ŠLJIVA shares the root ŠLJI] | hard: Šljivovica [clue word ŠLJIVOVICA shares the root ŠLJI]
+PURICA	ok	Ženski puran	Piletina	Ptičje jaje	3	hrana	
+BRUSNI	ok	Kiselkasti ukus	Crveno voće	Kisela bobica	3	hrana	
+POPARA	ok	Jelo od hljeba	Kuhani hljeb		3	hrana	hard: Hljebna kaša [not Bosnian spelling: Hljebna]
+TRESAK	ok	Riba iz mora	Slatkovodna riba	Crvena riba	3	hrana,zivotinje	
+KADAIF	ok	Turski desert	Slatko jelo	Desert od tijesta	3	hrana	
+ŠERBET	ok	Slatki napitak od šećera	Tradicionalni napitak	Pijemo ga vrućeg ili hladnog	3	hrana	
+SOLJENJE	ok	Proces dodavanja soli	Priprema hrane	Metoda konzerviranja	3	hrana	
+USOLJEN	ok		Pridjev za hranu		3	hrana	easy: Posoljeno stanje [clue word POSOLJENO shares the root SOLJ; not Bosnian spelling: Posoljeno] | hard: Namazano solju [clue word SOLJU shares the root OLJ; not Bosnian spelling: Namazano]
+MELASA	ok	Tamni sirup od šećerne trske	Otpadni proizvod	Gusta tekućina	3	hrana	
+DATULJA	ok		Slatki plod		3	hrana	easy: Voće datlinog palmi [not Bosnian spelling: datlinog] | hard: Jestivi dio datlinog drveta [not Bosnian spelling: datlinog]
+PRŠITI	ok	Gotoviti na masti	Način pripreme		3	hrana	hard: Kuvati u ulju [not Bosnian spelling: Kuvati]
+ŠPIRIT	ok	Jako alkoholno piće	Destilat	Konjak ili rakija	3	hrana	
+BIBERA	rejected				3	hrana	nije osnovni oblik, bosanski: biber
+TIKVAN	rejected				3	hrana	nije bosanska riječ, bosanski: tikva
+BRUDET	rejected				3	hrana	nije bosanska riječ, bosanski: riblji paprikaš
+OGROZD	ok	Crveno voće za džem		Kiselo voće iz roda Ribes	3	hrana	medium: Bobičasto voće [not Bosnian spelling: Bobičasto]
+VERMUT	ok	Aromatizirano vino	Aperitiv sa pelinom	Gorko slatko vino	3	hrana	
+PRŠTAV	ok	Krvav od rane		Prljav od krvi	3	hrana	medium: Prekriven krvlju [not Bosnian spelling: Prekriven]
+GRAHAM	ok		Ime reformatora	Brašno od cjelovitog zrna	3	hrana	easy: Vrsta integralnog brašna [not Bosnian spelling: integralnog]
+RUČANJE	ok		Srednji danji obrok	Obrok između doručka i večere	3	hrana	easy: Podnevniji obrok [not Bosnian spelling: Podnevniji]
+BARBUN	ok	Crvena riba iz mora	Jadranska riba	Jestiva morska riba	3	hrana,zivotinje	
+ZOBENO	ok	Od zobi napravljen	Prah od zobi	Namirnica od zobi	3	hrana	
+PILEĆE	rejected				3	hrana	nije osnovni oblik, bosanski: piletina
+PUNČEV	ok	Od piva napravljen			3	hrana	medium: Pjenast poput piva [not Bosnian spelling: Pjenast] | hard: Pjenast i sladak [not Bosnian spelling: Pjenast]
+HLJEBAC	ok				3	hrana	easy: Mali hljeb [clue word HLJEB shares the root HLJE] | medium: Hljeb za dijete [clue word HLJEB shares the root HLJE] | hard: Hljeb u komadu [clue word HLJEB shares the root HLJE]
+PIVSKO	rejected				3	hrana	nije osnovni oblik (prilog)
+TELEĆE	rejected				3	hrana	nije osnovni oblik (prilog)
+KRUŠNO	rejected				3	hrana	nije osnovni oblik (prilog)
+JAPRAK	ok			Kiseli kupus sa mesom	3	hrana,bih	easy: Jelo od punjenog kupusovog lista [not Bosnian spelling: punjenog, kupusovog] | medium: Tradicionalno bosansko jelo [not Bosnian spelling: bosansko]
+KUSKUS	ok			Sastojak za pilav	3	hrana	easy: Grizno zrno iz Sjeverne Afrike [not Bosnian spelling: Grizno] | medium: Jelo od pšeničnog griza [not Bosnian spelling: pšeničnog]
+MAHUNE	ok		Zdrav izvor proteina	Sastojak za čorbu	3	hrana	easy: Plodovi mahunarki poput graha [clue word MAHUNARKI shares the root MAHU; not Bosnian spelling: mahunarki]
+ČEVAPI	ok				3	hrana	easy: Mali roštiljski kobasići [not Bosnian spelling: roštiljski, kobasići] | medium: Najpoznatije bosansko jelo [not Bosnian spelling: bosansko] | hard: Grilani mešani mljeveni meso [not Bosnian spelling: Grilani, mešani]
+ŠKEMBE	ok	Jelo od pripremljenih želuca	Tradicionalni doručak	Čorba od želuca	3	hrana	
+TIMIJAN	ok	Aromatična začinska biljka	Začin za meso i povrće	Zelenilo za jela	3	hrana	
+ŠTRUDLA	ok	Slatki kolač sa filom	Njemački uticaj na slastice	Kolač od jabuka ili oraha	3	hrana	

@@ -1,0 +1,297 @@
+# batch 013 — reviewed by Claude
+MUP|easy|Ministarstvo unutrašnjih poslova (skr.)
+MUP|medium|Ministarstvo kojem pripada policija
+MUP|hard|Policijsko ministarstvo, skraćeno
+FAH|drop|slang, Qwen meaning wrong
+ČOJ|drop|not a word
+SPC|drop|sensitive
+SAČ|easy|Željezni poklopac za pečenje pod žarom
+SAČ|medium|Peka za pečenje kruha i mesa
+SAČ|hard|Pečenje pod njim i pod žarom
+ODŽAK|easy|Dimnjak
+ODŽAK|medium|Grad u Bosanskoj Posavini
+ODŽAK|hard|Kroz njega izlazi dim
+BANJE|drop|plural
+ŠTOK|easy|Dovratak
+ŠTOK|medium|Okvir vrata ili prozora
+ŠTOK|hard|Drveni okvir u zidu
+HAJD|drop|not a base form
+BUŠA|easy|Sitno domaće goveče
+BUŠA|medium|Autohtona pasmina goveda
+BUŠA|hard|Stara balkanska pasmina krava
+RAŽA|easy|Pljosnata morska riba
+RAŽA|medium|Riba s repom poput biča
+RAŽA|hard|Hrskavičnjača pljosnatog tijela
+VLAH|drop|sensitive ethnonym
+RAGA|easy|Indijski melodijski obrazac
+RAGA|medium|Osnova indijske klasične muzike
+RAGA|hard|
+RADŽA|hard|Indijski knez
+URES|drop|obscure
+DUŽD|medium|Titula poglavara Venecije
+DUŽD|hard|
+ZIĐE|drop|obscure
+UŠKA|drop|Qwen meaning wrong
+BAJC|drop|not a word
+BEGA|drop|not a base form
+RAJI|drop|not a base form
+RILO|easy|Svinjska njuška
+RILO|medium|Njuška divlje svinje
+RILO|hard|
+LJUBA|drop|poetic, Qwen meaning wrong
+FENI|drop|not a word
+BESA|drop|not Bosnian
+HERC|easy|Jedinica za frekvenciju
+HERC|medium|Jedan titraj u sekundi
+HERC|hard|Mjerna jedinica nazvana po Hertzu
+LEUT|drop|obscure
+TITA|drop|not a base form
+KRAŠ|drop|brand
+SLAK|drop|Qwen meaning wrong
+BUŽIM|medium|Grad u Unsko-sanskom kantonu
+BUŽIM|hard|Tvrđava i grad u Krajini
+OZREN|medium|Planina kod Doboja
+KONAK|hard|Osmanska vladina zgrada u Sarajevu
+HAMAM|easy|Tursko kupatilo
+JANJAC|drop|Qwen meaning wrong
+IBRIK|easy|Posuda za vodu s dugim grlićem
+IBRIK|medium|Bakreni vrč za abdest
+IBRIK|hard|Posuda za pranje ruku (tur.)
+VEPAR|easy|Mužjak divlje svinje
+VEPAR|medium|Lovačka divljač s kljovama
+VEPAR|hard|Divlja svinja, mužjak
+KIBLA|hard|Pravac Kabe
+ROGAČ|medium|Mahuna slatka poput čokolade
+ROGAČ|hard|Mediteransko drvo slatkih mahuna
+BADANJ|drop|Qwen meaning wrong
+MEĐAŠ|easy|Granični kamen
+MEĐAŠ|hard|Znak između dvije njive
+POLJAK|easy|Stanovnik Poljske
+POLJAK|medium|Pripadnik naroda iz Varšave
+POLJAK|hard|
+VINCE|drop|not a word
+USHIT|drop|not a word
+PILAV|easy|Jelo od riže i mesa
+PILAV|medium|Tursko jelo od pirinča
+PILAV|hard|Riža kuhana u masti i supi
+KRUPA|easy|Sitni led s neba
+KRUPA|medium|Grad na Uni (Bosanska ...)
+KRUPA|hard|Krupno mljeveno zrno
+TURBE|medium|Mauzolej uglednog muslimana
+TURBE|hard|Natkriveni grob (osmanski)
+VIZIR|drop|means visor; Bosnian is vezir
+TABAK|easy|List papira (štamparski)
+TABAK|hard|Arak papira
+HEPEK|drop|not a word
+BRČIĆ|drop|not a word
+MARAN|drop|not a word
+ALKAR|drop|Qwen meaning wrong
+BAŠKA|easy|Posebno, odvojeno (tur.)
+BAŠKA|medium|Zasebno, na stranu
+BAŠKA|hard|
+GOLAĆ|drop|obscure
+ŠOGOR|easy|Sestrin muž
+ŠOGOR|medium|Zet, svak (narodski)
+ŠOGOR|hard|Muž od sestre
+SALAŠ|drop|not BiH
+HUSAR|easy|Konjanik lake konjice
+HUSAR|medium|Mađarski konjanik
+HUSAR|hard|
+KUMČE|easy|Dijete kojem je neko kum
+KUMČE|medium|Krštenik ili šišanik
+KUMČE|hard|
+BOLJAR|easy|Ruski plemić
+BOLJAR|medium|Bugarski feudalni plemić
+BOLJAR|hard|
+PAŠKI|drop|adjective
+JODNI|drop|adjective, Qwen meaning wrong
+ĆUŠKA|drop|Qwen meaning wrong
+KOBAC|easy|Ptica grabljivica
+KOBAC|medium|Mali jastreb
+KOBAC|hard|Grabljivica koja lovi vrapce
+JAGMA|drop|Qwen meaning wrong
+PORAT|drop|not a word
+FEDER|drop|Qwen meaning wrong
+KRMELJ|drop|Qwen meaning wrong
+VRŠKA|drop|obscure
+TERCA|easy|Interval od tri tona
+TERCA|medium|Muzički interval (do-mi)
+TERCA|hard|
+ĆUMEZ|easy|Kokošinjac
+ĆUMEZ|medium|Kuća za kokoši
+ĆUMEZ|hard|Peradarnik (tur.)
+TATAR|hard|Biftek od sirovog mesa
+DUDUK|medium|Armenski drveni duvački instrument
+MAKAC|drop|not a word
+BEĆAR|easy|Neženja
+BEĆAR|medium|Veseljak, bekrija
+BEĆAR|hard|
+MUŽAR|drop|Qwen meaning wrong
+KRIŽA|drop|not a base form
+PARIĆ|drop|not a word
+EMIRA|drop|first name
+CARIĆ|drop|surname
+TROJA|medium|Grad Ilijade
+TROJA|hard|
+ĆITAB|drop|Qwen meaning wrong
+ĐAČIĆ|drop|surname
+RIĐAN|drop|obscure
+DJEDO|drop|not a base form
+LAGUM|medium|Podzemni hodnik (tur.)
+LAGUM|hard|Mina u podzemnom hodniku
+LJUTIĆ|drop|surname
+KULUK|medium|Besplatni prisilni rad (tur.)
+ČEKRK|easy|Vitlo na bunaru
+ČEKRK|medium|Valjak za namatanje užeta
+ČEKRK|hard|
+PRELJA|easy|Žena koja prede
+PRELJA|medium|Ona što prede vunu
+PRELJA|hard|
+ZATOR|drop|not a word
+SOMIĆ|drop|surname
+KANDA|drop|not a word
+ROVKA|drop|not a word
+TETIN|drop|possessive
+LOZIN|drop|possessive
+KRSNO|drop|adjective
+VOĐIN|drop|possessive
+TRIPE|drop|not Bosnian (škembe)
+TINJAC|drop|not a word
+BADNJE|drop|not a base form
+RAČJE|drop|adjective
+GACKO|medium|Grad poznat po termoelektrani
+GACKO|hard|Hercegovački grad na polju
+LAŠVA|medium|Pritoka Bosne
+LAŠVA|hard|Rijeka kroz Travnik
+OTOKA|drop|ambiguous, Qwen meaning wrong
+ĐUGUM|easy|Bakreni sud za vodu
+ĐUGUM|medium|Vrč za vodu (tur.)
+ĐUGUM|hard|
+TESLIĆ|medium|Banjski grad (Banja Vrućica)
+TESLIĆ|hard|Grad na rijeci Usori
+ILIJAŠ|hard|Grad sjeverno od Sarajeva
+TRNOVO|medium|Općina južno od Sarajeva
+TRNOVO|hard|Općina pod Bjelašnicom
+ZLURAD|drop|adjective, Qwen meaning wrong
+RAŽNJIĆ|easy|Meso na štapiću
+RAŽNJIĆ|medium|Komadi mesa na ražnju
+RAŽNJIĆ|hard|Roštilj na štapiću
+MAJDAN|easy|Rudnik (tur.)
+MAJDAN|medium|Kamenolom, okno
+MAJDAN|hard|
+ŠUBARA|medium|Visoka krznena kapa
+ŠUBARA|hard|Kapa od janjeće kože
+ŽUPSKI|drop|adjective
+ČVORIĆ|drop|diminutive
+ZDENAC|drop|Croatian (bunar)
+DJEDOV|drop|possessive
+LUČICA|drop|diminutive
+PUŠČAN|drop|not a word
+SELSKI|drop|Croatian (seoski)
+PAD|easy|Rijeka u sjevernoj Italiji
+PAD|medium|Najduža talijanska rijeka
+PAD|hard|Rijeka kroz Torino
+LITVA|easy|Baltička država
+LITVA|medium|Država s glavnim gradom Vilniusom
+LITVA|hard|
+KABUL|medium|Najveći grad Avganistana
+PUTIĆ|drop|diminutive
+JUŽNI|drop|adjective
+DELHI|medium|Grad na rijeci Jamuni
+IZRAEL|drop|sensitive
+SLIVNI|drop|adjective
+PREDEO|drop|ekavian
+BRENTA|medium|Rijeka kroz Padovu
+PLOVNO|drop|adverb
+OBALNO|drop|adverb
+IONSKO|drop|adjective
+BALTIK|medium|Sjeverno evropsko more
+ELBRUS|medium|Vulkan na Kavkazu
+PARANA|medium|Rijeka kroz Argentinu
+BANKINA|drop|Qwen meaning wrong
+OSTRVCE|drop|diminutive
+RAZMEĐE|drop|obscure
+ZARAVAN|easy|Visoka ravnica
+URALSKI|drop|adjective
+BERNSKI|drop|adjective
+KRETSKI|drop|adjective
+KOPNENO|drop|adverb
+PASATNI|drop|adjective
+ZAMBEZI|medium|Rijeka Viktorijinih slapova
+ARAK|easy|Anisova rakija Bliskog istoka
+ARAK|medium|List papira
+ARAK|hard|
+ŠTUK|drop|not a base form (štuka)
+KVAS|drop|Russian drink; Bosnian kvasac
+CMOK|drop|obscure
+MEDAN|drop|adjective
+PINTA|hard|Engleska mjera za pivo
+PRUĆE|drop|Qwen meaning wrong
+PRHUT|drop|Qwen meaning wrong
+RAŽEN|drop|adjective
+PEREC|easy|Pecivo u obliku čvora
+RIBIZ|drop|Bosnian ribizla
+TUČAK|medium|Alat za mužar
+ULJARA|medium|Pogon za proizvodnju ulja
+MUĆAK|drop|not a word
+NAPIT|drop|not a word
+SIRAK|medium|Afrička žitarica (sorgo)
+ŠKURE|drop|Qwen meaning wrong
+TRPKO|drop|adverb
+TELIĆ|drop|diminutive
+ČAJNO|drop|adverb
+MALIN|drop|not a word
+ULJENO|drop|adverb
+JAJNO|drop|adverb
+PROJA|medium|Kukuruzni hljeb iz tepsije
+ĐUVEČ|easy|Jelo od povrća i riže
+ĐUVEČ|medium|Povrće pečeno u tepsiji
+ĐUVEČ|hard|
+SRDELA|drop|Croatian (sardina)
+KUHALO|drop|obscure
+BAMIJA|medium|Okra
+GULJENJE|drop|verbal noun
+KAŠAST|drop|adjective
+KRIGLA|hard|Pivska čaša s drškom
+SIRANA|medium|Pogon za proizvodnju sira
+ŠLJIVIK|easy|Voćnjak šljiva
+ŠLJIVIK|medium|Nasad šljiva
+ŠLJIVIK|hard|
+PURICA|drop|Croatian
+BRUSNI|drop|adjective
+TRESAK|drop|not a word
+SOLJENJE|drop|verbal noun
+USOLJEN|drop|adjective
+DATULJA|drop|Croatian (hurma)
+PRŠITI|drop|not a word
+ŠPIRIT|drop|obscure
+OGROZD|medium|Bobičasto voće (Ribes)
+PRŠTAV|drop|not a word
+GRAHAM|drop|obscure
+RUČANJE|drop|verbal noun
+ZOBENO|drop|adjective
+PUNČEV|drop|possessive
+HLJEBAC|drop|diminutive
+JAPRAK|easy|Sarma u listu vinove loze
+JAPRAK|medium|Punjeni listovi loze
+JAPRAK|hard|
+KUSKUS|easy|Sjevernoafričko jelo od griza
+KUSKUS|medium|Jelo od pšeničnog griza
+KUSKUS|hard|
+MAHUNE|drop|plural
+ČEVAPI|drop|misspelt (ćevapi)
+HERC|hard|Jedinica nazvana po njemačkom fizičaru
+MEĐAŠ|hard|Kamen na granici posjeda
+POLJAK|easy|Stanovnik Varšave ili Krakova
+KRUPA|hard|Grubo mljeveno zrno
+KUMČE|easy|Dijete s krštenja ili šišanja
+RAŽNJIĆ|medium|Komadi mesa na šipci
+ZARAVAN|easy|Plato
+ULJARA|medium|Pogon za prešanje maslina
+SIRANA|medium|Mjesto gdje se pravi kačkavalj
+ŠLJIVIK|easy|Voćnjak za pekmez i rakiju
+ŠLJIVIK|medium|Voćnjak, izvor domaće rakije
+SAČ|medium|Peka za pečenje hljeba i mesa
+HAMAM|hard|Kupatilo s parom
+FJORD|easy|Duboki zaliv u Norveškoj
+ARABIJA|easy|Poluostrvo na Bliskom istoku

@@ -8,6 +8,7 @@
     {"slug": "zivotinje", "name": "Životinje", "description": "Sisari, ptice, ribe, gmizavci i insekti."},
     {"slug": "hrana", "name": "Hrana i piće", "description": "Jela, voće, povrće, začini i pića."},
     {"slug": "priroda", "name": "Priroda", "description": "Drveće, cvijeće, vrijeme, godišnja doba i krajolik."},
-    {"slug": "nauka", "name": "Nauka", "description": "Fizika, hemija, astronomija, matematika i naučnici."}
+    {"slug": "nauka", "name": "Nauka", "description": "Fizika, hemija, astronomija, matematika i naučnici."},
+    {"slug": "knjizevnost", "name": "Književnost", "description": "Pisci, djela i književni pojmovi.", "hidden": true, "fillsIn": ["bih"]}
   ]
 }

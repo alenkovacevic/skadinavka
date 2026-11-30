@@ -1,0 +1,142 @@
+# reviewed batch 013: Qwen 3.6 clues, checked and corrected by Claude
+answer	easy	medium	hard	band	topics
+MUP	Ministarstvo unutrašnjih poslova (skr.)	Ministarstvo kojem pripada policija	Policijsko ministarstvo, skraćeno	3	bih
+SAČ	Željezni poklopac za pečenje pod žarom	Peka za pečenje hljeba i mesa	Pečenje pod njim i pod žarom	3	bih,hrana
+ODŽAK	Dimnjak	Grad u Bosanskoj Posavini	Kroz njega izlazi dim	2	bih
+ŠTOK	Dovratak	Okvir vrata ili prozora	Drveni okvir u zidu	3	
+BUŠA	Sitno domaće goveče	Autohtona pasmina goveda	Stara balkanska pasmina krava	3	bih,zivotinje
+OPAT	Vjerski poglavar	Predstojnik samostana		3	bih
+RAŽA	Pljosnata morska riba	Riba s repom poput biča	Hrskavičnjača pljosnatog tijela	3	zivotinje
+RAGA	Indijski melodijski obrazac	Osnova indijske klasične muzike		3	muzika
+RADŽA	Indijski vladar	Kralj	Indijski knez	3	
+ČOHA	Duga ženska haljina	Orijentalna nošnja		3	bih
+DUŽD	Vladar Mletačke republike	Titula poglavara Venecije		3	
+RILO	Svinjska njuška	Njuška divlje svinje		3	zivotinje
+HERC	Jedinica za frekvenciju	Jedan titraj u sekundi	Jedinica nazvana po njemačkom fizičaru	3	nauka
+ČAUŠ		Glasonoša	Vojni čin	3	bih
+BUŽIM	Grad u BiH	Grad u Unsko-sanskom kantonu	Tvrđava i grad u Krajini	2	bih
+OZREN	Planina u BiH	Planina kod Doboja	Bosanski planinski lanac	3	bih
+KONAK	Noćenje u hotelu	Privremeni boravak	Osmanska vladina zgrada u Sarajevu	3	bih
+HAMAM	Tursko kupatilo	Stara javna kupka	Kupatilo s parom	3	bih
+SOFRA	Trpeza za jelo		Trpeza u bosanskoj tradiciji	3	bih
+ŠEHER	Stari grad	Bosanski naziv za grad	Urbana sredina	3	bih
+IBRIK	Posuda za vodu s dugim grlićem	Bakreni vrč za abdest	Posuda za pranje ruku (tur.)	3	bih
+VEPAR	Mužjak divlje svinje	Lovačka divljač s kljovama	Divlja svinja, mužjak	3	zivotinje
+KIBLA	Smjer ka Meki	Pravac molitve	Pravac Kabe	3	bih
+ROGAČ	Voće sa Bliskog istoka	Mahuna slatka poput čokolade	Mediteransko drvo slatkih mahuna	3	hrana,priroda
+MEĐAŠ	Granični kamen	Zemljišna crta	Kamen na granici posjeda	3	bih
+POLJAK	Stanovnik Varšave ili Krakova	Pripadnik naroda iz Varšave		3	geografija
+PILAV	Jelo od riže i mesa	Tursko jelo od pirinča	Riža kuhana u masti i supi	3	bih,hrana
+KRUPA	Sitni led s neba	Grad na Uni (Bosanska ...)	Grubo mljeveno zrno	3	bih
+TURBE	Grobnica na Balkanu	Mauzolej uglednog muslimana	Natkriveni grob (osmanski)	3	bih
+TABAK	List papira (štamparski)	Stari naziv za duhan	Arak papira	3	
+TIMAR	Osmanski posjed	Zemljišni posjed u BiH	Porezna jedinica u Osmanskom carstvu	3	bih
+BAŠKA	Posebno, odvojeno (tur.)	Zasebno, na stranu		3	bih
+ŠOGOR	Sestrin muž	Zet, svak (narodski)	Muž od sestre	3	bih
+HUSAR	Konjanik lake konjice	Mađarski konjanik		3	
+KUMČE	Dijete s krštenja ili šišanja	Krštenik ili šišanik		3	bih
+ČIBUK	Dugačka lula za pušenje	Drveni pribor za duhan	Stari način pušenja duhana	3	bih
+KALIF	Vjerski i politički vođa muslimana	Nasljednik Poslanika	Vladar Osmanskog carstva	3	bih
+BOLJAR	Ruski plemić	Bugarski feudalni plemić		3	
+GUMNO	Mjesto za žito na dvorištu		Poljoprivredna površina	3	bih
+KOBAC	Ptica grabljivica	Mali jastreb	Grabljivica koja lovi vrapce	3	zivotinje
+TERCA	Interval od tri tona	Muzički interval (do-mi)		3	muzika
+ĆUMEZ	Kokošinjac	Kuća za kokoši	Peradarnik (tur.)	3	zivotinje
+TATAR	Jelo od sirovog mesa	Hladno jelo s lukom i začinima	Biftek od sirovog mesa	3	hrana
+DUDUK	Tradicionalni puhački instrument	Armenski drveni duvački instrument	Muzički instrument s dva kanala	3	muzika
+BEĆAR	Neženja	Veseljak, bekrija		3	
+TELAL		Glasnik	Prodavač na pijaci	3	bih
+ŽEMLJA		Pekarski proizvod	Okrugli hljeb	3	hrana
+TROJA	Antički grad	Grad Ilijade		3	geografija
+LAGUM	Podzemni prolaz	Podzemni hodnik (tur.)	Mina u podzemnom hodniku	3	bih
+KULUK	Obavezni rad za vlastelina	Besplatni prisilni rad (tur.)	Primitivni oblik rada	3	bih
+ČEKRK	Vitlo na bunaru	Valjak za namatanje užeta		3	
+PRELJA	Žena koja prede	Ona što prede vunu		3	
+GACKO	Grad u Hercegovini	Grad poznat po termoelektrani	Hercegovački grad na polju	3	bih
+LAŠVA	Rijeka u BiH	Pritoka Bosne	Rijeka kroz Travnik	3	bih
+ĐUGUM	Bakreni sud za vodu	Vrč za vodu (tur.)		3	bih
+ŠAMAC	Grad u BiH	Na Savi leži	Kod Brčkog se nalazi	3	bih
+TESLIĆ	Grad u BiH	Banjski grad (Banja Vrućica)	Grad na rijeci Usori	2	bih
+ILIJAŠ	Grad u BiH	Blizu Sarajeva je	Grad sjeverno od Sarajeva	2	bih
+TRNOVO	Grad u BiH	Općina južno od Sarajeva	Općina pod Bjelašnicom	3	bih
+RAŽNJIĆ	Meso na štapiću	Komadi mesa na šipci	Roštilj na štapiću	3	hrana,bih
+MAJDAN	Rudnik (tur.)	Kamenolom, okno		3	bih
+ŠUBARA	Zimski šešir od vune	Visoka krznena kapa	Kapa od janjeće kože	3	bih
+KOTLET	Komad mesa za roštilj	Mesna poslastica	Prženi odrezak	3	hrana
+PAD	Rijeka u sjevernoj Italiji	Najduža talijanska rijeka	Rijeka kroz Torino	1	geografija
+GAT	Sjedište za ribolov	Dok za čamce	Luka za vezanje brodova	3	geografija
+UTOK	Gdje se rijeka ulijeva	Ušće rijeke u more	Sastav dviju voda	3	geografija,priroda
+LITVA	Baltička država	Država s glavnim gradom Vilniusom		2	geografija
+KABUL	Glavni grad Avganistana	Najveći grad Avganistana		3	geografija
+RIJAD	Glavni grad Saudijske Arabije	Veliki grad na pustinjskoj visoravni	Centar kraljevstva	3	geografija
+LAHOR	Grad u Pakistanu	Povijesno kulturno središte	Grad u Pendžabu	3	geografija
+FJORD	Duboki zaliv u Norveškoj	Udubina u obali		3	geografija
+BUTAN	Država u Himalaji		Kraljevstvo u Aziji	3	geografija
+BENIN	Država u Africi	Glavni grad Porto Novo	Bivša francuska kolonija	3	geografija
+DELHI	Glavni grad Indije	Grad na rijeci Jamuni	Bivši glavni grad Britanske Indije	3	geografija
+INDUS	Rijeka u Pakistanu	Izvire u Tibetu		3	geografija
+ZALIV	Uvala u kopnu	More udiše u kopno		3	geografija
+KUVAJT	Država u Aziji		Velike rezerve nafte	2	geografija
+AMAZON	Rijeka u Južnoj Americi	Najveći sliv na svijetu	Prolazi kroz Brazil	3	geografija
+MOREUZ	Uski morski prolaz	Povezuje dva mora		3	geografija
+BRENTA	Rijeka u Italiji	Rijeka kroz Padovu	Venecijanska voda	3	geografija
+SAHARA	Najveća pustinja	Afrička vrućina	Pješčani raj	3	geografija
+BRZICA		Prirodna prepreka	Vodopad u malom	3	geografija,priroda
+ALUVIJ	Naslage rijeke	Prirodni talog	Tlo riječnih dolina	3	geografija,priroda
+BALTIK	More u Evropi	Sjeverno evropsko more		3	geografija
+DNJEPAR	Velika ukrajinska rijeka	Plovni tok u Evropi	Sjeverni tok koji se ulijeva u Crno more	3	geografija
+ELBRUS	Najviši vrh Evrope	Vulkan na Kavkazu		3	geografija
+JANGCE	Najduža rijeka Azije	Kineska rijeka	Treća najduža na svijetu	3	geografija
+MANILA	Glavni grad Filipina	Luka na ušću rijeke		3	geografija
+MASKAT	Glavni grad Omana	Luka na Arapskom moru	Grad poznat po tamjanu	3	geografija
+PARANA	Rijeka u Južnoj Americi	Rijeka kroz Argentinu		3	geografija
+TROPIK	Vrući pojas Zemlje	Područje između povratnika	Klimatski pojas sa puno sunca	3	geografija
+ŠKOTSKA	Dio Ujedinjenog Kraljevstva		Zemlja jezera i visokih planina	2	geografija
+TAJLAND	Kraljevstvo u Jugoistočnoj Aziji	Zemlja osmijeha	Tropska klima i hramovi	2	geografija
+ZARAVAN	Plato	Planinska visoravan		3	geografija
+ARABIJA	Poluostrvo na Bliskom istoku		Regija u Aziji	3	geografija
+UDOLINA	Nizina između brda	Kotlina	Prirodni depresivni teren	3	geografija
+ANTIPOD	Suprotna tačka na Zemlji	Lokacija na drugoj strani planeta	Geografski pojam	3	geografija,nauka
+MEANDAR	Zakrivljeni tok rijeke	Obrt rijeke	Prirodna erozija	3	geografija,priroda
+BANGKOK	Glavni grad Tajlanda	Grad na rijeci Čao Praya		3	geografija
+JENISEJ	Rijeka u Sibiru	Duga rijeka u Rusiji		3	geografija
+KANBERA	Glavni grad Australije	Planirano glavno gradsko područje	Smještena između Sidneja i Melburna	3	geografija
+ORINOKO	Velika rijeka u Južnoj Americi	Tok vode kroz Venecuelu	Plovni put u kišnim šumama	3	geografija
+VILNIUS	Glavni grad Litvanije		Povijesna prijestolnica	3	geografija
+ZAMBEZI	Rijeka u Africi	Rijeka Viktorijinih slapova		3	geografija
+ZAMBIJA	Afrička država	Zemlja vodopada	Država na jugu kontinenta	3	geografija
+ARAK	Anisova rakija Bliskog istoka	List papira		3	hrana
+SMUĐ	Slatkovodna riba		Mesnata riba	3	hrana,zivotinje
+PUNČ	Voćni napitak sa začinima	Napitak za novogodišnju noć		3	hrana
+MOŠT		Tekućina prije vrenja	Slatki sok iz vinograda	3	hrana
+GROG	Piće sa rumom i limunom	Alkoholni napitak za more	Piće mornara sa začinima	3	hrana
+GOJI	Crveno voće iz Azije	Voćka za zdravlje i sok		3	hrana
+BOKAL	Posuda za piće od stakla	Velika čaša za pivo	Posuda za hladno piće	3	hrana
+PINTA	Stara mjerna jedinica za tekućinu	Boca vina u nekim krajevima	Engleska mjera za pivo	3	hrana
+PEREC	Pecivo u obliku čvora	Slatki ili slani prsten	Pekarski proizvod u krugu	3	hrana
+PINJOL	Jestivo sjeme bora	Orah iz šumskog stabla	Sjeme borovine za jelo	3	hrana
+RASOL	Tekućina od kiselog kupusa	Ostaci od fermentacije	Kiseli sok od povrća	3	hrana
+SMRČA	Jestiva gljiva u šumi	Gljiva s naboranom kapom		3	hrana,priroda
+TUČAK	Alat za drobljenje	Alat za mužar	Kamen za mljevenje	3	hrana
+ULJARA		Pogon za prešanje maslina	Postrojenje za ulje	3	hrana
+SIRAK	Žitarica za kašu	Afrička žitarica (sorgo)		3	hrana
+MANGO	Tropsko voće	Žuta kora	Voće iz Indije	3	hrana
+PROJA	Hljeb od kukuruza	Kukuruzni hljeb iz tepsije	Jednostavan hljeb	3	hrana
+ĐUVEČ	Jelo od povrća i riže	Povrće pečeno u tepsiji		3	hrana
+KRMAČA	Svinja za klanje	Ženka domaća svinja	Grlo za meso	3	hrana,zivotinje
+BAMIJA	Povrće za čorbu	Okra	Zeleno povrće	3	hrana
+KRIGLA	Posuda za pivo	Velika šolja	Pivska čaša s drškom	3	hrana
+SIRANA	Mjesto za sir	Mjesto gdje se pravi kačkavalj		3	hrana
+ŠLJIVIK	Voćnjak za pekmez i rakiju	Voćnjak, izvor domaće rakije		3	priroda,hrana
+POPARA	Jelo od hljeba	Kuhani hljeb		3	hrana
+KADAIF	Turski desert	Slatko jelo	Desert od tijesta	3	hrana
+ŠERBET	Slatki napitak od šećera	Tradicionalni napitak	Pijemo ga vrućeg ili hladnog	3	hrana
+MELASA	Tamni sirup od šećerne trske	Otpadni proizvod	Gusta tekućina	3	hrana
+OGROZD	Crveno voće za džem	Bobičasto voće (Ribes)	Kiselo voće iz roda Ribes	3	hrana
+VERMUT	Aromatizirano vino	Aperitiv sa pelinom	Gorko slatko vino	3	hrana
+BARBUN	Crvena riba iz mora	Jadranska riba	Jestiva morska riba	3	hrana,zivotinje
+JAPRAK	Sarma u listu vinove loze	Punjeni listovi loze		3	hrana,bih
+KUSKUS	Sjevernoafričko jelo od griza	Jelo od pšeničnog griza		3	hrana
+ŠKEMBE	Jelo od pripremljenih želuca	Tradicionalni doručak	Čorba od želuca	3	hrana
+TIMIJAN	Aromatična začinska biljka	Začin za meso i povrće	Zelenilo za jela	3	hrana
+ŠTRUDLA	Slatki kolač sa filom	Njemački uticaj na slastice	Kolač od jabuka ili oraha	3	hrana

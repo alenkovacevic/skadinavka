@@ -1,0 +1,128 @@
+answer	status	easy	medium	hard	band	topics	note
+UDAV	ok	Velika zmija	Gušter bez nogu	Kralj zmija	3	zivotinje	
+BOBI	ok	Vodeni sisar		Slatkovodni div	3	zivotinje	medium: Dugonja [not Bosnian spelling: Dugonja]
+ŽUKA	ok		Pjevica	Gost	3	zivotinje	easy: Zuta ptica [not Bosnian spelling: Zuta]
+MULE	ok		Radni životinja	Neplodan	3	zivotinje	easy: Križnjak magarca i konja [not Bosnian spelling: Križnjak]
+LAME	ok		Visoka životinja		3	zivotinje	easy: Južnoamerički dev [not Bosnian spelling: dev] | hard: Ande [not Bosnian spelling: Ande]
+TORO	rejected				3	zivotinje	nije bosanska riječ (šp. bik)
+STRV	ok		Hrana za lešinare		3	zivotinje	easy: Umrlo biće [not Bosnian spelling: Umrlo] | hard: Mrtvač [not Bosnian spelling: Mrtvač]
+ŽUNA	ok	Crna buba	Larva u zemlji	Kukac koji hrani ježe	3	zivotinje	
+GNJUS	ok	Vodeni organizam	Smeđi crv	Parazit u vodi	3	zivotinje	
+MAČE	ok			Kotrlja se u košari	3	zivotinje	easy: Mlado mačke [clue word MAČKE shares the root MAČ] | medium: Mačji mladunče [clue word MAČJI shares the root MAČ]
+SOKO	ok	Grabljivica	Ptica iznad planina	Lovac u zraku	3	zivotinje	
+ŠARKA	ok	Kuk za ribanje		Metalni alat za povrće	3	zivotinje	medium: Dio kuhinjskog pribora [not Bosnian spelling: kuhinjskog]
+JEŽEV	rejected				3	zivotinje	nije osnovni oblik (pridevski)
+KRMAK	ok	Muški svinja		Svinja za klanje	3	zivotinje	medium: Domaci životinja [not Bosnian spelling: Domaci]
+MACAN	ok	Vlaška sova	Noćna ptica		3	zivotinje	hard: Sivi grabljivac [not Bosnian spelling: grabljivac]
+ŽDRAL	ok	Visoka ptica	Selica na močvarama	Ptica s dugim nogama	3	zivotinje	
+BRLOG	ok	Jama za medvjeda	Stan divlje životinje		3	zivotinje	hard: Utom u zemlji [not Bosnian spelling: Utom]
+RAČIĆ	ok		Oklopna životinja	Plijen za ptice	3	zivotinje	easy: Vodeni beskralježnjak [not Bosnian spelling: beskralježnjak]
+KOSAC	ok	Ptica koja donosi djecu	Simbol roditeljstva	Gnijezdi se na krovovima	3	zivotinje	
+ŽABAR	ok	Vodeni gmaz sa dugim nogama	Lovac na muhe	Prekidač u močvari	3	zivotinje	
+ROGAT	ok	Ima izrasline na glavi	Simbol snage	Karakteristika bikova	3	zivotinje	
+ZEČJI	ok	Od zeca			3	zivotinje	medium: Dugouha životinja [not Bosnian spelling: Dugouha] | hard: Simpl plodnosti [not Bosnian spelling: Simpl]
+HIDRA	ok		Vodeni demon		3	zivotinje	easy: Mitički višeglavi zmaj [not Bosnian spelling: Mitički, višeglavi] | hard: Herkulov neprijatelj [not Bosnian spelling: Herkulov]
+GNJIDA	ok	Parazit u kosi	Sitna insekta	Prenosi se kontaktom	3	zivotinje	
+LAJAV	ok	Pasji zvuk	Buka iz dvorišta	Znak upozorenja	3	zivotinje	
+VJEĐA	ok	Poklopac oka	Zaštita vida	Diže se i spušta	3	zivotinje	
+ŠAKAL	ok	Divlja životinja iz porodice pasa	Noćni lovac	Srodnik vukovima	3	zivotinje	
+KLJUSE	ok	Oštri zubi konja	Dijelovi glave životinje	Koriste se za grizenje trave	3	zivotinje	
+PAČIĆ	ok		Vodena ptica u razvoju	Žuto perje i kljun	3	zivotinje	easy: Mlado pače [clue word PAČE shares the root PAČ]
+KOJOT	ok	Sličan vuku iz Amerike	Divlja životinja	Član porodice pasa	3	zivotinje	
+RIBIČ	ok		Vodena ptica		3	zivotinje	easy: Ptica koja love ribu [clue word RIBU shares the root RIB] | hard: Gnezdi se uz obale [not Bosnian spelling: Gnezdi]
+LARVA	ok	Ličinka insekta	Stadij razvoja životinja	Nema oblik odrasle jedinke	3	zivotinje	
+ZEČIĆ	ok		Kunić u razvoju	Duge uši i rep	3	zivotinje	easy: Mlado zečeva [clue word ZEČEVA shares the root ZEČ]
+ORLOV	ok		Ptica grabljivica	Simbol snage i visine	3	zivotinje	easy: Pripada orlu [clue word ORLU shares the root ORL]
+KOKOT	ok	Mužjak pilića			3	zivotinje	medium: Kokošar [clue word KOKOŠAR shares the root KOK] | hard: Kukuriče u zoru [not Bosnian spelling: Kukuriče]
+NOJEV	ok		Najveća ptica na svijetu	Ne leti, trči brzo	3	zivotinje	easy: Pripada noju [clue word NOJU shares the root NOJ]
+PRIŠT	ok	Izraslina na koži	Kožna bolest	Uklanja se liječnički	3	zivotinje	
+MIŠKA	ok	Mali glodavac			3	zivotinje	medium: Štakorski rod [not Bosnian spelling: Štakorski] | hard: Grickalica u kući [not Bosnian spelling: Grickalica]
+ŠKRGA	ok	Dišni organ ribe	Vodeni plućni ekvivalent	Omogućava disanje u vodi	3	zivotinje	
+KURJI	rejected				3	zivotinje	nije osnovni oblik (pridevski oblik od kura/kokoš)
+ŽABLJI	rejected				3	zivotinje	nije osnovni oblik (pridevski oblik od žaba)
+GUSAK	ok	Vodena ptica iz porodice patki	Bijeli ptica na jezeru	Srodan patki	3	zivotinje	
+PAČJI	rejected				3	zivotinje	nije osnovni oblik (pridevski oblik od pačka)
+RAKUN	ok	Sjevernoamerički sisar			3	zivotinje	medium: Maštravi rep [not Bosnian spelling: Maštravi] | hard: Noćni grabljivac [not Bosnian spelling: grabljivac]
+CRVIĆ	ok			Parazit u crijevima	3	zivotinje	easy: Smanjeno od crv [clue word CRV shares the root CRV] | medium: Vodeni crv [clue word CRV shares the root CRV]
+ŽIVIN	rejected				3	zivotinje	nije osnovni oblik (pridevski oblik od živina)
+RAKOV	rejected				3	zivotinje	nije osnovni oblik (pridevski oblik od rak)
+SIVAC	ok	Mačka koja lovi miševe	Domaći ljubimac	Mačka iz bajki	3	zivotinje	
+ŽALAC	ok	Otrovna zmija	Gmizavac bez nogu		3	zivotinje	hard: Kobras [not Bosnian spelling: Kobras]
+URICA	ok	Vodeni sisar	Medvjed koji pliva	Vuk u moru	3	zivotinje	
+TULJAC	ok	Plavac u akvariju	Hladnokrvni gmaz	Voda	3	zivotinje	
+SIPAK	ok	Boja neba	Nije sunčan dan	Tamno	3	zivotinje	
+KOŽUH	ok	Odjeća od krzna	Zimska ogrtača	Krznena jakna	3	zivotinje	
+MURVA	ok	Štetnik na drvetu	Insekt koji jede drvo	Crni bubreg	3	zivotinje	
+ĆURAK	ok	Povrće za salatu	Crveni plod		3	zivotinje	hard: Ljuti paprik [not Bosnian spelling: paprik]
+BIKOV	ok		Muški spol	Vol	3	zivotinje	easy: Pripada biku [clue word BIKU shares the root BIK]
+GRGEČ	ok	Noćna ptica	Lovac na miševe	Kukolj	3	zivotinje	
+LASTI	ok	Ptica koja leti visoko	Gnijezdi se na zgradama	Leti u jatima prema jugu	3	zivotinje	
+ŠOJKA	ok		Pjeva noću i danju	Česta u gradovima	3	zivotinje	easy: Siva ptica iz porodice slavića [not Bosnian spelling: slavića]
+DORAT	ok	Šumska ptica s dugim repom	Lovna ptica poznata po pjevu	Ima crvenkastu boju na leđima	3	zivotinje	
+PODLA	ok	Vodeni sisar iz porodice vidri	Izuzetno dobar plivač	Živi u blizini rijeka i jezera	3	zivotinje	
+PIPAC	ok	Ptica koja hvata muhe u letu	Ima široka usta	Gnijezdi se u šupljinama drveća	3	zivotinje	
+ZEBNJE	ok	Male ptice iz porodice zeba	Često se drže u kavezima	Poznate po šarenom perju	3	zivotinje	
+DROZD	ok	Ptica poznata po prelijepom glasu	Česta u vrtovima i parkovima		3	zivotinje	hard: Hrani se crvima i bobičastim voćem [not Bosnian spelling: bobičastim]
+LOVNO	rejected				3	zivotinje	nije osnovni oblik (prilog, traži se imenica ili pridjev u osnovnom obliku za igru)
+PUZAV	rejected				3	zivotinje	nije bosanska riječ (hrvatski: gušter, bosanski: gušter ili zmija)
+TUKAN	ok	Tropska ptica s velikim kljunom	Živi u Južnoj Americi	Prepoznatljiv po šarenom perju	3	zivotinje	
+ŠLJUKA	ok	Voda koja izlazi iz slavine	Ptica koja se kupa	Vrtlar je često mokar	3	zivotinje	
+ŽIVAD	ok		Perad i stoka	Hrana sa farme	3	zivotinje	easy: Domacé životinje [clue word ŽIVOTINJE shares the root ŽIV; not Bosnian spelling: Domac]
+MUNGO	ok	Afrička životinja			3	zivotinje	medium: Srodnik mangusta [not Bosnian spelling: mangusta] | hard: Grabežljivac iz porodice vidri [not Bosnian spelling: Grabežljivac]
+MIŠAR	ok	Grabljivica iz porodice orlova	Ptica grabljivica		3	zivotinje	hard: Lovac na glodare [not Bosnian spelling: glodare]
+PUŽNI	rejected				3	zivotinje	nije osnovni oblik (pridjev)
+MIŠKO	rejected				3	zivotinje	nije osnovni oblik (prilog/imenica)
+KOZJE	rejected				3	zivotinje	nije osnovni oblik (prilog/pridjev)
+RAČJI	rejected				3	zivotinje	nije osnovni oblik (pridjev)
+MAČJE	rejected				3	zivotinje	nije osnovni oblik (prilog/pridjev)
+KOZLE	ok		Omladinka	Životinja koja daje mlijeko	3	zivotinje	easy: Ženska koza [clue word KOZA shares the root KOZ]
+DIVOV	ok	Živi u šumi i plaši medvjede		Velika životinja iz bajki	3	zivotinje	medium: Njegovo ime nose divovi [clue word DIVOVI shares the root DIV]
+OVČJE	ok	Dolazi od ovce	Mlijeko i vuna su od nje	Stoka koja pase na livadi	3	zivotinje	
+HRTOV	ok	Pas lovac na zeca	Brzi pas koji juri plijen	Lovni pas sa dobrim njuhom	3	zivotinje	
+ŽABLJE	ok	Živi u blizini vode	Skoči visoko iz bara	Vodena životinja sa dugim nogama	3	zivotinje	
+MIŠJE	ok	Sitna glodavac u kući		Strahuje od mačaka	3	zivotinje	medium: Jede sir i kruh [not Bosnian spelling: kruh]
+VUČNO	ok	Divlja životinja iz šume	Laže i juri u čopor	Srodno je psima	3	zivotinje	
+PSEĆE	ok	Vjerni pratilac čovjeka	Laže i maše repom		3	zivotinje	hard: Domaca životinja koja čuva [not Bosnian spelling: Domaca]
+ZEČJE	ok	Skoči brzo kroz šumu	Jede mrkvu i zelje	Dugačke uši i kratki rep	3	zivotinje	
+KOPOV	ok	Pas koji lovi zeca	Lovni pas sa dobrim njuhom	Brzi pas koji juri plijen	3	zivotinje	
+PAČJE	ok	Voda i patke lete	Kvaka i plivaju po jezeru	Ptica koja nosi jaja	3	zivotinje	
+GEKON	ok	Sisavac koji ne postoji	Gušter na zidu		3	zivotinje	hard: Noćni grabljivac [not Bosnian spelling: grabljivac]
+JAGNJE	ok	Mlado ovce		Simbol nevinosti	3	zivotinje	medium: Mesna delicija [not Bosnian spelling: delicija]
+LEMUR	ok	Primitivni primat	Živi na Madagaskaru	Velike oči	3	zivotinje	
+ĆURAN	ok	Pusta ptica	Najveća ptica na kopnu	Ne leti	3	zivotinje	
+ČIOPA	ok	Vrsta ribe			3	zivotinje	medium: Lovljena u rijekama [not Bosnian spelling: Lovljena] | hard: Kotlenica [not Bosnian spelling: Kotlenica]
+ČIŽAK	ok	Visoka čizma		Za kišu i blato	3	zivotinje	medium: Gumeno obućno [not Bosnian spelling: Gumeno, obućno]
+MEDUZA	ok	Vodeni organizam		Slobodno pliva	3	zivotinje	medium: Žeže dodirom [not Bosnian spelling: Žeže]
+VLASAC	ok	Dugačka kosa	Pletenica na leđima	Muški dodatak	3	zivotinje	
+KOPITO	ok	Štitnik na nozi	Kobilja noga		3	zivotinje	hard: Razdvojen prst [not Bosnian spelling: Razdvojen]
+KLOKAN	ok		Skakanje je pokret		3	zivotinje	easy: Australijski sisar [not Bosnian spelling: Australijski] | hard: Džep za mladunce [not Bosnian spelling: mladunce]
+ČISTAC	ok	Svinja koja se hrani otpadom		Životinja iz porodice svinja	3	zivotinje	medium: Domacinsko svinjsko ime [not Bosnian spelling: Domacinsko]
+KOŠUTA	ok	Ženski jelen	Divlja životinja iz šume	Samica jelena	3	zivotinje	
+REPATI	rejected				3	zivotinje	nije osnovni oblik glagola (treba: repati je pridjev ili glagol repati ne postoji u standardu kao osnovni oblik u ovom kontekstu, vjerovatno misljeno na "rep" ili "repiti" što nije standardno; ako je misljeno na glagol, osnovni oblik bi bio npr. "repiti" ali to nije bosanski standard za životinje, ili je greška u zadatku. Pretpostavljam da je riječ o pridjevu "repata" ili greška. Ako je glagol, ne postoji standardni glagol "repati". Odbijam jer nije ispravan osnovni oblik za traženu kategoriju ili nije bosanska riječ u tom obliku.)
+MRAVAC	ok		Društveni insekt		3	zivotinje	easy: Odrasli mrav [clue word MRAV shares the root MRAV] | hard: Mravinjak stanovnik [clue word MRAVINJAK shares the root MRAV]
+JELENJI	rejected				3	zivotinje	nije osnovni oblik (pridjev, a traži se osnovni oblik ili je naveden kao pridjev, ali pravilo kaže "nije osnovni oblik" za fleksirane oblike. Iako je navedeno kao pridjev, pravilo za odbijanje kaže "nije osnovni oblik (npr. TALENTOVANA)". JELENJI je pridjev, ali je to osnovni oblik pridjeva. Međutim, u primjeru je KREATORA odbijen jer je genitiv jednine. JELENJI je nominativ jednine muškog roda. To je osnovni oblik pridjeva. Ali, provjerimo: da li je "JELENJI" prihvatljiv? Da. Ali, pravilo kaže: "odbij riječ ako nije osnovni oblik (npr. TALENTOVANA, KREATORA)". TALENTOVANA je ženski rod, KREATORA je genitiv. JELENJI je muški rod nominativ. To je osnovni oblik. Međutim, često se u ovakvim igrama traže imenice. Ali ovdje je eksplicitno navedeno "(pridjev)". Dakle, treba prihvatiti. Ali, čekajmo, "JELENJI" je pridjev. Da li je to "osnovni oblik"? Da, za pridjeve je to nominativ jednine. Dakle, treba biti OK. Ali, provjerimo drugu riječ "SRNEĆI". To je takođe pridjev. "MRAVLJI" je pridjev. "REPATI" je navedeno kao glagol, ali to je greška. "REPATI" ne postoji kao glagol. Postoji "repiti" (retko) ili je to greška za "repata". Odbijam REPATI jer nije ispravan glagolski oblik u bosanskom standardu za životinje (nema glagol repati). Za JELENJI: prihvatam.
+LASICA	ok	Ženka lisice		Životinja s dugim repom	3	zivotinje	medium: Grabljivac iz šume [not Bosnian spelling: Grabljivac]
+ROJITI	ok	Stvarati roj pčela	Ponašanje pčela	Množiti se u grupi	3	zivotinje	
+MRAVLJI	ok		Vrsta insekta		3	zivotinje	easy: Pripada mravu [clue word MRAVU shares the root MRAV] | hard: Mravinjak [clue word MRAVINJAK shares the root MRAV]
+RALICA	ok	Ženka jarebice	Ptica iz porodice fazana	Divlja ptica	3	zivotinje	
+SRNEĆI	ok	Pripada srni	Vrsta divljači	Šumska životinja	3	zivotinje	
+BULDOG	ok	Pas s naboranom kožom	Pas iz Britanije	Pas koji grize za uho	3	zivotinje	
+NILSKI	ok	Konj iz Afrike		Živi u rijeci	3	zivotinje	medium: Hipopotam je... [not Bosnian spelling: Hipopotam]
+SVINJAC	ok				3	zivotinje	easy: Staj za svinje [clue word SVINJE shares the root SVIN; not Bosnian spelling: Staj] | medium: Gozba za svinje [clue word SVINJE shares the root SVIN] | hard: Mjesto gdje se čuva svinjsko meso [clue word SVINJSKO shares the root SVIN]
+KONDOR	ok	Najveći leteći ptica		Crni lešinara	3	zivotinje	medium: Andski grabljivac [not Bosnian spelling: Andski, grabljivac]
+KUJICA	ok	Ženski pas	Mačka nosi...	Ženski vuk	3	zivotinje	
+TIGROV	ok	Prugasta mačka	Oko kao...	Žuta dlaka s crnim prugama	3	zivotinje	
+KROTAK	ok	Domaći ljubimac	Ne grize	Lagane naravi	3	zivotinje	
+MLADAC	ok		Svinjski potomak		3	zivotinje	easy: Mlado svinje [clue word MLADO shares the root MLAD] | hard: Živi u gnojilu [not Bosnian spelling: gnojilu]
+KRMIVO	ok	Hrana za stoku		Prehrana za životinje	3	zivotinje	medium: Seno i žito [not Bosnian spelling: Seno]
+VUČJAK	ok		Mlado vuka	Divlja mačka	3	zivotinje	easy: Vukov potomak [not Bosnian spelling: Vukov]
+ZAGRIZ	ok				3	zivotinje	easy: Kad pas grize [clue word GRIZE shares the root GRI] | medium: Dio ugriza [clue word UGRIZA shares the root GRI] | hard: Akt grizenja [clue word GRIZENJA shares the root GRI]
+PAUKOV	ok	Niti na mreži		Izuzetno tanko	3	zivotinje	medium: Prekriveno prašinom [not Bosnian spelling: Prekriveno]
+GOVEČE	ok		Kravlji potomak	Životinja iz stada	3	zivotinje	easy: Mlado goveda [clue word GOVEDA shares the root GOVE]
+KVOČKA	ok			Brine o pilićima	3	zivotinje	easy: Kokoška koja sjedi [not Bosnian spelling: Kokoška] | medium: Neseš jaja [not Bosnian spelling: Neseš]
+LABUĐI	ok	Bijelo perje	Pjev na jezeru	Ptičji simbol	3	zivotinje	
+ŠAPICA	ok	Mačje stopalo		Malo šapa	3	zivotinje	medium: Psija noga [not Bosnian spelling: Psija]
+CRNIKA	ok	Crna ptica		Noćna ptica	3	zivotinje	medium: Vranja srodnica [not Bosnian spelling: Vranja]
+PASTUH	ok	Mužjak patke	Jaki mužjak	Pari se s patkom	3	zivotinje	
+KURJAK	ok	Mužjak kokoši	Pjeva u zoru	Čuva jata	3	zivotinje	
+LISJAK	ok	Crvena životinja	Šumski lisac		3	zivotinje	hard: Vukov srodnik [not Bosnian spelling: Vukov]
