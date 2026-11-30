@@ -54,7 +54,7 @@ Chemical symbols and units → Nauka, solmization notes → Muzika, internet dom
 
 ## bs-5: people per topic (2026-11-30)
 
-`data/bs/ljudi/*.txt`: initials ("Inic. pisca Selimovića" → MS) and first or last names of people from the topic, each checked against its Wikipedia article. 349 people written, 344 kept.
+`data/bs/ljudi/*.txt`: initials (clue: the full name, "Meša Selimović" → MS) and first or last names of people from the topic, each checked against its Wikipedia article. 349 people written, 344 kept.
 
 Bank settings (4 fills compared):
 

@@ -44,13 +44,13 @@ Most skandinavke come from a magazine with a fixed set of puzzles. This project 
 flowchart LR
   S["Open sources<br/>hrLex · srLex · bsWaC · Hunspell bs_BA"] --> L["Bosnian lexicon<br/>41,807 candidates"]
   L --> C["Clues<br/>hand-written + AI-drafted, reviewed"]
-  C --> P["Word pack bs-5<br/>6,240 answers"]
+  C --> P["Word pack bs-6<br/>6,240 answers"]
   P --> E["Grid engine<br/>backend/skandi"]
   E --> A["FastAPI<br/>bank of ready puzzles"]
   A --> W["React player<br/>web/"]
 ```
 
-**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-5`, has 6,240 clued answers, and 3,785 of them have a separate clue for each difficulty. It also has about 390 people per topic: their initials (`MS` — *Inic. pisca Selimovića*) and names, each checked against Wikipedia. Clues can be bound to a topic, so a chemical symbol or a musician's initials only appear in their own topic's puzzles.
+**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-6`, has 6,240 clued answers, and 3,785 of them have a separate clue for each difficulty. It also has about 390 people per topic: their initials (`MS` — *Meša Selimović*) and names, each checked against Wikipedia. Clues can be bound to a topic, so a chemical symbol or a musician's initials only appear in their own topic's puzzles.
 
 **The grid engine** (`backend/skandi/generator.py`) fills the grid row by row:
 

@@ -3,7 +3,8 @@
 
 data/bs/ljudi/<topic>.txt, one line per answer:
     ANSWER;clue;band;Wikipedia title
-    MS;Inic. pisca Selimovića;1;Meša Selimović       initials: first cell of first and last name
+    MS;Meša Selimović;1;Meša Selimović               initials: first cell of first and last name,
+                                                     the clue is the full name
     MEŠA;Ime pisca Selimovića;1;Meša Selimović       a name: one word of the title
 
 Every clue in these files is bound to the file's topic, so a musician never shows up
@@ -34,7 +35,6 @@ sys.path.insert(0, str(ROOT / "backend"))
 from skandi.cells import CellError, to_cells  # noqa: E402
 
 LJUDI = ROOT / "data" / "bs" / "ljudi"
-INITIALS_PREFIX = "Inic."
 LANGS = ("bs", "hr", "sr", "en")
 USER_AGENT = "skandinavka-verify/1.0"
 
@@ -46,6 +46,12 @@ SUFFIXES = {"mlađi", "stariji", "ml.", "st.", "jr.", "sr.", "ii", "iii"}
 def _name_words(title: str) -> List[str]:
     plain = re.sub(r"\([^)]*\)", " ", title)  # "Mak Dizdar (pjesnik)" -> "Mak Dizdar"
     return [w for w in re.split(r"[\s\-]+", plain) if w and w.lower() not in SUFFIXES]
+
+
+def full_name(title: str) -> str:
+    """The clue of an initials answer: the title without a disambiguation
+    ("Alexandre Dumas (otac)" -> "Alexandre Dumas")."""
+    return " ".join(re.sub(r"\([^)]*\)", " ", title).split())
 
 
 def _first_cell(word: str) -> str:
@@ -75,8 +81,8 @@ def person_problems(cells: Sequence[str], clue: str, title: str) -> List[str]:
             return [f"cannot take initials of {title}: {e}"]
         if cells != expected:
             out.append(f"{''.join(cells)} are not the initials of {title}")
-        if not clue.startswith(INITIALS_PREFIX):
-            out.append(f'an initials clue starts with "{INITIALS_PREFIX}"')
+        if clue != full_name(title):
+            out.append(f'an initials clue is the full name "{full_name(title)}"')
         return out
     words = []
     for w in _name_words(title):

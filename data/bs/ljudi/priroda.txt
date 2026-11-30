@@ -1,22 +1,22 @@
 # Prirodnjaci.
-# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
-JP;Inic. botaničara Pančića;2;Josif Pančić
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, the clue is the full name)
+JP;Josif Pančić;2;Josif Pančić
 PANČIĆ;Botaničar Josif ...;2;Josif Pančić
-CL;Inic. botaničara Linnéa;2;Carl Linné
-CD;Inic. prirodnjaka Darwina (evolucija);1;Charles Darwin
+CL;Carl Linné;2;Carl Linné
+CD;Charles Darwin;1;Charles Darwin
 CHARLES;Ime prirodnjaka Darwina;1;Charles Darwin
-AH;Inic. Humboldta, istraživača prirode;2;Alexander von Humboldt
-RC;Inic. ekologinje Carson;2;Rachel Carson
+AH;Alexander von Humboldt;2;Alexander von Humboldt
+RC;Rachel Carson;2;Rachel Carson
 CARSON;Ekologinja Rachel ...;2;Rachel Carson
-GT;Inic. klimatske aktivistkinje Thunberg;1;Greta Thunberg
+GT;Greta Thunberg;1;Greta Thunberg
 GRETA;Aktivistkinja ... Thunberg;1;Greta Thunberg
-JM;Inic. zaštitnika prirode Muira;2;John Muir
+JM;John Muir;2;John Muir
 MUIR;Zaštitnik prirode John ...;2;John Muir
-HT;Inic. pisca Waldena Thoreaua;2;Henry David Thoreau
+HT;Henry David Thoreau;2;Henry David Thoreau
 THOREAU;Pisac Waldena Henry David ...;2;Henry David Thoreau
-JL;Inic. prirodoslovca Lamarcka;2;Jean-Baptiste Lamarck
+JL;Jean-Baptiste Lamarck;2;Jean-Baptiste Lamarck
 LAMARCK;Prirodoslovac Jean-Baptiste ...;2;Jean-Baptiste Lamarck
-EH;Inic. biologa Haeckela;3;Ernst Haeckel
-LB;Inic. uzgajivača biljaka Burbanka;3;Luther Burbank
-VS;Inic. ekologinje Shive;3;Vandana Shiva
-DA;Inic. autora serije Planeta Zemlja;1;David Attenborough
+EH;Ernst Haeckel;3;Ernst Haeckel
+LB;Luther Burbank;3;Luther Burbank
+VS;Vandana Shiva;3;Vandana Shiva
+DA;David Attenborough;1;David Attenborough

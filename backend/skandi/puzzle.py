@@ -43,12 +43,15 @@ def _pick_clue(word, difficulty: str, rng: random.Random,
     difficulty if the word has one, else any of its clues.
     The index always refers to `word.clues`, so report keys stay stable."""
     if any(ct is not None for ct in word.clue_topics):
-        own = [c for c, ct in zip(word.clues, word.clue_topics) if topic is not None and ct == topic]
-        free = [c for c, ct in zip(word.clues, word.clue_topics) if ct is None]
-        leveled = [c for c in word.clues_by_level.get(difficulty, ()) if c in free]
-        pool = own or leveled or free or list(word.clues)
-    else:
-        pool = word.clues_by_level.get(difficulty) or word.clues
+        # Indexes, not texts: a person in two topics has the same name bound to each.
+        own = [i for i, ct in enumerate(word.clue_topics) if topic is not None and ct == topic]
+        free = [i for i, ct in enumerate(word.clue_topics) if ct is None]
+        free_text = {word.clues[i]: i for i in reversed(free)}
+        leveled = [free_text[c] for c in word.clues_by_level.get(difficulty, ()) if c in free_text]
+        pool = own or leveled or free or list(range(len(word.clues)))
+        i = pool[rng.randrange(len(pool))]
+        return i, word.clues[i]
+    pool = word.clues_by_level.get(difficulty) or word.clues
     text = pool[rng.randrange(len(pool))]
     return word.clues.index(text), text
 
@@ -74,7 +77,8 @@ def swap_seen_clues(puzzle: Dict, pack: Pack, seen: Set[str],
         cts = w.clue_topics or (None,) * len(w.clues)
         ok = [i for i, ct in enumerate(cts)
               if clue_fits(ct, topic, pack.fills)
-              and f"{wid}:{i}" not in seen and f"{wid}:{i}" not in hidden]
+              and f"{wid}:{i}" not in seen and f"{wid}:{i}" not in hidden
+              and w.clues[i] != clue["text"]]
         if not ok:
             continue
         own = [i for i in ok if topic is not None and cts[i] == topic]

@@ -1,26 +1,26 @@
 # Kuhari, gastronomi i ljudi iza poznatih jela i namirnica.
-# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
-GR;Inic. kuhara Ramsayja;1;Gordon Ramsay
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, the clue is the full name)
+GR;Gordon Ramsay;1;Gordon Ramsay
 GORDON;Ime kuhara Ramsayja;1;Gordon Ramsay
-JO;Inic. kuhara Olivera;1;Jamie Oliver
+JO;Jamie Oliver;1;Jamie Oliver
 JAMIE;Ime kuhara Olivera;1;Jamie Oliver
 OLIVER;Kuhar Jamie ...;1;Jamie Oliver
-AB;Inic. kuhara Bourdaina;2;Anthony Bourdain
-JC;Inic. kuharice Child;2;Julia Child
-PB;Inic. kuhara Bocusea;2;Paul Bocuse
+AB;Anthony Bourdain;2;Anthony Bourdain
+JC;Julia Child;2;Julia Child
+PB;Paul Bocuse;2;Paul Bocuse
 BOCUSE;Francuski kuhar Paul ...;2;Paul Bocuse
-AE;Inic. kuhara Escoffiera;3;Auguste Escoffier
-NL;Inic. kuharice Lawson;2;Nigella Lawson
+AE;Auguste Escoffier;3;Auguste Escoffier
+NL;Nigella Lawson;2;Nigella Lawson
 NIGELLA;Kuharica ... Lawson;2;Nigella Lawson
-HB;Inic. kuhara Blumenthala;3;Heston Blumenthal
-FA;Inic. kuhara Adrije;3;Ferran Adrià
-MB;Inic. kuhara Bottura;3;Massimo Bottura
-JR;Inic. kuhara Robuchona;3;Joël Robuchon
-AD;Inic. kuhara Ducassea;3;Alain Ducasse
-MS;Inic. voditeljice kuhanja Stewart;3;Martha Stewart
-RK;Inic. osnivača lanca McDonald's;2;Ray Kroc
-HS;Inic. osnivača KFC-a;2;Harland Sanders
-HN;Inic. osnivača Nestléa;2;Henri Nestlé
-MH;Inic. čokoladara Hersheyja;3;Milton Hershey
-LP;Inic. Pasteura (pasterizacija);2;Louis Pasteur
-JS;Inic. gastronoma Brillat-Savarina;3;Jean Anthelme Brillat-Savarin
+HB;Heston Blumenthal;3;Heston Blumenthal
+FA;Ferran Adrià;3;Ferran Adrià
+MB;Massimo Bottura;3;Massimo Bottura
+JR;Joël Robuchon;3;Joël Robuchon
+AD;Alain Ducasse;3;Alain Ducasse
+MS;Martha Stewart;3;Martha Stewart
+RK;Ray Kroc;2;Ray Kroc
+HS;Harland Sanders;2;Harland Sanders
+HN;Henri Nestlé;2;Henri Nestlé
+MH;Milton Hershey;3;Milton Hershey
+LP;Louis Pasteur;2;Louis Pasteur
+JS;Jean Anthelme Brillat-Savarin;3;Jean Anthelme Brillat-Savarin

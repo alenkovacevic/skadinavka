@@ -1,119 +1,119 @@
 # Naučnici i izumitelji.
-# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, the clue is the full name)
 
-NT;Inic. izumitelja Tesle;1;Nikola Tesla
+NT;Nikola Tesla;1;Nikola Tesla
 NIKOLA;Ime izumitelja Tesle;1;Nikola Tesla
 TESLA;Prezime izumitelja Nikole;1;Nikola Tesla
-AE;Inic. fizičara Einsteina;1;Albert Einstein
+AE;Albert Einstein;1;Albert Einstein
 ALBERT;Ime fizičara Einsteina;1;Albert Einstein
 EINSTEIN;Prezime fizičara Alberta;1;Albert Einstein
-IN;Inic. fizičara Newtona;1;Isaac Newton
+IN;Isaac Newton;1;Isaac Newton
 ISAAC;Ime fizičara Newtona;1;Isaac Newton
-MC;Inic. nobelovke Curie;1;Marie Curie
+MC;Marie Curie;1;Marie Curie
 MARIE;Ime nobelovke Curie;1;Marie Curie
 CURIE;Nobelovka Marie ...;1;Marie Curie
-GG;Inic. astronoma Galileja;1;Galileo Galilei
+GG;Galileo Galilei;1;Galileo Galilei
 GALILEO;Astronom ... Galilei;1;Galileo Galilei
-CD;Inic. prirodnjaka Darwina;1;Charles Darwin
-MP;Inic. fizičara Pupina;2;Mihajlo Pupin
+CD;Charles Darwin;1;Charles Darwin
+MP;Mihajlo Pupin;2;Mihajlo Pupin
 PUPIN;Prezime fizičara Mihajla;2;Mihajlo Pupin
-RB;Inic. naučnika Boškovića;2;Ruđer Bošković
+RB;Ruđer Bošković;2;Ruđer Bošković
 RUĐER;Ime naučnika Boškovića;2;Ruđer Bošković
-MM;Inic. naučnika Milankovića;2;Milutin Milanković
+MM;Milutin Milanković;2;Milutin Milanković
 MILUTIN;Ime naučnika Milankovića;2;Milutin Milanković
-VP;Inic. hemičara Preloga;2;Vladimir Prelog
+VP;Vladimir Prelog;2;Vladimir Prelog
 PRELOG;Hemičar Vladimir ..., nobelovac;2;Vladimir Prelog
-LR;Inic. hemičara Ružičke;2;Lavoslav Ružička
+LR;Lavoslav Ružička;2;Lavoslav Ružička
 RUŽIČKA;Hemičar Lavoslav ..., nobelovac;2;Lavoslav Ružička
-NK;Inic. astronoma Kopernika;1;Nikola Kopernik
+NK;Nikola Kopernik;1;Nikola Kopernik
 KOPERNIK;Astronom Nikola ...;1;Nikola Kopernik
-JK;Inic. astronoma Keplera;2;Johannes Kepler
+JK;Johannes Kepler;2;Johannes Kepler
 KEPLER;Astronom Johannes ...;2;Johannes Kepler
-TE;Inic. izumitelja Edisona;1;Thomas Edison
+TE;Thomas Edison;1;Thomas Edison
 THOMAS;Ime izumitelja Edisona;1;Thomas Edison
 EDISON;Izumitelj Thomas ...;1;Thomas Edison
-AF;Inic. otkrivača penicilina;2;Alexander Fleming
+AF;Alexander Fleming;2;Alexander Fleming
 FLEMING;Otkrivač penicilina Alexander ...;2;Alexander Fleming
-LP;Inic. naučnika Pasteura;2;Louis Pasteur
+LP;Louis Pasteur;2;Louis Pasteur
 PASTEUR;Naučnik Louis ...;2;Louis Pasteur
-MP;Inic. fizičara Plancka;2;Max Planck
+MP;Max Planck;2;Max Planck
 PLANCK;Fizičar Max ...;2;Max Planck
-NB;Inic. fizičara Bohra;2;Niels Bohr
+NB;Niels Bohr;2;Niels Bohr
 NIELS;Ime fizičara Bohra;2;Niels Bohr
 BOHR;Fizičar Niels ...;2;Niels Bohr
-ER;Inic. fizičara Rutherforda;2;Ernest Rutherford
-AV;Inic. fizičara Volte;2;Alessandro Volta
+ER;Ernest Rutherford;2;Ernest Rutherford
+AV;Alessandro Volta;2;Alessandro Volta
 VOLTA;Fizičar Alessandro ...;2;Alessandro Volta
-BP;Inic. matematičara Pascala;2;Blaise Pascal
+BP;Blaise Pascal;2;Blaise Pascal
 BLAISE;Ime matematičara Pascala;2;Blaise Pascal
 PASCAL;Matematičar Blaise ...;2;Blaise Pascal
 ARHIMED;Grčki matematičar, "Eureka!";1;Arhimed
 PITAGORA;Grčki matematičar (teorem);1;Pitagora
 EUKLID;Grčki matematičar, otac geometrije;2;Euklid
 HIPOKRAT;Otac medicine;1;Hipokrat
-LV;Inic. Leonarda da Vincija;1;Leonardo da Vinci
+LV;Leonardo da Vinci;1;Leonardo da Vinci
 LEONARDO;Ime Da Vincija;1;Leonardo da Vinci
-GM;Inic. genetičara Mendela;2;Gregor Mendel
+GM;Gregor Mendel;2;Gregor Mendel
 GREGOR;Ime genetičara Mendela;2;Gregor Mendel
 MENDEL;Otac genetike Gregor ...;2;Gregor Mendel
-DM;Inic. hemičara Mendeljejeva;2;Dmitrij Mendeljejev
+DM;Dmitrij Mendeljejev;2;Dmitrij Mendeljejev
 DMITRIJ;Ime hemičara Mendeljejeva;2;Dmitrij Mendeljejev
-RK;Inic. bakteriologa Kocha;2;Robert Koch
+RK;Robert Koch;2;Robert Koch
 KOCH;Bakteriolog Robert ...;2;Robert Koch
-CS;Inic. astronoma Sagana;2;Carl Sagan
+CS;Carl Sagan;2;Carl Sagan
 SAGAN;Astronom Carl ...;2;Carl Sagan
 HUBBLE;Astronom Edwin ...;2;Edwin Hubble
-EF;Inic. fizičara Fermija;2;Enrico Fermi
+EF;Enrico Fermi;2;Enrico Fermi
 ENRICO;Ime fizičara Fermija;2;Enrico Fermi
 FERMI;Fizičar Enrico ...;2;Enrico Fermi
-PD;Inic. fizičara Diraca;3;Paul Dirac
+PD;Paul Dirac;3;Paul Dirac
 DIRAC;Fizičar Paul ...;3;Paul Dirac
-AN;Inic. osnivača Nobelove nagrade;1;Alfred Nobel
+AN;Alfred Nobel;1;Alfred Nobel
 ALFRED;Ime izumitelja dinamita Nobela;1;Alfred Nobel
 NOBEL;Izumitelj dinamita Alfred ...;1;Alfred Nobel
-AM;Inic. seizmologa Mohorovičića;2;Andrija Mohorovičić
+AM;Andrija Mohorovičić;2;Andrija Mohorovičić
 ANDRIJA;Ime seizmologa Mohorovičića;2;Andrija Mohorovičić
-AL;Inic. matematičarke Lovelace;2;Ada Lovelace
+AL;Ada Lovelace;2;Ada Lovelace
 ADA;Matematičarka ... Lovelace;2;Ada Lovelace
-AT;Inic. matematičara Turinga;2;Alan Turing
+AT;Alan Turing;2;Alan Turing
 ALAN;Ime matematičara Turinga;2;Alan Turing
 TURING;Matematičar Alan ...;2;Alan Turing
-AC;Inic. astronoma Celsiusa;2;Anders Celsius
+AC;Anders Celsius;2;Anders Celsius
 CELSIUS;Astronom Anders ...;2;Anders Celsius
-GO;Inic. fizičara Ohma;2;Georg Ohm
+GO;Georg Ohm;2;Georg Ohm
 OHM;Fizičar Georg ...;2;Georg Ohm
-JJ;Inic. fizičara Joulea;3;James Prescott Joule
+JJ;James Prescott Joule;3;James Prescott Joule
 JOULE;Fizičar James Prescott ...;3;James Prescott Joule
-HH;Inic. fizičara Hertza;2;Heinrich Hertz
+HH;Heinrich Hertz;2;Heinrich Hertz
 HERTZ;Fizičar Heinrich ...;2;Heinrich Hertz
-SH;Inic. fizičara Hawkinga;1;Stephen Hawking
-MF;Inic. fizičara Faradaya;2;Michael Faraday
-ES;Inic. fizičara Schrödingera;2;Erwin Schrödinger
+SH;Stephen Hawking;1;Stephen Hawking
+MF;Michael Faraday;2;Michael Faraday
+ES;Erwin Schrödinger;2;Erwin Schrödinger
 
 # --- još
-PC;Inic. fizičara Curiea;2;Pierre Curie
+PC;Pierre Curie;2;Pierre Curie
 PIERRE;Ime fizičara Curiea;2;Pierre Curie
-JG;Inic. izumitelja tiska Gutenberga;1;Johannes Gutenberg
-AB;Inic. izumitelja telefona Bella;1;Alexander Graham Bell
+JG;Johannes Gutenberg;1;Johannes Gutenberg
+AB;Alexander Graham Bell;1;Alexander Graham Bell
 BELL;Izumitelj telefona Alexander Graham ...;1;Alexander Graham Bell
-SM;Inic. izumitelja telegrafa Morsea;2;Samuel Morse
+SM;Samuel Morse;2;Samuel Morse
 MORSE;Izumitelj telegrafa Samuel ...;2;Samuel Morse
-KB;Inic. konstruktora automobila Benza;2;Karl Benz
+KB;Karl Benz;2;Karl Benz
 BENZ;Konstruktor automobila Karl ...;2;Karl Benz
-RD;Inic. izumitelja motora Diesela;2;Rudolf Diesel
+RD;Rudolf Diesel;2;Rudolf Diesel
 DIESEL;Izumitelj motora Rudolf ...;2;Rudolf Diesel
-CH;Inic. fizičara Huygensa;3;Christiaan Huygens
-EJ;Inic. ljekara Jennera (vakcina);2;Edward Jenner
+CH;Christiaan Huygens;3;Christiaan Huygens
+EJ;Edward Jenner;2;Edward Jenner
 JENNER;Ljekar Edward ... (vakcina);2;Edward Jenner
-IP;Inic. fiziologa Pavlova;2;Ivan Pavlov
+IP;Ivan Pavlov;2;Ivan Pavlov
 PAVLOV;Fiziolog Ivan ...;2;Ivan Pavlov
-SF;Inic. psihoanalitičara Freuda;1;Sigmund Freud
+SF;Sigmund Freud;1;Sigmund Freud
 FREUD;Psihoanalitičar Sigmund ...;1;Sigmund Freud
-RF;Inic. hemičarke Franklin (DNK);3;Rosalind Franklin
-LM;Inic. fizičarke Meitner;3;Lise Meitner
-CG;Inic. matematičara Gaussa;2;Carl Friedrich Gauss
+RF;Rosalind Franklin;3;Rosalind Franklin
+LM;Lise Meitner;3;Lise Meitner
+CG;Carl Friedrich Gauss;2;Carl Friedrich Gauss
 GAUSS;Matematičar Carl Friedrich ...;2;Carl Friedrich Gauss
-LE;Inic. matematičara Eulera;2;Leonhard Euler
+LE;Leonhard Euler;2;Leonhard Euler
 EULER;Matematičar Leonhard ...;2;Leonhard Euler
-PF;Inic. matematičara Fermata;3;Pierre de Fermat
-EH;Inic. astronoma Halleyja;2;Edmond Halley
+PF;Pierre de Fermat;3;Pierre de Fermat
+EH;Edmond Halley;2;Edmond Halley

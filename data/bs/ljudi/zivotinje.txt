@@ -1,24 +1,24 @@
 # Zoolozi, istraživači i ljubitelji životinja.
-# ANSWER;clue;band;Wikipedia title   (2 cells = initials, clue starts with "Inic.")
-CD;Inic. autora Porijekla vrsta;1;Charles Darwin
-DA;Inic. prirodoslovca Attenborougha;1;David Attenborough
-JG;Inic. istraživačice šimpanzi Goodall;1;Jane Goodall
+# ANSWER;clue;band;Wikipedia title   (2 cells = initials, the clue is the full name)
+CD;Charles Darwin;1;Charles Darwin
+DA;David Attenborough;1;David Attenborough
+JG;Jane Goodall;1;Jane Goodall
 GOODALL;Istraživačica šimpanzi Jane ...;1;Jane Goodall
-DF;Inic. istraživačice gorila Fossey;2;Dian Fossey
-SI;Inic. lovca na krokodile Irwina;2;Steve Irwin
-KL;Inic. etologa Lorenza;2;Konrad Lorenz
+DF;Dian Fossey;2;Dian Fossey
+SI;Steve Irwin;2;Steve Irwin
+KL;Konrad Lorenz;2;Konrad Lorenz
 LORENZ;Etolog Konrad ...;2;Konrad Lorenz
-AB;Inic. zoologa Brehma;2;Alfred Brehm
+AB;Alfred Brehm;2;Alfred Brehm
 BREHM;Zoolog Alfred ...;2;Alfred Brehm
-GD;Inic. zoologa Durrella;2;Gerald Durrell
+GD;Gerald Durrell;2;Gerald Durrell
 DURRELL;Zoolog Gerald ...;2;Gerald Durrell
-JA;Inic. autorice Rođena slobodna;3;Joy Adamson
-BG;Inic. zoologa Grzimeka;3;Bernhard Grzimek
-JF;Inic. entomologa Fabrea;3;Jean-Henri Fabre
+JA;Joy Adamson;3;Joy Adamson
+BG;Bernhard Grzimek;3;Bernhard Grzimek
+JF;Jean-Henri Fabre;3;Jean-Henri Fabre
 FABRE;Entomolog Jean-Henri ...;3;Jean-Henri Fabre
-GC;Inic. zoologa Cuviera;3;Georges Cuvier
-TG;Inic. stručnjakinje za stoku Grandin;3;Temple Grandin
-CM;Inic. trenera pasa Millana;2;Cesar Millan
-IP;Inic. Pavlova (pas i refleks);2;Ivan Pavlov
-JC;Inic. Cousteaua, istraživača mora;2;Jacques Cousteau
-CL;Inic. Linnéa, tvorca podjele vrsta;2;Carl Linné
+GC;Georges Cuvier;3;Georges Cuvier
+TG;Temple Grandin;3;Temple Grandin
+CM;Cesar Millan;2;Cesar Millan
+IP;Ivan Pavlov;2;Ivan Pavlov
+JC;Jacques Cousteau;2;Jacques Cousteau
+CL;Carl Linné;2;Carl Linné

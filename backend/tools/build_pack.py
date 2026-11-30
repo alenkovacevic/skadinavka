@@ -53,8 +53,9 @@ def _shared_prefix(a: str, b: str) -> int:
     return n
 
 
-def clue_problems(answer: str, clue: str) -> list:
-    """Spec rule: the clue must not contain the answer or a word from the same root."""
+def clue_problems(answer: str, clue: str, name: bool = False) -> list:
+    """Spec rule: the clue must not contain the answer or a word from the same root.
+    A person's full name (`name`) may keep its own accents: Ferran Adrià, Luís Figo."""
     out = []
     if len(clue) > MAX_CLUE:
         out.append(("error", f"clue is {len(clue)} chars (max {MAX_CLUE})"))
@@ -76,7 +77,8 @@ def clue_problems(answer: str, clue: str) -> list:
                 break
         if hit:
             out.append(("warn", f"clue word {hit[0]} shares the root {hit[1]}"))
-    if re.search(r"[^\x00-\x7FčćžšđČĆŽŠĐöüäéá–—…]", clue):
+    allowed = "\u00C0-\u00FF\u0100-\u017F" if name else "čćžšđČĆŽŠĐöüäéá"
+    if re.search(rf"[^\x00-\x7F{allowed}–—…]", clue):
         out.append(("error", "clue has characters outside the BCS Latin alphabet"))
     return out
 
@@ -189,7 +191,8 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             continue
         answer, clue = display(row["answer"]), row["clue"]
         problems = [("error", m) for m in person_problems(cells, clue, row["title"])]
-        problems += clue_problems(answer, clue) if clue else [("error", "no clue")]
+        is_name = len(cells) == 2
+        problems += clue_problems(answer, clue, name=is_name) if clue else [("error", "no clue")]
         for level, msg in problems:
             (errors if level == "error" else warnings).append(f"ljudi/{where}: {answer} — {msg}")
         if any(level == "error" for level, _ in problems):
@@ -202,7 +205,10 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
         e["filler"] = False
         e["band"] = min(e["band"], band)
         if not _add_clue(e, clue, slug):
-            errors.append(f"ljudi/{where}: {answer} — the same clue is bound to two topics")
+            # A person in two topics (Darwin: nauka and priroda) keeps the same name as
+            # the clue, once per topic.
+            e["clues"].append(clue)
+            e["clue_topics"].append(slug)
 
     # Lexicon words with one clue per difficulty (answer, easy, medium, hard, band[, topics]):
     # the AI sample (lexicon_clues.tsv) and the reviewed batches (reviewed/batch_NNN.tsv).

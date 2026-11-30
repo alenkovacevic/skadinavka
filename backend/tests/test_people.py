@@ -9,7 +9,7 @@ from skandi.pack import latest_pack_version, load_pack_version
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
-from verify_people import initials, person_problems  # noqa: E402
+from verify_people import full_name, initials, person_problems, read_lines  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -26,11 +26,17 @@ def test_initials_match_name():
 
 
 def test_initials_line_rules():
-    ok = "Inic. pisca Selimovića"
+    ok = "Meša Selimović"
     assert person_problems(["M", "S"], ok, "Meša Selimović") == []
     assert person_problems(["M", "X"], ok, "Meša Selimović")          # wrong letters
-    assert person_problems(["M", "S"], "Pisac Selimović", "Meša Selimović")  # no "Inic." prefix
+    assert person_problems(["M", "S"], "Inic. pisca Selimovića", "Meša Selimović")  # not the full name
     assert person_problems(["M", "S"], ok, "")                        # Wikipedia title required
+    assert person_problems(["A", "D"], "Alexandre Dumas", "Alexandre Dumas (otac)") == []
+
+
+def test_full_name_drops_the_disambiguation():
+    assert full_name("Alexandre Dumas (otac)") == "Alexandre Dumas"
+    assert full_name("Meša Selimović") == "Meša Selimović"
 
 
 def test_name_line_rules():
@@ -40,14 +46,31 @@ def test_name_line_rules():
 
 
 def test_people_clues_are_bound(pack):
-    for w in pack.words:
-        for clue, topic in zip(w.clues, w.clue_topics or (None,) * len(w.clues)):
-            if clue.startswith("Inic."):
-                assert len(w.cells) == 2 and topic is not None, w.answer
+    """Every initials clue is the full name, bound to each topic the person is listed in."""
+    by_cells = {tuple(w.cells): w for w in pack.words}
+    for row in read_lines():
+        cells = to_cells(row["answer"])
+        if len(cells) != 2:
+            continue
+        w = by_cells[tuple(cells)]
+        bound = set(zip(w.clues, w.clue_topics))
+        assert (row["clue"], row["topic"]) in bound, row["where"]
+
+
+def test_person_in_two_topics_gets_the_topic_clue():
+    from skandi.pack import Word
+    from skandi.puzzle import _pick_clue
+    import random
+    w = Word(id=0, answer="CD", cells=("C", "D"), tokens=(), topics=frozenset({"nauka", "priroda"}), band=1,
+             clues=("Charles Darwin", "Charles Darwin"), filler=False,
+             clue_topics=("nauka", "priroda"))
+    for topic, want in (("nauka", 0), ("priroda", 1)):
+        for seed in range(5):
+            assert _pick_clue(w, "medium", random.Random(seed), topic) == (want, "Charles Darwin")
 
 
 def test_name_outside_alphabet_is_reported_not_raised():
-    assert person_problems(["V", "M"], "Inic. kompozitora Mozarta", "Wolfgang Mozart")
+    assert person_problems(["V", "M"], "Wolfgang Mozart", "Wolfgang Mozart")
 
 
 def test_initials_need_only_the_first_letters():
@@ -62,10 +85,10 @@ def test_same_clue_unbound_and_bound_is_not_a_conflict():
     e = {"clues": ["Ime pisca Selimovića"], "clue_topics": [None]}
     assert _add_clue(e, "Ime pisca Selimovića", "bih")          # already usable everywhere
     assert e["clue_topics"] == [None]
-    b = {"clues": ["Inic. prirodnjaka Darwina"], "clue_topics": ["nauka"]}
-    assert not _add_clue(b, "Inic. prirodnjaka Darwina", "priroda")  # two topics: a real conflict
-    u = {"clues": ["Inic. pisca Selimovića"], "clue_topics": ["bih"]}
-    assert _add_clue(u, "Inic. pisca Selimovića", None) and u["clue_topics"] == [None]
+    b = {"clues": ["Charles Darwin"], "clue_topics": ["nauka"]}
+    assert not _add_clue(b, "Charles Darwin", "priroda")  # two topics: a real conflict
+    u = {"clues": ["Meša Selimović"], "clue_topics": ["bih"]}
+    assert _add_clue(u, "Meša Selimović", None) and u["clue_topics"] == [None]
 
 
 def test_batch_response_maps_back_to_titles():
