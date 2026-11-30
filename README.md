@@ -44,13 +44,13 @@ Most skandinavke come from a magazine with a fixed set of puzzles. This project 
 flowchart LR
   S["Open sources<br/>hrLex · srLex · bsWaC · Hunspell bs_BA"] --> L["Bosnian lexicon<br/>41,807 candidates"]
   L --> C["Clues<br/>hand-written + AI-drafted, reviewed"]
-  C --> P["Word pack bs-3<br/>5,349 answers"]
+  C --> P["Word pack bs-5<br/>6,240 answers"]
   P --> E["Grid engine<br/>backend/skandi"]
   E --> A["FastAPI<br/>bank of ready puzzles"]
   A --> W["React player<br/>web/"]
 ```
 
-**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-3`, has 5,349 clued answers, and 3,305 of them have a separate clue for each difficulty.
+**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-5`, has 6,240 clued answers, and 3,785 of them have a separate clue for each difficulty. It also has about 390 people per topic: their initials (`MS` — *Inic. pisca Selimovića*) and names, each checked against Wikipedia. Clues can be bound to a topic, so a chemical symbol or a musician's initials only appear in their own topic's puzzles.
 
 **The grid engine** (`backend/skandi/generator.py`) fills the grid row by row:
 
@@ -83,7 +83,7 @@ make dev-web
 | Command | What it does |
 | --- | --- |
 | `make pack` | Rebuild the word pack from `data/bs` into `backend/packs/bs-N.json` |
-| `make bank` | Fill the ready-puzzle bank. Uses `DATABASE_URL` if set, else local SQLite. `PER_KEY=5` by default |
+| `make bank` | Fill the ready-puzzle bank. Uses `DATABASE_URL` if set, else local SQLite. `PER_KEY=8` by default |
 | `make sources` | Download the open word sources into `data/sources/` (about 2.1 GB, not in git) |
 | `make lexicon` | Rebuild `data/bs/lexicon.tsv` from those sources (about 6 minutes) |
 
@@ -107,7 +107,7 @@ make dev-web
 | --- | --- |
 | `DATABASE_URL` | Set automatically when you connect a Neon Postgres database (Vercel Marketplace) |
 | `CRON_SECRET` | A random string of 16+ characters. Without it the refill route is switched off |
-| `SKANDI_BANK_PER_KEY` | Optional. Ready puzzles per option combination (default 5) |
+| `SKANDI_BANK_PER_KEY` | Optional. Ready puzzles per option combination (default 8) |
 | `SKANDI_LIVE_LIMIT` | Optional. Live builds per client per hour (default 30) |
 
 After the first deploy, and after each new word pack, fill the bank once from your machine with `DATABASE_URL=… make bank`. 162 option combinations × 5 puzzles take about 4 minutes. `GET /api/health` shows the count.
@@ -130,10 +130,10 @@ spec/              product spec
 
 This is a working first version, live at [skadinavka.vercel.app](https://skadinavka.vercel.app). The [product spec](spec/Skandinavka%20generator%20%E2%80%94%20product%20spec.md) sets the targets.
 
-| Target from the spec | Now (pack `bs-3`, median of 162 puzzles) |
+| Target from the spec | Now (pack `bs-5`, banked puzzles, median of 8 per topic) |
 | --- | --- |
-| ≥ 30 % on-topic answers in a topic puzzle | 16 % small · 13 % medium · 12 % large |
-| ≤ 15 % two-letter answers | 30–34 % |
+| ≥ 30 % on-topic answers in a topic puzzle | Geografija, Nauka, Muzika, Sport, BiH 31–42 % · Životinje 27–29 % · Priroda 22–25 % · Hrana 18–21 % |
+| ≤ 15 % two-letter answers | about 20–25 %, many of them on-topic initials |
 | ≥ 90 % of clues pass human review | Ongoing, in batches (`data/bs/reviewed/`) |
 
 Puzzle quality depends mostly on how many words have reviewed clues. Next:
