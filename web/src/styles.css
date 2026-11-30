@@ -288,24 +288,75 @@ main { flex: 1 0 auto; width: 100%; }
   .head-actions .btn-label { display: none; }
 }
 
-/* print: page 1 puzzle, page 2 answer key (browser print until server PDF exists) */
+/* print: page 1 puzzle, page 2 answer key, each a full A4 sheet with the brand band.
+   Sizes are in mm/pt so they are the same on every printer. */
 .print-only { display: none; }
 @media print {
-  @page { size: A4 portrait; margin: 10mm; }
-  body { background: #fff; }
+  /* margin 0: the page draws its own margins and the browser adds no date/URL header */
+  @page { size: A4 portrait; margin: 0; }
+  html, body { background: #fff; margin: 0; }
   .site-head, .site-foot, .player > *:not(.print-only) { display: none !important; }
   .wrap { padding: 0; max-width: none; }
+  #root { min-height: 0; }
+  .player { padding: 0; gap: 0; }
   .print-only { display: block; }
-  .print-page { break-after: page; }
+
+  .print-page {
+    width: 210mm; height: 297mm; padding: 9mm 12mm 8mm; overflow: hidden;
+    display: flex; flex-direction: column; gap: 3.5mm;
+    break-after: page; font-family: Inter, system-ui, sans-serif; color: #16181d;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
   .print-page:last-child { break-after: auto; }
-  .print-key .grid-svg { width: 70%; }
-  .print-key h2 { font-size: 14pt; margin: 0 0 4mm; }
-  .print-sol { margin-top: 5mm; }
-  .print-foot { font-size: 9pt; color: #333; margin-top: 4mm; }
+
+  .print-band {
+    flex: none; display: flex; align-items: center; justify-content: space-between;
+    background: #2447d6; color: #fff; border-radius: 2.5mm; padding: 4mm 6mm;
+  }
+  .print-brand { display: inline-flex; align-items: center; gap: 3mm; font: 700 21pt/1 Inter, sans-serif; letter-spacing: -.02em; }
+  .print-brand svg { width: 8.5mm; height: 8.5mm; }
+  .print-tagline { font: 500 8.5pt/1.35 Inter, sans-serif; text-align: right; opacity: .92; }
+
+  .print-tags { flex: none; display: flex; flex-wrap: wrap; gap: 2mm; }
+  .print-tag { font: 500 8pt/1 Inter, sans-serif; padding: 1.4mm 3mm; border-radius: 10mm; background: #efefeb; color: #3a3e46; }
+  .print-tag.is-topic { background: #dce4fa; color: #1a36a8; font-weight: 700; }
+
+  /* the grid takes all height left over; tall grids are limited by height, wide ones by width */
+  .print-grid { flex: 1 1 0; min-height: 0; display: flex; justify-content: center; align-items: flex-start; }
+  .print-grid .grid-svg { width: auto; height: 100%; max-width: 100%; }
+
+  .print-bottom { flex: none; display: flex; gap: 5mm; align-items: stretch; }
+  .print-bottom-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2.5mm; }
+  .print-label { font: 600 8.5pt Inter, sans-serif; color: #5a5f69; }
+  .print-sol { display: flex; align-items: center; gap: 3mm; }
+  .print-sol-boxes { display: flex; gap: 1.2mm; }
+  .print-sol-box { position: relative; width: 7.5mm; height: 8.5mm; background: #fff; border: .35mm solid #2447d6; }
+  .print-sol-box small { position: absolute; top: .6mm; left: .9mm; font: 700 6.5pt/1 Inter, sans-serif; color: #2447d6; }
+  .print-howto { flex: 1; background: #f3f3ef; border-radius: 2mm; padding: 2.5mm 3.5mm; font: 400 8.5pt/1.4 Inter, sans-serif; color: #3a3e46; }
+  .print-howto b { display: block; margin-bottom: .6mm; color: #16181d; font-weight: 700; }
+  .print-qr-box {
+    flex: none; width: 38mm; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 1mm; font: 500 7pt/1.3 Inter, sans-serif; color: #5a5f69; text-align: center;
+  }
+  .print-qr { display: block; width: 23mm; height: 23mm; }
+
+  .print-note { flex: none; margin: 0; padding-top: 2mm; border-top: .25mm solid #e3e4df; font: 400 7pt/1.45 Inter, sans-serif; color: #6b6f77; }
+
+  .print-key-head { flex: none; display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; }
+  .print-key-head h2 { margin: 0; font: 700 15pt Inter, sans-serif; }
+  .print-key-head span { font: 500 8.5pt Inter, sans-serif; color: #5a5f69; }
+  .print-sol-word { flex: none; margin: 0; }
+  .print-sol-word b { font: 700 12pt Inter, sans-serif; letter-spacing: .15em; color: #2447d6; }
+
+  /* grid on paper: always light, title corner white with the topic */
   .cell-letter rect, .cell-letter.in-word rect, .cell-letter.is-sel rect { fill: #fff; }
   .cell-letter.is-sel .letter, .cell-letter.is-sel .sol-num { fill: #16181d; }
   .cell-clue rect, .cell-clue.is-active rect { fill: #e6e6e6; }
   .cell-blank { fill: #bdbdbd; }
+  .title-area rect { fill: #fff; }
+  .title-kicker { fill: #2447d6; }
+  .title-main { fill: #16181d; }
+  .title-meta { fill: #5a5f69; }
 }
 
 /* header nav + footer links */

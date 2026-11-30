@@ -12,3 +12,7 @@ data/sources/
 # people fact check (backend/tools/verify_people.py)
 data/bs/ljudi/.cache.json
 data/bs/ljudi/verify.tsv
+# Added by code-review-graph
+.code-review-graph/
+# brainstorm mockups
+.superpowers/

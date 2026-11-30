@@ -6,6 +6,7 @@ import { Confetti } from './Confetti'
 import { Grid } from './Grid'
 import { Keyboard } from './Keyboard'
 import { buildModel, describeClue, dirOfWord, wordAt } from './model'
+import { PrintPages } from './PrintPages'
 
 interface Saved {
   entries: string[]
@@ -497,24 +498,7 @@ export function Player({ puzzle, onNew, creating }: Props) {
 
       {toast && <div className="toast" role="status">{toast}</div>}
 
-      <div className="print-only print-pages">
-        <section className="print-page">
-          <Grid m={m} entries={entries} revealed={revealed} wrong={new Set()} sel={-1}
-                activeWord={undefined} onCell={() => {}} printMode="puzzle" />
-          {puzzle.solution && (
-            <div className="sol-boxes print-sol">
-              {solutionTyped.map((_, k) => <span className="sol-box" key={k}><small>{k + 1}</small></span>)}
-            </div>
-          )}
-          <p className="print-foot">skandinavka · br. {puzzle.code.toUpperCase()} · {location.host}/p/{puzzle.code}</p>
-        </section>
-        <section className="print-page print-key">
-          <h2>Rješenje · br. {puzzle.code.toUpperCase()}</h2>
-          <Grid m={m} entries={entries} revealed={revealed} wrong={new Set()} sel={-1}
-                activeWord={undefined} onCell={() => {}} printMode="key" />
-          {solutionWord && <p className="print-foot">Skriveno rješenje: {solutionWord}</p>}
-        </section>
-      </div>
+      <PrintPages m={m} solutionWord={solutionWord} />
     </div>
   )
 }

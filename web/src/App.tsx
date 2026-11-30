@@ -1,19 +1,9 @@
 import type { ReactNode } from 'react'
 import { About, GitHubMark, REPO_URL } from './About'
 import { Home } from './Home'
+import { LogoMark } from './Logo'
 import { PuzzlePage } from './PuzzlePage'
 import { navigate, usePath } from './router'
-
-function LogoMark() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
-      <rect x="0" y="0" width="10" height="10" fill="currentColor" />
-      <rect x="12" y="0" width="10" height="10" fill="currentColor" />
-      <rect x="0" y="12" width="10" height="10" fill="currentColor" />
-      <rect x="12.75" y="12.75" width="8.5" height="8.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-    </svg>
-  )
-}
 
 const ABOUT = '/o-projektu'
 

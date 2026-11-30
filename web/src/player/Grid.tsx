@@ -16,8 +16,21 @@ interface Props {
   printMode?: 'puzzle' | 'key'
 }
 
-function ClueText({ text, x, y, w, h }: { text: string; x: number; y: number; w: number; h: number }) {
-  const { lines, size } = layoutClue(text, w - 6, h - 4)
+// On paper, short clues may grow past the screen cap (about 8 pt instead of 7 pt on a large grid).
+// Text that big fills the cell up to the width estimate, so that layout keeps a wider side margin;
+// a clue keeps the screen layout whenever that one is bigger, so long clues never print smaller.
+const PRINT_CLUE_MAX = 14
+const PRINT_CLUE_PAD = 12
+
+function fitClue(text: string, w: number, h: number, print: boolean) {
+  const base = layoutClue(text, w - 6, h - 4)
+  if (!print) return base
+  const big = layoutClue(text, w - PRINT_CLUE_PAD, h - 4, PRINT_CLUE_MAX)
+  return big.size > base.size ? big : base
+}
+
+function ClueText({ text, x, y, w, h, print }: { text: string; x: number; y: number; w: number; h: number; print: boolean }) {
+  const { lines, size } = fitClue(text, w, h, print)
   const lh = size * 1.08
   const top = y + (h - lines.length * lh) / 2 + size * 0.8
   return (
@@ -66,10 +79,10 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
           <rect x={x} y={y} width={S} height={S} />
           {both && <line x1={x + 4} x2={x + S - 4} y1={y + S / 2} y2={y + S / 2} className="clue-split" />}
           {cc.right !== undefined && (
-            <ClueText text={puzzle.clues[cc.right].text} x={x} y={y} w={S} h={both ? S / 2 : S} />
+            <ClueText text={puzzle.clues[cc.right].text} x={x} y={y} w={S} h={both ? S / 2 : S} print={!!printMode} />
           )}
           {cc.down !== undefined && (
-            <ClueText text={puzzle.clues[cc.down].text} x={x} y={both ? y + S / 2 : y} w={S} h={both ? S / 2 : S} />
+            <ClueText text={puzzle.clues[cc.down].text} x={x} y={both ? y + S / 2 : y} w={S} h={both ? S / 2 : S} print={!!printMode} />
           )}
         </g>,
       )
@@ -104,11 +117,12 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
   const meta = `${SIZE_NAME[puzzle.options.size]} · ${W} × ${H}`
   return (
     <svg className="grid-svg" viewBox={`-2 -2 ${W * S + 4} ${H * S + 4}`} role="img"
+         preserveAspectRatio={printMode ? 'xMidYMin meet' : undefined}
          aria-label={`Skandinavka ${puzzle.title}, ${W} puta ${H} polja`}>
       {ta && (
         <g className="title-area">
           <rect x={0} y={0} width={taW} height={taH} />
-          <text x={pad} y={taH - pad - 18 - titleSize - 6} className="title-kicker">SKANDINAVKA</text>
+          <text x={pad} y={taH - pad - 18 - titleSize - 6} className="title-kicker">{printMode ? 'TEMA' : 'SKANDINAVKA'}</text>
           <text x={pad} y={taH - pad - 18} className="title-main" fontSize={titleSize}>{puzzle.title}</text>
           <text x={pad} y={taH - pad} className="title-meta">{meta}</text>
         </g>
