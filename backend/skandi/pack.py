@@ -29,6 +29,26 @@ class Word:
     filler: bool           # abbreviations, symbols, codes: capped per puzzle
     # difficulty -> clues written for that level (lexicon words); empty for older entries
     clues_by_level: Dict[str, Tuple[str, ...]] = field(default_factory=dict, hash=False, compare=False)
+    # parallel to `clues`: the topic a clue is bound to, or None (usable anywhere);
+    # empty means every clue is unbound
+    clue_topics: Tuple[Optional[str], ...] = field(default=(), hash=False, compare=False)
+
+
+def clue_fits(ct: Optional[str], topic: Optional[str],
+              fills: Optional[Dict[str, FrozenSet[str]]] = None) -> bool:
+    """Can a clue bound to `ct` (None: unbound) be shown in a puzzle on `topic`?"""
+    return topic is None or ct is None or ct == topic or topic in (fills or {}).get(ct, ())
+
+
+def usable(word: Word, topic: Optional[str],
+           fills: Optional[Dict[str, FrozenSet[str]]] = None) -> bool:
+    """Can `word` appear in a puzzle on `topic`? A word whose clues are all bound to
+    other topics (a chemical symbol, a musician's initials) stays out of this one,
+    unless it belongs to a hidden category that fills this topic (`fills`).
+    General puzzles (topic None) use every word."""
+    if topic is None or not word.clue_topics:
+        return True
+    return any(clue_fits(ct, topic, fills) for ct in word.clue_topics)
 
 
 @dataclass
@@ -36,6 +56,10 @@ class Topic:
     slug: str
     name: str
     description: str
+    # hidden: a category players cannot choose (Književnost); its topic-bound clues
+    # fill puzzles of the topics in fills_in, and general puzzles
+    hidden: bool = False
+    fills_in: Tuple[str, ...] = ()
 
 
 @dataclass
@@ -48,6 +72,16 @@ class Pack:
 
     def __post_init__(self) -> None:
         self.by_cells = {w.cells: w for w in self.words}
+
+    @property
+    def choosable(self) -> List[Topic]:
+        """Topics a player can pick."""
+        return [t for t in self.topics if not t.hidden]
+
+    @property
+    def fills(self) -> Dict[str, FrozenSet[str]]:
+        """Hidden category -> puzzle topics its bound clues may appear in."""
+        return {t.slug: frozenset(t.fills_in) for t in self.topics if t.hidden}
 
     def topic(self, slug: str) -> Optional[Topic]:
         return next((t for t in self.topics if t.slug == slug), None)
@@ -74,10 +108,12 @@ def load_pack(path: Path) -> Pack:
             clues=tuple(w["clues"]),
             filler=bool(w.get("filler", False)),
             clues_by_level={k: tuple(v) for k, v in w.get("clues_by_level", {}).items()},
+            clue_topics=tuple(w.get("clue_topics", ())),
         )
         for w in raw["words"]
     ]
-    topics = [Topic(t["slug"], t["name"], t.get("description", "")) for t in raw["topics"]]
+    topics = [Topic(t["slug"], t["name"], t.get("description", ""), bool(t.get("hidden", False)),
+                    tuple(t.get("fillsIn", ()))) for t in raw["topics"]]
     return Pack(raw["version"], raw["language"], topics, words)
 
 
@@ -139,8 +175,12 @@ LENGTH_WEIGHT = {2: 0.08, 3: 0.5}
 def word_weights(pack: Pack, topic: Optional[str], difficulty: str,
                  topic_boost: float = TOPIC_BOOST) -> Dict[int, float]:
     bands = BAND_WEIGHT[difficulty]
+    fills = pack.fills
     out: Dict[int, float] = {}
     for w in pack.words:
+        if not usable(w, topic, fills):
+            out[w.id] = 0.0  # the trie skips it
+            continue
         wt = bands.get(w.band, 0.3)
         wt *= LENGTH_WEIGHT.get(len(w.tokens), 1.0)
         if w.filler:

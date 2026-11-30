@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { createPuzzle, getPuzzle } from './api'
 import { Player } from './player/Player'
+import { rememberClues } from './seenClues'
 import { navigate } from './router'
 import type { Puzzle } from './types'
 
@@ -13,7 +14,7 @@ export function PuzzlePage({ code }: { code: string }) {
     setPuzzle(null)
     setError(null)
     getPuzzle(code)
-      .then((p) => { setPuzzle(p); document.title = `${p.title} · Skandinavka` })
+      .then((p) => { setPuzzle(p); rememberClues(p); document.title = `${p.title} · Skandinavka` })
       .catch(() => setError('Ova skandinavka ne postoji ili je link pogrešan.'))
   }, [code])
 

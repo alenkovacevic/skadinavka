@@ -1,8 +1,12 @@
+import random
+
 import pytest
 
 from skandi.cells import CellError, display, to_cells
-from skandi.generator import Options, SIZES
-from skandi.pack import latest_pack_version, load_pack_version
+from skandi.generator import Options, SIZES, fill, max_two_letters
+from skandi import pack as pk
+from skandi import puzzle as pz
+from skandi.pack import latest_pack_version, load_pack_version, word_weights
 from skandi.puzzle import build_puzzle, decode_answers, encode_answers, puzzle_code
 from skandi.validate import check_puzzle
 
@@ -77,3 +81,77 @@ def test_clue_matches_puzzle_difficulty(pack):
                 assert c["text"] in level
                 checked += 1
     assert checked > 0, "no lexicon word with per-difficulty clues landed in the test puzzles"
+
+
+# --- topic-bound clues: a word bound to other topics never appears in this topic's puzzle
+
+def _w(pack, answer):
+    return next(w for w in pack.words if w.answer == answer)
+
+
+def test_tagged_filler_is_bound(pack):
+    fe = _w(pack, "FE")
+    assert fe.filler and fe.topics == frozenset({"nauka"}) and fe.clue_topics == ("nauka",)
+
+
+def test_restricted_word_kept_out_of_other_topics(pack):
+    fe = _w(pack, "FE")
+    assert word_weights(pack, "muzika", "medium")[fe.id] == 0.0
+    assert word_weights(pack, "nauka", "medium")[fe.id] > 0
+    assert word_weights(pack, "muzika", "medium")[_w(pack, "DO").id] > 0
+
+
+def test_clue_follows_puzzle_topic(pack):
+    kg = _w(pack, "KG")
+    assert pk.usable(kg, "nauka") and pk.usable(kg, "geografija") and not pk.usable(kg, "bih")
+    rng = random.Random(0)
+    assert all(pz._pick_clue(kg, "medium", rng, "nauka")[1] == "Kilogram, skraćeno" for _ in range(10))
+    assert all(pz._pick_clue(kg, "medium", rng, "geografija")[1] == "Registarska oznaka Kragujevca"
+               for _ in range(10))
+
+
+def test_general_puzzle_keeps_all_words(pack):
+    wt = word_weights(pack, None, "medium")
+    assert all(wt[w.id] > 0 for w in pack.words)
+
+
+def test_topic_puzzle_has_no_offtopic_words(pack):
+    by_id = {w.id: w for w in pack.words}
+    for topic in ("muzika", "bih", "sport"):
+        p = build_puzzle(pack, Options(size="small", topic=topic), 4)
+        for c in p["clues"]:
+            assert pk.usable(by_id[int(c["clueKey"].split(":")[0])], topic, pack.fills)
+
+
+# --- the bank compares more fills than live generation
+
+def test_fills_is_deterministic(pack):
+    o = Options(size="small", topic="bih")
+    a, b = build_puzzle(pack, o, 7, fills=4), build_puzzle(pack, o, 7, fills=4)
+    assert a["answers"] == b["answers"] and a["cells"] == b["cells"]
+
+
+def test_fills_caps_compared_grids(pack):
+    f = fill(pack, Options(size="small", topic="muzika"), 3, fills=4)
+    assert 1 <= f.stats["fillsCompared"] <= 4
+
+
+# --- small grids get a tighter 2-letter cap
+
+@pytest.mark.parametrize("topic", [None, "bih", "muzika"])
+def test_small_grid_two_letter_cap(pack, topic):
+    f = fill(pack, Options(size="small", topic=topic), 11)
+    assert sum(p.length == 2 for p in f.placements) <= max_two_letters("small")
+    assert max_two_letters("small") < max_two_letters("medium")
+
+
+def test_leveled_word_with_a_bound_clue_keeps_its_levels(pack):
+    w = next((w for w in pack.words if w.clues_by_level and any(ct is not None for ct in w.clue_topics)), None)
+    if w is None:
+        pytest.skip("no leveled word with a topic-bound clue in this pack")
+    bound = next(ct for ct in w.clue_topics if ct is not None)
+    other = next(t.slug for t in pack.topics if t.slug != bound)
+    rng = random.Random(1)
+    for topic in (None, other):
+        for _ in range(20):
+            assert pz._pick_clue(w, "hard", rng, topic)[1] in w.clues_by_level["hard"]

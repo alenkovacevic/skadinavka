@@ -7,10 +7,10 @@ import json
 import random
 import time
 from dataclasses import asdict
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, FrozenSet, List, Optional, Set, Tuple
 
 from .generator import Fill, Options, fill
-from .pack import Pack
+from .pack import Pack, clue_fits
 
 FORMAT_VERSION = 1
 
@@ -36,12 +36,54 @@ def decode_answers(blob: str, code: str) -> List[str]:
     return bytes(b ^ key[i % len(key)] for i, b in enumerate(raw)).decode("utf-8").split(",")
 
 
-def _pick_clue(word, difficulty: str, rng: random.Random) -> Tuple[int, str]:
-    """A clue written for this difficulty if the word has one, else any of its clues.
+def _pick_clue(word, difficulty: str, rng: random.Random,
+               topic: Optional[str] = None) -> Tuple[int, str]:
+    """For a word with topic-bound clues: a clue bound to the puzzle's topic, else an
+    unbound one, else (general puzzle) any. Otherwise a clue written for this
+    difficulty if the word has one, else any of its clues.
     The index always refers to `word.clues`, so report keys stay stable."""
-    pool = word.clues_by_level.get(difficulty) or word.clues
+    if any(ct is not None for ct in word.clue_topics):
+        own = [c for c, ct in zip(word.clues, word.clue_topics) if topic is not None and ct == topic]
+        free = [c for c, ct in zip(word.clues, word.clue_topics) if ct is None]
+        leveled = [c for c in word.clues_by_level.get(difficulty, ()) if c in free]
+        pool = own or leveled or free or list(word.clues)
+    else:
+        pool = word.clues_by_level.get(difficulty) or word.clues
     text = pool[rng.randrange(len(pool))]
     return word.clues.index(text), text
+
+
+def swap_seen_clues(puzzle: Dict, pack: Pack, seen: Set[str],
+                    hidden: FrozenSet[str] = frozenset()) -> Dict:
+    """Replace clues the player already saw in other puzzles (`seen`: clueKeys) with
+    another clue of the same answer that fits the puzzle's topic: the topic's own
+    clue first, then one written for the difficulty, then any. Short answers recur
+    across grids, so this keeps them from feeling repeated. The choice depends only on
+    the code, the clue and `seen`, so a reload shows the same clues."""
+    if not seen or puzzle.get("pack") != pack.version:
+        return puzzle
+    opts = puzzle.get("options", {})
+    topic, difficulty = opts.get("topic"), opts.get("difficulty", "medium")
+    for clue in puzzle["clues"]:
+        if clue["clueKey"] not in seen:
+            continue
+        wid = int(clue["clueKey"].split(":")[0])
+        if not 0 <= wid < len(pack.words) or pack.words[wid].id != wid:
+            continue
+        w = pack.words[wid]
+        cts = w.clue_topics or (None,) * len(w.clues)
+        ok = [i for i, ct in enumerate(cts)
+              if clue_fits(ct, topic, pack.fills)
+              and f"{wid}:{i}" not in seen and f"{wid}:{i}" not in hidden]
+        if not ok:
+            continue
+        own = [i for i in ok if topic is not None and cts[i] == topic]
+        level = set(w.clues_by_level.get(difficulty, ()))
+        leveled = [i for i in ok if w.clues[i] in level]
+        pool = own or leveled or ok
+        i = pool[random.Random(f"{puzzle['code']}:{clue['id']}").randrange(len(pool))]
+        clue["text"], clue["clueKey"] = w.clues[i], f"{wid}:{i}"
+    return puzzle
 
 
 def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Optional[Dict]:
@@ -78,9 +120,9 @@ def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Op
     return None
 
 
-def build_puzzle(pack: Pack, opts: Options, seed: int) -> Dict:
+def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = None) -> Dict:
     t0 = time.perf_counter()
-    f = fill(pack, opts, seed)
+    f = fill(pack, opts, seed, fills)
     gen_ms = (time.perf_counter() - t0) * 1000
     rng = random.Random(seed * 7919 + 17)
     code = puzzle_code(pack.version, seed, opts)
@@ -89,7 +131,7 @@ def build_puzzle(pack: Pack, opts: Options, seed: int) -> Dict:
     clues = []
     for p in f.placements:
         w = words[p.word_id]
-        idx, text = _pick_clue(w, opts.difficulty, rng)
+        idx, text = _pick_clue(w, opts.difficulty, rng, opts.topic)
         clues.append({
             "id": f"{p.dir[0]}{p.clue_row}-{p.clue_col}",
             "dir": p.dir,

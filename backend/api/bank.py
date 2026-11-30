@@ -34,6 +34,9 @@ from .store import open_store
 log = logging.getLogger("skandi.bank")
 
 LIVE_WINDOW = 3600.0  # seconds; rate-limit rows older than this are pruned
+# Complete fills compared per banked puzzle (live generation compares 2). Nobody waits
+# for the bank, so it can spend more time on more on-topic grids.
+BANK_FILLS = int(os.environ.get("SKANDI_BANK_FILLS", "4"))
 
 
 def bank_key(opts: Options) -> str:
@@ -45,7 +48,7 @@ def all_options(pack: Pack) -> List[Options]:
     (the app's defaults are medium size, medium difficulty, with solution)."""
     sizes = sorted(SIZES, key=lambda s: s != "medium")
     diffs = sorted(DIFFICULTIES, key=lambda d: d != "medium")
-    topics: List[Optional[str]] = [None] + [t.slug for t in pack.topics]
+    topics: List[Optional[str]] = [None] + [t.slug for t in pack.choosable]
     return [Options(size=s, topic=t, difficulty=d, solution=sol)
             for sol in (True, False) for s in sizes for d in diffs for t in topics]
 
@@ -61,13 +64,13 @@ def plan(pack: Pack, counts: Dict[str, int], per_key: int,
     return todo
 
 
-def _build(pack_version: str, opts: Dict, seed: int) -> Dict:
+def _build(pack_version: str, opts: Dict, seed: int, fills: Optional[int] = None) -> Dict:
     """Runs in a worker process (CLI)."""
-    return build_puzzle(load_pack_version(pack_version), Options(**opts), seed)
+    return build_puzzle(load_pack_version(pack_version), Options(**opts), seed, fills=fills)
 
 
 def refill(store, pack: Pack, per_key: int, budget: float,
-           options: Optional[List[Options]] = None) -> Dict:
+           options: Optional[List[Options]] = None, fills: int = BANK_FILLS) -> Dict:
     """Top the bank up inside the request, one puzzle at a time, until every key
     has `per_key` or `budget` seconds have passed. Safe to run concurrently:
     two runs only overfill a key slightly."""
@@ -79,7 +82,7 @@ def refill(store, pack: Pack, per_key: int, budget: float,
         if time.monotonic() - t0 >= budget:
             break
         try:
-            puzzle = build_puzzle(pack, opts, secrets.randbelow(2**31))
+            puzzle = build_puzzle(pack, opts, secrets.randbelow(2**31), fills=fills)
         except GenerationError as e:
             failed += 1
             log.warning("bank: no fill for %s: %s", bank_key(opts), e)
@@ -90,14 +93,14 @@ def refill(store, pack: Pack, per_key: int, budget: float,
             "missing": len(todo) - built - failed, "seconds": round(time.monotonic() - t0, 1)}
 
 
-def refill_parallel(store, pack: Pack, per_key: int, workers: int) -> Dict:
+def refill_parallel(store, pack: Pack, per_key: int, workers: int, fills: int = BANK_FILLS) -> Dict:
     """CLI version: build the whole plan in worker processes, save in this one."""
     t0 = time.monotonic()
     store.prune(pack.version, time.time() - LIVE_WINDOW)
     todo = plan(pack, store.ready_counts(pack.version), per_key)
     built = failed = 0
     with ProcessPoolExecutor(max_workers=workers) as ex:
-        futs = {ex.submit(_build, pack.version, asdict(o), secrets.randbelow(2**31)): o for o in todo}
+        futs = {ex.submit(_build, pack.version, asdict(o), secrets.randbelow(2**31), fills): o for o in todo}
         for i, fut in enumerate(as_completed(futs), 1):
             opts = futs[fut]
             try:
@@ -114,7 +117,7 @@ def refill_parallel(store, pack: Pack, per_key: int, workers: int) -> Dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Fill the ready-puzzle bank (DATABASE_URL, else local SQLite).")
-    ap.add_argument("--per-key", type=int, default=int(os.environ.get("SKANDI_BANK_PER_KEY", "5")))
+    ap.add_argument("--per-key", type=int, default=int(os.environ.get("SKANDI_BANK_PER_KEY", "8")))
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--pack", default=os.environ.get("SKANDI_PACK") or latest_pack_version("bs"))
     args = ap.parse_args()

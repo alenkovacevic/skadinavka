@@ -89,3 +89,21 @@ def test_sync_mode_generates_in_request(tmp_path, monkeypatch):
     finally:
         main.state.clear()
         main.state.update(saved)
+
+
+def test_seen_clues_are_swapped_on_fetch(client):
+    r = client.post("/api/puzzles", json={"topic": "bih", "size": "small"}).json()
+    code = r["code"] if r["status"] == "ready" else wait_for(client, r["jobId"])["code"]
+    plain = client.get(f"/api/puzzles/{code}").json()
+    seen = ",".join(c["clueKey"] for c in plain["clues"])
+    swapped = client.get(f"/api/puzzles/{code}", params={"seen": seen}).json()
+    assert [c["id"] for c in swapped["clues"]] == [c["id"] for c in plain["clues"]]
+    assert any(a["text"] != b["text"] for a, b in zip(swapped["clues"], plain["clues"]))
+    assert client.get(f"/api/puzzles/{code}", params={"seen": "1:x,<script>"}).status_code == 200
+    assert client.get(f"/api/puzzles/{code}").json()["clues"] == plain["clues"]  # stored puzzle unchanged
+
+
+def test_hidden_topic_is_neither_listed_nor_requestable(client):
+    slugs = {t["slug"] for t in client.get("/api/topics?lang=bs").json()["topics"]}
+    assert "knjizevnost" not in slugs and "bih" in slugs
+    assert client.post("/api/puzzles", json={"topic": "knjizevnost", "size": "small"}).status_code == 400

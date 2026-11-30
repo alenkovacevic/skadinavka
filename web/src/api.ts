@@ -1,3 +1,4 @@
+import { seenElsewhere } from './seenClues'
 import type { Difficulty, Puzzle, Size, Topic } from './types'
 
 async function json<T>(res: Response): Promise<T> {
@@ -44,7 +45,9 @@ export async function createPuzzle(req: PuzzleRequest, onWait?: (seconds: number
 }
 
 export async function getPuzzle(code: string): Promise<Puzzle> {
-  return json(await fetch(`/api/puzzles/${encodeURIComponent(code)}`))
+  const seen = seenElsewhere(code)
+  const query = seen.length ? `?seen=${encodeURIComponent(seen.join(','))}` : ''
+  return json(await fetch(`/api/puzzles/${encodeURIComponent(code)}${query}`))
 }
 
 export async function reportClue(code: string, clueId: string, clueKey: string, reason: string) {

@@ -5,6 +5,7 @@ import hashlib
 import hmac
 import logging
 import os
+import re
 import secrets
 import threading
 from contextlib import asynccontextmanager
@@ -18,7 +19,7 @@ from pydantic import BaseModel, Field
 
 from skandi.generator import DIFFICULTIES, SIZES, Options
 from skandi.pack import latest_pack_version, load_pack_version
-from skandi.puzzle import build_puzzle
+from skandi.puzzle import build_puzzle, swap_seen_clues
 
 from .bank import LIVE_WINDOW, bank_key
 from .bank import refill as bank_refill
@@ -38,7 +39,7 @@ REPORT_HIDE_THRESHOLD = 3
 # In sync mode requests are served from the puzzle bank in the database (api/bank.py),
 # which a schedule refills (vercel.json -> POST /api/internal/refill).
 SYNC = os.environ.get("SKANDI_SYNC", "1" if ON_VERCEL else "0") == "1"
-BANK_PER_KEY = int(os.environ.get("SKANDI_BANK_PER_KEY", "5"))
+BANK_PER_KEY = int(os.environ.get("SKANDI_BANK_PER_KEY", "8"))
 # Seconds one refill call may spend building; the function limit is 300 s and a
 # large grid can take ~17 s in the worst case.
 BANK_BUDGET = float(os.environ.get("SKANDI_BANK_BUDGET", "200"))
@@ -61,7 +62,7 @@ def S() -> Dict:
                 state.update(pack=pack, store=store, pool=pool)
                 if pool and os.environ.get("SKANDI_WARM", "1") == "1":
                     # Warm the most common request: every topic, medium size and difficulty.
-                    pool.warm([Options(size="medium", topic=t.slug) for t in pack.topics] + [Options(size="medium")])
+                    pool.warm([Options(size="medium", topic=t.slug) for t in pack.choosable] + [Options(size="medium")])
     return state
 
 
@@ -113,7 +114,7 @@ def topics(lang: str = "bs"):
     return {
         "pack": pack.version,
         "topics": [{"slug": t.slug, "name": t.name, "description": t.description, "words": counts[t.slug]}
-                   for t in pack.topics],
+                   for t in pack.choosable],
         "sizes": {k: {"width": w, "height": h} for k, (w, h) in SIZES.items()},
         "difficulties": list(DIFFICULTIES),
     }
@@ -124,7 +125,7 @@ def create_puzzle(req: PuzzleRequest, request: Request):
     pack = S()["pack"]
     if req.language != pack.language:
         raise HTTPException(400, f"language '{req.language}' is not available yet")
-    if req.topic and not pack.topic(req.topic):
+    if req.topic and req.topic not in {t.slug for t in pack.choosable}:
         raise HTTPException(400, f"unknown topic '{req.topic}'")
     opts = Options(size=req.size, topic=req.topic or None, difficulty=req.difficulty, solution=req.solution)
     try:
@@ -178,12 +179,21 @@ def job_status(job_id: str):
     return st
 
 
+SEEN_MAX = 300  # clue keys a browser may send: the short answers of its last puzzles
+SEEN_KEY = re.compile(r"^\d{1,6}:\d{1,3}$")
+
+
 @app.get("/api/puzzles/{code}")
-def get_puzzle(code: str):
+def get_puzzle(code: str, seen: str = ""):
+    """`seen`: comma-separated clueKeys the player saw in other puzzles; those clues are
+    swapped for another clue of the same answer where the word has one."""
     puzzle = S()["store"].get_puzzle(code)
     if puzzle is None:
         raise HTTPException(404, "puzzle not found")
     hidden = set(S()["store"].reported_clue_keys(REPORT_HIDE_THRESHOLD))
+    keys = {k for k in seen.split(",")[:SEEN_MAX] if SEEN_KEY.match(k)}
+    if keys:
+        puzzle = swap_seen_clues(puzzle, S()["pack"], keys, frozenset(hidden))
     if hidden:
         for clue in puzzle["clues"]:
             if clue["clueKey"] in hidden:

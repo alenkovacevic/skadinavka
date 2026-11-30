@@ -29,8 +29,8 @@ build:            ## production frontend build into web/dist
 serve: build      ## API + built frontend on :8000
 	cd backend && ../.venv/bin/uvicorn api.main:app --port 8000
 
-PER_KEY ?= 5
-bank:             ## fill the ready-puzzle bank; set DATABASE_URL to fill production (PER_KEY=5)
+PER_KEY ?= 8
+bank:             ## fill the ready-puzzle bank; set DATABASE_URL to fill production (PER_KEY=8)
 	cd backend && ../$(PY) -m api.bank --per-key $(PER_KEY)
 
 sources:          ## download open word sources into data/sources (~2.1 GB, gitignored)

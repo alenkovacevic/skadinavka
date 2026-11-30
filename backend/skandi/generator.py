@@ -630,8 +630,21 @@ SEARCH = {
     "large": {"fills": 1, "attempts": 160},
 }
 NODE_BUDGET = 8000
-# Hard bound while searching; the spec's softer target is used to pick the best fill.
-SEARCH_TWO_LETTER_BOUND = 0.45
+# Hard bound on the share of 2-letter answers while searching; the spec's softer
+# target is used to pick the best fill. Small grids fill easily at 0.30; medium at
+# 0.20 took ~20 s per puzzle and 0.15 failed (measured 2026-11-30).
+SEARCH_TWO_LETTER_BOUND: Dict[str, float] = {"small": 0.30, "medium": 0.45, "large": 0.45}
+
+
+def _max_two(layout: "Layout", size: str) -> int:
+    expected_words = max(8, int(len(layout.order) * 0.45))
+    return max(3, int(expected_words * SEARCH_TWO_LETTER_BOUND[size]))
+
+
+def max_two_letters(size: str, title_area: bool = True) -> int:
+    """Most 2-letter answers a grid of this size may have."""
+    W, H = SIZES[size]
+    return _max_two(Layout(W, H, TITLE_AREA[size] if title_area else None), size)
 
 
 def _score(share: float, two_share: float, filler_share: float, opts: Options) -> float:
@@ -641,23 +654,26 @@ def _score(share: float, two_share: float, filler_share: float, opts: Options) -
     return s
 
 
-def fill(pack: Pack, opts: Options, seed: int) -> Fill:
+def fill(pack: Pack, opts: Options, seed: int, fills: Optional[int] = None) -> Fill:
     """Fill a grid. Compares a few complete fills and keeps the best one:
-    on-topic share first, then fewest two-letter answers and fillers."""
+    on-topic share first, then fewest two-letter answers and fillers.
+    `fills` (the bank uses more than live generation) overrides how many complete
+    fills are compared; attempts grow with it."""
     opts.validate()
     W, H = SIZES[opts.size]
     area = TITLE_AREA[opts.size] if opts.title_area else None
     layout = Layout(W, H, area)
     trie = trie_for(pack, opts.topic, opts.difficulty)
     rng = random.Random(seed)
-    expected_words = max(8, int(len(layout.order) * 0.45))
-    max_two = max(3, int(expected_words * SEARCH_TWO_LETTER_BOUND))
+    max_two = _max_two(layout, opts.size)
     plan = SEARCH[opts.size]
+    if fills is not None:
+        plan = {"fills": fills, "attempts": max(plan["attempts"], 25 * fills)}
 
     best: Optional[Fill] = None
     best_score = float("-inf")
     total_nodes = 0
-    fills = 0
+    compared = 0
     for attempt in range(1, plan["attempts"] + 1):
         f = Filler(layout, trie, rng, NODE_BUDGET, max_two, opts.topic)
         try:
@@ -667,7 +683,7 @@ def fill(pack: Pack, opts: Options, seed: int) -> Fill:
         total_nodes += f.nodes
         if not ok:
             continue
-        fills += 1
+        compared += 1
         placements, grid = extract_placements(f.grid_tokens(), trie)
         n = len(placements)
         two = sum(1 for p in placements if p.length == 2)
@@ -680,7 +696,7 @@ def fill(pack: Pack, opts: Options, seed: int) -> Fill:
             "fillerShare": round(filler_share, 3),
             "clueCells": sum(row.count("#") for row in grid),
             "blankCells": sum(row.count(".") for row in grid),
-            "fillsCompared": fills,
+            "fillsCompared": compared,
             "meetsTopicTarget": (not opts.topic) or share >= opts.min_topic_share,
             "meetsTwoLetterTarget": two_share <= opts.max_two_letter_share,
         }
@@ -689,10 +705,10 @@ def fill(pack: Pack, opts: Options, seed: int) -> Fill:
             best, best_score = result, score
         if result.stats["meetsTopicTarget"] and result.stats["meetsTwoLetterTarget"]:
             break
-        if fills >= plan["fills"]:
+        if compared >= plan["fills"]:
             break
     if best is None:
         raise GenerationError(f"no fill found in {plan['attempts']} attempts")
     best.attempts, best.nodes = attempt, total_nodes
-    best.stats["fillsCompared"] = fills
+    best.stats["fillsCompared"] = compared
     return best

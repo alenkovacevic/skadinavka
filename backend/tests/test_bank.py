@@ -29,7 +29,7 @@ def test_plan_is_breadth_first(pack):
 def test_all_keys_cover_the_web_defaults(pack):
     keys = [bank_key(o) for o in plan(pack, {}, 1)]
     assert keys[0] == "|medium|medium|1"  # the app's default request comes first
-    assert len(keys) == len(set(keys)) == (len(pack.topics) + 1) * 3 * 3 * 2
+    assert len(keys) == len(set(keys)) == (len(pack.choosable) + 1) * 3 * 3 * 2
 
 
 def test_store_take_ready(tmp_path):
@@ -115,3 +115,29 @@ def test_refill_route_needs_cron_secret(sync_app, monkeypatch):
     monkeypatch.setattr(sync_app, "BANK_BUDGET", 0)
     r = c.post("/api/internal/refill", headers={"Authorization": "Bearer s3cret-s3cret-s3cret"})
     assert r.status_code == 200 and r.json()["built"] == 0
+
+
+def test_refill_passes_bank_fills(tmp_path, pack, monkeypatch):
+    from api import bank
+    seen = []
+    real = bank.build_puzzle
+
+    def spy(p, opts, seed, fills=None):
+        seen.append(fills)
+        return real(p, opts, seed, fills=fills)
+
+    monkeypatch.setattr(bank, "build_puzzle", spy)
+    refill(Store(tmp_path / "t.db"), pack, per_key=1, budget=120,
+           options=[Options(size="small", topic="bih")], fills=3)
+    refill(Store(tmp_path / "u.db"), pack, per_key=1, budget=120,
+           options=[Options(size="small", topic="bih")])
+    assert seen == [3, bank.BANK_FILLS]
+
+
+def test_bank_puzzle_reloads_from_code(tmp_path, pack):
+    st = Store(tmp_path / "t.db")
+    o = Options(size="small", topic="muzika")
+    refill(st, pack, per_key=1, budget=120, options=[o], fills=4)
+    code = st.take_ready(pack.version, bank_key(o))
+    p = st.get_puzzle(code)
+    assert p["code"] == code and p["stats"]["fillsCompared"] <= 4
