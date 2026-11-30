@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import { reportClue } from '../api'
 import type { Dir, Puzzle } from '../types'
 import { LETTERS } from '../types'
+import { Confetti } from './Confetti'
 import { Grid } from './Grid'
 import { Keyboard } from './Keyboard'
 import { buildModel, describeClue, dirOfWord, wordAt } from './model'
@@ -31,7 +32,29 @@ function fmtTime(s: number) {
   return `${m}:${String(s % 60).padStart(2, '0')}`
 }
 
-const REASONS = ['Netačan trag', 'Nejasan trag', 'Pravopisna greška', 'Uvredljivo']
+/** Bosnian plural after a number: 1 minutu, 2 minute, 5 minuta (11-14 take the last form). */
+function plural(n: number, one: string, few: string, many: string) {
+  const d = n % 10
+  const h = n % 100
+  if (d === 1 && h !== 11) return one
+  if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return few
+  return many
+}
+
+/** "10 minuta i 20 sekundi", "1 sat, 2 minute i 5 sekundi". */
+function fmtDuration(s: number) {
+  const h = Math.floor(s / 3600)
+  const min = Math.floor((s % 3600) / 60)
+  const sec = s % 60
+  const parts = [
+    h ? `${h} ${plural(h, 'sat', 'sata', 'sati')}` : '',
+    min ? `${min} ${plural(min, 'minutu', 'minute', 'minuta')}` : '',
+    sec || (!h && !min) ? `${sec} ${plural(sec, 'sekundu', 'sekunde', 'sekundi')}` : '',
+  ].filter(Boolean)
+  return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} i ${parts[parts.length - 1]}` : parts[0]
+}
+
+const REASONS =['Netačan trag', 'Nejasan trag', 'Pravopisna greška', 'Uvredljivo']
 
 interface Props {
   puzzle: Puzzle
@@ -48,6 +71,9 @@ export function Player({ puzzle, onNew, creating }: Props) {
   const [elapsed, setElapsed] = useState(initial.elapsed)
   const [finished, setFinished] = useState(initial.finished)
   const [showDone, setShowDone] = useState(false)
+  // solved mostly by the player (not by "Otkrij sve"): confetti and congratulations
+  const [solvedByPlayer, setSolvedByPlayer] = useState(false)
+  const [confetti, setConfetti] = useState(false)
   const [wrong, setWrong] = useState<Set<number>>(new Set())
   const [sel, setSel] = useState<number>(() => {
     const first = puzzle.clues[0]
@@ -90,10 +116,14 @@ export function Player({ puzzle, onNew, creating }: Props) {
   useEffect(() => {
     if (finished) return
     if (m.letterCells.every((i) => entries[i] === m.answers[i])) {
+      const shown = m.letterCells.filter((i) => revealed[i]).length
+      const byPlayer = shown * 2 < m.letterCells.length
       setFinished(true)
       setShowDone(true)
+      setSolvedByPlayer(byPlayer)
+      setConfetti(byPlayer)
     }
-  }, [entries, finished, m])
+  }, [entries, revealed, finished, m])
 
   useEffect(() => {
     if (!toast) return
@@ -196,12 +226,22 @@ export function Player({ puzzle, onNew, creating }: Props) {
     if (m.cellWords[sel][other] !== undefined) setDir(other)
   }, [dir, m, sel])
 
+  // Previous/next word that still needs work: an empty cell, or a letter a check marked
+  // wrong. When every word is complete, plain previous/next.
   const jumpWord = useCallback((delta: number) => {
     const total = puzzle.clues.length
-    const next = ((word ?? 0) + delta + total) % total
-    const c = puzzle.clues[next]
-    select(c.row * m.W + c.col, c.dir)
-  }, [puzzle, word, m, select])
+    if (!total) return
+    const cur = entriesRef.current
+    const open = (i: number) => !cur[i] || wrong.has(i)
+    const from = word ?? (delta > 0 ? total - 1 : 0)
+    let next = (from + delta + total) % total
+    for (let k = 1; k <= total; k++) {
+      const w = (((from + delta * k) % total) + total) % total
+      if (m.wordCells[w].some(open)) { next = w; break }
+    }
+    const cells = m.wordCells[next]
+    select(cells.find(open) ?? cells[0], puzzle.clues[next].dir)
+  }, [puzzle, word, m, wrong, select])
 
   const arrow = useCallback((dr: number, dc: number) => {
     let r = Math.floor(sel / m.W)
@@ -431,9 +471,20 @@ export function Player({ puzzle, onNew, creating }: Props) {
       {showDone && (
         <div className="modal-backdrop" onClick={() => setShowDone(false)}>
           <div className="modal modal-done" role="dialog" aria-modal="true" aria-label="Riješeno" onClick={(e) => e.stopPropagation()}>
-            <p className="done-kicker">Riješeno</p>
-            {solutionWord && <p className="done-word">{solutionWord}</p>}
-            <p className="done-time">Vrijeme: {fmtTime(elapsed)}</p>
+            {solvedByPlayer ? (
+              <>
+                <p className="done-kicker">Riješeno</p>
+                <h2 className="done-title">Čestitamo!</h2>
+                <p className="done-time">Riješili ste skandinavku za <strong>{fmtDuration(elapsed)}</strong>.</p>
+                {solutionWord && <p className="done-word">{solutionWord}</p>}
+              </>
+            ) : (
+              <>
+                <p className="done-kicker">Riješeno</p>
+                {solutionWord && <p className="done-word">{solutionWord}</p>}
+                <p className="done-time">Vrijeme: {fmtTime(elapsed)}</p>
+              </>
+            )}
             <div className="modal-list">
               <button type="button" className="btn btn-primary" onClick={() => { setShowDone(false); onNew() }}>Nova skandinavka na ovu temu</button>
               <button type="button" className="btn" onClick={() => window.print()}>Štampaj</button>
@@ -441,6 +492,8 @@ export function Player({ puzzle, onNew, creating }: Props) {
           </div>
         </div>
       )}
+
+      {confetti && <Confetti onDone={() => setConfetti(false)} />}
 
       {toast && <div className="toast" role="status">{toast}</div>}
 
