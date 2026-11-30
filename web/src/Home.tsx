@@ -7,9 +7,9 @@ import { SAMPLE_PUZZLE } from './samplePuzzle'
 import type { Difficulty, Size, Topic } from './types'
 
 const SIZES: { id: Size; label: string; dims: string }[] = [
-  { id: 'small', label: 'Mala', dims: '10×9' },
-  { id: 'medium', label: 'Srednja', dims: '13×10' },
-  { id: 'large', label: 'Velika', dims: '16×12' },
+  { id: 'small', label: 'Mala', dims: '9×10' },
+  { id: 'medium', label: 'Srednja', dims: '10×13' },
+  { id: 'large', label: 'Velika', dims: '12×16' },
 ]
 const DIFFS: { id: Difficulty; label: string }[] = [
   { id: 'easy', label: 'Lako' },

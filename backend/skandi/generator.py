@@ -30,7 +30,7 @@ from .pack import Node, Pack, Trie, trie_for
 EMPTY, CLUE, FRAME, FIXED = -1, -2, -3, -4
 FREE_K, FRAME_K, FIXED_K = 0, 1, 2
 
-SIZES: Dict[str, Tuple[int, int]] = {"small": (10, 9), "medium": (13, 10), "large": (16, 12)}
+SIZES: Dict[str, Tuple[int, int]] = {"small": (9, 10), "medium": (10, 13), "large": (12, 16)}
 # Title area (rows, cols) in the top-left corner.
 TITLE_AREA: Dict[str, Optional[Tuple[int, int]]] = {"small": None, "medium": (3, 4), "large": (3, 5)}
 DIFFICULTIES = ("easy", "medium", "hard")

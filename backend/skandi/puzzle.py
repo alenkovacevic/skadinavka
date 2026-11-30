@@ -98,7 +98,7 @@ def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Op
         for c, v in enumerate(row):
             if v not in ("#", ".", "*"):
                 by_token.setdefault(v, []).append((r, c))
-    max_len = 9 if f.width >= 13 else 7
+    max_len = 9 if max(f.width, f.height) >= 13 else 7
 
     def ok(w) -> bool:
         return (w.id not in used and not w.filler and 5 <= len(w.cells) <= max_len

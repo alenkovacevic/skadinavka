@@ -41,7 +41,7 @@ def test_generate_fetch_and_report(client):
     else:
         code = r["code"]
     p = client.get(f"/api/puzzles/{code}").json()
-    assert p["code"] == code and p["width"] == 10 and p["clues"]
+    assert p["code"] == code and p["width"] == 9 and p["clues"]
     clue = p["clues"][0]
     for _ in range(3):
         rr = client.post("/api/reports", json={"code": code, "clueId": clue["id"],
@@ -82,7 +82,7 @@ def test_sync_mode_generates_in_request(tmp_path, monkeypatch):
         r = c.post("/api/puzzles", json={"topic": "bih", "size": "small"}).json()
         assert r["status"] == "ready", r
         p = c.get(f"/api/puzzles/{r['code']}").json()
-        assert p["width"] == 10 and p["clues"]
+        assert p["width"] == 9 and p["clues"]
         h = c.get("/api/health").json()
         assert h["mode"] == "sync" and h["pool"] is None
         assert c.get("/api/jobs/whatever").status_code == 404

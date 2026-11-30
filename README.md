@@ -20,7 +20,7 @@ Most skandinavke come from a magazine with a fixed set of puzzles. This project 
 
 **Choosing a puzzle**
 - 8 topics plus general vocabulary: geography, Bosnia and Herzegovina, sport, music, animals, food and drink, nature, science.
-- 3 sizes: 10×9, 13×10 and 16×12.
+- 3 sizes, all portrait: 9×10, 10×13 and 12×16.
 - 3 difficulties. Difficulty sets how common the answer words are, and each level has its own clues where they exist.
 - An optional hidden solution word.
 

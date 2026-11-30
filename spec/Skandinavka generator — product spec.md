@@ -47,7 +47,7 @@ The MVP is one language, curated topics, the web player and PDF export. Everythi
 | Area | MVP (v1) | Later |
 | --- | --- | --- |
 | Topics | 10–15 curated topics + “General”; a topic page with a short description | Subtopics; user-typed topics (LLM builds a word list, then review); a teacher’s own word list |
-| Puzzle options | Size (small 10×9, medium 13×10, large 16×12), difficulty (easy / medium / hard), on/off hidden solution word | Custom title, photo/illustration slot, shape templates, “no abbreviations” mode |
+| Puzzle options | Size (small 9×10, medium 10×13, large 12×16), difficulty (easy / medium / hard), on/off hidden solution word | Custom title, photo/illustration slot, shape templates, “no abbreviations” mode |
 | Generation | Server picks a ready puzzle from a pre-generated pool; falls back to live generation | Daily puzzle per topic; batch of 10 for a teacher |
 | Language | Bosnian/Croatian/Serbian, Latin script, LJ/NJ/DŽ as one cell | Ijekavian/ekavian switch, Serbian Cyrillic, German, English |
 | Online play | Type in cells, switch direction, on-screen keyboard with LJ/NJ/DŽ keys, check letter/word/grid, reveal, timer, progress saved in the browser | Accounts, history, streaks, shared results |
@@ -107,7 +107,7 @@ The prototype's algorithm stays: it fills the grid cell by cell, row by row, che
 **Performance targets**
 
 - Pool hit: puzzle shown in under 1 second.
-- Live generation (pool empty): p95 under 5 seconds for 16×12. Past 10 seconds, show a smaller size or a puzzle from a neighbouring topic.
+- Live generation (pool empty): p95 under 5 seconds for 12×16. Past 10 seconds, show a smaller size or a puzzle from a neighbouring topic.
 - Engine language: Python is fine for the worker in v1. If it is too slow, port the core loop to Rust or Go; the rules and data stay the same.
 
 ## Online player and PDF export
@@ -183,7 +183,7 @@ The site must be cheap to run, because LLM costs happen once, offline, and servi
 
 | Area | Requirement |
 | --- | --- |
-| Performance | Pool hit < 1 s; live generation p95 < 5 s (16×12); PDF < 2 s after the first render, then cached |
+| Performance | Pool hit < 1 s; live generation p95 < 5 s (12×16); PDF < 2 s after the first render, then cached |
 | Availability | 99.5% is enough for v1; the player keeps working offline once a puzzle is loaded |
 | Cost | No LLM call per user request. LLM spend only in the batch pipeline, budgeted per pack version |
 | Abuse | Rate limit live generation and PDF per IP (e.g. 30 per hour); pool puzzles are unlimited |
@@ -206,7 +206,7 @@ The data comes first: the site launches only when a reviewed dictionary pack exi
 
 &#91;embedded content: roadmap · 4 phases, 3 gates\]
 
-Gate to Phase 1: at least 90% of clues in a 500-clue sample pass review, and 16×12 topic puzzles generate in under 5 seconds. Gate to Phase 2: public launch with all MVP items from Functional requirements. Gate to Phase 3: usage shows which topics and features people want.
+Gate to Phase 1: at least 90% of clues in a 500-clue sample pass review, and 12×16 topic puzzles generate in under 5 seconds. Gate to Phase 2: public launch with all MVP items from Functional requirements. Gate to Phase 3: usage shows which topics and features people want.
 
 **Open questions**
 

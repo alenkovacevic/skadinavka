@@ -362,7 +362,7 @@ export function Player({ puzzle, onNew, creating }: Props) {
           <div className="grid-wrap">
             <div className="grid-scroll" ref={scrollRef}>
               <div className="grid-inner" style={zoom === 1
-                ? { maxWidth: `calc((100vh - 200px) * ${m.W / m.H})` }
+                ? { maxWidth: `calc((100vh - 270px) * ${m.W / m.H})` }
                 : { width: `${zoom * 100}%` }}>
                 <Grid m={m} entries={entries} revealed={revealed} wrong={wrong} sel={sel}
                       activeWord={word} onCell={onCell} />
