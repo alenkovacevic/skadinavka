@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build a versioned dictionary pack from data/<lang>/*.txt.
 
-Each .txt file is one topic (file name = topic slug). Two files are special:
+Each .txt file is one category (file name = category slug in topics.json); the pack's
+puzzle themes are groups of categories ("includes"). Two files are special:
   opce.txt   general vocabulary, no topic
   fileri.txt short fillers (symbols, codes, pronouns), capped per puzzle
 
@@ -23,7 +24,7 @@ from typing import Optional
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "backend"))
 
-from skandi.cells import CellError, display, normalise, to_cells  # noqa: E402
+from skandi.cells import CellError, display, normalise, to_cells, word_breaks  # noqa: E402
 from verify_people import person_problems, read_lines  # noqa: E402
 
 MAX_CELLS = 15
@@ -55,7 +56,14 @@ def _shared_prefix(a: str, b: str) -> int:
 
 def clue_problems(answer: str, clue: str, name: bool = False) -> list:
     """Spec rule: the clue must not contain the answer or a word from the same root.
-    A person's full name (`name`) may keep its own accents: Ferran Adrià, Luís Figo."""
+    A person's full name (`name`) may keep its own accents: Ferran Adrià, Luís Figo.
+    A several-word answer (RADOVATI SE) is checked word by word."""
+    if " " in answer and not name:
+        out = clue_problems(answer.replace(" ", ""), clue)  # length and characters, once
+        out = [p for p in out if "root" not in p[1] and "contains" not in p[1]]
+        for part in answer.split():
+            out += [p for p in clue_problems(part, clue) if "root" in p[1] or "contains" in p[1]]
+        return out
     out = []
     if len(clue) > MAX_CLUE:
         out.append(("error", f"clue is {len(clue)} chars (max {MAX_CLUE})"))
@@ -116,7 +124,17 @@ def apply_topic_tags(entries: dict, tags: list, topic_slugs: set) -> list:
 def build(lang: str, version: Optional[int], strict: bool) -> Path:
     src = ROOT / "data" / lang
     meta = json.loads((src / "topics.json").read_text(encoding="utf-8"))
-    topic_slugs = {t["slug"] for t in meta["topics"]}
+    # Source files are tagged with categories; puzzles offer themes, each the union of
+    # the categories it includes (a category in no theme only shows in general puzzles).
+    topic_slugs = {t["slug"] for t in meta["categories"]}
+    theme_of = {}
+    for th in meta["topics"]:
+        for c in th["includes"]:
+            if c not in topic_slugs:
+                sys.exit(f"topics.json: theme {th['slug']} includes unknown category '{c}'")
+            if c in theme_of:
+                sys.exit(f"topics.json: category '{c}' is in two themes")
+            theme_of[c] = th["slug"]
     entries: dict = {}
     errors, warnings = [], []
 
@@ -157,7 +175,8 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             except CellError as e:
                 errors.append(f"{where}: {e}")
                 continue
-            if not 2 <= len(cells) <= MAX_CELLS:
+            # one-letter answers (Rimski broj pet → V) only as fillers: low weight, capped
+            if not (1 if filler else 2) <= len(cells) <= MAX_CELLS:
                 errors.append(f"{where}: {raw} has {len(cells)} cells")
                 continue
             answer = display(raw)
@@ -170,6 +189,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             key = tuple(cells)
             e = entries.setdefault(key, {"answer": answer, "cells": cells, "topics": set(),
                                          "band": band, "clues": [], "clue_topics": [], "filler": True})
+            e.setdefault("spellings", set()).add(answer)
             for t in (topic, bind):
                 if t:
                     e["topics"].add(t)
@@ -201,6 +221,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
         e = entries.setdefault(tuple(cells), {"answer": answer, "cells": cells, "topics": set(),
                                               "band": band, "clues": [], "clue_topics": [],
                                               "filler": False})
+        e.setdefault("spellings", set()).add(answer)
         e["topics"].add(slug)
         e["filler"] = False
         e["band"] = min(e["band"], band)
@@ -247,6 +268,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
             e = entries.setdefault(tuple(cells), {"answer": answer, "cells": cells, "topics": set(),
                                                    "band": band, "clues": [], "clue_topics": [],
                                                    "filler": False})
+            e.setdefault("spellings", set()).add(answer)
             e["filler"] = False
             e["band"] = min(e["band"], band)
             if len(parts) > 5:
@@ -272,7 +294,9 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
     if errors and strict:
         sys.exit(f"{len(errors)} errors; pack not written")
 
-    blocked = [k for k, e in entries.items() if e["answer"] in excluded]
+    for e in entries.values():  # a spaced spelling (RADOVATI SE) wins over one written together
+        e["answer"] = next((a for a in e.get("spellings", ()) if " " in a), e["answer"])
+    blocked = [k for k, e in entries.items() if e["answer"].replace(" ", "") in excluded]
     for k in blocked:
         del entries[k]
     if blocked:
@@ -280,15 +304,21 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
 
     words = []
     for i, e in enumerate(sorted(entries.values(), key=lambda e: e["answer"])):
+        # Bound clues move from category to theme (a category without a theme keeps its
+        # slug: general puzzles only). A person listed in two categories of one theme
+        # (Darwin: nauka, priroda) would get the same clue twice; keep it once.
+        pairs = list(dict.fromkeys((c, theme_of.get(t, t) if t else None)
+                                   for c, t in zip(e["clues"], e["clue_topics"])))
         words.append({
             "id": i,
             "answer": e["answer"],
             "cells": e["cells"],
-            "topics": sorted(e["topics"]),
+            "topics": sorted({theme_of[t] for t in e["topics"] if t in theme_of}),
             "band": e["band"],
-            "clues": e["clues"],
+            "clues": [c for c, _ in pairs],
             "filler": e["filler"],
-            **({"clue_topics": e["clue_topics"]} if any(e["clue_topics"]) else {}),
+            **({"breaks": word_breaks(e["answer"])} if " " in e["answer"] else {}),
+            **({"clue_topics": [t for _, t in pairs]} if any(t for _, t in pairs) else {}),
             **({"clues_by_level": e["levels"]} if e.get("levels") else {}),
         })
 
@@ -308,7 +338,7 @@ def build(lang: str, version: Optional[int], strict: bool) -> Path:
     path = out_dir / f"{name}.json"
     path.write_text(json.dumps(pack, ensure_ascii=False, indent=0), encoding="utf-8")
 
-    by_topic = {t: 0 for t in sorted(topic_slugs)}
+    by_topic = {t["slug"]: 0 for t in meta["topics"]}
     for w in words:
         for t in w["topics"]:
             by_topic[t] += 1

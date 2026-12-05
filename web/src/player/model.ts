@@ -56,5 +56,6 @@ export function dirOfWord(m: Model, word: number): Dir {
 
 export function describeClue(c: Clue): string {
   const where = c.dir === 'right' ? 'Desno' : 'Dolje'
-  return `${where} od reda ${c.clueRow + 1}, kolone ${c.clueCol + 1}: ${c.text}, ${c.length} slova`
+  const words = c.breaks?.length ? `, ${c.breaks.length + 1} riječi` : ''
+  return `${where} od reda ${c.clueRow + 1}, kolone ${c.clueCol + 1}: ${c.text}, ${c.length} ${c.length === 1 ? 'slovo' : 'slova'}${words}`
 }

@@ -76,7 +76,13 @@ export function Home() {
 
   useEffect(() => {
     document.title = 'Skandinavka'
-    getTopics().then((r) => setTopics(r.topics)).catch((e) => setError(e.message))
+    getTopics()
+      .then((r) => {
+        setTopics(r.topics)
+        // a theme saved before the themes were regrouped no longer exists: fall back to Opća
+        setTopic((t) => (t !== null && !r.topics.some((x) => x.slug === t) ? null : t))
+      })
+      .catch((e) => setError(e.message))
   }, [])
 
   const start = async () => {

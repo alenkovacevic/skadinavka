@@ -6,6 +6,7 @@ from typing import Dict, List
 from .cells import TOKEN_ID
 from .pack import Pack
 from .puzzle import decode_answers
+from .singles import MAX_SINGLES, single_answers
 
 
 def check_puzzle(puzzle: Dict, pack: Pack) -> List[str]:
@@ -48,27 +49,45 @@ def check_puzzle(puzzle: Dict, pack: Pack) -> List[str]:
     seen: Dict[tuple, str] = {}
     lookup = {w.cells: w for w in pack.words}
     clue_ids = {cl["id"] for cl in puzzle["clues"]}
+    starts = set()
+    runs: List[List[int]] = []
+
+    def word(r: int, c: int, d: str, cells: List[str], spots: List[tuple]) -> None:
+        starts.add((r, c))
+        covered.update(spots)
+        key = tuple(cells)
+        if key not in lookup:
+            errors.append(f"({r},{c}) {d}: {''.join(cells)} is not in the pack")
+        if key in seen:
+            errors.append(f"({r},{c}) {d}: {''.join(cells)} repeats")
+        seen[key] = d
+        if f"{d}{r}-{c}" not in clue_ids:
+            errors.append(f"({r},{c}) {d}: no clue text")
+
     for r in range(H):
         for c in range(W):
             if k(r, c) != "C":
                 continue
-            starts = 0
             for d, dr, dc in (("r", 0, 1), ("d", 1, 0)):
                 cells = run(r + dr, c + dc, dr, dc)
                 if len(cells) < 2:
                     continue
-                starts += 1
-                for j in range(len(cells)):
-                    covered.add((r + dr * (j + 1), c + dc * (j + 1)))
-                key = tuple(cells)
-                if key not in lookup:
-                    errors.append(f"({r},{c}) {d}: {''.join(cells)} is not in the pack")
-                if key in seen:
-                    errors.append(f"({r},{c}) {d}: {''.join(cells)} repeats")
-                seen[key] = d
-                if f"{d}{r}-{c}" not in clue_ids:
-                    errors.append(f"({r},{c}) {d}: no clue text")
-            if starts == 0:
+                spots = [(r + dr * (j + 1), c + dc * (j + 1)) for j in range(len(cells))]
+                runs.append([a * W + b for a, b in spots])
+                word(r, c, d, cells, spots)
+
+    # one-letter answers where the grid needs them (skandi/singles.py)
+    singles = single_answers(W, H, lambda i: kinds[i] == "L", lambda i: kinds[i] == "C",
+                             lambda i: kinds[i] == "C" and not is_frame(*divmod(i, W)), runs) or []
+    cap = MAX_SINGLES.get(puzzle.get("options", {}).get("size", ""), 0)
+    if len(singles) > cap:
+        errors.append(f"{len(singles)} one-letter answers (max {cap})")
+    for q, d, x in singles:
+        (r, c), (xr, xc) = divmod(q, W), divmod(x, W)
+        word(r, c, d[0], [tokens[x]], [(xr, xc)])
+    for r in range(H):
+        for c in range(W):
+            if k(r, c) == "C" and (r, c) not in starts:
                 errors.append(f"({r},{c}) clue cell starts no word")
 
     for r in range(H):

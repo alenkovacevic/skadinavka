@@ -203,6 +203,8 @@ main { flex: 1 0 auto; width: 100%; }
 .cell-clue rect { fill: var(--g-clue); stroke: var(--g-line); stroke-width: 1.2; cursor: pointer; }
 .cell-clue.is-active rect { fill: var(--g-word); }
 .clue-split { stroke: #c4c5be; stroke-width: 1; }
+/* several-word answers (RADOVATI SE): dotted border where the next word starts */
+.word-break { stroke: #16181d; stroke-width: 3.2; stroke-dasharray: 0.1 6.5; stroke-linecap: round; pointer-events: none; }
 .clue-text { font-family: 'Inter Tight', Inter, sans-serif; font-weight: 500; fill: var(--g-clue-text); pointer-events: none; }
 .cell-clue.is-active .clue-text { fill: #1a36a8; }
 .arrow { fill: #16181d; pointer-events: none; }

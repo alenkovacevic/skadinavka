@@ -4,7 +4,7 @@
 
 *Bosanska skandinavka po vašem izboru: nova mreža svaki put, u pregledniku ili na papiru.*
 
-[![Play](https://img.shields.io/badge/play-skandinavka.com-2b59c3)](https://skandinavka.com)
+[![Play](https://img.shields.io/badge/play-skadinavka.com-2b59c3)](https://www.skadinavka.com)
 [![Code: GPL-2.0](https://img.shields.io/badge/code-GPL--2.0-blue)](LICENSE)
 [![Data: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)](data/LICENSE.md)
 
@@ -44,24 +44,24 @@ Most skandinavke come from a magazine with a fixed set of puzzles. This project 
 flowchart LR
   S["Open sources<br/>hrLex · srLex · bsWaC · Hunspell bs_BA"] --> L["Bosnian lexicon<br/>41,807 candidates"]
   L --> C["Clues<br/>hand-written + AI-drafted, reviewed"]
-  C --> P["Word pack bs-6<br/>6,240 answers"]
+  C --> P["Word pack bs-7<br/>7,204 answers"]
   P --> E["Grid engine<br/>backend/skandi"]
   E --> A["FastAPI<br/>bank of ready puzzles"]
   A --> W["React player<br/>web/"]
 ```
 
-**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-6`, has 6,240 clued answers, and 3,785 of them have a separate clue for each difficulty. It also has about 390 people per topic: their initials (`MS` — *Meša Selimović*) and names, each checked against Wikipedia. Clues can be bound to a topic, so a chemical symbol or a musician's initials only appear in their own topic's puzzles.
+**The word pack.** `backend/tools/import_lexicon.py` builds the lexicon from open Croatian and Serbian lexicons, a 287-million-word Bosnian web corpus, and the Bosnian spell checker. Only words the Bosnian spell checker accepts, or common Bosnian words missing from the other two lexicons, become answers. Clues are checked automatically: at most 40 characters, the answer never appears inside its own clue, and no characters from outside the Bosnian alphabet. They are also reviewed by hand in batches. The current pack, `bs-7`, has 7,204 clued answers, and about 4,450 of them have a separate clue for each difficulty. 964 of them are long words (7–11 letters) clued by hand for the grid engine below. It also has about 390 people per topic: their initials (`MS` — *Meša Selimović*) and names, each checked against Wikipedia. Clues can be bound to a topic, so a chemical symbol or a musician's initials only appear in their own topic's puzzles.
 
-**The grid engine** (`backend/skandi/generator.py`) fills the grid row by row:
+**The grid engine** (`backend/skandi/generator.py` and `wordfill.py`) fills whole words, and lets the layout follow the words:
 
-1. In each row, a randomised depth-first search decides whether each cell is a letter or a clue cell. Each letter must keep both the across word and the down word a valid start of some word in the pack. A clue cell must close both words as complete, unused answers.
-2. After every cell, a quick check makes sure the row below can still be filled. This stops the search from building letter blocks no word can cross.
-3. The search backtracks a few rows inside a fixed step budget, then restarts. Budgets count steps, not seconds, so the same seed and options always give the same puzzle.
-4. Several complete grids are compared, and the one with the most on-topic answers and the fewest two-letter answers and fillers is kept.
+1. It starts from a sparse layout: about 8 % of the cells inside the frame are clue cells, spread over the rows and columns.
+2. Whole answers go into the slots, the slot with the fewest fitting words first. Each placed word narrows the words that can still cross it.
+3. When a slot runs out of words, a clue cell is added inside it, where the pieces left over have the most words to choose from, and the fill starts again.
+4. Budgets count search steps, not seconds, so the same seed and options always give the same puzzle. Several complete grids are compared, and the one with the most on-topic answers, the fewest two-letter answers and fillers, the fewest clue cells and the longest answers is kept.
 
 It also enforces the usual skandinavka rules: clue cells only in the frame and inside the grid, at most two clues per cell, every letter part of a word, no repeated answers, and a title area in the corner.
 
-**Serving.** Generation takes 0.3 s for a small grid and 1.3 s for a medium one (medians), and up to 17 s for an unlucky large one. So the API serves puzzles built ahead of time from a *bank* in Postgres, and builds a puzzle live only when the bank for those options is empty. A scheduled job refills the bank every hour. Locally, the same idea runs in memory with worker processes.
+**Serving.** Generation takes about 1.5 s for a small grid, 2 s for a medium one and 2.6 s for a large one (means; nine in ten within 1.8, 2.4 and 3.2 s). So the API serves puzzles built ahead of time from a *bank* in Postgres, and builds a puzzle live only when the bank for those options is empty. A scheduled job refills the bank every hour. Locally, the same idea runs in memory with worker processes.
 
 ## Quick start
 
@@ -128,7 +128,7 @@ spec/              product spec
 
 ## Status and roadmap
 
-This is a working first version, live at [skandinavka.com](https://skandinavka.com). The [product spec](spec/Skandinavka%20generator%20%E2%80%94%20product%20spec.md) sets the targets.
+This is a working first version, live at [skadinavka.com](https://www.skadinavka.com). The [product spec](spec/Skandinavka%20generator%20%E2%80%94%20product%20spec.md) sets the targets.
 
 | Target from the spec | Now (pack `bs-5`, banked puzzles, median of 8 per topic) |
 | --- | --- |

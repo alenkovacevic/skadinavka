@@ -1,0 +1,246 @@
+# Long words (spec 2026-12-02 part 4), reviewed and clued by Claude
+answer	easy	medium	hard	band	topics
+BRITANIJA	Država s glavnim gradom Londonom	Ostrvo Engleza i Škota	Ujedinjeno Kraljevstvo	1	
+UKAZIVATI	Upozoravati na nešto	Upućivati		1	
+KUPOVATI	Plaćati robu u radnji	Nabavljati za novac		1	
+DIONICA	Udio u firmi na berzi	Akcija na berzi	Dio puta između dva mjesta	1	
+NAKNADA	Odšteta	Plata za rad	Honorar	1	
+DOKAZATI	Potvrditi činjenicama	Opravdati tvrdnju		1	
+POVJERENJE	Sigurnost u nečije poštenje	Odnos bez sumnje	Kredibilitet	1	
+VLASNIŠTVO	Imovina	Posjed	Ono što nekome pripada	1	
+UKLJUČIVATI	Paliti prekidačem	Sadržavati u sebi		1	
+RAZDOBLJE	Period	Vremenski odsjek	Epoha	1	
+SINDIKAT	Udruženje radnika	Organizacija zaposlenih	Zaštitnik radničkih prava	1	
+ZAVRŠETAK	Kraj	Finale	Epilog	1	
+ZAUSTAVITI	Prekinuti kretanje	Staviti tačku	Kočiti do kraja	1	
+POGODITI	Gađati i ne promašiti	Odgonetnuti	Pronaći tačan odgovor	1	
+SUDBINA	Kob	Usud		1	
+VEČERAS	Danas kad padne mrak	Noćas	Na kraju ovog dana	1	
+SJEDIŠTE	Stolica u kinu	Centrala firme	Mjesto uprave	1	
+DOZVOLA	Odobrenje	Saglasnost	Licenca	1	
+ZAPOSLEN	Ima posao	Radnik u firmi		1	
+STVARAN	Istinit	Realan	Postojeći	1	
+PREPOZNATI	Znati ko je to	Identifikovati		1	
+OBAVITI	Uraditi posao	Izvršiti	Završiti zadatak	1	
+POTROŠNJA	Konzumacija	Izdaci domaćinstva	Koliko auto pije na sto km	1	
+FILMSKI	Kinematografski	Sa velikog platna		1	
+INVESTICIJA	Ulaganje	Plasman kapitala	Ulog u posao	1	
+ODLAZITI	Ići odavde	Napuštati mjesto	Rastajati se	1	
+DJEVOJČICA	Mala ženska osoba	Kćerkica	Curica	1	
+STAVLJATI	Odlagati na mjesto	Smještati		1	
+NESTATI	Izgubiti se	Iščeznuti	Ispariti	1	
+USVOJITI	Prihvatiti zakon	Naučiti i prihvatiti	Postati roditelj tuđem djetetu	1	
+GENERAL	Visoki vojni čin	Zapovjednik armije		1	
+KLIJENT	Mušterija	Kupac usluge	Stranka kod advokata	1	
+UKLJUČITI	Upaliti aparat	Obuhvatiti	Pridodati	1	
+RAZVIJATI	Unapređivati	Napredovati	Odmotavati	1	
+DOVODITI	Pratiti nekog do ovdje	Dopremati	Uzrokovati	1	
+SPOMENUTI	Reći usput	Navesti		1	
+NASTUPITI	Izaći na scenu	Doći na red	Održati koncert	1	
+VLADATI	Upravljati državom	Dominirati		1	
+VAŽNOST	Značaj	Bitnost	Težina stvari	1	
+POBOLJŠANJE	Napredak	Unapređenje	Popravak	1	
+DOZVOLITI	Odobriti	Pustiti	Omogućiti	1	
+PREDAVANJE	Čas na fakultetu	Lekcija		1	
+DIREKTNO	Pravo	Bez posrednika	Uživo	1	
+ZAHTIJEVATI	Tražiti odlučno	Iziskivati	Potraživati	1	
+NEZAVISAN	Samostalan	Slobodan	Suveren	1	
+DONOŠENJE	Usvajanje zakona	Odlučivanje		1	
+NEPOZNAT	Stran	Anoniman	Neviđen	1	
+UMJETNIK	Slikar ili kipar	Stvaralac	Artista	1	
+DOGOVORITI	Sporazumjeti se	Usaglasiti	Zakazati sastanak	1	
+ODREDBA	Član zakona	Propis	Klauzula	1	
+UTICATI	Djelovati na nekoga	Imati upliv		1	
+PROSJEČAN	Običan	Srednji	Tipičan	1	
+APLIKACIJA	Program na mobitelu	Softver	Prijava za posao	1	
+PONOVITI	Uraditi još jednom	Rekapitulirati		1	
+PRODAVATI	Nuditi robu za novac	Nuditi na pijaci		1	
+DOGAĐATI	Zbivati se	Dešavati se	Odvijati se	1	
+OTVARATI	Otključavati	Počinjati sjednicu		1	
+VRIJEDITI	Imati cijenu	Važiti	Biti na snazi	1	
+SJETITI	Ne zaboraviti	Vratiti u pamćenje		1	
+DOČEKATI	Primiti gosta	Doživjeti dan		1	
+UKAZATI	Upozoriti	Uputiti		1	
+SVIJEST	Saznanje	Spoznaja		1	
+KILOGRAM	Hiljadu grama	Jedinica mase	Kila	1	
+DODATNO	Uz to	Povrh svega toga	Ekstra	1	
+OKRENUTI	Zavrtjeti	Obrnuti	Usmjeriti	1	
+NEKADAŠNJI	Bivši	Davni	Stari, prošli	1	
+IZLAZAK	Pojava sunca na nebu	Odziv birača		1	
+ZASTUPNIK	Predstavnik	Poslanik	Advokat stranke	1	
+DIJALOG	Razgovor dvoje	Razmjena mišljenja	Konverzacija	1	
+TURIZAM	Putovanja radi odmora	Industrija putovanja	Grana privrede uz more	1	
+ULAGANJE	Investicija	Plasman novca	Ubacivanje novca u posao	1	
+INTEGRACIJA	Spajanje u cjelinu	Uključivanje	Pristupanje Evropskoj uniji	1	
+DIREKTAN	Iskren i otvoren	Neposredan	Pravolinijski	1	
+HUMANITARAN	Dobrotvoran	Milosrdan		1	
+ZAHVALITI	Odati priznanje za pomoć	Uzvratiti lijepom riječju		1	
+OKUPITI	Sazvati	Ujediniti oko sebe		1	
+POLOVINA	Jedan od dva jednaka dijela	Pedeset posto		1	
+POGINUTI	Nastradati smrtno	Stradati u ratu	Pasti u borbi	1	
+SVAKODNEVNO	Iz dana u dan	Redovno	Rutinski	1	
+ZAMISLITI	Predočiti sebi	Sanjati budan	Fantazirati	1	
+DRUGAČIJE	Inače	Različito	Ne isto	1	
+ISKRENO	Otvoreno	Bez laži	Od srca	1	
+AKTUELAN	Savremen	Trenutno važan	Popularan sada	1	
+HISTORIJA	Nauka o prošlosti	Školski predmet o prošlosti	Prošlost naroda	1	
+IZVESTI	Izvršiti	Prodati robu u inostranstvo		1	
+FORMIRANJE	Stvaranje	Uspostavljanje	Oblikovanje	1	
+ZEMLJIŠTE	Parcela	Teren	Plac	1	
+SJEĆANJE	Uspomena	Pamćenje	Reminiscencija	1	
+POTENCIJAL	Mogućnost	Snaga u začetku	Električni napon	1	
+DRUŽENJE	Sijelo	Zajedničko vrijeme s ekipom		1	
+OCIJENITI	Vrednovati	Dati sud		1	
+OKOLNOST	Prilika	Situacija	Uslov	1	
+DIMENZIJA	Veličina	Mjera	Prostorna osa	1	
+UTJECATI	Djelovati na nešto	Imati upliv		1	
+NADLEŽNOST	Ovlaštenje	Kompetencija	Jurisdikcija	1	
+NASTAVA	Učenje u školi	Školski časovi	Obrazovanje	1	
+IDEALAN	Savršen	Uzoran	Besprijekoran	1	
+PRIJETNJA	Opasnost	Zastrašivanje	Ucjena	1	
+KORISTAN	Upotrebljiv	Svrsishodan	Od pomoći	1	
+EFIKASAN	Djelotvoran	Uspješan	Učinkovit u poslu	1	
+PREDATI	Uručiti	Kapitulirati		1	
+POMISLITI	Pasti na pamet	Smatrati	Sjetiti se nečega	1	
+MATERIJALAN	Opipljiv	Fizički	Novčani	1	
+PODIJELITI	Rasporediti među ljudima	Prepoloviti		1	
+UVOĐENJE	Implementacija	Početak primjene		1	
+OZBILJNO	Bez šale	Strogo	Zaista, bez zezanja	1	
+AMBASADOR	Diplomata	Poslanik u inostranstvu	Predstavnik države u svijetu	1	
+KARAKTER	Narav	Ćud	Ličnost	1	
+ODREDITI	Utvrditi	Definisati	Propisati	1	
+NEDOSTAJATI	Faliti	Manjkati	Biti odsutan	1	
+VREMENSKI	Meteorološki	Koji se tiče prognoze		1	
+KINESKI	Iz Pekinga	Mandarinski		1	
+KLASIČAN	Tradicionalan	Uobičajen	Antički	1	
+PREDLOŽITI	Ponuditi ideju	Preporučiti	Kandidovati	1	
+ARAPSKI	Jezik Kurana	Jezik u Kairu		1	
+PRIMATI	Dobivati	Uzimati		1	
+ODABRATI	Opredijeliti se za	Izdvojiti najbolje		1	
+VRHUNSKI	Najbolji	Elitni	Prvoklasan	1	
+UMJETNIČKI	Artistički	Kreativan	Estetski	1	
+ČASOPIS	Revija	Magazin	Periodika	1	
+VODSTVO	Uprava	Prednost u utakmici	Šefovi	1	
+PRILIČNO	Dosta	Dobrano		1	
+GRAĐANSKI	Civilni	Nevojni		1	
+KONCEPT	Zamisao, plan	Ideja	Nacrt ideje	1	
+ZVANIČNIK	Funkcioner	Službenik vlade		1	
+ISPRIČATI	Opisati događaj	Prenijeti zgodu		1	
+NEVLADIN	Koji nije državni	Civilni sektor		1	
+UPOZORAVATI	Opominjati	Alarmirati		1	
+PLATFORMA	Postolje	Peron	Program stranke	1	
+KOALICIJA	Savez stranaka	Udruženje	Partnerstvo u vlasti	1	
+UREĐENJE	Organizacija	Sređivanje	Dekor stana	1	
+GLASATI	Birati na izborima	Zaokružiti kandidata	Izjasniti se	1	
+SAVRŠEN	Bez mane	Idealan	Besprijekoran	1	
+TADAŠNJI	Ondašnji	Iz tog vremena	Onovremeni	1	
+KNJIŽEVNOST	Literatura	Beletristika	Pisana umjetnost	1	
+PREPORUKA	Savjet	Referenca	Pozitivno mišljenje	1	
+KRIMINAL	Zločin	Prijestup		1	
+SNIMANJE	Fotografisanje	Rad na filmu	Zapis kamerom	1	
+TRUDITI	Nastojati	Zalagati se	Ulagati napor	1	
+LIČNOST	Osoba	Karakter	Individua	1	
+RIJEDAK	Neobičan	Nesvakidašnji		1	
+PRIORITET	Prednost	Prvenstvo	Najvažnija stvar	1	
+ZAMJENIK	Zastupnik	Pomoćnik šefa		1	
+PROBATI	Kušati	Pokušati	Testirati	1	
+DELEGACIJA	Izaslanstvo	Grupa predstavnika	Misija	1	
+ČIŠĆENJE	Pranje	Spremanje kuće	Uklanjanje prašine	1	
+KAPITAL	Imetak	Novac za ulaganje	Glavnica	1	
+IZBJEĆI	Zaobići	Umaći	Spasiti se	1	
+AKADEMIJA	Visoka škola	Učeno društvo	Ustanova za umjetnost	1	
+PRIJEĆI	Prebaciti se na drugu stranu	Proći preko		1	
+KONTEKST	Sklop okolnosti	Okolnosti	Širi okvir	1	
+GLUMICA	Zvijezda filma	Žena na sceni		1	
+BORAVITI	Stanovati	Biti negdje	Prebivati	1	
+PUTOVATI	Kretati se od mjesta do mjesta	Ići na izlet	Obilaziti svijet	1	
+OSTAVLJATI	Napuštati	Odlagati	Zaboravljati	1	
+FABRIKA	Industrijski pogon	Pogon	Proizvodno postrojenje	1	
+SAČUVATI	Zaštititi	Spasiti	Konzervirati	1	
+PODJELA	Razdvajanje	Raskol		1	
+UPOZORITI	Opomenuti	Alarmirati	Skrenuti pažnju	1	
+PORIJEKLO	Izvor	Korijen	Loza	1	
+EDUKACIJA	Obrazovanje	Školovanje	Obuka	1	
+SASTOJATI	Biti napravljen od (se)	Sadržati dijelove (se)		1	
+DUHOVAN	Šaljiv	Domišljat		1	
+POVEĆAVATI	Širiti	Pojačavati	Dizati obim	1	
+ZAŠTITITI	Čuvati	Braniti		1	
+USLIJEDITI	Doći nakon	Proizaći		1	
+POVOLJAN	Jeftin	Pogodan	Koristan	1	
+ODVIJATI	Teći (se)	Dešavati se	Odmotavati	1	
+DOSTAVITI	Uručiti	Isporučiti	Donijeti na adresu	1	
+SEGMENT	Odsjek cjeline	Odsječak	Isječak	1	
+UPISATI	Unijeti podatke	Registrovati	Krenuti na fakultet	1	
+KRETANJE	Hodanje	Promjena položaja	Migracija	1	
+SMANJIVATI	Rezati troškove	Redukovati	Spuštati	1	
+OTKRIVATI	Pronalaziti	Saznati nešto novo		1	
+ZARADITI	Dobiti platu	Steći novac	Profitirati	1	
+ZABRANA	Embargo	Veto	Zakonsko ne	1	
+SKINUTI	Svući	Ukloniti	Preuzeti s interneta	1	
+RAZVITI	Unaprijediti	Odmotati	Izraditi fotografije	1	
+NAGLAŠAVATI	Isticati	Podvlačiti		1	
+POMENUTI	Reći usput	Navesti	Citirati	1	
+GRAĐEVINSKI	Arhitektonski	Zidarski		1	
+PROVOĐENJE	Implementacija	Izvršavanje	Primjena	1	
+ODLUČIVATI	Birati između opcija	Donositi zaključak		1	
+INVESTITOR	Ulagač	Finansijer	Kapitalist	1	
+IZNIJETI	Predstaviti mišljenje	Prezentovati		1	
+JEDNAKO	Isto	Ravnopravno		1	
+SUMNJATI	Dvoumiti se	Ne vjerovati		1	
+MOBILAN	Pokretan	Prenosiv	Pokretljiv	1	
+STIZATI	Dolaziti	Prispjeti na cilj		1	
+MASOVAN	Brojan	Opšti	Veliki po broju	1	
+STVARNOST	Realnost	Zbilja	Istina	1	
+VIJEĆNIK	Član gradske skupštine	Gradski zastupnik		1	
+DEFINITIVNO	Sigurno	Konačno	Bez sumnje	1	
+SVJEDOČITI	Govoriti na sudu	Potvrditi viđeno	Iskazivati	1	
+PONAŠATI	Postupati (se)	Držati se	Vladati se	1	
+ZAVISITI	Biti uslovljen	Oslanjati se		1	
+IZDVOJITI	Istaknuti	Izolovati		1	
+POTVRĐIVATI	Odobravati	Verifikovati	Klimati glavom	1	
+NEPRIJATELJ	Dušmanin	Protivnik	Zakleti protivnik	1	
+SNIMITI	Fotografisati	Ovjekovječiti kamerom	Zabilježiti	1	
+ODVESTI	Otpratiti nekoga	Otjerati		1	
+PROIZVODITI	Praviti	Stvarati robu	Fabrikovati	1	
+AUTOBUS	Gradski prevoz	Vozilo s mnogo sjedišta		1	
+PRIDRUŽITI	Učlaniti se	Spojiti	Priključiti	1	
+NASTUPATI	Izvoditi na sceni	Igrati utakmicu	Dolaziti na red	1	
+UHVATITI	Zgrabiti	Uloviti	Uhapsiti	1	
+SMETATI	Biti na putu	Iritirati		1	
+MAGAZIN	Časopis	Revija	Skladište	1	
+POSLODAVAC	Šef	Gazda	Firma koja zapošljava	1	
+POTROŠAČ	Kupac	Konzument	Korisnik	1	
+NABAVKA	Kupovina	Snabdijevanje	Tender	1	
+ZAUZETI	Zaposjesti	Nedostupan		1	
+SPADATI	Ulaziti u grupu	Biti dio		1	
+TRAJANJE	Dužina	Period	Vijek	1	
+DOPRINIJETI	Pomoći uspjehu	Dati obol		1	
+RAZMJENA	Trampa	Trgovina		1	
+ČLANSTVO	Pripadnost	Udio u klubu		1	
+VJEŠTINA	Umijeće	Sposobnost	Majstorstvo u zanatu	1	
+ODLIČNO	Petica	Sjajno	Izvrsno	1	
+ODRASTAO	Punoljetan	Zreo		1	
+PRIJETITI	Zastrašivati	Ucjenjivati	Groziti se	1	
+FORMIRATI	Oblikovati	Osnovati	Stvoriti	1	
+ENERGETSKI	Koji se tiče struje i goriva	Elektroprivredni		1	
+SEMINAR	Radionica	Kurs	Predavanje	1	
+TJELESNI	Fizički	Somatski		1	
+AMERIKANAC	Stanovnik SAD-a	Građanin Sjedinjenih Država		1	
+ODUSTATI	Predati se	Napustiti namjeru	Kapitulirati	1	
+POTVRDA	Dokaz	Priznanica	Certifikat	1	
+TROŠITI	Rasipati	Plaćati	Kupovati	1	
+ETNIČKI	Nacionalni	Narodnosni		1	
+KRITERIJ	Mjerilo	Standard		1	
+RAČUNATI	Sabirati	Brojati	Oslanjati se na	1	
+KATOLIČKI	Rimski	Papski		1	
+PORODIČAN	Kućni	Domaći	Odan ženi i djeci	1	
+DOBIVATI	Primati	Zarađivati	Pobjeđivati	1	
+POSVETITI	Odati se nečemu	Namijeniti	Blagosloviti	1	
+STRATEŠKI	Planski	Taktički	Dugoročan	1	
+RELIGIJA	Vjera	Konfesija	Ispovijest	1	
+ZNAČENJE	Smisao	Pojam	Važnost	1	
+POJAVLJIVATI	Izlaziti na vidjelo	Nastupati		1	
+RAZMIŠLJANJE	Kontemplacija	Refleksija	Meditacija	1	
+USVAJANJE	Prihvatanje	Učenje		1	
+ZAVRŠAVATI	Okončati posao	Dovoditi do kraja		1	
+PRETVORITI	Transformisati	Preobraziti	Promijeniti oblik	1	

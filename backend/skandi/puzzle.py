@@ -6,7 +6,7 @@ import hashlib
 import json
 import random
 import time
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from typing import Dict, FrozenSet, List, Optional, Set, Tuple
 
 from .cells import to_cells
@@ -117,7 +117,11 @@ def _pick_solution(pack: Pack, f: Fill, opts: Options, rng: random.Random) -> Op
             rc = rng.choice(options)
             taken.add(rc)
             cells.append(list(rc))
-        return {"wordId": word.id, "length": len(word.cells), "cells": cells}
+        out = {"wordId": word.id, "length": len(word.cells), "cells": cells}
+        if word.breaks:  # RADOVATI SE as the solution: show it as two words
+            ends = [*word.breaks, len(word.cells)]
+            out["words"] = [b - a for a, b in zip([0, *word.breaks], ends)]
+        return out
     return None
 
 
@@ -155,6 +159,8 @@ def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = No
     """`solution_text` fixes the hidden solution (special editions) instead of picking
     a word from the pack; GenerationError if the grid cannot spell it."""
     t0 = time.perf_counter()
+    if solution_text:  # the grid must hold every letter of the fixed solution
+        opts = replace(opts, letters=tuple(t for w in solution_text.split() for t in to_cells(w)))
     f = fill(pack, opts, seed, fills)
     gen_ms = (time.perf_counter() - t0) * 1000
     rng = random.Random(seed * 7919 + 17)
@@ -176,6 +182,8 @@ def build_puzzle(pack: Pack, opts: Options, seed: int, fills: Optional[int] = No
             "text": text,
             "clueKey": f"{w.id}:{idx}",
             "onTopic": bool(opts.topic and opts.topic in w.topics),
+            # RADOVATI SE: the player draws a dotted line where the second word starts
+            **({"breaks": list(w.breaks)} if w.breaks and p.length == len(w.cells) else {}),
         })
 
     cells: List[str] = []   # L letter, C clue, B blank frame, F title area

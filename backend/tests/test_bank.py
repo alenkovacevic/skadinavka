@@ -18,7 +18,7 @@ def fake_puzzle(code, pack="bs-x"):
 
 
 def test_plan_is_breadth_first(pack):
-    a, b = Options(size="small", topic="sport"), Options(size="small", topic="bih")
+    a, b = Options(size="small", topic="kultura-sport"), Options(size="small", topic="bih-svijet")
     assert [bank_key(o) for o in plan(pack, {}, 2, [a, b])] == [bank_key(o) for o in (a, b, a, b)]
     # a already has one: b first, then one more of each
     assert [bank_key(o) for o in plan(pack, {bank_key(a): 1}, 2, [a, b])] == \
@@ -58,7 +58,7 @@ def test_store_hit_live(tmp_path):
 
 def test_refill_tops_up_and_stops(tmp_path, pack):
     st = Store(tmp_path / "t.db")
-    opts = [Options(size="small", topic="sport")]
+    opts = [Options(size="small", topic="kultura-sport")]
     r = refill(st, pack, per_key=2, budget=120, options=opts)
     assert r["built"] == 2 and r["missing"] == 0
     assert st.ready_counts(pack.version) == {bank_key(opts[0]): 2}
@@ -83,7 +83,7 @@ def sync_app(tmp_path, monkeypatch):
 
 def test_sync_mode_serves_from_bank(sync_app, monkeypatch, pack):
     c = TestClient(sync_app.app)
-    opts = Options(size="large", topic="sport")
+    opts = Options(size="large", topic="kultura-sport")
     puzzle = sync_app.build_puzzle(pack, opts, 7)
     sync_app.S()["store"].save_puzzle(puzzle, ready_key=bank_key(opts))
     assert c.get("/api/health").json()["bank"] == {"ready": 1, "keys": 1}
@@ -91,7 +91,7 @@ def test_sync_mode_serves_from_bank(sync_app, monkeypatch, pack):
     def no_live(*a, **k):
         raise AssertionError("built live although the bank had a puzzle")
     monkeypatch.setattr(sync_app, "build_puzzle", no_live)
-    r = c.post("/api/puzzles", json={"topic": "sport", "size": "large"}).json()
+    r = c.post("/api/puzzles", json={"topic": "kultura-sport", "size": "large"}).json()
     assert r == {"status": "ready", "code": puzzle["code"]}
     assert c.get("/api/health").json()["bank"] == {"ready": 0, "keys": 0}
 
@@ -99,7 +99,7 @@ def test_sync_mode_serves_from_bank(sync_app, monkeypatch, pack):
 def test_live_rate_limit_is_in_the_database(sync_app, monkeypatch):
     monkeypatch.setattr(sync_app, "LIVE_LIMIT_PER_HOUR", 1)
     c = TestClient(sync_app.app)
-    body = {"topic": "bih", "size": "small"}
+    body = {"topic": "bih-svijet", "size": "small"}
     assert c.post("/api/puzzles", json=body).status_code == 200
     assert c.post("/api/puzzles", json=body).status_code == 429
     assert sync_app.S()["store"]._db.execute("SELECT COUNT(*) FROM live_hit").fetchone()[0] == 1
@@ -128,15 +128,15 @@ def test_refill_passes_bank_fills(tmp_path, pack, monkeypatch):
 
     monkeypatch.setattr(bank, "build_puzzle", spy)
     refill(Store(tmp_path / "t.db"), pack, per_key=1, budget=120,
-           options=[Options(size="small", topic="bih")], fills=3)
+           options=[Options(size="small", topic="bih-svijet")], fills=3)
     refill(Store(tmp_path / "u.db"), pack, per_key=1, budget=120,
-           options=[Options(size="small", topic="bih")])
+           options=[Options(size="small", topic="bih-svijet")])
     assert seen == [3, bank.BANK_FILLS]
 
 
 def test_bank_puzzle_reloads_from_code(tmp_path, pack):
     st = Store(tmp_path / "t.db")
-    o = Options(size="small", topic="muzika")
+    o = Options(size="small", topic="kultura-sport")
     refill(st, pack, per_key=1, budget=120, options=[o], fills=4)
     code = st.take_ready(pack.version, bank_key(o))
     p = st.get_puzzle(code)

@@ -58,7 +58,7 @@ def main() -> None:
     ap.add_argument("--parallel", type=int, default=4, help="requests at once (colibri --kv-slots)")
     a = ap.parse_args()
 
-    topics = json.loads(TOPICS.read_text(encoding="utf-8"))["topics"]
+    topics = json.loads(TOPICS.read_text(encoding="utf-8"))["categories"]
     slugs = {t["slug"] for t in topics} | {"opce"}
     system = system_prompt(topics)
     pool = [r for r in csv.DictReader(open(LEXICON, encoding="utf-8"), delimiter="\t")

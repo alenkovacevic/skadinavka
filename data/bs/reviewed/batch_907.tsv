@@ -1,0 +1,237 @@
+# Long words (spec 2026-12-02 part 4), reviewed and clued by Claude
+answer	easy	medium	hard	band	topics
+RAZLIKOVATI	Uočiti šta nije isto	Diferencirati	Lučiti dobro od lošeg	1	
+DODATAK	Prilog	Aneks ugovora		1	
+DODJELA	Uručenje nagrada	Ceremonija Oskara	Raspodjela	1	
+OBAVEZAN	Neizostavan	Prinudan	Koji se mora	1	
+PONOSAN	Gord	Dostojanstven	Zadovoljan sobom	1	
+SVIĐATI	Biti po volji	Dopadati se		1	
+OSNIVANJE	Utemeljenje	Formiranje firme		1	
+PONAVLJATI	Raditi iznova	Vježbati gradivo		1	
+PREKINUTI	Zaustaviti	Upasti u riječ		1	
+NAPOMENUTI	Reći usput	Istaći	Dodati u razgovoru	1	
+PLAĆANJE	Isplata	Uplata računa	Transakcija	1	
+RIJETKO	Ponekad	Gotovo nikad	Sporadično	1	
+SIGURNOSNI	Zaštitni	Koji čuva od opasnosti		1	
+PRAKTIČAN	Upotrebljiv	Funkcionalan	Zgodan za upotrebu	1	
+IZBJEGAVATI	Zaobilaziti	Kloniti se	Bježati od obaveza	1	
+ZDRAVSTVO	Bolnice i doktori	Medicinski sistem		1	
+FONDACIJA	Zaklada	Neprofitna organizacija		1	
+POŠTOVANJE	Uvažavanje	Čast		1	
+NASTAVNIK	Učitelj	Profesor u školi	Pedagog	1	
+MORALAN	Etičan	Čestit	Pošten	1	
+KARTICA	Plastika za bankomat	Kreditna plastika		1	
+SAVREMEN	Moderan, današnji	Današnji		1	
+RASPOLAGANJE	Upotreba	Pravo korištenja	Dispozicija	1	
+MENADŽER	Rukovodilac	Upravnik firme	Šef	1	
+REČENICA	Niz riječi s tačkom	Iskaz u gramatici	Kazna sudije	1	
+UPRAVLJATI	Voditi	Rukovoditi	Kormilariti	1	
+UZROKOVATI	Izazvati	Dovesti do		1	
+OPERATIVAN	Funkcionalan	Aktivan	Spreman za rad	1	
+OPTUŽNICA	Akt tužioca	Dokument tužilaštva		1	
+OPTUŽBA	Tužba	Prozivka za krivicu	Inkriminacija	1	
+OČEKIVANJE	Nada	Iščekivanje	Prognoza	1	
+UNIVERZITET	Fakulteti zajedno	Visoko učilište	Alma mater	1	
+EVENTUALAN	Moguć	Potencijalan	Slučajan	1	
+PRIVREMEN	Kratkotrajan	Prolazan	Provizoran	1	
+KOMUNALAN	Gradski	Javni	Opštinski	1	
+NEOBIČAN	Čudan	Rijedak	Nesvakidašnji	1	
+USTVARI	Zapravo	Zaista, u biti		1	
+ODJELJENJE	Sektor	Razred u školi	Odsjek	1	
+PENZIJA	Starosna primanja	Kraj radnog vijeka		1	
+POVESTI	Pokrenuti priču	Voditi naprijed		1	
+POTICATI	Podsticati	Motivisati	Ohrabrivati	1	
+SAVLADATI	Pobijediti	Naučiti gradivo		1	
+SARADNIK	Kolega	Partner	Pomoćnik	1	
+HISTORIJSKI	Povijesni	Iz prošlosti		1	
+UPITATI	Tražiti odgovor	Interesovati se		1	
+SUSJEDNI	Obližnji	Pogranični	Do nas	1	
+ISTINSKI	Pravi	Stvarni	Iskren	1	
+UNIŠTITI	Razoriti	Upropastiti	Srušiti	1	
+SAOPŠTITI	Obavijestiti	Objaviti	Javiti	1	
+POSJETILAC	Gost	Turista		1	
+SUPROTAN	Obrnut	Oprečan		1	
+PRAZNIK	Neradni dan	Blagdan		1	
+PRELAZITI	Preći ulicu	Mijenjati stranu	Premašivati	1	
+OBEĆANJE	Zavjet	Data riječ	Garancija	1	
+POSTIGNUTI	Ostvariti	Doseći cilj	Zabiti gol	1	
+ŠTITITI	Čuvati	Braniti	Zaklanjati	1	
+DECENIJA	Deset godina	Desetljeće		1	
+LJUBITELJ	Obožavalac	Navijač	Fan	1	
+KVALITET	Vrijednost	Svojstvo	Klasa robe	1	
+POJASNITI	Protumačiti	Rastumačiti		1	
+CJELINA	Ukupnost	Totalitet	Kompletna stvar	1	
+ULOŽITI	Investirati	Staviti novac u posao		1	
+NEZAPOSLEN	Bez posla	Na birou	Traži posao	1	
+CJELOKUPAN	Sav	Kompletan	Ukupan	1	
+KOLEKCIJA	Zbirka	Sabrani predmeti	Modna linija	1	
+IZBACITI	Ukloniti	Isključiti iz igre		1	
+POZDRAV	Riječ pri susretu	Dobar dan	Mahanje rukom	1	
+PROBUDITI	Prenuti iz sna	Dići iz kreveta		1	
+PROVJERITI	Kontrolisati	Testirati	Ispitati	1	
+STRAŠAN	Užasan	Grozan		1	
+ZAMJENA	Supstitucija	Trampa		1	
+MAKSIMALAN	Najveći	Krajnji	Gornja granica	1	
+SIROMAŠAN	Bez novca	Oskudan		1	
+NEMOGUĆ	Neizvodljiv	Nedostižan	Neostvariv	1	
+REVIZIJA	Kontrola računa	Pregled	Preispitivanje	1	
+ZAMIJENITI	Trampiti	Staviti drugo umjesto		1	
+BOLESTAN	Nezdrav	Oboljeli	Na bolovanju	1	
+IZGRADITI	Podići zgradu	Konstruisati		1	
+SPOSOBAN	Vješt	Kadar	Talentovan	1	
+MLADOST	Rane godine	Proljeće života		1	
+UREDNIK	Šef redakcije	Glavni u novinama		1	
+ZNAČAJNO	Bitno	Važno	Osjetno	1	
+IZAZIVATI	Provocirati	Uzrokovati		1	
+FINANSIRANJE	Davanje novca	Ulaganje u projekt	Sponzorisanje	1	
+DETALJNO	Do tančina	Podrobno	Temeljito	1	
+GALERIJA	Izložbeni prostor	Prostor za slike	Balkon u pozorištu	1	
+SPECIFIČAN	Poseban, osobit	Karakterističan	Svojstven	1	
+KONKURS	Natječaj	Oglas za posao	Takmičenje	1	
+POTRAGA	Lov	Akcija spašavanja nestalih		1	
+OBEĆATI	Dati riječ	Zakleti se		1	
+PRIJATELJICA	Drugarica	Bliska žena		1	
+APSOLUTNO	Potpuno	Sasvim	Bezuslovno	1	
+TALIJANSKI	Iz Rima	Jezik Dantea		1	
+POJESTI	Progutati	Smlatiti hranu		1	
+SLOBODNO	Bez ograničenja	Izvolite		1	
+PROGLASITI	Objaviti	Imenovati		1	
+OČUVANJE	Zaštita	Konzervacija	Održavanje	1	
+OBJAVLJIVATI	Publikovati	Štampati	Saopštavati	1	
+PREDLAGATI	Nuditi ideju	Kandidovati	Preporučivati	1	
+AMBASADA	Diplomatsko predstavništvo	Misija strane države		1	
+DVADESET	Dva puta deset	Broj prstiju na rukama i nogama		1	
+IZRAELSKI	Iz Tel Aviva	Iz države Jevreja		1	
+ZASLUŽIVATI	Biti dostojan	Zarađivati trudom		1	
+IZVODITI	Izvršavati	Svirati na koncertu		1	
+GOSPODAR	Vladar nad drugima	Vlasnik	Domaćin	1	
+POŽELJETI	Htjeti	Čeznuti		1	
+PRIKAZIVATI	Emitovati film	Predstavljati		1	
+POBOLJŠATI	Unaprijediti	Usavršiti	Popraviti	1	
+PRAVILNIK	Skup propisa	Statut	Kodeks	1	
+SAOBRAĆAJ	Promet na cesti	Kretanje vozila	Gužva na ulici	1	
+IZNENADITI	Zateći	Šokirati	Začuditi	1	
+POKRETANJE	Startanje	Inicijativa	Paljenje motora	1	
+DRŽAVLJANIN	Građanin	Nosilac pasoša		1	
+ELEKTRONSKI	Digitalni	Na struju	Kompjuterski	1	
+ZAPOSLENIK	Radnik	Namještenik		1	
+BOGATSTVO	Imetak	Blago	Raskoš	1	
+JEDINSTVO	Sloga	Zajedništvo naroda	Cjelovitost	1	
+POTPISIVANJE	Parafiranje	Sklapanje ugovora		1	
+PROŠIRITI	Povećati	Raširiti		1	
+UVJERENJE	Mišljenje	Stav	Certifikat	1	
+OBJEKAT	Stvar, predmet	Zgrada	Građevina	1	
+NAPOKON	Konačno	Najzad	Na kraju	1	
+UVJERITI	Dokazati	Nagovoriti		1	
+REZOLUCIJA	Odluka skupštine	Oštrina slike na ekranu		1	
+MOBITEL	Telefon u džepu	Pametni telefon		1	
+PORASTI	Biti veći nego prije	Postati veći		1	
+OBILJEŽITI	Označiti	Proslaviti godišnjicu	Markirati	1	
+ISPLATITI	Vratiti dug	Biti vrijedno truda		1	
+PRAVOSUĐE	Sudstvo	Sudovi i tužilaštva		1	
+PRETHODNO	Ranije	Najprije	Unaprijed	1	
+ASOCIJACIJA	Udruženje	Udruga, savez	Povezivanje pojmova	1	
+ANGAŽMAN	Zalaganje	Posao na određeno	Učešće	1	
+EMOCIJA	Osjećaj	Čuvstvo	Afekt	1	
+RJEŠAVATI	Odgonetati	Sređivati problem		1	
+KLINIKA	Bolnica	Specijalizovana ustanova	Ambulanta	1	
+UPUĆIVATI	Usmjeravati	Slati	Ukazivati	1	
+ADEKVATAN	Odgovarajući	Primjeren	Prikladan	1	
+KOLEKTIVAN	Zajednički	Grupni	Skupni	1	
+DOPUSTITI	Dozvoliti	Odobriti		1	
+GODIŠNJICA	Jubilej	Rođendan braka	Obljetnica	1	
+ISPITIVANJE	Istraživanje	Anketa	Saslušanje	1	
+UBIJATI	Lišavati života	Oduzimati život		1	
+ZABILJEŽITI	Zapisati	Registrovati	Postići rezultat	1	
+AGRESIJA	Napad	Nasilje	Ratni napad na državu	1	
+UDARITI	Lupiti	Ošamariti		1	
+PRIJATELJSKI	Drugarski	Srdačan	Utakmica bez bodova	1	
+DUGOGODIŠNJI	Višegodišnji	Star	Iskusan	1	
+BEZBJEDNOST	Sigurnost	Zaštita	Odsustvo opasnosti	1	
+IZBORITI	Izvojevati	Osvojiti borbom	Postići upornošću	1	
+SLOŽITI	Poredati	Saglasiti se (se)		1	
+OMLADINSKI	Juniorski	Pionirski		1	
+UBACITI	Staviti unutra	Umetnuti	Centrirati loptu	1	
+PRIVUĆI	Zainteresovati	Namamiti	Mamiti	1	
+ZADOVOLJITI	Ispuniti želju	Namiriti		1	
+RAZMISLITI	Odlučiti nakon vaganja	Uzeti vremena za odluku		1	
+GLUPOST	Budalaština	Ludost	Besmislica	1	
+KOMPLEKS	Sklop zgrada	Osjećaj manje vrijednosti		1	
+NAPRIJED	Ispred	Pravo		1	
+SAGLASNOST	Odobrenje	Pristanak	Konsenzus	1	
+PREPREKA	Barijera	Smetnja		1	
+JUTARNJI	Rani	Koji je ujutro		1	
+OSTVARIVATI	Postizati	Realizovati	Ispunjavati	1	
+BILJEŽITI	Zapisivati	Pratiti	Notirati	1	
+OBRAZOVNI	Školski	Nastavni		1	
+OSTVARENJE	Uspjeh	Realizacija	Djelo	1	
+SNIMATI	Fotografisati	Kamerom pratiti	Raditi film	1	
+OSTAVKA	Odlazak s funkcije	Abdikacija	Napuštanje posla	1	
+STABILNOST	Ravnoteža	Postojanost, čvrstoća	Čvrstina	1	
+ZATVORITI	Zaključati	Okončati	Ugasiti radnju	1	
+OSLOBODITI	Pustiti	Spasiti		1	
+IZUZETAN	Izvanredan	Odličan	Poseban, rijedak	1	
+SUŠTINA	Bit	Srž	Jezgro	1	
+ČESTITATI	Poželjeti sreću	Uputiti dobre želje		1	
+NAPASTI	Udariti	Jurišati	Nasrnuti	1	
+NAMJERAVATI	Planirati	Kaniti	Htjeti	1	
+PREDVODITI	Biti na čelu	Upravljati		1	
+SAZNANJE	Spoznaja	Informacija	Otkriće	1	
+PRISTUPITI	Pridružiti se	Učlaniti se	Prići	1	
+POREMEĆAJ	Smetnja	Nered		1	
+VEČERNJI	Noćni	Sumračni	Kasni	1	
+DRUŽITI	Provoditi vrijeme s ekipom	Biti skupa		1	
+POPRAVITI	Sanirati	Srediti kvar		1	
+ARGUMENT	Dokaz	Razlog	Obrazloženje	1	
+POJEDINAČAN	Zaseban	Individualan	Jedan po jedan	1	
+SAVJETOVATI	Preporučivati	Usmjeravati		1	
+BRANITELJ	Advokat na suđenju	Zaštitnik		1	
+MJEŠTANIN	Stanovnik sela	Domaći	Komšija	1	
+ISPUNJAVATI	Ostvarivati	Zadovoljavati		1	
+OPROSTITI	Prelaziti preko greške	Pomilovati	Rastati se	1	
+OSNIVAČ	Utemeljitelj	Začetnik	Tvorac	1	
+PRISTATI	Složiti se	Prihvatiti		1	
+PREDSTOJEĆI	Budući	Naredni	Skorašnji	1	
+UPOSLENIK	Radnik	Službenik		1	
+CIJENITI	Poštovati nekoga	Vrednovati	Uvažavati	1	
+SLUČAJNO	Nenamjerno	Bez namjere	Bez plana	1	
+NASTAJATI	Stvarati se	Rađati se	Formirati se	1	
+PREDVIĐATI	Prognozirati	Proricati	Planirati	1	
+PRIMANJE	Plata	Prijem	Doček	1	
+SAMOSTALAN	Nezavisan	Slobodan	Sam svoj	1	
+STUDENTSKI	Fakultetski	Akademski		1	
+IZBJEGLICA	Prognanik iz rata	Azilant		1	
+POČINITI	Izvršiti	Uraditi	Napraviti grešku	1	
+ODRADITI	Završiti posao	Obaviti		1	
+DONACIJA	Novčani poklon	Prilog	Dar	1	
+IZNENAĐENJE	Šok	Neočekivano	Poklon za rođendan	1	
+RUKOVODSTVO	Uprava	Menadžment	Šefovi	1	
+SPAVANJE	San	Odmor u krevetu		1	
+AKADEMSKI	Univerzitetski	Naučni	Fakultetski	1	
+UNAPRIJED	Prije vremena	Ranije		1	
+STANDARDAN	Uobičajen	Normalan	Tipičan	1	
+MINIMALAN	Najmanji	Neznatan	Donja granica	1	
+PROPUSTITI	Zakasniti na nešto	Izostaviti		1	
+RASPRAVLJATI	Diskutovati	Svađati se riječima		1	
+ISPASTI	Skliznuti iz ruku	Biti izbačen iz takmičenja		1	
+ORIGINALAN	Izvorni	Autentičan	Jedinstven	1	
+RADOVATI	Biti sretan	Veseliti se	Likovati	1	
+ISPRAVAN	Tačan	Bez greške		1	
+NAJPRIJE	Prvo	Za početak		1	
+ZANIMANJE	Profesija	Struka	Interes	1	
+ANALITIČAR	Stručnjak za podatke	Komentator		1	
+RASPOLOŽENJE	Ćud	Volja	Atmosfera	1	
+ITEKAKO	Svakako	Veoma	Te kako	1	
+NEKRETNINA	Kuća ili stan	Imovina u zemlji	Plac	1	
+ATRAKTIVAN	Privlačan	Zanimljiv	Lijep	1	
+REKLAMA	Oglas	Propaganda		1	
+OSJETLJIV	Nježan	Ranjiv	Delikatan	1	
+MNOGOBROJAN	Brojan	Masovan	Velik	1	
+PRAĆENJE	Nadzor	Uhođenje		1	
+POSTAVLJANJE	Imenovanje	Montaža	Instalacija	1	
+PRAVOSLAVAN	Ortodoksan	Istočnog obreda		1	
+ZASIGURNO	Bez sumnje	Definitivno		1	
+REZULTIRATI	Dovesti do	Završiti se nečim	Uroditi plodom	1	
+POHVALITI	Odati priznanje	Ohrabriti lijepom riječju	Pozdraviti trud	1	
+BUDŽETSKI	Proračunski	Finansijski	Državni	1	
+SVOJSTVO	Osobina	Kvalitet	Atribut	1	

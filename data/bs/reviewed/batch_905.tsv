@@ -1,0 +1,246 @@
+# Long words (spec 2026-12-02 part 4), reviewed and clued by Claude
+answer	easy	medium	hard	band	topics
+KORISNIK	Onaj koji nešto upotrebljava	Klijent usluge	Vlasnik naloga na mreži	1	
+JAVNOST	Svi građani	Publika, auditorij	Mnijenje naroda	1	
+PRENOSITI	Prebacivati s mjesta na mjesto	Emitovati utakmicu	Zaraziti bolešću	1	
+POKRENUTI	Startati	Inicirati	Uključiti motor	1	
+SREBRENICA	Grad u istočnoj Bosni	Grad u Podrinju		1	
+PREVIŠE	Suviše	Pretjerano	Preko mjere	1	
+ODGOVORAN	Savjestan	Kriv za nešto	Pouzdan u poslu	1	
+PONAŠANJE	Vladanje	Način postupanja	Maniri	1	
+UČESNIK	Takmac	Onaj koji je uključen		1	
+OTVOREN	Iskren	Pristupačan	Javan, o sjednici	1	
+OSIGURATI	Zaštititi	Pribaviti	Garantirati	1	
+REALIZACIJA	Ostvarenje	Izvedba	Postizanje gola	1	
+SLUŽBEN	Formalan	Propisan		1	
+POZIVATI	Zvati	Telefonirati	Mamiti	1	
+RAZMIŠLJATI	Misliti	Mozgati	Premetati u glavi	1	
+ZADATAK	Obaveza	Problem u zbirci	Misija	1	
+DJELOVANJE	Rad, aktivnost	Uticaj	Akcija	1	
+PROIZVOĐAČ	Fabrikant	Onaj koji pravi robu	Producent	1	
+INICIJATIVA	Prijedlog za akciju	Poduzetnost	Pokretanje	1	
+DOGOVOR	Sporazum	Pakt	Nagodba	1	
+PLANIRATI	Namjeravati	Projektovati	Smišljati unaprijed	1	
+DOLAZAK	Pristizanje	Prispijeće	Stizanje	1	
+NAŽALOST	Nesrećom	Avaj		1	
+NADLEŽAN	Zadužen	Ovlašten	Kompetentan	1	
+ZADOVOLJAN	Sretan	Ispunjen	Bez prigovora	1	
+SADRŽATI	Imati u sebi	Uključivati		1	
+OGROMAN	Golem	Divovski	Neizmjeran	1	
+NAJAVITI	Unaprijed reći	Oglasiti	Predstaviti izvođača	1	
+PREUZETI	Skinuti s interneta	Primiti odgovornost	Osvojiti vlast	1	
+STVARNO	Zaista, bez šale	Doista	Uistinu tako	1	
+USTANOVA	Institucija	Zavod	Bolnica ili škola	1	
+NAUČITI	Savladati gradivo	Steći znanje		1	
+PRESUDA	Odluka u parnici	Pravorijek		1	
+POKUŠAJ	Proba	Pothvat	Šut prema golu	1	
+STVORITI	Napraviti	Kreirati	Sazdati	1	
+JEDINSTVEN	Neponovljiv	Poseban, osobit		1	
+PROVODITI	Boraviti	Izvršavati		1	
+POJEDINAC	Individua	Osoba		1	
+PROSTORIJA	Soba	Odaja	Dvorana	1	
+POPULARAN	Omiljen	Poznat	Rado viđen	1	
+ZAPOČETI	Startati	Krenuti	Otvoriti sezonu	1	
+JAVLJATI	Obavještavati	Slati vijesti		1	
+ODRŽAVANJE	Servisiranje	Briga o nečemu	Čuvanje	1	
+SLIJEDITI	Pratiti	Ići za nekim		1	
+REGIONALAN	Oblasni	Područni	Pokrajinski	1	
+CENTRALAN	Središnji	Glavni	U sredini	1	
+KAMPANJA	Pohod	Izborna akcija	Reklamna akcija	1	
+ZAKLJUČITI	Okončati	Izvesti logičan sud		1	
+OSIGURANJE	Polisa	Zaštita od rizika	Garancija	1	
+JUGOSLAVIJA	Bivša država južnih Slavena	Država Titovog doba		1	
+UMRIJETI	Preminuti	Izdahnuti		1	
+BRITANSKI	Engleski, škotski	Koji je iz Londona	Ostrvski	1	
+UPUTITI	Poslati	Usmjeriti	Obratiti se	1	
+ISTRAGA	Policijska radnja	Ispitivanje		1	
+PRIJAVA	Aplikacija	Denuncijacija	Molba za posao	1	
+MIJENJATI	Izmjenjivati	Preinačavati	Trampiti	1	
+FRANCUSKI	Jezik u Parizu	Kao Eiffelov toranj (pridjev)	Galski	1	
+TRGOVINA	Prodavnica	Promet robe	Biznis	1	
+STOLJEĆE	Vijek	Sto godina	Centurija	1	
+ZAKLJUČAK	Konačan sud	Rezime	Kraj rasprave	1	
+PRIPADATI	Biti nečiji	Biti član		1	
+SMANJITI	Skratiti	Sniziti		1	
+SKUPINA	Grupa	Gomila	Kolektiv	1	
+PARTIJA	Stranka	Igra šaha	Meč	1	
+VRIJEDAN	Marljiv	Skupocjen	Dragocjen	1	
+STOTINA	Sto	Broj sto		1	
+IZUZETNO	Veoma	Naročito	Neobično	1	
+NAPUSTITI	Ostaviti	Otići	Dati otkaz	1	
+PRIMITI	Dobiti	Uzeti	Dočekati goste	1	
+NASTATI	Pojaviti se	Roditi se		1	
+MODERAN	Savremen	U trendu	Pomodan	1	
+PONEKAD	Katkad	Kadikad	Povremeno	1	
+POVEĆANJE	Rast	Porast		1	
+PONUDITI	Predložiti	Dati na izbor		1	
+SAZNATI	Čuti vijest	Otkriti		1	
+JEDNOSTAVAN	Lagan	Prost		1	
+POTPISATI	Parafirati	Ovjeriti imenom		1	
+INDUSTRIJA	Privreda	Proizvodnja u fabrikama	Teška ___	1	
+OSJETITI	Doživjeti	Primijetiti čulima	Naslutiti	1	
+PRUŽATI	Davati	Nuditi		1	
+IMOVINA	Posjed	Bogatstvo	Vlasništvo	1	
+NAMJERA	Cilj	Plan	Nakana	1	
+ISTAKNUTI	Naglasiti	Podvući	Izložiti	1	
+SVJESTAN	Pri svijesti	Upućen	Koji zna šta radi	1	
+FIZIČKI	Tjelesni	Materijalni		1	
+VRAĆATI	Davati nazad	Refundirati		1	
+OSTATAK	Višak	Rezerva od ranije		1	
+DEMOKRATSKI	Narodni, slobodan	Kao vlast naroda (pridjev)		1	
+PRINCIP	Načelo	Pravilo	Osnova	1	
+REFORMA	Preuređenje	Promjena sistema	Preobražaj	1	
+POSTAJATI	Pretvarati se u nešto	Bivati		1	
+STVARATI	Praviti	Kreirati	Graditi	1	
+STVARANJE	Kreiranje	Nastanak	Gradnja	1	
+EMISIJA	Program na TV-u	Ispuštanje plinova	Izdanje novca	1	
+POTPUNOST	Cjelovitost	Integritet		1	
+RASPRAVA	Debata	Diskusija	Sudsko ročište	1	
+TEHNIČKI	Mehanički	Stručni		1	
+IZRAZITI	Iskazati	Izjaviti	Izreći	1	
+IZVRŠITI	Obaviti	Uraditi	Ispuniti	1	
+POSJETA	Gostovanje	Vizita	Obilazak	1	
+OBRATITI	Uputiti se nekome	Skrenuti pažnju		1	
+VJEROVATNO	Možda	Moguće	Valjda	1	
+OBAVLJATI	Raditi	Vršiti	Izvoditi	1	
+NAVODNO	Kažu da	Tobože	Prema pričama	1	
+UPOTREBA	Korištenje	Primjena	Uporaba	1	
+ODLAZAK	Rastanak	Put iz kuće		1	
+SLUŽITI	Raditi za nekoga	Biti od koristi		1	
+STUDIJA	Naučni rad	Istraživanje	Skica slikara	1	
+DEŠAVATI	Događati se	Zbivati se		1	
+KONAČNO	Napokon	Najzad	Definitivno	1	
+STRUKTURA	Građa	Sastav	Ustroj	1	
+OTVARANJE	Početak	Inauguracija	Prvi potez u šahu	1	
+PREGLED	Ljekarski ___	Kontrola	Revizija	1	
+AKTIVAN	Djelatan	Živahan	Radno sposoban	1	
+VERZIJA	Drugačija priča o istom	Nova ... aplikacije	Izdanje programa	1	
+UZIMATI	Grabiti	Primati	Konzumirati lijek	1	
+DRUGAČIJI	Različit	Drukčiji		1	
+POSLOVANJE	Rad firme	Biznis	Trgovanje	1	
+SMANJENJE	Pad	Rez		1	
+PRESTATI	Završiti	Okončati	Okaniti se	1	
+ENGLESKI	Jezik u Londonu	Jezik Shakespearea		1	
+KRETATI	Ići	Micati se	Putovati	1	
+NEDOSTATAK	Mana	Manjak		1	
+PODSJETITI	Opomenuti	Osvježiti pamćenje		1	
+ŠKOLSKI	Đački	Učenički	Kao torba i klupa (pridjev)	1	
+IZAZVATI	Prouzrokovati	Provocirati	Pozvati na dvoboj	1	
+KAPACITET	Zapremina	Sposobnost primanja	Kvota	1	
+ISTOVREMENO	Simultano	Paralelno		1	
+POBIJEDITI	Savladati	Trijumfovati	Osvojiti	1	
+KONTAKT	Dodir	Veza	Broj u imeniku	1	
+DOVOLJAN	Dostatan	Ocjena dva		1	
+PRIVREDNI	Ekonomski	Gospodarski	Industrijski	1	
+USTAVAN	U skladu s najvišim zakonom	Legitiman		1	
+DOSTUPAN	Na raspolaganju	Otvoren za sve		1	
+PROCEDURA	Postupak	Protokol	Redoslijed radnji	1	
+SUPRUGA	Žena	Bračna drugarica	Hanuma	1	
+PLAĆATI	Davati novac	Snositi troškove		1	
+IZLOŽBA	Postavka u galeriji	Sajam	Muzejska postavka	1	
+IZMJENA	Korekcija	Preinaka		1	
+BRINUTI	Strahovati	Paziti na nekoga	Starati se	1	
+SLAVITI	Veličati	Hvaliti	Obilježavati praznik	1	
+DOSADAŠNJI	Raniji	Prethodni	Bivši	1	
+ZADOVOLJSTVO	Ugodan osjećaj	Radost	Ugodnost	1	
+LIJEČENJE	Terapija	Kura	Njega bolesnika	1	
+BLIZINA	Okolina	Susjedstvo	Neposredna okolica	1	
+STRATEGIJA	Plan djelovanja	Taktika	Vještina ratovanja	1	
+PACIJENT	Bolesnik	Onaj koji se liječi	Klijent ljekara	1	
+KRIVIČNI	Kazneni	___ zakon	___ postupak	1	
+PROŠLOST	Ono što je bilo	Historija		1	
+NESREĆA	Udes	Peh	Katastrofa	1	
+UMJETNOST	Slikarstvo, muzika i ples	Vještina		1	
+ZAPOŠLJAVANJE	Primanje u radni odnos	Dobivanje posla		1	
+REDOVAN	Uobičajen	Stalan	Pravilan	1	
+PODRŽAVATI	Pomagati	Podupirati	Navijati za nekoga	1	
+NAZVATI	Telefonirati	Dati ime djetetu	Okrstiti	1	
+POGOTOVO	Naročito	Osobito	Tim prije	1	
+NIJEDAN	Niko	Ni jedan jedini	Nikakav	1	
+GUBITAK	Šteta	Poraz	Manjak	1	
+PRUŽITI	Dati	Ponuditi		1	
+PRODATI	Unovčiti	Trgovati robom		1	
+UTVRDITI	Ustanoviti	Ojačati bedeme		1	
+KONAČAN	Definitivan	Završni	Posljednji	1	
+MEDIJSKI	Novinarski	Kao TV i radio (pridjev)		1	
+PREGOVOR	Pogađanje	Diplomatski dijalog		1	
+RJEŠAVANJE	Traženje izlaza	Odgonetanje		1	
+NAPREDAK	Razvoj	Progres	Uspon	1	
+ISKLJUČIVO	Samo	Jedino		1	
+PODRŽATI	Poduprijeti	Stati uz nekoga	Odobriti	1	
+SVJEDOK	Očevidac	Onaj koji je vidio događaj		1	
+NEGATIVAN	Odričan	Pesimističan	Manji od nule	1	
+PRIMJENA	Upotreba	Korištenje	Praksa	1	
+UPRAVLJANJE	Rukovođenje	Vođenje	Menadžment	1	
+NEOPHODAN	Nužan	Potreban	Prijeko potreban	1	
+PUTOVANJE	Izlet	Turneja	Odiseja	1	
+POZNAVATI	Znati	Razumjeti se u nešto		1	
+KONKRETAN	Određen	Stvaran, opipljiv	Opipljiv	1	
+TURISTIČKI	Izletnički	Kao vodič i suvenir (pridjev)		1	
+POSLIJE	Kasnije	Nakon	Potom	1	
+NASTAVLJATI	Produžavati	Ići dalje	Ne prekidati	1	
+DODAVATI	Dometati	Pasirati loptu		1	
+PROMOCIJA	Reklama	Unapređenje	Predstavljanje knjige	1	
+ZATRAŽITI	Zamoliti	Zahtijevati		1	
+POVEĆATI	Proširiti	Podići		1	
+DOŽIVJETI	Iskusiti	Dočekati		1	
+SPOMINJATI	Navoditi	Prisjećati se		1	
+UNUTRAŠNJI	Interni	Domaći		1	
+ULAZITI	Stupati unutra	Kročiti preko praga		1	
+DOPRINOS	Udio	Prilog	Pomoć	1	
+PROLAZITI	Minuti	Položiti ispit		1	
+TRUDNOĆA	Iščekivanje bebe	Drugo stanje	Devet mjeseci	1	
+GENERALAN	Sveobuhvatan	Načelan		1	
+KOMBINACIJA	Spoj	Mješavina više stvari	Šifra brave	1	
+ORGANIZATOR	Priređivač	Domaćin skupa	Koordinator	1	
+NAROČITO	Posebno	Osobito	Pogotovo	1	
+BRANITI	Štititi	Čuvati	Odbijati napad	1	
+SPRIJEČITI	Onemogućiti	Zaustaviti	Osujetiti	1	
+POSTOJANJE	Egzistencija	Bitak	Život	1	
+PORUČITI	Poslati vijest	Zatražiti jelo		1	
+PRENIJETI	Prebaciti	Emitovati		1	
+POLICAJAC	Pandur	Čuvar reda		1	
+DUŽNOST	Obaveza	Zaduženje	Funkcija	1	
+ZAKONSKI	Pravni	Legalan	Propisan	1	
+PODSJEĆATI	Opominjati	Ličiti na nekoga		1	
+PRIPREMATI	Kuhati	Trenirati		1	
+ZADRŽATI	Sačuvati	Ne pustiti	Zaustaviti	1	
+PRIZNANJE	Nagrada	Ispovijest	Pohvala	1	
+POSTAVLJATI	Namještati	Imenovati	Instalirati	1	
+SLAGATI	Pakovati u red	Reći neistinu		1	
+PRIPREMITI	Skuhati	Organizovati		1	
+POSJEDOVATI	Imati	Raspolagati	Biti vlasnik	1	
+IZABRATI	Birati jednog	Glasati za nekoga		1	
+USPJEŠNO	Dobro	S pozitivnim ishodom		1	
+PODNIJETI	Izdržati	Trpjeti	Predati zahtjev	1	
+SPOMENIK	Bista ili kip	Obilježje na trgu		1	
+PRIVREDA	Ekonomija	Ekonomija države	Industrija i trgovina	1	
+SPOSOBNOST	Talenat	Vještina	Moć	1	
+ZANIMATI	Interesovati	Privlačiti	Kopkati	1	
+GLOBALAN	Svjetski	Sveukupan		1	
+OVOGODIŠNJI	Ovosezonski	Tekuće godine		1	
+DVOJICA	Dva muškarca	Par momaka		1	
+PUSTITI	Osloboditi	Dozvoliti		1	
+SLUŽBENIK	Činovnik	Referent	Administrator	1	
+IDENTITET	Istovjetnost	Ko si i šta si		1	
+OMOGUĆAVATI	Dozvoljavati	Olakšavati	Pružati priliku	1	
+ISPUNITI	Održati obećanje	Ostvariti želju		1	
+NASTOJATI	Truditi se	Pokušavati	Težiti	1	
+KORUPCIJA	Mito	Podmićivanje	Iskvarenost	1	
+PROTEST	Demonstracije	Bunt	Prigovor	1	
+NAZIVATI	Imenovati	Zvati	Telefonirati	1	
+SADAŠNJI	Današnji	Aktuelni	Trenutni	1	
+RADIONICA	Atelje	Pogon	Zanatska prostorija	1	
+INSTITUT	Naučna ustanova za istraživanje	Zavod	Istraživački centar	1	
+SJEĆATI	Pamtiti	Ne zaboraviti		1	
+BARCELONA	Grad Sagrade Familije	Katalonski klub	Grad na Mediteranu	1	
+INTERVJU	Razgovor s novinarom	Razgovor za posao		1	
+PONOVNO	Opet	Još jednom		1	
+DOBIJATI	Primati	Zarađivati	Pobjeđivati	1	
+BORAVAK	Prebivanje	Zadržavanje	Odmor negdje	1	
+PRIJAVITI	Upisati se	Obavijestiti policiju		1	
+IZLAZITI	Napuštati prostor	Šetati se	Pojavljivati se u štampi	1	
+KUPOVINA	Šoping	Nabavka	Pazar	1	
+KOŠTATI	Imati cijenu	Vrijediti	Iziskivati	1	
+POŠTOVATI	Cijeniti	Uvažavati	Respektovati	1	
+DJELATNOST	Rad	Aktivnost	Zanimanje	1	

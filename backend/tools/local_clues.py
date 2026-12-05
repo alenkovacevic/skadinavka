@@ -54,6 +54,7 @@ Pravila:
 - činjenice moraju biti tačne; ako nisi siguran, napiši opći opis
 - odbij riječ ako nije bosanska (npr. hrvatska: žlica, tjedan, kruh), ako nije osnovni oblik
   (npr. TALENTOVANA, KREATORA) ili ako je neprikladna za porodičnu zagonetku
+- množina u nominativu je dozvoljena (STOLOVI, FRULAŠI): trag tada opisuje više njih
 
 Odgovori SAMO redovima ovog oblika, jedan red po riječi, bez ikakvog drugog teksta:
 RIJEČ|ok|lako|srednje|teško

@@ -28,12 +28,12 @@ def wait_for(client, job_id, timeout=60):
 
 def test_topics(client):
     r = client.get("/api/topics?lang=bs").json()
-    assert {t["slug"] for t in r["topics"]} >= {"geografija", "sport"}
+    assert {t["slug"] for t in r["topics"]} == {"nauka-priroda", "bih-svijet", "kultura-sport"}
     assert client.get("/api/topics?lang=de").status_code == 404
 
 
 def test_generate_fetch_and_report(client):
-    r = client.post("/api/puzzles", json={"topic": "sport", "size": "small"}).json()
+    r = client.post("/api/puzzles", json={"topic": "kultura-sport", "size": "small"}).json()
     if r["status"] == "pending":
         st = wait_for(client, r["jobId"])
         assert st["status"] == "ready", st
@@ -52,11 +52,11 @@ def test_generate_fetch_and_report(client):
 
 
 def test_pool_serves_ready_puzzle(client):
-    body = {"topic": "muzika", "size": "small", "difficulty": "easy"}
+    body = {"topic": "kultura-sport", "size": "small", "difficulty": "easy"}
     client.post("/api/puzzles", json=body)  # starts a refill for this key
     end = time.time() + 60
     while time.time() < end:
-        if client.get("/api/health").json()["pool"]["ready"].get("muzika|small|easy|True"):
+        if client.get("/api/health").json()["pool"]["ready"].get("kultura-sport|small|easy|True"):
             break
         time.sleep(0.5)
     r = client.post("/api/puzzles", json=body).json()
@@ -79,7 +79,7 @@ def test_sync_mode_generates_in_request(tmp_path, monkeypatch):
     main.state.clear()
     try:
         c = TestClient(main.app)
-        r = c.post("/api/puzzles", json={"topic": "bih", "size": "small"}).json()
+        r = c.post("/api/puzzles", json={"topic": "bih-svijet", "size": "small"}).json()
         assert r["status"] == "ready", r
         p = c.get(f"/api/puzzles/{r['code']}").json()
         assert p["width"] == 9 and p["clues"]
@@ -92,7 +92,7 @@ def test_sync_mode_generates_in_request(tmp_path, monkeypatch):
 
 
 def test_seen_clues_are_swapped_on_fetch(client):
-    r = client.post("/api/puzzles", json={"topic": "bih", "size": "small"}).json()
+    r = client.post("/api/puzzles", json={"topic": "bih-svijet", "size": "small"}).json()
     code = r["code"] if r["status"] == "ready" else wait_for(client, r["jobId"])["code"]
     plain = client.get(f"/api/puzzles/{code}").json()
     seen = ",".join(c["clueKey"] for c in plain["clues"])
@@ -103,10 +103,11 @@ def test_seen_clues_are_swapped_on_fetch(client):
     assert client.get(f"/api/puzzles/{code}").json()["clues"] == plain["clues"]  # stored puzzle unchanged
 
 
-def test_hidden_topic_is_neither_listed_nor_requestable(client):
+def test_source_categories_are_neither_listed_nor_requestable(client):
     slugs = {t["slug"] for t in client.get("/api/topics?lang=bs").json()["topics"]}
-    assert "knjizevnost" not in slugs and "bih" in slugs
-    assert client.post("/api/puzzles", json={"topic": "knjizevnost", "size": "small"}).status_code == 400
+    assert not slugs & {"knjizevnost", "bih", "muzika", "hrana"} and "bih-svijet" in slugs
+    for old in ("knjizevnost", "muzika"):
+        assert client.post("/api/puzzles", json={"topic": old, "size": "small"}).status_code == 400
 
 
 def test_special_edition_keeps_its_clues(client):

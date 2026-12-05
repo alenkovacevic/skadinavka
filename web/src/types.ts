@@ -13,6 +13,8 @@ export interface Clue {
   clueKey: string
   onTopic: boolean
   hidden?: boolean
+  /** several-word answers (RADOVATI SE): letter indexes where a later word starts */
+  breaks?: number[]
 }
 
 export interface PuzzleOptions {

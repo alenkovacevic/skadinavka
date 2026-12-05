@@ -49,8 +49,24 @@ def normalise(word: str) -> str:
 
 
 def to_cells(word: str) -> List[str]:
-    """'Ljubljana' -> ['LJ','U','B','LJ','A','N','A']; 'nad|živjeti' keeps D and Ž apart."""
-    w = normalise(word)
+    """'Ljubljana' -> ['LJ','U','B','LJ','A','N','A']; 'nad|živjeti' keeps D and Ž apart.
+    An answer of several words ('radovati se') fills the cells of its words in a row."""
+    cells: List[str] = []
+    for part in normalise(word).split():
+        cells += _word_cells(part, word)
+    return cells
+
+
+def word_breaks(word: str) -> List[int]:
+    """Cell indexes where a later word of a several-word answer starts: 'radovati se' -> [8]."""
+    out, n = [], 0
+    for part in normalise(word).split()[:-1]:
+        n += len(_word_cells(part, word))
+        out.append(n)
+    return out
+
+
+def _word_cells(w: str, word: str) -> List[str]:
     if "|" not in w:
         w = NON_DIGRAPH.get(w, w)
     cells: List[str] = []
@@ -71,5 +87,5 @@ def to_cells(word: str) -> List[str]:
 
 
 def display(word: str) -> str:
-    """The answer as it is written, without the '|' markers."""
-    return normalise(word).replace("|", "")
+    """The answer as it is written, without the '|' markers ('RADOVATI SE' keeps one space)."""
+    return " ".join(normalise(word).replace("|", "").split())

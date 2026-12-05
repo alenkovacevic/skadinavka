@@ -1,4 +1,5 @@
 """People per topic (data/bs/ljudi/*.txt): initials and names, checked against the person's name."""
+import json
 import sys
 from pathlib import Path
 
@@ -46,7 +47,10 @@ def test_name_line_rules():
 
 
 def test_people_clues_are_bound(pack):
-    """Every initials clue is the full name, bound to each topic the person is listed in."""
+    """Every initials clue is the full name, bound to the theme of each category the
+    person is listed in (data/bs/topics.json: a theme includes categories)."""
+    meta = json.loads((Path(__file__).resolve().parents[2] / "data" / "bs" / "topics.json").read_text("utf-8"))
+    theme_of = {c: th["slug"] for th in meta["topics"] for c in th["includes"]}
     by_cells = {tuple(w.cells): w for w in pack.words}
     for row in read_lines():
         cells = to_cells(row["answer"])
@@ -54,7 +58,7 @@ def test_people_clues_are_bound(pack):
             continue
         w = by_cells[tuple(cells)]
         bound = set(zip(w.clues, w.clue_topics))
-        assert (row["clue"], row["topic"]) in bound, row["where"]
+        assert (row["clue"], theme_of.get(row["topic"], row["topic"])) in bound, row["where"]
 
 
 def test_person_in_two_topics_gets_the_topic_clue():

@@ -1,6 +1,6 @@
 {
   "language": "bs",
-  "topics": [
+  "categories": [
     {"slug": "geografija", "name": "Geografija", "description": "Države, glavni gradovi, rijeke, planine, mora i otoci."},
     {"slug": "bih", "name": "Bosna i Hercegovina", "description": "Gradovi, rijeke, planine, jela i ljudi naše zemlje."},
     {"slug": "sport", "name": "Sport", "description": "Igre, sportaši, klubovi, oprema i takmičenja."},
@@ -9,6 +9,14 @@
     {"slug": "hrana", "name": "Hrana i piće", "description": "Jela, voće, povrće, začini i pića."},
     {"slug": "priroda", "name": "Priroda", "description": "Drveće, cvijeće, vrijeme, godišnja doba i krajolik."},
     {"slug": "nauka", "name": "Nauka", "description": "Fizika, hemija, astronomija, matematika i naučnici."},
-    {"slug": "knjizevnost", "name": "Književnost", "description": "Pisci, djela i književni pojmovi.", "hidden": true, "fillsIn": ["bih"]}
+    {"slug": "knjizevnost", "name": "Književnost", "description": "Pisci, djela i književni pojmovi."}
+  ],
+  "topics": [
+    {"slug": "nauka-priroda", "name": "Nauka i priroda", "description": "Fizika, hemija, astronomija, biljke, životinje i krajolik.",
+     "includes": ["nauka", "priroda", "zivotinje"]},
+    {"slug": "bih-svijet", "name": "BiH i svijet", "description": "Naša mjesta i ljudi, države, gradovi, rijeke, planine, hrana i piće.",
+     "includes": ["bih", "geografija", "hrana"]},
+    {"slug": "kultura-sport", "name": "Kultura i sport", "description": "Muzika, pisci i djela, sportaši, klubovi i takmičenja.",
+     "includes": ["muzika", "knjizevnost", "sport"]}
   ]
 }

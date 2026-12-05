@@ -109,6 +109,18 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
     )
   }
 
+  // several-word answers (RADOVATI SE): a dotted line where the next word starts
+  const breaks: ReactElement[] = []
+  puzzle.clues.forEach((c, idx) => {
+    for (const k of c.breaks ?? []) {
+      const right = c.dir === 'right'
+      const x = (c.col + (right ? k : 0)) * S
+      const y = (c.row + (right ? 0 : k)) * S
+      breaks.push(<line key={`b${idx}-${k}`} className="word-break"
+                        x1={x} y1={y} x2={right ? x : x + S} y2={right ? y + S : y} />)
+    }
+  })
+
   const ta = puzzle.titleArea
   const pad = 14
   const taW = ta ? ta.cols * S : 0
@@ -129,6 +141,7 @@ function GridImpl({ m, entries, revealed, wrong, sel, activeWord, onCell, printM
         </g>
       )}
       {items}
+      {breaks}
       {arrows}
       <rect x={0} y={0} width={W * S} height={H * S} className="grid-border" />
     </svg>

@@ -302,3 +302,69 @@ POP;Pravoslavni sveštenik
 POP;Muzički žanr
 IDA;Žensko ime
 IDA;Planina na Kritu
+# --- jednoslovni odgovori (spec 2026-12-02 dio 1): samo gdje ih mreža treba, najviše 3–4 po skandinavci — ISKLJUČENO (2026-12-04): skidanjem "# " se vraćaju
+# A;Prvo slovo abecede
+# A;Vitamin iz mrkve
+# A;Oznaka za amper;;nauka
+# A;Registarska oznaka Austrije;;geografija
+# A;Ton la u notnom pismu;;muzika
+# B;Drugo slovo abecede
+# B;Simbol za bor;;nauka
+# B;Registarska oznaka Belgije;;geografija
+# C;Rimski broj sto
+# C;Vitamin iz limuna
+# C;Simbol za ugljik;;nauka
+# C;Ton do u notnom pismu;;muzika
+# D;Rimski broj petsto
+# D;Vitamin sunca
+# D;Registarska oznaka Njemačke;;geografija
+# D;Ton re u notnom pismu;;muzika
+# E;Vitamin iz orašastih plodova
+# E;Registarska oznaka Španije;;geografija
+# E;Ton mi u notnom pismu;;muzika
+# F;Simbol za fluor;;nauka
+# F;Registarska oznaka Francuske;;geografija
+# F;Ton fa u notnom pismu;;muzika
+# G;Ton sol u notnom pismu;;muzika
+# G;Oznaka za gram;;nauka
+# H;Simbol za vodik;;nauka
+# H;Registarska oznaka Mađarske;;geografija
+# I;Rimski broj jedan
+# I;Oznaka za istok
+# I;Simbol za jod;;nauka
+# I;Registarska oznaka Italije;;geografija
+# J;Oznaka za jug
+# J;Oznaka za džul;;nauka
+# K;Vitamin za zgrušavanje krvi
+# K;Simbol za kalij;;nauka
+# K;Oznaka za kelvin;;nauka
+# L;Rimski broj pedeset
+# L;Velika veličina odjeće
+# L;Oznaka za litar;;nauka
+# L;Registarska oznaka Luksemburga;;geografija
+# M;Rimski broj hiljadu
+# M;Srednja veličina odjeće
+# M;Oznaka za metar;;nauka
+# M;Registarska oznaka Malte;;geografija
+# N;Simbol za dušik;;nauka
+# N;Oznaka za njutn;;nauka
+# N;Registarska oznaka Norveške;;geografija
+# O;Simbol za kisik;;nauka
+# P;Simbol za fosfor;;nauka
+# P;Registarska oznaka Portugala;;geografija
+# P;Slovo na znaku za parking
+# S;Oznaka za sjever
+# S;Mala veličina odjeće
+# S;Simbol za sumpor;;nauka
+# S;Oznaka za sekundu;;nauka
+# S;Registarska oznaka Švedske;;geografija
+# T;Oznaka za tonu;;nauka
+# U;Simbol za uran;;nauka
+# U;Slovo u obliku potkovice
+# V;Rimski broj pet
+# V;Znak pobjede prstima
+# V;Oznaka za volt;;nauka
+# V;Simbol za vanadij;;nauka
+# Z;Oznaka za zapad
+# Z;Zorov znak mačem
+# Ž;Posljednje slovo abecede

@@ -11,4 +11,4 @@ export function LogoMark({ size = 22 }: { size?: number }) {
 }
 
 /** The site's official address, printed on paper regardless of where the page is served from. */
-export const SITE_HOST = 'skandinavka.com'
+export const SITE_HOST = 'skadinavka.com'

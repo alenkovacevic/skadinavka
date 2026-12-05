@@ -32,6 +32,8 @@ class Word:
     # parallel to `clues`: the topic a clue is bound to, or None (usable anywhere);
     # empty means every clue is unbound
     clue_topics: Tuple[Optional[str], ...] = field(default=(), hash=False, compare=False)
+    # several-word answers (RADOVATI SE): cell indexes where a later word starts
+    breaks: Tuple[int, ...] = field(default=(), hash=False, compare=False)
 
 
 def clue_fits(ct: Optional[str], topic: Optional[str],
@@ -112,6 +114,7 @@ def load_pack(path: Path) -> Pack:
             filler=bool(w.get("filler", False)),
             clues_by_level={k: tuple(v) for k, v in w.get("clues_by_level", {}).items()},
             clue_topics=tuple(w.get("clue_topics", ())),
+            breaks=tuple(w.get("breaks", ())),
         )
         for w in raw["words"]
     ]
@@ -170,7 +173,7 @@ BAND_WEIGHT = {
     "hard": {1: 0.7, 2: 1.0, 3: 1.0},
 }
 TOPIC_BOOST = 40.0
-FILLER_WEIGHT = 0.35
+FILLER_WEIGHT = 0.10  # abbreviations, symbols, codes: last resort (0.35 until 2026-12-04)
 # Short answers fit anywhere, so the search would overuse them.
 LENGTH_WEIGHT = {2: 0.08, 3: 0.5}
 
